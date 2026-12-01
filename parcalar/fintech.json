@@ -1,24 +1,1152 @@
 {
  "alan": "fintech",
- "tarih": "2026-11-27",
+ "tarih": "2026-12-01",
  "kampanyalar": [
+  {
+   "kurum": "Paycell",
+   "kampanya": "Netflix aboneliğinin yarısı bizden: %50 nakit iade",
+   "tur": "cashback",
+   "fayda": "Netflix ödemesinde %50 nakit iade, kullanıcı başına en fazla 129,99 TL",
+   "baslangic": "2026-10-01",
+   "bitis": "2026-12-31",
+   "kosul": "Netflix aylık abonelik ödemesi Paycell Kart (sanal/fiziksel) ile yapılmalı; Paycell uygulamasında 'HEMEN KATIL' şart (katıldıktan sonra kampanya süresince her ay %50 otomatik yüklenir); tüm Paycell müşterileri katılabilir, yeni müşteri şartı ve minimum tutar yok; müşteri başına bir kez; başka kampanyayla birleşmez. İade Paycell Kart'a yüklenir; 02.06.2026'dan beri nakit iadeler ATM'den çekilemez ve başka hesaba aktarılamaz. 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://paycell.com.tr/kampanyalar/netflix-aboneliginin-yarisi-bizden",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "netflix"
+   ]
+  },
+  {
+   "kurum": "Paycell",
+   "kampanya": "Spotify Premium: ücretin yarısı nakit iade, 57,50 TL'ye kadar",
+   "tur": "cashback",
+   "fayda": "%50 nakit iade, kullanıcı başına en fazla 57,50 TL",
+   "baslangic": "2026-10-01",
+   "bitis": "2026-12-31",
+   "kosul": "Spotify Premium aylık ödemesi Paycell Kart (sanal/fiziksel) ile yapılmalı; Paycell uygulamasında 'HEMEN KATIL' şart, sonra her ay otomatik iade; müşteri başına ve telefon numarası başına bir kez; SMS koşulu yok, minimum tutar belirtilmemiş; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://paycell.com.tr/kampanyalar/spotify-premium-aboneliginin-yarisi-bizden",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "spotify"
+   ]
+  },
+  {
+   "kurum": "Paycell",
+   "kampanya": "Paycell Kart ile Amazon Prime üyeliğine %50 nakit iade",
+   "tur": "cashback",
+   "fayda": "%50 nakit iade, en fazla 34,95 TL (her ay)",
+   "baslangic": "2026-10-01",
+   "bitis": "2026-12-31",
+   "kosul": "Paycell Kart ile Amazon Prime üyeliği/aylık ödeme (en az 69,90 TL); 'HEMEN KATIL' şart; kişi başı bir kez. Resmi sayfada tarihler çelişiyor: başlıkta 01.10–31.12.2026, koşul metninde 01.07–30.09.2026; bitmiş olabilir, uygulamada kontrol et",
+   "teyitsiz": true,
+   "uygunluk": "uygun",
+   "link": "https://paycell.com.tr/kampanyalar/amazon-prime-uyeliginin-yarisi-bizden",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "amazon"
+   ]
+  },
+  {
+   "kurum": "Paycell",
+   "kampanya": "Sticker Kart aktivasyonunda kart ücreti iade",
+   "tur": "cashback",
+   "fayda": "200 TL nakit iade (kişi başı en fazla 200 TL)",
+   "baslangic": "2026-10-06",
+   "bitis": "2026-12-31",
+   "kosul": "Yalnız Paycell Sticker Kart sahipleri; kart Cüzdanım > 'Paycell Kartını Aktive Et' bölümünden eklenmeli; müşteri başına bir kez; 'Hemen Katıl' ve minimum tutar yok; kart eklendikten sonra 30 dakika içinde Sticker Kart'a yüklenir. 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://paycell.com.tr/kampanyalar/sticker-kart-ini-aktive-edene-kart-ucreti-iade",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Paycell",
+   "kampanya": "TROY kartla D&R'da 1.000 TL'ye 200 TL indirim (Paycell TROY kart)",
+   "tur": "indirim",
+   "fayda": "Tek seferde 1.000 TL ve üzeri alışverişe 200 TL indirim, kullanıcı başına en fazla 5 kez (toplam 1.000 TL)",
+   "baslangic": "2026-11-25",
+   "bitis": "2026-12-31",
+   "kosul": "Paycell TROY logolu kart ile; D&R mağazaları, dr.com.tr ve D&R uygulaması; online'da üyelik gerekli ve TROY200 kodu elle girilir (genel kod); temassız/QR ödemeler, D&R Cafe, havalimanı/outlet/fuar mağazaları hariç; 'HEMEN KATIL' ve SMS yok; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://paycell.com.tr/kampanyalar/troy-kartla-dr-da-bin-tl-indirim",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "dr"
+   ]
+  },
+  {
+   "kurum": "Paycell",
+   "kampanya": "Evidea'da Paycell TROY kartla 300 TL",
+   "tur": "indirim",
+   "fayda": "1.500 TL ve üzeri tek seferde alışverişe 300 TL indirim (her müşteri mağazada ve webde birer kez)",
+   "baslangic": "2026-10-22",
+   "bitis": "2026-12-06",
+   "kosul": "Paycell TROY logolu kart gerekir; mağazada kasada kart gösterilip kampanya istenir, web/mobil uygulamada kupon gerekmez (TROY ile ödeme yeterli); QR ödemeler dahil değil; başka Evidea kampanyasıyla birleşmez; indirim ödeme anında uygulanır. 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://paycell.com.tr/kampanyalar/troy-evidea-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret"
+   ]
+  },
+  {
+   "kurum": "Paycell",
+   "kampanya": "Harcadıkça Puan Kazan",
+   "tur": "puan",
+   "fayda": "Paycell Kart harcamasında harcama kadar puan (aylık en fazla 50.000 puan); Faturana Yansıt harcamasında 2 katı (aylık 20.000); kurum faturası/kredi kartı borç ödemesinde tutar kadar puan (aylık 10.000)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Paycell Kart gerekir; puanlar 90 gün geçerli, Hediye Dünyası'nda internet paketi/indirim koduna çevrilir (TL karşılığı yok); altın alım-satımı, EFT/Havale, kart/cüzdan yüklemeleri ve bazı Faturana Yansıt kalemleri dahil değil; tek seferde 10.000 TL ve üzeri fatura/borç ödemeleri puan vermez. 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://paycell.com.tr/kampanyalar/harcadikca-puan-kazan",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "tum-harcamalar",
+    "fatura"
+   ]
+  },
+  {
+   "kurum": "Paycell",
+   "kampanya": "DeFactoFIT'te 1 aylık UP aboneliğine 2 ay hediye",
+   "tur": "ücretsiz hizmet",
+   "fayda": "1 aylık UP aboneliği alana +2 ay hediye (toplam 3 ay); normal fiyat 297 TL, Paycell'e özel 99 TL",
+   "baslangic": "2026-10-01",
+   "bitis": "2026-12-31",
+   "kosul": "Paycell uygulamasında 'HEMEN KATIL', gelen SMS'teki üyelik linkiyle aktifleştirme; kişi başı bir kez; kupon kodu 31.12.2026'ya kadar kullanılır; minimum harcama yok; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://paycell.com.tr/kampanyalar/defactofit-te-1-aylik-up-aboneligine-2-ay-hediye",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "defacto"
+   ]
+  },
+  {
+   "kurum": "Paycell",
+   "kampanya": "PUBG Mobile'da Yıldız Harekatçı Seti kodu (Turkcell Faturana Yansıt ile 200 TL+ UC alımı)",
+   "tur": "diğer",
+   "fayda": "Yıldız Harekatçı Seti kodu (TL değeri yok); kod son kullanım 13.02.2027",
+   "baslangic": "2026-09-04",
+   "bitis": "2026-12-31",
+   "kosul": "Turkcell müşterileri; Google Play/App Store'dan hediye para kullanmadan Turkcell Faturana Yansıt ile tek seferde 200 TL ve üzeri PUBG UC alımı; 'HEMEN KATIL' gerekli; kod SMS ile gelir; kişi başı bir kod; stokla sınırlı; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://paycell.com.tr/kampanyalar/pubg-mobile-da-yildiz-harekatci-seti",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence",
+    "pubg"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "Starbucks Mobil bakiyesine toplam 500 TL geri ödeme",
+   "tur": "cashback",
+   "fayda": "Toplam 500 TL nakit iade",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/starbucks-mobilde-toplam-500-tl-nakit-iade-kazan-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "starbucks"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "E-ticaret harcamalarına toplam 1.000 TL geri ödeme",
+   "tur": "cashback",
+   "fayda": "Toplam 1.000 TL'ye kadar nakit iade",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/e-ticaret-alisverislerinde-toplam-1000-tl-nakit-iade-kazan-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "Giyim ve kozmetik harcamalarına toplam 400 TL nakit iade",
+   "tur": "cashback",
+   "fayda": "Toplam 400 TL'ye kadar nakit iade",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/giyim-ve-kozmetikte-toplam-400-tl-nakit-iade-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "Elektrik & elektronik harcamasına 200 TL nakit iade",
+   "tur": "cashback",
+   "fayda": "200 TL nakit iade",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/elektrik-elektronikte-200-tl-nakit-iade-hediye-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "Market alışverişine 300 TL'ye varan nakit iade",
+   "tur": "cashback",
+   "fayda": "300 TL'ye varan nakit iade",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/market-sektorunde-300-tlye-varan-nakit-iade-kazan-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "Kitapyurdu kitap siparişlerine toplam 200 TL iade",
+   "tur": "cashback",
+   "fayda": "Toplam 200 TL nakit iade",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/kitapyurdunda-toplam-200-tl-nakit-iade-kazan-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "kitapyurdu"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "Kafe ve restoranlarda QR ile ödemeye toplam 250 TL nakit iade",
+   "tur": "cashback",
+   "fayda": "Toplam 250 TL nakit iade",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/kafe-ve-restoranlarda-qr-ile-ode-toplam-250-tl-nakit-iade-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "ENUYGUN alışverişine toplam 250 TL hediye iade",
+   "tur": "cashback",
+   "fayda": "Toplam 250 TL nakit iade",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/enuygunda-toplam-250-tl-nakit-iade-hediye-firsati-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "enuygun"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "Bilet.com'da toplam 200 TL geri ödeme",
+   "tur": "cashback",
+   "fayda": "Toplam 200 TL nakit iade",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/bilet-comda-toplam-200-tl-nakit-iade-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "biletcom"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "Steam oyun ödemelerine %10 geri ödeme, en fazla 75 TL",
+   "tur": "cashback",
+   "fayda": "%10 nakit iade, toplam en fazla 75 TL",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/steamde-10-oraninda-75-tlye-varan-nakit-iade-kazan-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence",
+    "steam"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "Netflix üyeliğinin yarısı Tami Kart'tan",
+   "tur": "cashback",
+   "fayda": "%50 nakit iade (üst sınır sayfada yok)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/netflix-uyeliginde-50-oraninda-nakit-iade-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "netflix"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "Spotify Premium üyeliğinin yarısı geri ödeme",
+   "tur": "cashback",
+   "fayda": "%50 nakit iade (üst sınır sayfada yok)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/spotify-uyeliginde-50-oraninda-nakit-iade-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "spotify"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "YouTube Premium aylık ücretinin yarısı iade",
+   "tur": "cashback",
+   "fayda": "%50 nakit iade (üst sınır sayfada yok)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/youtube-premium-uyeliginde-50-oraninda-nakit-iade-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "youtube"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "Tıkla Gelsin seçili siparişlerine toplam 100 TL iade",
+   "tur": "cashback",
+   "fayda": "Toplam 100 TL nakit iade",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/tikla-gelsin-siparislerinde-toplam-100-tl-nakit-iadeyi-kacirma-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "tiklagelsin"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "Netflix ödemelerine %10 iade, 40 TL'ye kadar",
+   "tur": "cashback",
+   "fayda": "%10 nakit iade (adreste '40 TL'ye varan' ifadesi geçiyor; sayfada doğrulanamadı)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/netflix-uyeligini-tami-kartinla-tamamla-40-tlye-varan-iade-kazan-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "netflix"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "Spotify üyeliğine toplam 30 TL iade",
+   "tur": "cashback",
+   "fayda": "Toplam 30 TL nakit iade",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/spotify-uyeliginde-toplam-30-tl-nakit-iade-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "spotify"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "YouTube'ta %10 nakit iade fırsatı",
+   "tur": "cashback",
+   "fayda": "%10 nakit iade (üst sınır sayfada yok)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/youtubeta-10-oraninda-nakit-iade-kazan-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "youtube"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "Hop scooter sürüşlerine toplam 100 TL iade",
+   "tur": "cashback",
+   "fayda": "Toplam 100 TL nakit iade",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/hopta-toplam-100-tl-nakit-iade-hediye-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "ulasim",
+    "hop"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "ChatGPT aboneliğine toplam 50 TL iade",
+   "tur": "cashback",
+   "fayda": "Toplam 50 TL nakit iade",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/chatgptde-50-tl-nakit-iade-kazan-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "chatgpt"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "English Time'da 1 kur veya 30 saat iş İngilizcesi hediye",
+   "tur": "ücretsiz hizmet",
+   "fayda": "1 kur ya da 30 saat iş İngilizcesi hediye (TL değeri sayfada yok)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/english-timeda-1-kur-veya-30-saat-is-ingilizcesi-hediye-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "egitim"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "zulaoyun.com'da 20.000'e varan Zula Altın hediye",
+   "tur": "diğer",
+   "fayda": "20.000'e varan Zula Altın (TL değeri sayfada yok)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/zulaoyuncomda-20000e-varan-zula-altin-hediye-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence",
+    "zula"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "PlayStation Store ödemelerine %10 iade, en fazla 100 TL (Aralık)",
+   "tur": "cashback",
+   "fayda": "%10 iade, en fazla 100 TL (başlıkta 'toplam 100 TL')",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tami.com.tr/kampanya/playstationda-10-oraninda-100-tlye-varan-nakit-iade-kazan-aralik-26",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence",
+    "playstation"
+   ]
+  },
+  {
+   "kurum": "Tami",
+   "kampanya": "Tami kullanıcılarına Sigortam.net'te trafik %3, kasko %5, TSS %7, seyahat sağlık %10 indirim",
+   "tur": "indirim",
+   "fayda": "Trafik %3, Kasko %5, TSS %7, Seyahat Sağlık %10 (TL üst limit belirtilmemiş)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Tami uygulamasındaki Kampanyalar bölümünden Sigortam.net kuponu alınır; poliçe yenilemeleri hariç; indirim tutarı satın alımın yapıldığı karta 7 iş günü içinde iade edilir (kart türü kısıtı yazmıyor; banka kartıyla ödemede geçerli mi kontrol et); diğer indirimlerle birleşmez; 180 gün içinde iptalde geri alınır. Sayfa güncellemesi 02.03.2026, 27.11.2026'da yeniden okundu (bitiş 31.12.2026). Tami Aralık listesinde 'Sigortam.net'ten %10'a varan indirim ve ücretsiz finansal rapor fırsatı' başlığıyla da yer alıyor (bitiş 31.12.2026; ayrıntı sayfası açılmadı)",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.sigortam.net/tami-kullanicilarina-ozel-indirimler",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "kampanya": "Anında Bakiye'de ilk kullanıma %20 indirim (Aralık)",
+   "tur": "indirim",
+   "fayda": "İlk Anında Bakiye yüklemesinde alışveriş tutarının %20'si, en fazla 250 TL indirim",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Daha önce Anında Bakiye kullanmamış, 18 yaş üstü Vodafone hat sahibi; kişi başı bir kez; harcama sonraki Vodafone faturasına yansır; Faturana Yansıt hizmet bedeli aylık 31,90 TL (işlem yapılan ayda bir kez); katıl butonu/SMS ve minimum harcama yok; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.vodafonepay.com.tr/kampanyalar/aninda-bakiyede-20-indirim",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "kampanya": "5 GB Hediye (Faturana Yansıt harcamasına)",
+   "tur": "ücretsiz hizmet",
+   "fayda": "5 GB hediye internet (ayda 1 kez; meta açıklamada 1 hafta geçerli)",
+   "baslangic": "2026-09-01",
+   "bitis": "2026-12-31",
+   "kosul": "Harcamadan önce 'KATIL 5 GB' yazıp 2020'ye SMS; Google Play, App Store, Spotify, Netflix, Starbucks gibi anlaşmalı markalarda Faturana Yansıt ile yapılan harcamalar geçerli; Faturana Yansıt hizmet bedeli ayda 31,90 TL; Tramer sorguları kapsam dışı; Vodafone hattı gerekir; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.vodafonepay.com.tr/kampanyalar/5-gb-hediye",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "kampanya": "Telefonu Çevir Puanları Topla (yeni kullanıcılara)",
+   "tur": "puan",
+   "fayda": "Rastgele 25–1.000 Yanımda Puan (1 puan = 1 TL; 30 gün geçerli, nakde çevrilemez)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Yalnız yeni Vodafone Pay kullanıcıları, uygulamaya ilk girişte oyunla; kişi başı bir hak. Resmi sayfada tarihler çelişiyor: kampanya kutusunda 05.10–30.11.2026, koşullarda 18.08.2026–14.02.2027; hâlâ geçerli olup olmadığını uygulamada kontrol et",
+   "teyitsiz": true,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.vodafonepay.com.tr/kampanyalar/vodafone-payde-telefonu-cevir-puanlari-topla",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "kampanya": "Sigortam.net'ten ilk trafik, kasko ve TSS poliçesine toplam 2.500 TL nakit iade kuponu",
+   "tur": "cashback",
+   "fayda": "Trafik 500 TL, Kasko 800 TL, TSS 1.200 TL nakit iade kuponu (toplam en fazla 2.500 TL)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Mevcut veya yeni Vodafone Pay kullanıcısı; yalnız kampanya bağlantısı ya da Sigortam.net web/uygulaması üzerinden ilk kez poliçe (yenileme ve tele-satış hariç); alımda kampanya seçilmezse sonradan katılınamaz; kupon kodu SMS ile gelir, Vodafone Pay'de Kampanya Kodu alanına girilir; 180 gün içinde iptalde geri alınır. Sayfa güncellemesi 22.04.2026, 27.11.2026'da yeniden okundu (bitiş 31.12.2026). Sayfada Vodafone hattı şartı yazmıyor; hat gerekip gerekmediğini kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.sigortam.net/vodafone-pay-kullanicilarina-ozel-sigortam-net-ten-toplamda-2500-tl-nakit-iade",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "TROY",
+   "kampanya": "TROY200: TROY logolu kartla D&R'da her 1.000 TL'ye 200 TL, toplam 1.000 TL indirim",
+   "tur": "indirim",
+   "fayda": "Tek seferde 1.000 TL ve üzeri alışverişe 200 TL indirim, kart başına en fazla 5 kez (toplam 1.000 TL)",
+   "baslangic": "2026-11-25",
+   "bitis": "2026-12-31",
+   "kosul": "TROY logolu kart şart; mağazada kart POS'a takılıp PIN girilmeli (temassız/QR kapsam dışı); online'da üyelik gerekli ve TROY200 kodu sepette elle girilir (TROY'a özel genel kod, kişisel değil); sanal kart yalnız online'da geçer; yeni müşteri şartı yok; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar/drda-troy-kartla-1000-tlye-varan-indirim",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "dr"
+   ]
+  },
+  {
+   "kurum": "TROY",
+   "kampanya": "Evidea'da 300 TL",
+   "tur": "indirim",
+   "fayda": "1.500 TL+ alışverişe 300 TL",
+   "baslangic": "2026-10-22",
+   "bitis": "2026-12-06",
+   "kosul": "TROY logolu kart (sanal dahil); mağazada kasada kampanyaya katılım talep edilmeli, karekodlu ödemeler hariç; online/uygulamada yalnız TROY ile ödemek yeterli; müşteri başına 1 kez (mağaza+online toplam); Evidea'nın diğer promosyonlarıyla birleşmez; kupon kodu yok; 6 Aralık'ta bitiyor; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar/evideada-troy-karta-1500-tlye-300-tl-indirim",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "evidea"
+   ]
+  },
+  {
+   "kurum": "TROY",
+   "kampanya": "idefix'te TROY kartla 5.000 TL'ye 500 TL indirim (bireysel TROY)",
+   "tur": "indirim",
+   "fayda": "Bireysel TROY ile 5.000 TL+ sepete 500 TL indirim (TROY500TL); ticari TROY ile 50.000 TL+ sepete 2.000 TL (TROY2000TL)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "TROY logolu kart (sanal dahil), yalnız online (uygulama, mobil web, web); minimum sepet kargo ve diğer indirimler düşülerek hesaplanır; bireysel kullanıcıya toplam 500 TL'lik tek indirim; toplam 12.000 kupon; Worldpay/Garantipay ile ödeme, altın ve seçili ürünler hariç; TROY kuponları birleşmez; kod genel; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar/troy-kartla-idefixte-2000-tlye-varan-indirim",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "idefix"
+   ]
+  },
+  {
+   "kurum": "TROY",
+   "kampanya": "Chippin ile TROY kartla ChipPuan kazan (1.500 ChipPuan'a kadar)",
+   "tur": "puan",
+   "fayda": "1.000–5.000 TL ödemeye 250, 5.000–15.000 TL'ye 750, 15.000–30.000 TL'ye 1.500 ChipPuan (1 ChipPuan = 1 TL); her kademeden 1 kez, toplam en fazla 3 kez",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Chippin uygulamasına TROY logolu kart eklenmeli; Chippin anlaşmalı işyerlerinde tek seferde ödeme; Opet, Aygaz, Otogaz hariç; ChipPuan 1 ay içinde kullanılmazsa silinir; ChipPuan ile ödemede yeniden puan kazanılmaz; kupon kodu ve yeni müşteri şartı yok; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar/chippin-ile-1500-tlye-varan-chippuan-kazanma-firsati",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "tum-harcamalar"
+   ]
+  },
+  {
+   "kurum": "TROY",
+   "kampanya": "Getir ve GetirBüyük market alışverişinde TROY kartla 250/500 TL indirim",
+   "tur": "indirim",
+   "fayda": "Getir markette 750 TL+ tek seferde alışverişe 250 TL; GetirBüyük'te 2.000 TL+ alışverişe 500 TL (her tekliften bir kez, toplam 2 teklif)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "TROY logolu kartla ödeme; ödeme adımında Kampanyalar > Kampanya Seç > 'Koşulları Sağlayıp Uygula'; toplam 120.000 kupon; minimum tutar teslimat ücreti hariç; İstanbul Kart ile Öde, Getir Yemek/Çarşı/Finans/Su/Bitaksi hariç; diğer Getir kuponlarıyla birleşmez; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar/getir-ve-getirbuyuk-market-alisverisinde-indirim-firsati",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "getir"
+   ]
+  },
+  {
+   "kurum": "TROY",
+   "kampanya": "MATİK otomatlarda %20",
+   "tur": "indirim",
+   "fayda": "%20 indirim",
+   "baslangic": "2026-08-03",
+   "bitis": "2026-12-31",
+   "kosul": "T1 Çemberlitaş tramvay ve M3–M9 Yenibosna metro duraklarındaki TROY kampanya görselli MATİK otomatlarında TROY logolu kartla ödeme; minimum tutar ve kupon yok, birden fazla kullanılabilir; resmi sayfada meta açıklamada 30 Eylül, gövdede 31 Aralık yazıyor; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar/troyla-ode-20-indirimli-al",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Midas",
+   "kampanya": "Yeni kullanıcılara kademeli ödül (26 Kasım – 30 Aralık)",
+   "tur": "yeni müşteri bonusu",
+   "fayda": "Net yatırıma göre ürün ödülü: 500.000 TL → Galaxy Buds 4 Pro / Whoop Peak 5.0 / Fintables eğitim paketi (ilk 1.200 kişi); 1 milyon TL → Nespresso Pixie / AirPods Pro 3 / Apple TV 4K (ilk 500); 5 milyon TL → PS5 Slim / FOREO (ilk 300); 10 milyon TL → iPhone 18 Pro / Galaxy Z Fold 8 (ilk 150); 20 milyon TL → 150.000 TL Beymen çeki / iPhone Duo (ilk 50)",
+   "baslangic": "2026-11-26",
+   "bitis": "2026-12-30",
+   "kosul": "Kampanya başlangıcına kadar hiç fonlama (nakit/hisse virmanı) yapmamış mevcut müşteri ya da yeni hesap; ilk fonlamadan itibaren 30 gün içinde barem tutturulmalı ve 90 gün gün sonu bakiye korunmalı (düşerse ertesi gün 13:30'a kadar tamamlanır, en çok 3 hak); Midas içi virmanlar sayılmaz; kişi başı 1 ödül; ödül nakit değil ürün; en düşük barem 500.000 TL. Bildirim en geç 15.05.2027, teslim hedefi 16.08.2027. 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.getmidas.com/ayricaliklar/yeni-kullanicilara-ozel-kademeli-odul-kampanyasi-detaylari-26-kasim-30-aralik/",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Hayat Pay",
+   "kampanya": "Market fişine hayatpara: onaylanan her fişe 10 hayatpara",
+   "tur": "puan",
+   "fayda": "Onaylanan her market fişi için 10 hayatpara (Premium hesapta 100); TL karşılığı sayfada yok",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Yalnız market fişleri (fişte market adı geçmeli); günde 2, haftada 5, ayda 15 fiş onayı, günde en fazla 3 fiş yükleme; alışveriş ile yükleme arası en fazla 10 gün; ilk 500.000 kişi; uygulamada Kazan > 'Yeni Fiş Çek Kazan'; yeni kullanıcı şartı yok; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://hayatpay.com.tr/kampanya/market-fislerinle-kazan",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market"
+   ]
+  },
+  {
+   "kurum": "Hayat Pay",
+   "kampanya": "TL yükle hayatpara kazan",
+   "tur": "puan",
+   "fayda": "IBAN ile tek seferde ilk 1.000 TL+ yüklemeye Standart/Gold 50, Premium 500 hayatpara (TL karşılığı sayfada yok)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli. Aralık dönemi: IBAN ile tek seferde ilk 1.000 TL+ yüklemeye Standart/Gold 50, Premium 500 hayatpara; kişi başı 1 kez, ilk 10.000 kişi; 'Doğum günü' ve '500 TL yükle' kampanyalarından yararlananlar hariç; Standart/Gold aylık cüzdan limiti 5.500 TL; katıl butonu yok; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://hayatpay.com.tr/kampanya/tl-yukle-hayatpara-kazan",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Hayat Pay",
+   "kampanya": "Fatura öde, hayatpara kazan",
+   "tur": "puan",
+   "fayda": "Her fatura ödemesine 200 hayatpara (Premium); en fazla 5 fatura, ay içinde en fazla 1.000 hayatpara; Standart/Gold için toplam 100 hayatpara (TL karşılığı sayfada yok)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli. Aralık dönemi: fatura tutarı en az 50 TL; en fazla 5 fatura; ilk 10.000 kişi; Fatura Öde alanından ödeme; sayfada Standart/Gold için fatura başı kazanım net değil; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://hayatpay.com.tr/kampanya/her-faturana-200-hayatpara",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "fatura"
+   ]
+  },
+  {
+   "kurum": "Hayat Pay",
+   "kampanya": "Doğum gününe özel 2.000 hayatpara hediye",
+   "tur": "puan",
+   "fayda": "2.000 hayatpara (TL karşılığı sayfada yok)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Kasım ayında doğmuş ve 01.11.2026'dan önce Hayat Pay'e kayıtlı kullanıcılar; IBAN ile tek seferde 1.000 TL ve üzeri yükleme; kişi başı bir kez; ilk 5.000 kişi; '500 TL yükle' ve 'TL yükle hayatpara kazan' kampanyalarından yararlananlar katılamaz. Aralık dönemi: IBAN ile tek seferde 1.000 TL+ yükleme; 1 kez; ilk 5.000 kişi; 'TL yükle' ve '500 TL yükle' kampanyası kullanıcıları hariç; sayfada doğum ayı (Kasım/Aralık) ve kayıt tarihi şartı çelişkili (1 Aralık 2026 öncesi kayıt / '1 Kasım 2026 sonrası kayıt olanlar yararlanamaz'), uygulamada kontrol et; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://hayatpay.com.tr/kampanya/dogumgunu-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Hayat Pay",
+   "kampanya": "Yeni kullanıcıya 500 TL IBAN yüklemesine 500 hayatpara",
+   "tur": "puan",
+   "fayda": "IBAN ile tek seferde ilk 500 TL+ yüklemeye 500 hayatpara (TL karşılığı sayfada yok)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "IBAN ile Hayat Pay cüzdanına tek seferde 500 TL ve üzeri yükleme (30.11.2026 23:59'a kadar); ilk 10.000 kişi; sayfada '01.09.2026'dan itibaren kaydolan kullanıcılar' ifadesi var (yeni üye şartı mı kayıt tarihi tavanı mı belirsiz); 'TL yükle hayatpara kazan' ve doğum günü kampanyasından yararlananlar katılamaz; Standart/Gold hesapta aylık cüzdan limiti 5.500 TL (dolunca hediye aktarılamaz). Aralık dönemi: 1 Ekim 2026 ve sonrası Hayat Pay'e kayıt olanlar; IBAN ile tek seferde ilk 500 TL+ yükleme; kişi başı en fazla 500 hayatpara; ilk 10.000 kişi; Doğum günü ve 'TL yükle' kampanyası kullanıcıları hariç; Standart/Gold aylık cüzdan limiti 5.500 TL; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://hayatpay.com.tr/kampanya/500-tl-yukle-500-hayatpara-kazan",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Hayat Pay",
+   "kampanya": "Harcamanın yarısı kadar hayatpara kazan",
+   "tur": "puan",
+   "fayda": "Harcamanın yarısı kadar hayatpara; toplam Standart/Gold 250, Premium 2.500 hayatpara (TL karşılığı sayfada yok)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Hayat Pay Dijital Kart ile market, restoran, kafe, akaryakıt harcaması (MCC listesi sayfada); tek seferde en az 100 TL; ilk 50.000 kişi; katıl butonu yok, Dijital Kart sahibi olmak yeterli; yeni kullanıcı şartı yok; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://hayatpay.com.tr/kampanya/harcamanin-yarisi-kadar-hayatpara-kazan",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "yeme",
+    "akaryakit"
+   ]
+  },
+  {
+   "kurum": "Hayat Pay",
+   "kampanya": "Harcaman kadar FreeByte kazan",
+   "tur": "puan",
+   "fayda": "Harcama tutarı kadar FreeByte (Premium 2 katı); toplam Standart/Gold 1.000, Premium 2.000 FreeByte (1.000 FreeByte = 1 GB; TL karşılığı sayfada yok)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Uygulamadaki Dijital Kart menüsünden oluşturulan Kazan Kazan Kart ile market, restoran, kafe, akaryakıt harcaması (MCC listesi var); QR ödemede Kazan Kazan Kart seçilir; minimum tutar yok; ilk 10.000 kişi; diğer FreeByte kampanyalarıyla birleşmez; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://hayatpay.com.tr/kampanya/harcamanin-2kati-freebyte-kazan",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "yeme",
+    "akaryakit"
+   ]
+  },
+  {
+   "kurum": "Hayat Pay",
+   "kampanya": "Opet'le doldur Hayat Pay ile kazan",
+   "tur": "puan",
+   "fayda": "Hayatpara (Hediye Market'te Bingo, Papia, Familia, Molfix, Molped ürünleri; TL karşılığı yok)",
+   "baslangic": "2026-06-01",
+   "bitis": "2026-12-31",
+   "kosul": "Opet uygulamasında en az 200 TL akaryakıt ödül puanı toplayınca 'Doldur Kazan' alanından kod alınır; Hayat Pay'de Kazan > 'Hediye Kodu Gir Kazan' alanına 31.12.2026'ya kadar girilir; hayatpara 1 yıl geçerli. 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://hayatpay.com.tr/kampanya/opetle-doldur-hayatpay-ile-kazan",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "akaryakit",
+    "opet"
+   ]
+  },
+  {
+   "kurum": "Hayat Pay",
+   "kampanya": "Çiçeksepeti rozetli ürünlerde %15 indirim kodu",
+   "tur": "indirim",
+   "fayda": "Çiçeksepeti alışverişinde %15 indirim",
+   "baslangic": "2026-04-01",
+   "bitis": "2026-12-31",
+   "kosul": "Hayat Pay resmi listesinde 'ÇiçekSepeti alışverişinde %15 indirim' (1 Nisan – 31 Aralık 2026) olarak görünüyor; önceki kayıt (Kartcini) rozetli ürünlerde kod gerektiğini yazıyordu; detay sayfası okunmadı, koşulları uygulamadan kontrol et. Yalnız ciceksepeti.com/kampanyali-urunler sayfasındaki rozetli ürünlerde; kişi başı 1 kez; ilk 50.000 kişi; kod 31.12.2026'ya kadar geçerli; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://hayatpay.com.tr/kampanya/ciceksepeti-15-indirim",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "ciceksepeti"
+   ]
+  },
+  {
+   "kurum": "Hayat Pay",
+   "kampanya": "FLO alışverişinde 500 TL indirim",
+   "tur": "indirim",
+   "fayda": "FLO'da 500 TL indirim",
+   "baslangic": "2026-10-01",
+   "bitis": "2026-12-31",
+   "kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli. 3.000 TL ve üzeri alışverişte kişiye özel 500 TL kupon (1 kullanım); yalnız FLO satıcılı ürünler, FLO uygulaması ve flo.com.tr; sepet indirimleriyle birleşmez; kod 31.12.2026'ya kadar; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://hayatpay.com.tr/kampanya/flo-500tl-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "flo"
+   ]
+  },
+  {
+   "kurum": "Hayat Pay",
+   "kampanya": "EnUygun'da %10 indirim",
+   "tur": "indirim",
+   "fayda": "%10 indirim (uçakta en fazla 500 TL; otel, otobüs, araç kiralamada en fazla 1.000 TL)",
+   "baslangic": "2026-10-01",
+   "bitis": "2026-12-31",
+   "kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli. Yalnız Enuygun mobil uygulaması; kişi başı 1 kez, uygulamadaki ilk geçerli alışverişte; Metro otobüs ve Avis/Budget/Rent Go araç kiralamaları hariç; kod Hayat Pay Kampanyalar alanından alınır; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://hayatpay.com.tr/kampanya/enuygun-10-indirim",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "enuygun"
+   ]
+  },
+  {
+   "kurum": "Hayat Pay",
+   "kampanya": "Espressolab online mağazasında %20 indirim",
+   "tur": "indirim",
+   "fayda": "Espressolab online mağazasında %20 indirim",
+   "baslangic": "2026-10-19",
+   "bitis": "2027-01-31",
+   "kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli. Yalnız Espressolab web sitesi; kişi başı 1 kez; ilk 2.000 kişi; kod büyük-küçük harf duyarlı, 31.01.2027'ye kadar geçerli; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://hayatpay.com.tr/kampanya/espressolab-online-magazada-indirim",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "espressolab"
+   ]
+  },
+  {
+   "kurum": "Hayat Pay",
+   "kampanya": "QCAR Mobilite'de araç kiralamada %40 indirim",
+   "tur": "indirim",
+   "fayda": "Araç kiralamada %40 indirim",
+   "baslangic": "2026-06-08",
+   "bitis": "2026-12-31",
+   "kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli. Kişiye özel kupon; kiralama 1–29 gün, peşin ödemeli; güvence ve ek ürünler kapsam dışı; ilk 1.000 kişi; diğer kampanyalarla birleşmez; sayfada başlangıç 8 Haziran/1 Haziran çelişkisi var; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://hayatpay.com.tr/kampanya/qcar-mobilitede-arac-kiralamada-40-indirim",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "qcar"
+   ]
+  },
+  {
+   "kurum": "Hayat Pay",
+   "kampanya": "ArabamON oto yıkama hizmetinde %15 indirim",
+   "tur": "indirim",
+   "fayda": "Oto yıkama hizmetinde %15 indirim",
+   "baslangic": "2026-11-17",
+   "bitis": "2026-12-31",
+   "kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli. Yalnız ArabamON üzerinden online ödemeli randevu; binek, SUV, hafif ticari; 81 ilde; kişi başı 1 kez; kod 31.12.2026'ya kadar; ArabamON'da üyelik gerekli; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://hayatpay.com.tr/kampanya/arabamon-oto-yikama-hizmetinde-15-indirim",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Hayat Pay",
+   "kampanya": "Bingo Tek Fısta fişinle 1 GB değerinde hayatpara kazan",
+   "tur": "puan",
+   "fayda": "Bingo Tek Fısta Kireç/Yağ Çözücü içeren market fişine 1.000 hayatpara (Hediye Market'te 1 GB değerinde 1.000 FreeByte seçilebilir); sonraki fişlerde Standart/Gold 20, Premium 100 hayatpara",
+   "baslangic": "2026-10-05",
+   "bitis": "2026-12-31",
+   "kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli. Bingo Tek Fısta Kireç/Yağ Çözücü içeren market fişi; ilk 3.000 kişi; fiş kuralları diğer fiş kampanyasıyla aynı (günde 2, haftada 5, ayda 15 onay); sayfada kişi başı hak sayısı çelişkili (1/2 kez); 01.12.2026'da resmi sayfadan yeniden okundu",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://hayatpay.com.tr/kampanya/bingo-tek-fista-fisine-1gb-kazan",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market"
+   ]
+  },
   {
    "kurum": "Getir Finans",
    "kampanya": "getirmarket, getirçarşı, getirbüyük, getirsu ve bitaksi'de %3 getirpara",
    "tur": "cashback",
    "fayda": "%3 getirpara (1 getirpara = 1 TL); ayda en fazla 1.250 getirpara",
    "baslangic": null,
-   "bitis": "2026-11-30",
-   "kosul": "Getirfinans kartıyla peşin harcama; iptal/iade edilen harcamanın getirparası geri alınır; minimum harcama ve yeni müşteri şartı yok; Getirfinanslı olmak için uygulamadan hesap açmak gerekir. Resmi sayfada 'son gün 30 Kasım 2026' yazıyor (27.11.2026'da yeniden okundu)",
-   "teyitsiz": false,
+   "bitis": null,
+   "kosul": "Getirfinans kartıyla peşin harcama; iptal/iade edilen harcamanın getirparası geri alınır; minimum harcama ve yeni müşteri şartı yok; Getirfinanslı olmak için uygulamadan hesap açmak gerekir. Resmi sayfada 'son gün 30 Kasım 2026' yazıyor (27.11.2026'da yeniden okundu). 01.12.2026: hesap kartı sayfası 'getirmarket ve bitaksi'de %3 getirpara' bağlantısını hâlâ gösteriyor, ancak getirpara kampanya sayfası açılamadı (onay zaman aşımı); Aralık uzatması doğrulanamadı",
+   "teyitsiz": true,
    "uygunluk": "uygun",
    "link": "https://www.getirfinans.com/kampanyalar/getirde-getirpara",
-   "oneCikan": true,
+   "oneCikan": false,
    "kaynak": "resmi",
    "etiketler": [
     "market",
     "ulasim",
     "getir"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "Samsonite: 6 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "Peşin fiyatına 6 taksit",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Getirfinans kartıyla taksit; kart türü sayfada yazmıyor, peşin fiyatına taksit için kredi kartı beklenir; taksitli harcamaya getirpara kazanılmaz; resmi kampanya listesinden (01.12.2026) okundu; detay sayfası açılmadı",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.getirfinans.com/kampanyalar/samsonite-taksit/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "samsonite"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "Under Armour: 6 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "Peşin fiyatına 6 taksit",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Getirfinans kartıyla taksit; kart türü sayfada yazmıyor, peşin fiyatına taksit için kredi kartı beklenir; taksitli harcamaya getirpara kazanılmaz; resmi kampanya listesinden (01.12.2026) okundu; detay sayfası açılmadı",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.getirfinans.com/kampanyalar/under-armour-taksit/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "underarmour"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "lululemon: 6 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "Peşin fiyatına 6 taksit",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Getirfinans kartıyla taksit; kart türü sayfada yazmıyor, peşin fiyatına taksit için kredi kartı beklenir; taksitli harcamaya getirpara kazanılmaz; resmi kampanya listesinden (01.12.2026) okundu; detay sayfası açılmadı",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.getirfinans.com/kampanyalar/lululemon-pesin-fiyatina-taksit/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "lululemon"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "IKEA: 3–9 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "Peşin fiyatına 3–9 taksit (tutara ve IKEA Aile kartına göre kademeli)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Getirfinans kartıyla taksit; kart türü sayfada yazmıyor, peşin fiyatına taksit için kredi kartı beklenir; taksitli harcamaya getirpara kazanılmaz; resmi kampanya listesinden (01.12.2026) okundu; IKEA sayfası: 1.500 TL+ alışverişte 3 taksit; IKEA Aile ile 7.500 TL+ 6 taksit, 20.000 TL+ 9 taksit; kazanım koşulları için Maximum karta özel kampanyaya yönlendiriyor",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.getirfinans.com/kampanyalar/ikea-pesin-fiyatina-taksit/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "ikea"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "Decathlon: 6 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "6 taksit (vade farkı bilgisi sayfada net değil)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Getirfinans kartıyla taksit; kart türü sayfada yazmıyor, peşin fiyatına taksit için kredi kartı beklenir; taksitli harcamaya getirpara kazanılmaz; resmi kampanya listesinden (01.12.2026) okundu; Decathlon sayfasında 'peşin fiyatına' ifadesi yok, vade farkı bilgisi net değil; web, mobil ve mağazalarda; kategoriye göre taksit sayısı değişebilir; diğer kampanyalarla birleşmez",
+   "teyitsiz": true,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.getirfinans.com/kampanyalar/decathlon-pesin-fiyatina-taksit/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "decathlon"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "Massimo Dutti: 6 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "Peşin fiyatına 6 taksit",
+   "baslangic": null,
+   "bitis": "2027-01-31",
+   "kosul": "Getirfinans kartıyla taksit; kart türü sayfada yazmıyor, peşin fiyatına taksit için kredi kartı beklenir; taksitli harcamaya getirpara kazanılmaz; resmi kampanya listesinden (01.12.2026) okundu; mağazalarda geçerli",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.getirfinans.com/kampanyalar/massimo-dutti-pesin-fiyatina-taksit/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "massimodutti"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "Zara: 6 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "Peşin fiyatına 6 taksit",
+   "baslangic": null,
+   "bitis": "2027-01-31",
+   "kosul": "Getirfinans kartıyla taksit; kart türü sayfada yazmıyor, peşin fiyatına taksit için kredi kartı beklenir; taksitli harcamaya getirpara kazanılmaz; resmi kampanya listesinden (01.12.2026) okundu; detay sayfası açılmadı",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.getirfinans.com/kampanyalar/zara-pesin-fiyatina-taksit/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "zara"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "Mavi: 6 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "Peşin fiyatına 6 taksit",
+   "baslangic": null,
+   "bitis": "2027-02-28",
+   "kosul": "Getirfinans kartıyla taksit; kart türü sayfada yazmıyor, peşin fiyatına taksit için kredi kartı beklenir; taksitli harcamaya getirpara kazanılmaz; resmi kampanya listesinden (01.12.2026) okundu; detay sayfası açılmadı",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.getirfinans.com/kampanyalar/mavi-taksit/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "mavi"
    ]
   },
   {
@@ -51,26 +1179,12 @@
   },
   {
    "kurum": "UPT",
-   "kampanya": "Yeni üye ol, yurt dışı transfer yap: 50 TL kazan (15–30 Kasım)",
-   "tur": "yeni müşteri bonusu",
-   "fayda": "50 TL (sayfa başlığında $50 de geçiyor)",
-   "baslangic": null,
-   "bitis": null,
-   "kosul": "(teyitsiz) Sayfada yıl yok: 15–30 Kasım arasında üye olup üyelik belgelerini tamamlamak ve uygulamadaki 'Transfer Abroad' / 'Transfer to European Account' menüsünden yurt dışı transfer yapmak (transfer alıcıya ulaşmalı); ödül 3 iş günü içinde yüklenir. Yılın 2026 olduğu sayfadan doğrulanamadı (2024/2025'e ait olabilir)",
-   "teyitsiz": true,
-   "uygunluk": "yeni-musteri",
-   "link": "https://uption.com.tr/en/en-son-kampanyalar/50-tl-kazan",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "UPT",
    "kampanya": "Ria ile gelen paraya Hesaba Al: her işlemde 25 TL (2–31 Aralık)",
    "tur": "cashback",
-   "fayda": "Her Ria 'Hesaba Al' işleminde 25 TL (sayfa başlığında $25 de geçiyor)",
-   "baslangic": null,
-   "bitis": null,
-   "kosul": "(teyitsiz) Sayfada yıl yok: 2–31 Aralık arasında Ria ile Türkiye'ye gönderilen para UPTION hesabına 'Hesaba Al' menüsünden referans numarasıyla alınmalı; alıcının TL hesabı olmalı; ödül 3 iş günü içinde yüklenir. Yılın 2026 olduğu sayfadan doğrulanamadı",
+   "fayda": "Ria ile Türkiye'ye gönderilip UPTION hesabına alınan paradan alıcıya işlem başına 25 TL; kampanya döneminde üye olana ilk Ria hesap işleminden sonra ek 25 TL",
+   "baslangic": "2026-12-02",
+   "bitis": "2026-12-31",
+   "kosul": "(teyitsiz) Sayfada yıl yok: 2–31 Aralık arasında Ria ile Türkiye'ye gönderilen para UPTION hesabına 'Hesaba Al' menüsünden referans numarasıyla alınmalı; alıcının TL hesabı olmalı; ödül 3 iş günü içinde yüklenir. Yılın 2026 olduğu sayfadan doğrulanamadı. Gönderen Ria referans numarasını vermeli, alıcı UPTION uygulamasında 'Receive Account' bölümünden işlemi girmeli; TL hesabı gerekir; 3 iş günü içinde yüklenir; kişi başı limit yok. Sayfada yıl yok (2–31 Aralık), 2026 varsayıldı. TCMB ödeme kuruluşları sayfasının iptal listesinde 'Ria Turkey' adı geçiyor (tarih yok; UPTION–Ria işbirliğine etkisi bilinmiyor); 01.12.2026'da resmi sayfadan yeniden okundu",
    "teyitsiz": true,
    "uygunluk": "kontrol",
    "link": "https://uption.com.tr/en/en-son-kampanyalar/uption-hesabina-aldikca-kazan",
@@ -81,10 +1195,10 @@
    "kurum": "UPT",
    "kampanya": "Yeni yıl hediyen UPTION'dan: ilk yurt dışı transfer ücreti iadesi (25–31 Aralık)",
    "tur": "ücretsiz hizmet",
-   "fayda": "İlk yurt dışı transfer ücretinin iadesi (TL/% üst sınır yazmıyor)",
-   "baslangic": null,
-   "bitis": null,
-   "kosul": "(teyitsiz) Sayfada yıl yok: 25–31 Aralık arasında üye olup üyelik belgelerini tamamlamak; yalnız ücretli uluslararası transferler, transfer alıcıya ulaşmalı; iade 7 Ocak'a kadar UPTION hesabına yapılır. Yılın 2026 olduğu sayfadan doğrulanamadı",
+   "fayda": "Üyelik sonrası ilk yurt dışı gönderimde alınan masraf iadesi (tutar/üst sınır yok)",
+   "baslangic": "2026-12-25",
+   "bitis": "2026-12-31",
+   "kosul": "(teyitsiz) Sayfada yıl yok: 25–31 Aralık arasında üye olup üyelik belgelerini tamamlamak; yalnız ücretli uluslararası transferler, transfer alıcıya ulaşmalı; iade 7 Ocak'a kadar UPTION hesabına yapılır. Yılın 2026 olduğu sayfadan doğrulanamadı. 25–31 Aralık arasında üye olup gerekli belgeleri tamamlamak; iade 7 Ocak'a kadar; yalnız masraf alınan transferler; transferin alıcıya ulaşması şart; kişi başı limit ve minimum işlem belirtilmemiş. Sayfada yıl yok, 2026 varsayıldı; 01.12.2026'da resmi sayfadan yeniden okundu",
    "teyitsiz": true,
    "uygunluk": "yeni-musteri",
    "link": "https://uption.com.tr/en/en-son-kampanyalar/yeni-yil-hediyen-uptiondan",
@@ -92,44 +1206,30 @@
    "kaynak": "resmi"
   },
   {
-   "kurum": "ZiraatPay",
-   "kampanya": "Banka/kredi kartıyla bakiye yüklemeye her işlemde 10 TL",
-   "tur": "cashback",
-   "fayda": "Her bakiye yükleme işlemi için 10 TL (üst limit belirtilmemiş)",
-   "baslangic": "2026-05-08",
-   "bitis": "2026-12-31",
-   "kosul": "ZiraatPay uygulamasında Para Yükle > Banka/Kredi Kartı ile Yükle; yüklenen bakiye Mastercard ZiraatPay Kart (fiziksel/dijital) ile harcanmalı. Kaynak: forum alıntısı (17.07.2026); resmi Ziraat sayfasından bu taramada da teyit edilemedi; forumda ödülün düşük bulunduğu yazılıyor",
-   "teyitsiz": true,
-   "uygunluk": "kontrol",
-   "link": "https://forum.donanimhaber.com/ziraatpay-ana-konu--160788672-3",
-   "oneCikan": false,
-   "kaynak": "forum"
-  },
-  {
-   "kurum": "Vodafone Pay",
-   "kampanya": "Sigortam.net'ten ilk trafik, kasko ve TSS poliçesine toplam 2.500 TL nakit iade kuponu",
-   "tur": "cashback",
-   "fayda": "Trafik 500 TL, Kasko 800 TL, TSS 1.200 TL nakit iade kuponu (toplam en fazla 2.500 TL)",
+   "kurum": "AHL Pay",
+   "kampanya": "AHL Card'ı aktive eden yeni kullanıcıya 200 TL harcama bakiyesi",
+   "tur": "yeni müşteri bonusu",
+   "fayda": "200 TL harcama bakiyesi (kart başvuru ücreti 99,90 TL)",
    "baslangic": null,
-   "bitis": "2026-12-31",
-   "kosul": "Mevcut veya yeni Vodafone Pay kullanıcısı; yalnız kampanya bağlantısı ya da Sigortam.net web/uygulaması üzerinden ilk kez poliçe (yenileme ve tele-satış hariç); alımda kampanya seçilmezse sonradan katılınamaz; kupon kodu SMS ile gelir, Vodafone Pay'de Kampanya Kodu alanına girilir; 180 gün içinde iptalde geri alınır. Sayfa güncellemesi 22.04.2026, 27.11.2026'da yeniden okundu (bitiş 31.12.2026). Sayfada Vodafone hattı şartı yazmıyor; hat gerekip gerekmediğini kontrol et",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://www.sigortam.net/vodafone-pay-kullanicilarina-ozel-sigortam-net-ten-toplamda-2500-tl-nakit-iade",
+   "bitis": null,
+   "kosul": "(teyitsiz) AHL Pay SSS sayfası: başvuru ücreti 99,90 TL, aktivasyon sonrası hesaba 200 TL harcama bakiyesi yatırılır; ekonomim haberi de ilk kez AHL Card alıp aktive edene 200 TL hediye diyor. İki sayfada da tarih yok, geçerlilik doğrulanamadı; net kazanç ≈100 TL. 01.12.2026: ahlpay.com.tr kampanya sayfalarının üçü 'Kampanya bulunamadı' döndü; 'Network'de %10' ve 'U1'de %10' sayfaları tarihsiz (yayın 18.05.2025), eklenmedi; bu kayıt yeniden doğrulanamadı",
+   "teyitsiz": true,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.ahlpay.com.tr/en/frequently-asked-questions",
    "oneCikan": false,
    "kaynak": "resmi"
   },
   {
-   "kurum": "Tami",
-   "kampanya": "Tami kullanıcılarına Sigortam.net'te trafik %3, kasko %5, TSS %7, seyahat sağlık %10 indirim",
-   "tur": "indirim",
-   "fayda": "Trafik %3, Kasko %5, TSS %7, Seyahat Sağlık %10 (TL üst limit belirtilmemiş)",
+   "kurum": "Papara",
+   "kampanya": "Papara Cashback",
+   "tur": "cashback",
+   "fayda": "Marka bazlı nakit iade (örn. Gratis %50, aylık 100 TL'ye kadar; Hop %20 – 50 TL, Uber %20); oran ve limit markaya göre değişir",
    "baslangic": null,
-   "bitis": "2026-12-31",
-   "kosul": "Tami uygulamasındaki Kampanyalar bölümünden Sigortam.net kuponu alınır; poliçe yenilemeleri hariç; indirim tutarı satın alımın yapıldığı karta 7 iş günü içinde iade edilir (kart türü kısıtı yazmıyor; banka kartıyla ödemede geçerli mi kontrol et); diğer indirimlerle birleşmez; 180 gün içinde iptalde geri alınır. Sayfa güncellemesi 02.03.2026, 27.11.2026'da yeniden okundu (bitiş 31.12.2026)",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://www.sigortam.net/tami-kullanicilarina-ozel-indirimler",
+   "bitis": null,
+   "kosul": "(teyitsiz) Doğrulanmış Papara hesabı + Papara Card ile ödeme. SSS 'son 1 ay ve içinde bulunulan ayda toplam 500 TL Papara Kart harcaması' şartını yazıyor, cashback marka sayfaları minimum harcama yazmıyor (çelişki). DURUM: TCMB iptal kararı (30.10.2025) 21.01.2026'da kaldırıldı; şirket Emlak Katılım'a devredildi (SPK 16.04.2026, Rekabet Kurulu 07.05.2026); kart/ödeme hizmetlerinin 15.09.2026'da yeniden açıldığı tek haber kaynağına (Timeturk) dayanıyor. Güncel oranlar uygulamadaki Cashback sayfasından teyit edilmeli. 01.12.2026: Gratis %50 (1–30 Kasım) ve su faturası %50 (Eylül) sayfaları bitmiş; Aralık dönemi cashback sayfası bulunamadı; SSS'de YouTube Premium (ayda en fazla 50 TL) ve CarrefourSA (%7,5, ayda en fazla 50 TL) anlatılıyor ama dönem belirsiz. Papara hizmetleri 15.09.2026'da yeniden açıldı, TCMB faal listesinde (kod 829)",
+   "teyitsiz": true,
+   "uygunluk": "uygun",
+   "link": "https://www.papara.com/en/cashback-lp",
    "oneCikan": false,
    "kaynak": "resmi"
   },
@@ -151,50 +1251,18 @@
    ]
   },
   {
-   "kurum": "Papara",
-   "kampanya": "Papara Cashback",
+   "kurum": "ZiraatPay",
+   "kampanya": "Banka/kredi kartıyla bakiye yüklemeye her işlemde 10 TL",
    "tur": "cashback",
-   "fayda": "Marka bazlı nakit iade (örn. Gratis %50, aylık 100 TL'ye kadar; Hop %20 – 50 TL, Uber %20); oran ve limit markaya göre değişir",
-   "baslangic": null,
-   "bitis": null,
-   "kosul": "(teyitsiz) Doğrulanmış Papara hesabı + Papara Card ile ödeme. SSS 'son 1 ay ve içinde bulunulan ayda toplam 500 TL Papara Kart harcaması' şartını yazıyor, cashback marka sayfaları minimum harcama yazmıyor (çelişki). DURUM: TCMB iptal kararı (30.10.2025) 21.01.2026'da kaldırıldı; şirket Emlak Katılım'a devredildi (SPK 16.04.2026, Rekabet Kurulu 07.05.2026); kart/ödeme hizmetlerinin 15.09.2026'da yeniden açıldığı tek haber kaynağına (Timeturk) dayanıyor. Güncel oranlar uygulamadaki Cashback sayfasından teyit edilmeli",
+   "fayda": "Her bakiye yükleme işlemi için 10 TL (üst limit belirtilmemiş)",
+   "baslangic": "2026-05-08",
+   "bitis": "2026-12-31",
+   "kosul": "ZiraatPay uygulamasında Para Yükle > Banka/Kredi Kartı ile Yükle; yüklenen bakiye Mastercard ZiraatPay Kart (fiziksel/dijital) ile harcanmalı. Kaynak: forum alıntısı (17.07.2026); resmi Ziraat sayfasından bu taramada da teyit edilemedi; forumda ödülün düşük bulunduğu yazılıyor",
    "teyitsiz": true,
-   "uygunluk": "uygun",
-   "link": "https://www.papara.com/en/cashback-lp",
+   "uygunluk": "kontrol",
+   "link": "https://forum.donanimhaber.com/ziraatpay-ana-konu--160788672-3",
    "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Papara",
-   "kampanya": "Gratis'te Papara Card ile %50 cashback (Kasım)",
-   "tur": "cashback",
-   "fayda": "%50 cashback, aylık en fazla 100 TL",
-   "baslangic": null,
-   "bitis": "2026-11-30",
-   "kosul": "(teyitsiz) Papara cashback sayfasında dönem '1 Kasım – 30 Kasım' (yıl yazmıyor); minimum harcama yazmıyor; doğrulanmış hesap + Papara Card gerekir. Papara'nın hukuki durumu için Papara Cashback kaydındaki nota bak. Play Store ve YouTube cashback sayfaları '1 Ocak – 31 Mart' dönemini gösteriyor (güncel değil, eklenmedi)",
-   "teyitsiz": true,
-   "uygunluk": "uygun",
-   "link": "https://www.papara.com/en/cashback/gratis",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "giyim",
-    "gratis"
-   ]
-  },
-  {
-   "kurum": "Midas",
-   "kampanya": "Yeni kullanıcılara kademeli ödül (26 Kasım – 30 Aralık)",
-   "tur": "yeni müşteri bonusu",
-   "fayda": "Net yatırıma göre ürün ödülü: 500.000 TL → Galaxy Buds 4 Pro / Whoop Peak 5.0 / Fintables eğitim paketi (ilk 1.200 kişi); 1 milyon TL → Nespresso Pixie / AirPods Pro 3 / Apple TV 4K (ilk 500); 5 milyon TL → PS5 Slim / FOREO (ilk 300); 10 milyon TL → iPhone 18 Pro / Galaxy Z Fold 8 (ilk 150); 20 milyon TL → 150.000 TL Beymen çeki / iPhone Duo (ilk 50)",
-   "baslangic": "2026-11-26",
-   "bitis": "2026-12-30",
-   "kosul": "Kampanya başlangıcına kadar hiç fonlama (nakit/hisse virmanı) yapmamış mevcut müşteri ya da yeni hesap; ilk fonlamadan itibaren 30 gün içinde barem tutturulmalı ve 90 gün gün sonu bakiye korunmalı (düşerse ertesi gün 13:30'a kadar tamamlanır, en çok 3 hak); Midas içi virmanlar sayılmaz; kişi başı 1 ödül; ödül nakit değil ürün; en düşük barem 500.000 TL. Bildirim en geç 15.05.2027, teslim hedefi 16.08.2027",
-   "teyitsiz": false,
-   "uygunluk": "yeni-musteri",
-   "link": "https://www.getmidas.com/ayricaliklar/",
-   "oneCikan": false,
-   "kaynak": "resmi"
+   "kaynak": "forum"
   },
   {
    "kurum": "TKPAY (THY)",
@@ -212,469 +1280,6 @@
    "etiketler": [
     "seyahat",
     "thy"
-   ]
-  },
-  {
-   "kurum": "AHL Pay",
-   "kampanya": "Efsane Kasım: fiziki altın siparişlerinde hediye bakiye",
-   "tur": "diğer",
-   "fayda": "Hediye bakiye (tutar/oran kaynakta yok; 'kazanılabilecek hediye bakiye için üst limit yoktur')",
-   "baslangic": "2026-11-02",
-   "bitis": "2026-11-30",
-   "kosul": "(teyitsiz) Kaynak: DonanımHaber AHL Pay konusunda 10.11.2026 tarihli kullanıcı paylaşımı (resmi sayfa ahlpay.com.tr/kampanya/efsane-kasim okunmadı). AHL Pay bakiyesi veya kredi kartıyla ödenen fiziki altın siparişleri; 50 gr ve 100 gr gümüş hariç; minimum tutar ve kod yok; birden fazla kez kullanılabilir; hediye bakiye nakde çevrilemez ve transfer edilemez",
-   "teyitsiz": true,
-   "uygunluk": "uygun",
-   "link": "https://forum.donanimhaber.com/ahl-pay-ana-konu-ahlatci-odeme--158301056-8",
-   "oneCikan": false,
-   "kaynak": "forum"
-  },
-  {
-   "kurum": "AHL Pay",
-   "kampanya": "AHL Card'ı aktive eden yeni kullanıcıya 200 TL harcama bakiyesi",
-   "tur": "yeni müşteri bonusu",
-   "fayda": "200 TL harcama bakiyesi (kart başvuru ücreti 99,90 TL)",
-   "baslangic": null,
-   "bitis": null,
-   "kosul": "(teyitsiz) AHL Pay SSS sayfası: başvuru ücreti 99,90 TL, aktivasyon sonrası hesaba 200 TL harcama bakiyesi yatırılır; ekonomim haberi de ilk kez AHL Card alıp aktive edene 200 TL hediye diyor. İki sayfada da tarih yok, geçerlilik doğrulanamadı; net kazanç ≈100 TL",
-   "teyitsiz": true,
-   "uygunluk": "yeni-musteri",
-   "link": "https://www.ahlpay.com.tr/en/frequently-asked-questions",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Paycell",
-   "kampanya": "Netflix aboneliğinin yarısı bizden: %50 nakit iade",
-   "tur": "cashback",
-   "fayda": "Netflix ödemesinde %50 nakit iade, kullanıcı başına en fazla 129,99 TL",
-   "baslangic": "2026-10-01",
-   "bitis": "2026-12-31",
-   "kosul": "Netflix aylık abonelik ödemesi Paycell Kart (sanal/fiziksel) ile yapılmalı; Paycell uygulamasında 'HEMEN KATIL' şart (katıldıktan sonra kampanya süresince her ay %50 otomatik yüklenir); tüm Paycell müşterileri katılabilir, yeni müşteri şartı ve minimum tutar yok; müşteri başına bir kez; başka kampanyayla birleşmez. İade Paycell Kart'a yüklenir; 02.06.2026'dan beri nakit iadeler ATM'den çekilemez ve başka hesaba aktarılamaz",
-   "teyitsiz": false,
-   "uygunluk": "uygun",
-   "link": "https://paycell.com.tr/kampanyalar/netflix-aboneliginin-yarisi-bizden",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "abonelik",
-    "netflix"
-   ]
-  },
-  {
-   "kurum": "Paycell",
-   "kampanya": "Fatura talimatına 300 TL'ye varan iade",
-   "tur": "cashback",
-   "fayda": "Ardışık faturalarda 1. faturaya 50, 2.'ye 100, 3.'ye 150, 4.'ye 200, 5.'ye 300 TL nakit iade (en fazla 300 TL)",
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "kosul": "Paycell Kart ile otomatik ödeme talimatı + 'HEMEN KATIL' (katılmadan talimat veren ödül alamaz); fatura başına en az 250 TL; talimat verildikten sonra iptal edilip yeniden verilirse geçersiz; kampanya 2.000 kişi ile sınırlı, müşteri başına bir kez; ödül 4 Aralık 2026'da Paycell Kart'a yatırılır; Ödemeler > Fatura Ödeme > Yeni Talimat ver",
-   "teyitsiz": false,
-   "uygunluk": "uygun",
-   "link": "https://paycell.com.tr/kampanyalar/fatura-talimatlarina-nakit-iade-kampanyasi",
-   "oneCikan": true,
-   "kaynak": "resmi",
-   "etiketler": [
-    "fatura"
-   ]
-  },
-  {
-   "kurum": "Paycell",
-   "kampanya": "Okulyo Kart aktivasyonuna 50 TL",
-   "tur": "cashback",
-   "fayda": "50 TL nakit iade (kişi başı bir kez)",
-   "baslangic": "2026-10-06",
-   "bitis": "2026-11-30",
-   "kosul": "Yalnız Okulyo Kart sahipleri; kart Paycell uygulamasında Cüzdan'dan aktive edilmeli; 18 yaş altı kullanıcılarda Veli Beyan süreci 30.11.2026'ya kadar tamamlanmalı; yükleme süresi sayfada iki farklı yazılmış (30 dk içinde / en geç 15.12.2026). Önceki kayıttaki 31.12.2026 bitiş tarihi resmi sayfadan düzeltildi",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://paycell.com.tr/kampanyalar/okulyo-kartini-aktive-at-50-tl-kazan",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Paycell",
-   "kampanya": "Sticker Kart aktivasyonunda kart ücreti iade",
-   "tur": "cashback",
-   "fayda": "200 TL nakit iade (kişi başı en fazla 200 TL)",
-   "baslangic": "2026-10-06",
-   "bitis": "2026-12-31",
-   "kosul": "Yalnız Paycell Sticker Kart sahipleri; kart Cüzdanım > 'Paycell Kartını Aktive Et' bölümünden eklenmeli; müşteri başına bir kez; 'Hemen Katıl' ve minimum tutar yok; kart eklendikten sonra 30 dakika içinde Sticker Kart'a yüklenir",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://paycell.com.tr/kampanyalar/sticker-kart-ini-aktive-edene-kart-ucreti-iade",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Paycell",
-   "kampanya": "Evidea'da Paycell TROY kartla 300 TL",
-   "tur": "indirim",
-   "fayda": "1.500 TL ve üzeri tek seferde alışverişe 300 TL indirim (her müşteri mağazada ve webde birer kez)",
-   "baslangic": "2026-10-22",
-   "bitis": "2026-12-06",
-   "kosul": "Paycell TROY logolu kart gerekir; mağazada kasada kart gösterilip kampanya istenir, web/mobil uygulamada kupon gerekmez (TROY ile ödeme yeterli); QR ödemeler dahil değil; başka Evidea kampanyasıyla birleşmez; indirim ödeme anında uygulanır",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://paycell.com.tr/kampanyalar/troy-evidea-kampanyasi",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "eticaret"
-   ]
-  },
-  {
-   "kurum": "Paycell",
-   "kampanya": "Harcadıkça Puan Kazan",
-   "tur": "puan",
-   "fayda": "Paycell Kart harcamasında harcama kadar puan (aylık en fazla 50.000 puan); Faturana Yansıt harcamasında 2 katı (aylık 20.000); kurum faturası/kredi kartı borç ödemesinde tutar kadar puan (aylık 10.000)",
-   "baslangic": null,
-   "bitis": "2026-12-31",
-   "kosul": "Paycell Kart gerekir; puanlar 90 gün geçerli, Hediye Dünyası'nda internet paketi/indirim koduna çevrilir (TL karşılığı yok); altın alım-satımı, EFT/Havale, kart/cüzdan yüklemeleri ve bazı Faturana Yansıt kalemleri dahil değil; tek seferde 10.000 TL ve üzeri fatura/borç ödemeleri puan vermez",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://paycell.com.tr/kampanyalar/harcadikca-puan-kazan",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "tum-harcamalar",
-    "fatura"
-   ]
-  },
-  {
-   "kurum": "Paycell",
-   "kampanya": "Biletinial'da %20 indirim",
-   "tur": "indirim",
-   "fayda": "Biletinial'da seçili etkinliklerde %20 indirim kuponu (üst sınır yazmıyor)",
-   "baslangic": "2026-11-04",
-   "bitis": "2026-11-30",
-   "kosul": "Tüm Paycell müşterileri; Paycell uygulamasında 'HEMEN KATIL', kupon Fırsatlar > Hediye Dünyası > Kuponlarım'da; kupon ödeme aşamasında 'Kupon Kodu' alanına girilir; stoklarla sınırlı; başka kupon/kampanyayla birleşmez; minimum tutar yok",
-   "teyitsiz": false,
-   "uygunluk": "uygun",
-   "link": "https://paycell.com.tr/kampanyalar/biletinial-da-yuzde-20-indirim",
-   "oneCikan": true,
-   "kaynak": "resmi",
-   "etiketler": [
-    "eglence"
-   ]
-  },
-  {
-   "kurum": "Hayat Pay",
-   "kampanya": "500 TL yükle, 500 hayatpara kazan",
-   "tur": "puan",
-   "fayda": "500 hayatpara (TL karşılığı sayfada yok; Hediye Market'te ürün/GB paketi; 1 GB = 500 hayatpara)",
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "kosul": "IBAN ile Hayat Pay cüzdanına tek seferde 500 TL ve üzeri yükleme (30.11.2026 23:59'a kadar); ilk 10.000 kişi; sayfada '01.09.2026'dan itibaren kaydolan kullanıcılar' ifadesi var (yeni üye şartı mı kayıt tarihi tavanı mı belirsiz); 'TL yükle hayatpara kazan' ve doğum günü kampanyasından yararlananlar katılamaz; Standart/Gold hesapta aylık cüzdan limiti 5.500 TL (dolunca hediye aktarılamaz)",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://hayatpay.com.tr/kampanya/500-tl-yukle-500-hayatpara-kazan",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Hayat Pay",
-   "kampanya": "Doğum gününe özel 2.000 hayatpara hediye",
-   "tur": "puan",
-   "fayda": "2.000 hayatpara (TL karşılığı sayfada yok)",
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "kosul": "Kasım ayında doğmuş ve 01.11.2026'dan önce Hayat Pay'e kayıtlı kullanıcılar; IBAN ile tek seferde 1.000 TL ve üzeri yükleme; kişi başı bir kez; ilk 5.000 kişi; '500 TL yükle' ve 'TL yükle hayatpara kazan' kampanyalarından yararlananlar katılamaz",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://hayatpay.com.tr/kampanya/dogumgunu-kampanyasi",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Hayat Pay",
-   "kampanya": "Opet'le doldur Hayat Pay ile kazan",
-   "tur": "puan",
-   "fayda": "Hayatpara (Hediye Market'te Bingo, Papia, Familia, Molfix, Molped ürünleri; TL karşılığı yok)",
-   "baslangic": "2026-06-01",
-   "bitis": "2026-12-31",
-   "kosul": "Opet uygulamasında en az 200 TL akaryakıt ödül puanı toplayınca 'Doldur Kazan' alanından kod alınır; Hayat Pay'de Kazan > 'Hediye Kodu Gir Kazan' alanına 31.12.2026'ya kadar girilir; hayatpara 1 yıl geçerli",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://hayatpay.com.tr/kampanya/opetle-doldur-hayatpay-ile-kazan",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "akaryakit",
-    "opet"
-   ]
-  },
-  {
-   "kurum": "Hayat Pay",
-   "kampanya": "Çiçeksepeti rozetli ürünlerde %15 indirim kodu",
-   "tur": "indirim",
-   "fayda": "Çiçeksepeti alışverişinde %15 indirim",
-   "baslangic": "2026-04-01",
-   "bitis": "2026-12-31",
-   "kosul": "Hayat Pay resmi listesinde 'ÇiçekSepeti alışverişinde %15 indirim' (1 Nisan – 31 Aralık 2026) olarak görünüyor; önceki kayıt (Kartcini) rozetli ürünlerde kod gerektiğini yazıyordu; detay sayfası okunmadı, koşulları uygulamadan kontrol et",
-   "teyitsiz": false,
-   "uygunluk": "uygun",
-   "link": "https://hayatpay.com.tr/kampanya",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "eticaret",
-    "ciceksepeti"
-   ]
-  },
-  {
-   "kurum": "Hayat Pay",
-   "kampanya": "FLO alışverişinde 500 TL indirim",
-   "tur": "indirim",
-   "fayda": "FLO'da 500 TL indirim",
-   "baslangic": "2026-10-01",
-   "bitis": "2026-12-31",
-   "kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://hayatpay.com.tr/kampanya",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "giyim",
-    "flo"
-   ]
-  },
-  {
-   "kurum": "Hayat Pay",
-   "kampanya": "EnUygun'da %10 indirim",
-   "tur": "indirim",
-   "fayda": "EnUygun'da %10 indirim",
-   "baslangic": "2026-10-01",
-   "bitis": "2026-11-30",
-   "kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://hayatpay.com.tr/kampanya",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "seyahat",
-    "enuygun"
-   ]
-  },
-  {
-   "kurum": "Hayat Pay",
-   "kampanya": "Espressolab online mağazasında %20 indirim",
-   "tur": "indirim",
-   "fayda": "Espressolab online mağazasında %20 indirim",
-   "baslangic": "2026-10-19",
-   "bitis": "2027-01-31",
-   "kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://hayatpay.com.tr/kampanya",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "yeme",
-    "espressolab"
-   ]
-  },
-  {
-   "kurum": "Hayat Pay",
-   "kampanya": "QCAR Mobilite'de araç kiralamada %40 indirim",
-   "tur": "indirim",
-   "fayda": "Araç kiralamada %40 indirim",
-   "baslangic": "2026-06-08",
-   "bitis": "2026-12-31",
-   "kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://hayatpay.com.tr/kampanya",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "seyahat",
-    "qcar"
-   ]
-  },
-  {
-   "kurum": "Hayat Pay",
-   "kampanya": "ArabamON oto yıkama hizmetinde %15 indirim",
-   "tur": "indirim",
-   "fayda": "Oto yıkama hizmetinde %15 indirim",
-   "baslangic": "2026-11-17",
-   "bitis": "2026-11-30",
-   "kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://hayatpay.com.tr/kampanya",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Hayat Pay",
-   "kampanya": "Bingo Tek Fısta fişinle 1 GB değerinde hayatpara kazan",
-   "tur": "puan",
-   "fayda": "1 GB değerinde hayatpara (1 GB = 500 hayatpara)",
-   "baslangic": "2026-10-05",
-   "bitis": "2026-11-30",
-   "kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://hayatpay.com.tr/kampanya",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "market"
-   ]
-  },
-  {
-   "kurum": "Hayat Pay",
-   "kampanya": "Premium hesaba hoş geldin kampanyası",
-   "tur": "puan",
-   "fayda": "Hayatpara (tutar listede yok)",
-   "baslangic": "2026-11-16",
-   "bitis": "2026-11-30",
-   "kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://hayatpay.com.tr/kampanya/premiumhesaba-hosgeldin",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Hayat Pay",
-   "kampanya": "Fatura öde, hayatpara kazan",
-   "tur": "puan",
-   "fayda": "Hayatpara (tutar listede yok)",
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://hayatpay.com.tr/kampanya",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "fatura"
-   ]
-  },
-  {
-   "kurum": "Hayat Pay",
-   "kampanya": "TL yükle hayatpara kazan",
-   "tur": "puan",
-   "fayda": "Hayatpara (tutar listede yok)",
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://hayatpay.com.tr/kampanya",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Tami",
-   "kampanya": "Spotify üyeliğine %50 nakit iade (Kasım)",
-   "tur": "cashback",
-   "fayda": "%50 nakit iade (üst sınır sayfada yok)",
-   "baslangic": null,
-   "bitis": "2026-11-30",
-   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (27.11.2026) 'Son Gün' olarak görünüyor; detay sayfasında koşul metni yok (başlık dışında bilgi yok): Tami Kart ile ödeme beklenir, yeni müşteri/ilk abonelik şartı olup olmadığını uygulamadan kontrol et",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://www.tami.com.tr/kampanya/spotify-uyeliginde-50-oraninda-nakit-iade-kasim-26",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "abonelik",
-    "spotify"
-   ]
-  },
-  {
-   "kurum": "Tami",
-   "kampanya": "Spotify üyeliğine toplam 30 TL nakit iade (Kasım)",
-   "tur": "cashback",
-   "fayda": "Toplam 30 TL nakit iade",
-   "baslangic": null,
-   "bitis": "2026-11-30",
-   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (27.11.2026) 'Son Gün' olarak görünüyor; detay sayfasında koşul metni yok (başlık dışında bilgi yok): Tami Kart ile ödeme beklenir, yeni müşteri/ilk abonelik şartı olup olmadığını uygulamadan kontrol et",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://www.tami.com.tr/kampanya/spotify-uyeliginde-toplam-30-tl-nakit-iade-kasim-26",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "abonelik",
-    "spotify"
-   ]
-  },
-  {
-   "kurum": "Tami",
-   "kampanya": "YouTube'ta %10 nakit iade (Kasım)",
-   "tur": "cashback",
-   "fayda": "%10 nakit iade (üst sınır sayfada yok)",
-   "baslangic": null,
-   "bitis": "2026-11-30",
-   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (27.11.2026) 'Son Gün' olarak görünüyor; detay sayfasında koşul metni yok (başlık dışında bilgi yok): Tami Kart ile ödeme beklenir, yeni müşteri/ilk abonelik şartı olup olmadığını uygulamadan kontrol et",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://www.tami.com.tr/kampanya/youtubeta-10-oraninda-nakit-iade-kazan-kasim-26",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "abonelik",
-    "youtube"
-   ]
-  },
-  {
-   "kurum": "Tami",
-   "kampanya": "YouTube Premium üyeliğine %50 nakit iade (Kasım)",
-   "tur": "cashback",
-   "fayda": "%50 nakit iade (üst sınır sayfada yok)",
-   "baslangic": null,
-   "bitis": "2026-11-30",
-   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (27.11.2026) 'Son Gün' olarak görünüyor; detay sayfasında koşul metni yok (başlık dışında bilgi yok): Tami Kart ile ödeme beklenir, yeni müşteri/ilk abonelik şartı olup olmadığını uygulamadan kontrol et",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://www.tami.com.tr/kampanya/youtube-premium-uyeliginde-50-oraninda-nakit-iade-kasim-26",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "abonelik",
-    "youtube"
-   ]
-  },
-  {
-   "kurum": "Tami",
-   "kampanya": "ENUYGUN'da toplam 250 TL nakit iade (Kasım)",
-   "tur": "cashback",
-   "fayda": "Toplam 250 TL nakit iade",
-   "baslangic": null,
-   "bitis": "2026-11-30",
-   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (27.11.2026) 'Son Gün' olarak görünüyor; detay sayfasında koşul metni yok (başlık dışında bilgi yok): Tami Kart ile ödeme beklenir, yeni müşteri/ilk abonelik şartı olup olmadığını uygulamadan kontrol et",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://www.tami.com.tr/kampanya/enuygunda-toplam-250-tl-nakit-iade-hediye-firsati-kasim-26",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "seyahat",
-    "enuygun"
-   ]
-  },
-  {
-   "kurum": "Tami",
-   "kampanya": "PlayStation Store ödemelerine %10 iade, en fazla 100 TL (Aralık)",
-   "tur": "cashback",
-   "fayda": "%10 iade, en fazla 100 TL (başlıkta 'toplam 100 TL')",
-   "baslangic": null,
-   "bitis": "2026-12-31",
-   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (27.11.2026) 'Son Gün' olarak görünüyor; detay sayfasında koşul metni yok (başlık dışında bilgi yok): Tami Kart ile ödeme beklenir, yeni müşteri/ilk abonelik şartı olup olmadığını uygulamadan kontrol et",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://www.tami.com.tr/kampanya/playstationda-10-oraninda-100-tlye-varan-nakit-iade-kazan-aralik-26",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "eglence",
-    "playstation"
    ]
   }
  ]

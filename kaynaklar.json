@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncellendi": "2026-11-27",
+ "guncellendi": "2026-12-01",
  "not": "Tarama görevleri bu listeyi kullanır; çalışmayan URL bulunursa düzeltilir, yeni kurum bulunursa eklenir.",
  "alanlar": {
   "bankalar": [
@@ -244,25 +244,25 @@
     "kurum": "Papara",
     "tip": "fintech",
     "url": "https://www.papara.com/kampanyalar",
-    "not": "LİSANS/DURUM (27.11.2026): TCMB iptal kararı (30.10.2025, RG 31.10.2025) 21.01.2026'da kaldırıldı (Timeturk/DonanımHaber; TCMB faal e-para listesinde 'Papara Elektronik Para A.Ş.' görünüyor). TMSF 22.01.2026'da PPR Holding'i satışa çıkardı, ihaleyi Emlak Katılım kazandı (SPK 16.04.2026; Rekabet Kurulu 07.05.2026). Kart/ödeme hizmetleri 15.09.2026'da yeniden açıldı (Timeturk; resmi duyuru okunamadı). Kampanyalar teyitsiz. papara.com/kampanyalar onay zaman aşımı; okunabilen: papara.com/en/cashback-lp, /en/cashback/<marka> (gratis, play-store, youtube), /en/faq/cashback/what-is-papara-cashback."
+    "not": "LİSANS/DURUM (01.12.2026): TCMB iptal kararı (30.10.2025) 21.01.2026'da kaldırıldı; TCMB faal listesinde 'Papara Elektronik Para A.Ş.' (kod 829). TMSF ihalesini Emlak Katılım kazandı (SPK 16.04.2026; Rekabet Kurulu 07.05.2026). Kart/ödeme hizmetleri 15.09.2026'da yeniden açıldı (Timeturk, tek kaynak). papara.com/kampanyalar bu taramada açılamadı (onay zaman aşımı); papara.com/en/cashback/<marka> sayfaları: Gratis (1–30 Kasım) ve su faturası (Eylül) bitmiş, app-store ve carrefoursa 4xx; blog robots. Genel cashback kaydı teyitsiz."
    },
    {
     "kurum": "Paycell",
     "tip": "fintech",
     "url": "https://paycell.com.tr/kampanyalar",
-    "not": "Resmi kampanya listesi (www'suz alan adı) arama sonucundan okundu; liste 8 sayfa ama sayfalama bağlantıları '#' olduğundan yalnız 1. sayfa okunabildi. Detay adresleri paycell.com.tr/kampanyalar/<ad>. Not: Okulyo Kart 50 TL gerçek bitişi 30.11.2026'dır (önceki kayıtta 31.12 yazıyordu)."
+    "not": "01.12.2026: WebSearch(allowed_domains=paycell.com.tr) ile bulunan adresler okunabiliyor. Liste sayfasında 9 kampanya var (?page=2/3 boş); detay adresleri paycell.com.tr/kampanyalar/<ad>. 'yeni-yil-hediyelerini-salla-topla' sayfası client_error verdi (okunamadı). Amazon Prime sayfasında tarih çelişkisi var (başlık 01.10–31.12.2026, koşul metni 01.07–30.09.2026)."
    },
    {
     "kurum": "Tosla",
     "tip": "fintech",
     "url": "https://tosla.com",
-    "not": "27.11.2026: tosla.com için arama sonuç vermedi; Technopat 'Tosla bitti mi?' konusu okunamadı (site hatası); Tosla'nın iptal/kapanma haberi bulunamadı. Kampanyalar teyitsiz."
+    "not": "01.12.2026: tosla.com (onay zaman aşımı) ve Technopat 'Tosla bitti mi?' (client_error) açılamadı; Tosla'nın iptal/kapanma haberi bulunamadı. Kampanyalar teyitsiz."
    },
    {
     "kurum": "Param",
     "tip": "fintech",
     "url": "https://param.com.tr/avantajlar",
-    "not": "TMSF KAYYIM sürüyor (13.07.2026; 7145 sayılı Kanun Geç. 2). param.com.tr ana sayfasında kayyım duyurusu var (27.11.2026). TCMB faal listesinde 'Turk Elektronik Para A.Ş.' (kod 827) yer alıyor. Bireysel ParamCüzdan bakiye ödemeleri 27.10.2026'da başladı (TMSF duyurusuna atfen hukuk bürosu yazısı; Kasım güncellemesi bulunamadı). /avantajlar ve /en/advantages/* sayfaları ana sayfaya yönleniyor, kampanya okunamadı; kayyım altında yeni kampanya beklenmez."
+    "not": "TMSF KAYYIM sürüyor (13.07.2026; 7145 sayılı Kanun Geç. 2; TMSF basın duyurusu 05.08.2026). TCMB faal listesinde 'Turk Elektronik Para A.Ş.' (kod 827). Bireysel ParamCüzdan bakiye ödeme talimatı 27.10.2026'dan beri açık (avukat blogu, güncelleme 20.11.2026); anonim ve ticari cüzdanlar için henüz açılmadı. param.com.tr bu taramada açılamadı (onay zaman aşımı); kayyım altında yeni kampanya beklenmez."
    },
    {
     "kurum": "Papel",
@@ -273,19 +273,23 @@
    {
     "kurum": "MoneyPay",
     "tip": "fintech",
-    "url": "https://www.migros.com.tr/moneypay"
+    "url": "https://www.migros.com.tr/moneypay",
+    "not": "01.12.2026: migros.com.tr/moneypay açılamadı (onay zaman aşımı). TCMB faal listesinde 'Moneypay Ödeme ve Elektronik Para Hizmetleri A.Ş.' (kod 842)."
    },
    {
     "kurum": "Hepsipay",
     "tip": "fintech",
     "url": "https://www.hepsipay.com/bireysel/kampanyalar",
-    "not": "Resmi sayfa bulundu: hepsipay.com/bireysel/kampanyalar/<ay>-<marka>-kampanyasi (Mart/Nisan/Ağustos mağaza kampanyaları; okunan sayfa sunucu hatası verdi, güncel liste görülemedi). Forum (DonanımHaber, son mesaj 10.08.2026) güncel kampanya göstermiyor."
+    "not": "Resmi sayfa hepsipay.com/bireysel/kampanyalar/<marka> (mağaza kampanyaları). 01.12.2026: 7 sayfa (efsane-kasim, alkaria-kasim-kampanyasi, defacto, ecanta, avva, fenerium, liste) sunucu hatası verdi; güncel liste görülemedi."
    },
    {
     "kurum": "ZiraatPay",
     "tip": "fintech",
     "url": "https://www.ziraatpay.com.tr",
-    "not": "Bakiye yükleme ödülü forum alıntısından biliniyor; resmi Ziraat sayfasında bulunamadı."
+    "not": "Bakiye yükleme ödülü forum alıntısından biliniyor; resmi Ziraat sayfasında bulunamadı. ziraatpay.com.tr 01.12.2026'da açılamadı (onay zaman aşımı). TCMB faal listesinde 'Ziraat Finansal Teknolojiler Elektronik Para ve Ödeme Hizmetleri A.Ş.' (kod 922; ZiraatPay ile eşleşmesi teyitsiz).",
+    "diger_adlar": [
+     "Ziraat Finansal Teknolojiler Elektronik Para ve Ödeme Hizmetleri"
+    ]
    },
    {
     "kurum": "UPT",
@@ -295,25 +299,25 @@
      "UPTION",
      "Uption"
     ],
-    "not": "Kampanya detay sayfaları /en/en-son-kampanyalar/<ad> adresinde ve yalnız arama sonucunda çıkınca okunabiliyor (liste sayfası /en/campaigns ve netflix sayfası onay zaman aşımı verdi). 27.11.2026: Nisan–Haziran 2026 kampanyalarının tamamı bitmiş (hoş geldin 200 TL, MetropolCard %10, Spotify/Hepsiburada Premium 30 TL, RIA 50 TL). Yıl yazmayan 3 sayfa (50 TL kazan 15–30 Kasım; Ria Hesaba Al 25 TL 2–31 Aralık; Yeni yıl hediyen) teyitsiz eklendi."
+    "not": "Kampanya detay sayfaları uption.com.tr/en-son-kampanyalar/<ad> (ve /en/en-son-kampanyalar/<ad>) adresinde; arama sonucunda çıkınca okunabiliyor. 01.12.2026: Ria 'Hesaba Al' 25 TL (2–31 Aralık) ve 'Yeni yıl hediyen' (25–31 Aralık) sayfaları yıl yazmıyor (2026 varsayıldı, teyitsiz); Hop 200 TL (30.09.2026), hoş geldin 200 TL (Nisan başvurusu), Temu, Amazon Prime, Yabancı sağlık sigortası vb. bitmiş. TCMB ödeme kuruluşları iptal listesinde 'Ria Turkey' var (UPTION–Ria kampanyası etkilenebilir, teyitsiz)."
    },
    {
     "kurum": "iyzico",
     "tip": "fintech",
-    "url": null,
-    "not": "DonanımHaber iyzico konusunda okunan kampanyalar 2024'te bitmiş; Techolay '1000/500 TL cashback' konusu okunamadı (site hatası). TCMB listesinde 'İyzi Ödeme ve Elektronik Para Hizmetleri A.Ş.' (kod 864) faal."
+    "url": "https://www.iyzico.com/en/personal",
+    "not": "TCMB listesinde 'İyzi Ödeme ve Elektronik Para Hizmetleri A.Ş.' (kod 864) faal (PayU ve Paynet iyzico ile birleşmiş). 01.12.2026 arama iyzico.com/en/personal/mastercard-<marka> (beymen, koton, tikla-gelsin, enuygun) sayfalarını gösterdi; okunmadı. DonanımHaber konusundaki kampanyalar 2024'te bitmiş."
    },
    {
     "kurum": "Tami",
     "tip": "fintech",
     "url": "https://www.tami.com.tr/kampanyalar/tami-kart",
-    "not": "Resmi liste 27.11.2026'da okundu: 26 'Aktif Kampanya' (25'i 30.11.2026'da, PlayStation Aralık 31.12.2026'da bitiyor). Detay sayfalarında yalnız başlık var (koşul/başlangıç/üst sınır metni yok); slug'lardaki tutarlar (ör. '40-tlye-varan') sayfada doğrulanamadı. Detay adresleri tami.com.tr/kampanya/<ad>-kasim-26 (ya da -aralik-26)."
+    "not": "Resmi liste tami.com.tr/kampanyalar/tami-kart 01.12.2026'da okundu: 23 'Aktif Kampanya' (hepsi Aralık 2026, bitiş 31.12.2026); detay sayfalarında yalnız başlık var (koşul/üst sınır metni yok). Detay adresleri tami.com.tr/kampanya/<ad>-aralik-26. 'Biten Kampanyalar' sekmesi okunmadı."
    },
    {
     "kurum": "AHL Pay",
     "tip": "fintech",
     "url": "https://www.ahlpay.com.tr",
-    "not": "Ahlatcı Ödeme ve Elektronik Para Hizmetleri A.Ş. (TCMB faal liste kodu 894); hizmet açık. Kasım kampanyası 'Efsane Kasım' (02–30.11.2026) resmi sayfadan değil forumdan biliniyor."
+    "not": "Ahlatcı Ödeme ve Elektronik Para Hizmetleri A.Ş. (TCMB faal liste kodu 894); hizmet açık. 01.12.2026: ahlpay.com.tr/kampanya/<ad> sayfalarının üçü 'Kampanya bulunamadı' döndü; 'Network'de %10' ve 'U1'de %10' sayfaları tarihsiz (yayın 18.05.2025); Efsane Kasım (02–30.11.2026) bitti."
    },
    {
     "kurum": "Jüzdan",
@@ -325,7 +329,7 @@
     "kurum": "Hayat Pay",
     "tip": "fintech",
     "url": "https://hayatpay.com.tr/kampanya",
-    "not": "Resmi kampanya sayfası hayatpay.com.tr/kampanya (27.11.2026'da okundu; 15 kampanya listeli, çoğu 30.11.2026'da bitiyor; 'Hayat Finans', 'GastroClub', 'Geçmiş Kampanyalar' sekmeleri okunmadı). Forum (DonanımHaber Hayat Pay Fırsatları, 01–02.10.2026): cashback'in kalktığı ve kartla yüklemede komisyon getirildiği yazılıyor (kullanıcı beyanı). Arkadaşını getir kampanyası 19.08.2026'da bitti ve kişisel davet kodlu olduğu için eklenmez. Hayatpara TL değildir (Hediye Market'te ürün/GB paketi)."
+    "not": "Resmi liste hayatpay.com.tr/kampanya 01.12.2026'da okundu (15 kampanya: 7 yeni Aralık + 8 devam eden); detay adresleri hayatpay.com.tr/kampanya/<ad>. 'Hayat Finans', 'GastroClub' ve 'Geçmiş Kampanyalar' sekmeleri okunmadı. Hayatpara/FreeByte TL değildir (Hediye Market'te ürün/GB paketi; TL karşılığı sayfalarda yok). Arkadaşını getir (01.05–19.08.2026) bitti, kişisel davet kodlu olduğu için eklenmez. Forum (DonanımHaber, 01–02.10.2026): cashback'in kalktığı ve kartla yüklemede komisyon getirildiği yazılıyor (kullanıcı beyanı)."
    },
    {
     "kurum": "DenizPay",
@@ -343,7 +347,7 @@
     "kurum": "Vodafone Pay",
     "tip": "fintech",
     "url": "https://www.vodafonepay.com.tr/kampanyalar",
-    "not": "Resmi detay sayfaları vodafonepay.com.tr/kampanyalar/<ad> adresinde (liste sayfası arama sonucunda çıkmadı, adres doğrulanmadı). 27.11.2026: Kolay Paket %20, telefon faturası %10, İstanbulkart %10 ve ev interneti faturası kampanyaları 01.09–31.10.2026'da bitmiş; Kasım kampanyaları resmi sayfadan doğrulanamadı. DonanımHaber Vodafone Pay konusunda (26.11.2026) 'fatura cashback'i kalktı sanırım' yorumu var (kullanıcı beyanı)."
+    "not": "Resmi detay sayfaları vodafonepay.com.tr/kampanyalar/<ad>; liste sayfası 01.12.2026'da okundu (yalnız Anında Bakiye %20 ve 5 GB Hediye kartları). Kasım %20, Kolay Paket %20, kurum faturası %10, dijital platform 3 ay (31.10) bitmiş. 'Telefonu Çevir' sayfasında tarihler çelişkili (05.10–30.11.2026 / 18.08.2026–14.02.2027)."
    },
    {
     "kurum": "Moneytolia",
@@ -368,7 +372,7 @@
     "kurum": "MorPara",
     "tip": "fintech",
     "url": "https://www.morpara.com/en/campaigns/",
-    "not": "LİSANS İPTAL: MorPara kampanya sayfaları TCMB'nin 10.11.2026 tarihli kararıyla iznin iptal edildiğini ve tüm ödeme/e-para hizmetlerinin durduğunu duyuruyor (şirketin kendi notu; TCMB kararındaki unvanla eşleşmesi teyitsiz). Aktif kampanya yok. TCMB iptal listesinde 'MorPara' adı geçmiyor (listede A Ödeme ve Ozan var); eşleşme hâlâ teyitsiz."
+    "not": "LİSANS İPTAL (şirketin kendi notu): MorPara kampanya sayfaları TCMB'nin 10.11.2026 tarihli kararıyla iznin iptal edildiğini ve ödeme/e-para hizmetlerinin durduğunu duyuruyor. CNBC-e haberlerinde (11.11.2026) A Ödeme (karar 12113/21712) ve Ozan (12111/21710) iptalleri geçiyor ama marka adı yok; MorPara ile eşleşme teyitsiz. Aktif kampanya yok."
    },
    {
     "kurum": "Zip Finansman",
@@ -395,13 +399,14 @@
    {
     "kurum": "Getir Finans",
     "tip": "fintech",
-    "url": "https://www.getirfinans.com/kampanyalar"
+    "url": "https://www.getirfinans.com/kampanyalar",
+    "not": "01.12.2026: getirfinans.com/kampanyalar/ listesi okundu (peşin fiyatına taksit kampanyaları: Samsonite, Under Armour, lululemon, IKEA, Decathlon 31.12.2026; Massimo Dutti, Zara 31.01.2027; Mavi 28.02.2027; S Sport Plus 31.12.2026). getirde-getirpara sayfası açılamadı (onay zaman aşımı); %3 getirpara'nın 30.11.2026 sonrası durumu doğrulanamadı. ChatGPT/Claude %20 kampanyası 31.10.2026'da bitti; arkadaşını getir (Aralık 2025) bitti, kişisel kodlu. Sponsorlu haber (DonanımHaber 14.08.2026, Fibabanka) tarihsiz %1/%3/%20 iadeleri anlatıyor."
    },
    {
     "kurum": "Midas",
     "tip": "fintech",
     "url": "https://www.getmidas.com",
-    "not": "26.11–30.12.2026 yeni kullanıcı kademeli ödül dönemi başladı; iPhone 18 Pro çekilişi 16.11–06.12.2026 (3 haftalık dönem, çekilişler 11/18/25.12). Ayrıcalıklar listesi (getmidas.com/ayricaliklar/) doğrudan açılamıyor (onay zaman aşımı); kampanya detay sayfaları arama sonucundaki ?p=<id> adreslerinden okunuyor."
+    "not": "Kampanya detay sayfaları getmidas.com/ayricaliklar/<ad>/ (ve ?p=<id>). 01.12.2026: kademeli ödül (26.11–30.12.2026) ve iPhone 18 Pro çekilişleri (16.11–06.12 mevcut müşteri; 23.11–13.12 ilk bakiye aktarımı) okundu; 'Benzer İçerikler' bağlantılarından yeni kampanya bulunur."
    },
    {
     "kurum": "Colendi",
@@ -418,7 +423,7 @@
     "kurum": "TROY",
     "tip": "fintech",
     "url": "https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar",
-    "not": "Türkçe liste sayfası okundu (27.11.2026): 3 'Devam Eden' (D&R 1.000 TL/TROY200, Evidea 300 TL, TROY'la Öde %20) ve 34 'Tamamlanan' kampanya; devam edenlerin detayı açılmadı, mevcut kayıtlar (baslangic/sosyal parçaları) korundu."
+    "not": "Türkçe liste sayfası 01.12.2026'da okundu: 6 devam eden kampanya (D&R, Evidea, idefix, Chippin, Getir/GetirBüyük, MATİK) + Avansas (yalnız kurumsal hesap, eklenmedi); detay adresleri troyodeme.com/tr/bireysel/kampanya-ve-firsatlar/<ad>."
    },
    {
     "kurum": "SağlamPay",
@@ -427,7 +432,7 @@
     "diger_adlar": [
      "Sağlam Ödeme ve Elektronik Para Hizmetleri"
     ],
-    "not": "YENİ LİSANS: Kuveyt Türk iştiraki; TCMB 12.06.2026 kararı, RG 18.06.2026 (e-para kuruluşu). Haberde saglampay.com.tr adresi geçiyor (okunmadı). Henüz kampanya bulunmadı."
+    "not": "YENİ LİSANS: Kuveyt Türk iştiraki; TCMB izni RG 18.06.2026 (kod 938; Bloomberg HT 18.06.2026). Haberde saglampay.com.tr adresi geçiyor (okunmadı). Henüz kampanya bulunmadı."
    },
    {
     "kurum": "NXT Elektronik Para",
@@ -436,7 +441,7 @@
     "diger_adlar": [
      "NXT Elektronik Para ve Ödeme Hizmetleri"
     ],
-    "not": "YENİ LİSANS: TCMB 29.09.2026 kararı, RG 03.10.2026. Marka/uygulama adı ve bağlı grup haberlerde yok; teyit edilmeli."
+    "not": "YENİ LİSANS: TCMB 29.09.2026 kararı, RG 03.10.2026 (kod 939; Bloomberg HT 03.10.2026). Marka/uygulama adı ve bağlı grup haberlerde yok; teyit edilmeli."
    },
    {
     "kurum": "Hangipara",
@@ -445,7 +450,7 @@
     "diger_adlar": [
      "Hangipara Elektronik Para ve Ödeme Hizmetleri"
     ],
-    "not": "YENİ LİSANS: RG 25.02.2026 (e-para kuruluşu). Tüketici ürünü/kampanyası henüz bulunmadı."
+    "not": "YENİ LİSANS: RG 25.02.2026 (kod 936; Bloomberg HT'de 'Hangi Para' yazıyor, CNBC-e'de Hangipara). Tüketici ürünü/kampanyası henüz bulunmadı."
    },
    {
     "kurum": "Logo Ödeme",
@@ -504,7 +509,7 @@
      "TK Pay",
      "Türk Hava Yolları Elektronik Para ve Ödeme Hizmetleri"
     ],
-    "not": "YENİ LİSANS: Türk Hava Yolları Elektronik Para ve Ödeme Hizmetleri A.Ş. (haber 28.03.2025, Paratic; TCMB kodu 932). Miles&Smiles üyelerine cüzdan + ön ödemeli kart; yalnız THY ödemesi. Kampanya sayfası tkpay.com/tr/all-campaigns okunamadı."
+    "not": "YENİ LİSANS: Türk Hava Yolları Elektronik Para ve Ödeme Hizmetleri A.Ş. (haber 28.03.2025, Paratic; TCMB faal liste kodu 932). Miles&Smiles üyelerine cüzdan + ön ödemeli kart; yalnız THY ödemesi. Kampanya sayfası tkpay.com/tr/all-campaigns 01.12.2026'da açılamadı (onay zaman aşımı)."
    },
    {
     "kurum": "İşPay",
@@ -641,6 +646,87 @@
      "Mypayz Ödeme Kuruluşu"
     ],
     "not": "Tasfiye Halinde Mypayz Ödeme Kuruluşu A.Ş.: 01.02.2026 haberinde izin iptali sayılmış; TCMB e-para iptal listesinde yok (ödeme kuruluşu). Kampanya aranmaz."
+   },
+   {
+    "kurum": "Aköde",
+    "tip": "fintech",
+    "url": null,
+    "diger_adlar": [
+     "Aköde Elektronik Para ve Ödeme Hizmetleri"
+    ],
+    "not": "TCMB faal e-para listesinde 'Aköde Elektronik Para ve Ödeme Hizmetleri A.Ş.' (kod 836; 01.12.2026'da okundu, listede tarih yok). Tüketici markası/uygulaması ve kampanyası araştırılmadı; marka eşleşmesi teyitsiz. Tüketiciye dönük ürünü varsa kampanya aranır."
+   },
+   {
+    "kurum": "Belbim",
+    "tip": "fintech",
+    "url": null,
+    "diger_adlar": [
+     "Belbim Elektronik Para ve Ödeme Hizmetleri"
+    ],
+    "not": "TCMB faal e-para listesinde 'Belbim Elektronik Para ve Ödeme Hizmetleri A.Ş.' (kod 828; 01.12.2026'da okundu, listede tarih yok). Tüketici markası/uygulaması ve kampanyası araştırılmadı; marka eşleşmesi teyitsiz. Tüketiciye dönük ürünü varsa kampanya aranır."
+   },
+   {
+    "kurum": "Sipay",
+    "tip": "fintech",
+    "url": null,
+    "diger_adlar": [
+     "Sipay Elektronik Para ve Ödeme Hizmetleri"
+    ],
+    "not": "TCMB faal e-para listesinde 'Sipay Elektronik Para ve Ödeme Hizmetleri A.Ş.' (kod 838; 01.12.2026'da okundu, listede tarih yok). Tüketici markası/uygulaması ve kampanyası araştırılmadı; marka eşleşmesi teyitsiz. Tüketiciye dönük ürünü varsa kampanya aranır."
+   },
+   {
+    "kurum": "Paytr",
+    "tip": "fintech",
+    "url": null,
+    "diger_adlar": [
+     "Paytr Ödeme ve Elektronik Para Kuruluşu"
+    ],
+    "not": "TCMB faal e-para listesinde 'Paytr Ödeme ve Elektronik Para Kuruluşu A.Ş.' (kod 863; 01.12.2026'da okundu, listede tarih yok). Tüketici markası/uygulaması ve kampanyası araştırılmadı; marka eşleşmesi teyitsiz. Tüketiciye dönük ürünü varsa kampanya aranır."
+   },
+   {
+    "kurum": "Moneyout",
+    "tip": "fintech",
+    "url": null,
+    "diger_adlar": [
+     "Moneyout Elektronik Para ve Ödeme Hizmetleri"
+    ],
+    "not": "TCMB faal e-para listesinde 'Moneyout Elektronik Para ve Ödeme Hizmetleri A.Ş.' (kod 917; 01.12.2026'da okundu, listede tarih yok). Tüketici markası/uygulaması ve kampanyası araştırılmadı; marka eşleşmesi teyitsiz. Tüketiciye dönük ürünü varsa kampanya aranır."
+   },
+   {
+    "kurum": "Tom Pay",
+    "tip": "fintech",
+    "url": null,
+    "diger_adlar": [
+     "Tom Pay Elektronik Para ve Ödeme Hizmetleri"
+    ],
+    "not": "TCMB faal e-para listesinde 'Tom Pay Elektronik Para ve Ödeme Hizmetleri A.Ş.' (kod 912; 01.12.2026'da okundu, listede tarih yok). Tüketici markası/uygulaması ve kampanyası araştırılmadı; marka eşleşmesi teyitsiz. Tüketiciye dönük ürünü varsa kampanya aranır."
+   },
+   {
+    "kurum": "Nomu Pay",
+    "tip": "fintech",
+    "url": null,
+    "diger_adlar": [
+     "Nomu Pay Ödeme ve Elektronik Para Hizmetleri"
+    ],
+    "not": "TCMB faal e-para listesinde 'Nomu Pay Ödeme ve Elektronik Para Hizmetleri A.Ş.' (kod 831; 01.12.2026'da okundu, listede tarih yok). Tüketici markası/uygulaması ve kampanyası araştırılmadı; marka eşleşmesi teyitsiz. Tüketiciye dönük ürünü varsa kampanya aranır."
+   },
+   {
+    "kurum": "Gönderal",
+    "tip": "fintech",
+    "url": null,
+    "diger_adlar": [
+     "Gönderal Elektronik Para ve Ödeme Hizmetleri"
+    ],
+    "not": "TCMB faal e-para listesinde 'Gönderal Elektronik Para ve Ödeme Hizmetleri A.Ş.' (kod 851; 01.12.2026'da okundu, listede tarih yok). Tüketici markası/uygulaması ve kampanyası araştırılmadı; marka eşleşmesi teyitsiz. Tüketiciye dönük ürünü varsa kampanya aranır."
+   },
+   {
+    "kurum": "SBM Elektronik Para (QNBpay)",
+    "tip": "fintech",
+    "url": null,
+    "diger_adlar": [
+     "SBM Elektronik Para ve Ödeme Kuruluşu"
+    ],
+    "not": "TCMB faal e-para listesinde 'SBM Elektronik Para ve Ödeme Kuruluşu A.Ş.' (kod 927; 01.12.2026'da okundu, listede tarih yok). Tüketici markası/uygulaması ve kampanyası araştırılmadı; marka eşleşmesi teyitsiz. Tüketiciye dönük ürünü varsa kampanya aranır."
    }
   ],
   "yatirim": [

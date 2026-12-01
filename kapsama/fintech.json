@@ -1,7 +1,28 @@
 {
  "alan": "fintech",
- "tarih": "2026-11-27",
+ "tarih": "2026-12-01",
  "kaynaklar": [
+  {
+   "ad": "Paycell (resmi kampanya listesi + 9 detay sayfası)",
+   "url": "https://paycell.com.tr/kampanyalar",
+   "durum": "ok",
+   "sebep": "Liste 1. sayfada 9 kampanya (?page=2 ve ?page=3 'Kampanya bulunamadı'); Netflix/Spotify/Amazon Prime %50, Sticker Kart, D&R TROY200, Evidea, Harcadıkça Puan, DeFactoFIT, PUBG okundu; Biletinial (30.11), TR Karekod 500 TL (31.10) ve Atagame (2025) bitmiş; 'Tüm Aboneliklerin Tek Ekranda' kampanya değil",
+   "bulunan": 9
+  },
+  {
+   "ad": "Paycell (Yeni Yıl Hediyelerini Salla Topla)",
+   "url": "https://paycell.com.tr/kampanyalar/yeni-yil-hediyelerini-salla-topla",
+   "durum": "ulasilamadi",
+   "sebep": "site-hatasi",
+   "bulunan": 0
+  },
+  {
+   "ad": "Papara (cashback marka sayfaları: gratis, su faturası, kart)",
+   "url": "https://www.papara.com/en/cashback-lp",
+   "durum": "kampanya-yok",
+   "sebep": "Gratis %50 (1–30 Kasım) ve su faturası %50 (Eylül) bitmiş; Aralık dönemi cashback sayfası bulunamadı; genel 'Papara Cashback' kaydı teyitsiz korundu",
+   "bulunan": 0
+  },
   {
    "ad": "Papara (kampanyalar sayfası)",
    "url": "https://www.papara.com/kampanyalar",
@@ -10,46 +31,88 @@
    "bulunan": 0
   },
   {
-   "ad": "Papara (cashback marka sayfaları + SSS + haberler + DonanımHaber)",
-   "url": "https://www.papara.com/en/cashback-lp",
-   "durum": "ok",
-   "sebep": "Cashback LP ve SSS ile marka sayfaları (gratis, play-store, youtube) okundu; app-store, claude, carrefoursa sayfaları 4xx verdi; Play Store/YouTube sayfaları eski dönemi (1 Ocak–31 Mart) gösteriyor, eklenmedi",
-   "bulunan": 2
+   "ad": "Papara (App Store ve CarrefourSA cashback sayfaları)",
+   "url": "https://www.papara.com/en/cashback/app-store",
+   "durum": "ulasilamadi",
+   "sebep": "site-hatasi",
+   "bulunan": 0
   },
   {
-   "ad": "Papara blog (Altın Cuma)",
-   "url": "https://blog.papara.com/papara-altin-cuma/",
+   "ad": "Papara blog (cashback yazıları)",
+   "url": "https://blog.papara.com/cashback/",
    "durum": "ulasilamadi",
    "sebep": "robots",
    "bulunan": 0
   },
   {
-   "ad": "Paycell (resmi kampanya listesi + 9 detay sayfası)",
-   "url": "https://paycell.com.tr/kampanyalar",
+   "ad": "Tami (resmi Aktif Kampanyalar listesi + 8 detay sayfası)",
+   "url": "https://www.tami.com.tr/kampanyalar/tami-kart",
    "durum": "ok",
-   "sebep": "Allowed_domains aramasıyla çıkan adresler okundu; liste 8 sayfa, yalnız 1. sayfa okunabildi (sayfalama bağlantıları '#'); Spotify/ChatGPT/Apple/market/akaryakıt kampanyası görülmedi ama sayfa 2–8 okunamadığı için bilinmiyor",
-   "bulunan": 7
+   "sebep": "23 aktif kampanya, hepsi Aralık 2026 (bitiş 31.12.2026); Kasım kampanyaları kalkmış; detay sayfalarında yalnız başlık var (koşul/üst sınır yok); 'Biten Kampanyalar' sekmesi okunmadı",
+   "bulunan": 23
   },
   {
-   "ad": "Paycell (Turkcell DCB App Store 50 TL + App Store sayfası)",
-   "url": "https://www.turkcell.com.tr/kampanyalar/mobil-hat-data-hatti-kampanyalari/diger-kampanyalarimiz/paycell-dcb-app-store-mass-kampanya",
+   "ad": "Hayat Pay (resmi kampanya listesi + 14 detay sayfası)",
+   "url": "https://hayatpay.com.tr/kampanya",
+   "durum": "ok",
+   "sebep": "7 yeni Aralık kampanyası (hayatpara/FreeByte; TL karşılığı sayfada yok) + 8 devam eden kampanya detaylı okundu; 'Hayat Finans', 'GastroClub' ve 'Geçmiş Kampanyalar' sekmeleri okunmadı; arkadaşını getir (19.08.2026'da bitti, kişisel kod) eklenmedi",
+   "bulunan": 15
+  },
+  {
+   "ad": "Vodafone Pay (resmi liste + 6 detay sayfası)",
+   "url": "https://www.vodafonepay.com.tr/kampanyalar",
+   "durum": "ok",
+   "sebep": "Anında Bakiye %20 (01–31.12.2026), 5 GB Hediye ve Telefonu Çevir (tarih çelişkili) eklendi; Kasım %20, Kolay Paket, kurum faturası %10, dijital platform 3 ay (31.10) bitmiş; Sigortam.net kaydı korundu",
+   "bulunan": 3
+  },
+  {
+   "ad": "TROY (resmi kampanya listesi + detay sayfaları)",
+   "url": "https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar",
+   "durum": "ok",
+   "sebep": "6 devam eden kampanya detaylı okundu (D&R, Evidea, idefix, Chippin, Getir/GetirBüyük, MATİK); Avansas 1.500 TL (yalnız kurumsal hesap) bireysel kullanıcıya uygun olmadığı için eklenmedi; idefix 1.000 TL (31.08) ve Pazarama 250 TL (22.11) bitmiş",
+   "bulunan": 6
+  },
+  {
+   "ad": "Midas (kademeli ödül ve çekiliş koşul sayfaları)",
+   "url": "https://www.getmidas.com/ayricaliklar/yeni-kullanicilara-ozel-kademeli-odul-kampanyasi-detaylari-26-kasim-30-aralik/",
+   "durum": "ok",
+   "sebep": "Kademeli ödül (26.11–30.12.2026) yeniden okundu; iPhone 18 Pro çekilişleri (16.11–06.12 ve 23.11–13.12) yatırım parçasında doğrulandı",
+   "bulunan": 1
+  },
+  {
+   "ad": "Getir Finans (resmi kampanya listesi + detaylar)",
+   "url": "https://www.getirfinans.com/kampanyalar/",
+   "durum": "ok",
+   "sebep": "Peşin fiyatına taksit kampanyaları (Samsonite, Under Armour, lululemon, IKEA, Decathlon, Massimo Dutti, Zara, Mavi) eklendi; ChatGPT/Claude %20 (31.10.2026), Media Markt taksit (2025), arkadaşını getir (Aralık 2025, kişisel kod) bitmiş; S Sport Plus kaydı başlangıç parçasında",
+   "bulunan": 9
+  },
+  {
+   "ad": "Getir Finans (getirpara %3 kampanya sayfası)",
+   "url": "https://www.getirfinans.com/kampanyalar/getirde-getirpara",
+   "durum": "ulasilamadi",
+   "sebep": "onay-zaman-asimi",
+   "bulunan": 0
+  },
+  {
+   "ad": "UPT / UPTION (kampanya detay sayfaları)",
+   "url": "https://www.uption.com.tr/en/en-son-kampanyalar",
+   "durum": "ok",
+   "sebep": "Ria 'Hesaba Al' 25 TL (2–31 Aralık) ve Yeni yıl hediyen (25–31 Aralık) sayfaları yıl yazmıyor, 2026 varsayıldı (teyitsiz); Hop (30.09.2026), hoş geldin 200 TL (Nisan başvurusu), Temu, Amazon Prime vb. bitmiş; liste sayfası yeniden açılmadı",
+   "bulunan": 2
+  },
+  {
+   "ad": "AHL Pay (resmi kampanya sayfaları)",
+   "url": "https://www.ahlpay.com.tr/kampanyalar/hediye-kampanyalari",
    "durum": "kampanya-yok",
-   "sebep": "tarihsiz; sayfada hem 'Kampanya Katılım' hem 'Kampanya Bitti' metni var; mevcut sosyal kaydı (App Store 75/100 TL) korundu",
+   "sebep": "Altın hediye bakiye ve Pazarama sayfaları 'Kampanya bulunamadı'; 'Network'de %10' ve 'U1'de %10' sayfaları tarihsiz (yayın 18.05.2025) olduğundan eklenmedi; Efsane Kasım bitti; AHL Card 200 TL kaydı teyitsiz korundu",
    "bulunan": 0
   },
   {
    "ad": "Tosla (resmi site)",
    "url": "https://tosla.com",
    "durum": "ulasilamadi",
-   "sebep": "arama-sonucsuz",
+   "sebep": "onay-zaman-asimi",
    "bulunan": 0
-  },
-  {
-   "ad": "Tosla (App Store açıklaması kaydı)",
-   "url": "https://apps.apple.com/ly/app/tosla/id1463160775",
-   "durum": "taranmadi",
-   "sebep": "önceki taramadaki teyitsiz kayıt korundu; bu taramada App Store sayfası yeniden açılmadı",
-   "bulunan": 1
   },
   {
    "ad": "Tosla (Technopat 'Tosla bitti mi?' konusu)",
@@ -59,115 +122,108 @@
    "bulunan": 0
   },
   {
-   "ad": "Param (ana sayfa + kampanya sayfaları)",
-   "url": "https://param.com.tr/avantajlar",
+   "ad": "Param (param.com.tr)",
+   "url": "https://param.com.tr",
    "durum": "ulasilamadi",
-   "sebep": "site-hatasi",
+   "sebep": "onay-zaman-asimi",
    "bulunan": 0
   },
   {
    "ad": "Papel",
    "url": "https://papel.com.tr",
    "durum": "kampanya-yok",
-   "sebep": "LİSANS İPTAL: TCMB 18.09.2026, RG 23.09.2026 (TCMB iptal listesinde yer alıyor)",
+   "sebep": "LİSANS İPTAL: TCMB 18.09.2026, RG 23.09.2026; kampanya aranmadı",
    "bulunan": 0
   },
   {
    "ad": "MoneyPay / Migros Money",
    "url": "https://www.migros.com.tr/moneypay",
-   "durum": "kampanya-yok",
-   "sebep": "okunan Migros Money sayfaları bitmiş (3–5.08.2026, 2021); 5 sayfa HTTP 4xx, 2 sayfada kampanya metni yok; App Store sayfasında kampanya yok; mevcut baslangic kayıtları korundu",
-   "bulunan": 0
-  },
-  {
-   "ad": "Hepsipay",
-   "url": "https://www.hepsipay.com/bireysel/kampanyalar",
-   "durum": "kampanya-yok",
-   "sebep": "resmi sayfa bulundu (ay-marka mağaza kampanyaları) ama okunan sayfa sunucu hatası verdi; Hepsiburada genel kampanya sayfasında Hepsipay kampanyası yok; forum (10.08.2026) güncel kampanya göstermiyor",
-   "bulunan": 0
-  },
-  {
-   "ad": "ZiraatPay",
-   "url": "https://www.ziraatpay.com.tr",
-   "durum": "ok",
-   "sebep": "arama yeni resmi sayfa göstermedi; forum alıntısındaki teyitsiz kayıt korundu",
-   "bulunan": 1
-  },
-  {
-   "ad": "UPT (UPTION kampanya detay sayfaları)",
-   "url": "https://www.uption.com.tr/en/en-son-kampanyalar/",
-   "durum": "ok",
-   "sebep": "13 detay sayfası okundu: Nisan–Haziran 2026 ve eski kampanyaların hepsi bitmiş; yıl yazmayan 3 sayfa teyitsiz eklendi; 2 kayıt önceki taramadan korundu",
-   "bulunan": 5
-  },
-  {
-   "ad": "UPT (liste sayfası, Netflix, hesaba-al-yapan-yeni-musterilere ve arkadasini-davet-et sayfaları)",
-   "url": "https://www.uption.com.tr/en/campaigns",
    "durum": "ulasilamadi",
    "sebep": "onay-zaman-asimi",
    "bulunan": 0
   },
   {
-   "ad": "iyzico",
-   "url": null,
-   "durum": "kampanya-yok",
-   "sebep": "DonanımHaber konusundaki kampanyalar 2024'te bitmiş; Techolay konusu okunamadı (site hatası)",
-   "bulunan": 0
-  },
-  {
-   "ad": "Tami (resmi aktif kampanya listesi + 13 detay sayfası + Sigortam.net)",
-   "url": "https://www.tami.com.tr/kampanyalar/tami-kart",
-   "durum": "ok",
-   "sebep": "26 aktif kampanya listelendi (25'i 30.11.2026'da, PlayStation Aralık'ta biter); detay sayfalarında koşul metni yok",
-   "bulunan": 7
-  },
-  {
-   "ad": "AHL Pay",
-   "url": "https://www.ahlpay.com.tr",
-   "durum": "ok",
-   "sebep": "SSS + haber + DonanımHaber son sayfa okundu; 'Efsane Kasım' resmi sayfadan değil forumdan",
-   "bulunan": 2
-  },
-  {
-   "ad": "Jüzdan",
-   "url": null,
-   "durum": "kampanya-yok",
-   "sebep": "Genç Akbanklı QR bitti (31.10.2026); iPhone ve 4. yaş çekiliş sayfaları genel Akbank listesine yönleniyor",
-   "bulunan": 0
-  },
-  {
-   "ad": "Hayat Pay (resmi kampanya listesi + 7 detay sayfası)",
-   "url": "https://hayatpay.com.tr/kampanya",
-   "durum": "ok",
-   "sebep": "15 kampanya listeli; 3'ünün detayı okundu; 2 detay sayfası 4xx; kişisel davet kodlu arkadaşını getir (bitti 19.08.2026) eklenmedi",
-   "bulunan": 13
-  },
-  {
-   "ad": "DenizPay",
-   "url": null,
+   "ad": "Hepsipay (resmi kampanya sayfaları)",
+   "url": "https://www.hepsipay.com/bireysel/kampanyalar",
    "durum": "ulasilamadi",
-   "sebep": "arama-sonucsuz",
+   "sebep": "site-hatasi",
+   "bulunan": 0
+  },
+  {
+   "ad": "ZiraatPay",
+   "url": "https://www.ziraatpay.com.tr",
+   "durum": "ulasilamadi",
+   "sebep": "onay-zaman-asimi",
+   "bulunan": 0
+  },
+  {
+   "ad": "TKPAY (THY) kampanya sayfası",
+   "url": "https://www.tkpay.com/tr/all-campaigns",
+   "durum": "ulasilamadi",
+   "sebep": "onay-zaman-asimi",
+   "bulunan": 0
+  },
+  {
+   "ad": "MARS",
+   "url": "https://marsneo.com",
+   "durum": "ulasilamadi",
+   "sebep": "onay-zaman-asimi",
+   "bulunan": 0
+  },
+  {
+   "ad": "Zip Finansman",
+   "url": "https://tr.zip.co",
+   "durum": "ulasilamadi",
+   "sebep": "onay-zaman-asimi",
+   "bulunan": 0
+  },
+  {
+   "ad": "OldubiL (DonanımHaber kampanya konusu)",
+   "url": "https://forum.donanimhaber.com/oldubil-kampanyalar-genel-konu--148442127",
+   "durum": "kampanya-yok",
+   "sebep": "Konunun son mesajı 12.11.2021; kampanya bilgisi yok, kullanıcılar kampanya kalmadığını yazıyor",
    "bulunan": 0
   },
   {
    "ad": "Payfour",
    "url": "https://apps.apple.com/tr/app/payfour/id6651841329",
-   "durum": "kampanya-yok",
-   "sebep": "Pegasus BolBol x Payfour 31.10.2026'da bitti; Akbank listesinde Payfour kampanyası yok; forum 1000/500 TL beyanı kişisel kodlu/teyitsiz olduğundan eklenmedi",
+   "durum": "taranmadi",
+   "sebep": "Arama yeni Payfour kampanyası göstermedi; sigortam.net/payfour-kullanicilarina-ozel-firsatlar sayfası okunmadı (sonraki taramada önce bu)",
    "bulunan": 0
   },
   {
-   "ad": "Vodafone Pay (resmi detay sayfaları + Sigortam.net + forum)",
-   "url": "https://www.vodafonepay.com.tr/kampanyalar",
-   "durum": "ok",
-   "sebep": "4 resmi kampanya (Kolay Paket, fatura, İstanbulkart, ev interneti) 31.10.2026'da bitmiş, 1 sayfa 4xx; Kasım kampanyaları resmi sayfadan doğrulanamadı; Sigortam.net kampanyası geçerli",
-   "bulunan": 1
+   "ad": "Jüzdan",
+   "url": null,
+   "durum": "kampanya-yok",
+   "sebep": "Arama yalnız Akbank'ın Jüzdan iPhone/4. yaş çekiliş ve Genç Akbanklı QR sayfalarını gösterdi (bankalar alanında izlenir; QR %10 31.10.2026'da bitti)",
+   "bulunan": 0
+  },
+  {
+   "ad": "DenizPay",
+   "url": "https://apps.apple.com/tr/app/denizpay/id489509999",
+   "durum": "ulasilamadi",
+   "sebep": "arama-sonucsuz",
+   "bulunan": 0
+  },
+  {
+   "ad": "Pokus (TT Ödeme)",
+   "url": "https://apps.apple.com/tr/app/pokus/id1532737959",
+   "durum": "kampanya-yok",
+   "sebep": "Arama yalnız eski haber7 (Ekspres Hesap) ve forum sonuçlarını gösterdi; güncel kampanya yok",
+   "bulunan": 0
+  },
+  {
+   "ad": "iyzico (kişisel kart sayfaları)",
+   "url": "https://www.iyzico.com/en/personal",
+   "durum": "taranmadi",
+   "sebep": "Arama iyzico.com/en/personal/mastercard-<marka> (beymen, koton, tikla-gelsin, enuygun) sayfalarını gösterdi, okunmadı (sonraki taramada önce bu)",
+   "bulunan": 0
   },
   {
    "ad": "Moneytolia",
    "url": null,
-   "durum": "kampanya-yok",
-   "sebep": "Moneyback kampanyası bitmiş (2025/Mart 2026); destek 'tüm kampanyalar sonlandı' demiş (kullanıcı beyanı)",
+   "durum": "ulasilamadi",
+   "sebep": "arama-sonucsuz",
    "bulunan": 0
   },
   {
@@ -178,187 +234,68 @@
    "bulunan": 0
   },
   {
-   "ad": "MARS",
-   "url": "https://marsneo.com",
-   "durum": "ulasilamadi",
-   "sebep": "arama-sonucsuz",
-   "bulunan": 0
-  },
-  {
-   "ad": "MorPara",
-   "url": "https://www.morpara.com/en/campaigns/",
-   "durum": "kampanya-yok",
-   "sebep": "LİSANS İPTAL: site TCMB'nin 10.11.2026 kararını duyuruyor; TCMB iptal listesinde 'MorPara' adı yok, eşleşme teyitsiz",
-   "bulunan": 0
-  },
-  {
-   "ad": "Zip Finansman",
-   "url": "https://tr.zip.co",
+   "ad": "Oliz (Arçelik)",
+   "url": "https://www.arcelik.com.tr/oliz-plus",
    "durum": "taranmadi",
-   "sebep": "arama yalnız MediaMarkt Zip alışveriş kredisi sayfalarını gösterdi (okunmadı); taksitli kredi ürünü olduğu için faizli/kapsam dışı olabilir",
+   "sebep": "Arama Oliz Plus sayfalarını gösterdi; tutar/tarih içeren Oliz Pay kampanyası okunmadı",
    "bulunan": 0
-  },
-  {
-   "ad": "Oliz",
-   "url": null,
-   "durum": "kampanya-yok",
-   "sebep": "Arçelik'in Oliz uygulaması; App Store metninde tutar/tarih yok",
-   "bulunan": 0
-  },
-  {
-   "ad": "Pokus (TT Ödeme)",
-   "url": "https://apps.apple.com/tr/app/pokus/id1532737959",
-   "durum": "kampanya-yok",
-   "sebep": "forumdaki kampanyalar 2025'te bitmiş; haber7 sayfası okunamadı (site hatası)",
-   "bulunan": 0
-  },
-  {
-   "ad": "OldubiL",
-   "url": null,
-   "durum": "taranmadi",
-   "sebep": "bu taramada denenmedi (önceki taramada kampanya yoktu)",
-   "bulunan": 0
-  },
-  {
-   "ad": "Getir Finans",
-   "url": "https://www.getirfinans.com/kampanyalar",
-   "durum": "ok",
-   "sebep": "getirde-getirpara resmi sayfası yeniden okundu (%3 getirpara, 30.11.2026); yeni müşteri/arkadaşını getir bulunamadı; diğer 6 Getir kaydı (sosyal/baslangic) resmi sayfadan doğrulanamadı (sponsorlu haber 14.08.2026 %1 harcama iadesi ve abonelik iadelerini tarihsiz anlatıyor)",
-   "bulunan": 1
-  },
-  {
-   "ad": "Midas",
-   "url": "https://www.getmidas.com/ayricaliklar/",
-   "durum": "ok",
-   "sebep": "yeni dönem kademeli ödül (26.11–30.12.2026) ve iPhone 18 Pro çekilişi (16.11–06.12.2026) arama sonucu adreslerinden okundu; ayricaliklar listesi onay zaman aşımı verdi; çekiliş kaydı yatirim parçasında",
-   "bulunan": 1
   },
   {
    "ad": "Colendi",
    "url": null,
    "durum": "kampanya-yok",
-   "sebep": "Colendi Bank dijital banka; bankalar alanında izlenir",
+   "sebep": "Dijital banka; bankalar alanında izlenir",
    "bulunan": 0
   },
   {
    "ad": "Pttcell / PTT",
    "url": null,
-   "durum": "kampanya-yok",
-   "sebep": "Pttcell yeni müşteri kampanyası telekom ürünüdür (alisveris alanı); cüzdan kampanyası bulunamadı",
+   "durum": "taranmadi",
+   "sebep": "bu taramada denenmedi (önceki taramada cüzdan kampanyası yoktu)",
    "bulunan": 0
-  },
-  {
-   "ad": "TROY",
-   "url": "https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar",
-   "durum": "ok",
-   "sebep": "Türkçe liste okundu: 3 devam eden (D&R, Evidea, TROY'la Öde %20), 34 tamamlanan; devam edenlerin detayı açılmadı; D&R, Evidea ve MATİK kayıtları baslangic/sosyal parçalarında korundu",
-   "bulunan": 3
-  },
-  {
-   "ad": "TKPAY (THY) – yeni lisans",
-   "url": "https://www.turkishairlines.com/tr-int/tkpay-cuzdan/",
-   "durum": "ok",
-   "sebep": "cüzdan ve kurallar sayfası okundu; TK Para kazanımı teyitsiz eklendi",
-   "bulunan": 1
   },
   {
    "ad": "İşPay (İş Bankası)",
-   "url": "https://www.isbank.com.tr/kampanyalar/ispay-bakiyenizi-yukleyin-harcadikca-kazanin",
-   "durum": "kampanya-yok",
-   "sebep": "tek kampanya (%5 iade, 01–30.11.2026) ihtiyaç kredisi/ek hesapla bakiye yüklemeyi şart koştuğu için kapsam dışı",
+   "url": "https://www.isbank.com.tr/kampanyalar",
+   "durum": "taranmadi",
+   "sebep": "bu taramada denenmedi; önceki taramadaki %5 iade kampanyası faizli ek hesap şartı nedeniyle kapsam dışıydı (01–30.11.2026, bitti)",
    "bulunan": 0
   },
   {
-   "ad": "SağlamPay (yeni lisans)",
+   "ad": "Yeni lisanslı kuruluşlar (SağlamPay, NXT, Hangipara, Logo Ödeme, Yemekpay, Vakıf/Halk/Garanti EP, Hayhay, Dinamik, Qpay, Fintlix, Moneymate, Loop)",
    "url": null,
    "durum": "kampanya-yok",
-   "sebep": "yeni lisanslı; tüketici kampanyası bulunmadı",
+   "sebep": "TCMB listesinde faal; tüketici markası/kampanyası bulunamadı (aramada yeni sonuç yok)",
    "bulunan": 0
   },
   {
-   "ad": "NXT Elektronik Para (yeni lisans)",
-   "url": null,
-   "durum": "kampanya-yok",
-   "sebep": "yeni lisanslı; marka ve kampanya bilgisi yok",
-   "bulunan": 0
-  },
-  {
-   "ad": "Hangipara (yeni lisans)",
-   "url": null,
-   "durum": "kampanya-yok",
-   "sebep": "yeni lisanslı; tüketici kampanyası bulunmadı",
-   "bulunan": 0
-  },
-  {
-   "ad": "Logo Ödeme (yeni lisans)",
-   "url": null,
-   "durum": "kampanya-yok",
-   "sebep": "ödeme kuruluşu; tüketici kampanyası beklenmiyor",
-   "bulunan": 0
-  },
-  {
-   "ad": "Yemekpay, Vakıf EP, Halk EP, Garanti EP, Hayhay EP, Dinamik, Qpay, Fintlix, Moneymate, Loop (TCMB listesinden eklenen yeni lisanslılar)",
-   "url": null,
-   "durum": "kampanya-yok",
-   "sebep": "tüketici markası/kampanyası bulunamadı",
-   "bulunan": 0
-  },
-  {
-   "ad": "Parakolay / A Ödeme / Ozan / Payco / Junomoney / Vizyon / BSM / Vepara (lisansı iptal edilenler)",
+   "ad": "Lisansı iptal edilenler (Parakolay, A Ödeme, Ozan, Payco, Junomoney, MorPara, Papel vb.)",
    "url": null,
    "durum": "kampanya-yok",
    "sebep": "LİSANS İPTAL: kampanya aranmadı",
    "bulunan": 0
   },
   {
-   "ad": "TCMB faal e-para kuruluşları listesi",
+   "ad": "TCMB elektronik para ve ödeme kuruluşları listeleri",
    "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Odeme+Hizmetleri/Elektronik+Para+Kuruluslari",
    "durum": "ok",
-   "sebep": "53 faal, 17 iptal kuruluş okundu (liste tarihsiz)",
+   "sebep": "01.12.2026'da okundu (tarihsiz): 53 faal e-para kuruluşu, 17 iptal; ödeme kuruluşları sayfasında 20 faal, 10 iptal (Ria Turkey dahil); yeni iptal/izin değişikliği yok",
    "bulunan": 0
   },
   {
-   "ad": "Haber siteleri (TCMB/TMSF lisans ve kayyım haberleri)",
-   "url": "https://www.cnbce.com",
+   "ad": "Haber siteleri (CNBC-e, Bloomberg HT, Timeturk, hukukcularevi.com, alomaliye.com)",
+   "url": null,
    "durum": "ok",
-   "sebep": "lisans iptali/yeni izin bilgileri kapsama notuna yazıldı",
+   "sebep": "A Ödeme ve Ozan iptali (TCMB 10.11.2026, RG 11.11.2026) karar numaralarıyla teyit edildi; NXT, Sağlam, Hangipara, Logo izinleri tarihleriyle doğrulandı; Papara yeniden açılışı (15.09.2026) ve Param kayyımı/ParamCüzdan ödemeleri okundu",
    "bulunan": 0
   },
   {
-   "ad": "Enuygun Finans (derleme)",
-   "url": "https://www.enuygunfinans.com",
+   "ad": "Derleme siteleri (Cashback Verenler, Enuygun Finans, Hesap.com, HangiKredi, Teklifimgelsin, Kartavantaj)",
+   "url": "https://www.cashbackverenler.com/",
    "durum": "ulasilamadi",
-   "sebep": "site-hatasi",
+   "sebep": "onay-zaman-asimi",
    "bulunan": 0
-  },
-  {
-   "ad": "Hesapkurdu (Getirfinans kurum sayfası)",
-   "url": "https://www.hesapkurdu.com/kurum/getirfinans",
-   "durum": "kampanya-yok",
-   "sebep": "kampanya listesi yok; sayfa kendi içinde çelişkili (altyapı Fibabanka / İş Bankası)",
-   "bulunan": 0
-  },
-  {
-   "ad": "Hesap.com, HangiKredi, Teklifimgelsin ve diğer derleme siteleri (Avantaj Radar, Kartcini, Kart Asistanım, Kart Avantaj, Kartsever, Bi Kod Vardı, Cashback Verenler vb.)",
-   "url": "https://hesap.com",
-   "durum": "taranmadi",
-   "sebep": "bu taramada fintech kurumlarının resmi sayfalarına odaklanıldı; derleme siteleri doğrudan okunmadı",
-   "bulunan": 0
-  },
-  {
-   "ad": "Cashback listeleri (Technopat / DonanımArşivi 'Rehber … Cashback Listesi')",
-   "url": "https://www.technopat.net/sosyal/etiket/cashback/",
-   "durum": "kampanya-yok",
-   "sebep": "arama en yeni listeyi Ağustos 2026 olarak gösterdi; Kasım/Aralık listesi bulunamadı",
-   "bulunan": 0
-  },
-  {
-   "ad": "DonanımHaber Forum (Papara, Moneytolia, Payfour, Hayat Pay, Vodafone Pay, Tami, AHL Pay, Pokus, Hepsipay, iyzico konuları)",
-   "url": "https://forum.donanimhaber.com",
-   "durum": "ok",
-   "sebep": "son mesaj tarihleri kaydedildi; forum iddiaları teyitsiz sayıldı",
-   "bulunan": 1
   }
  ],
- "not": "Fintech taraması #2 (27.11.2026). YÖNTEM: shell'den dış siteye erişim proxy'de engelli; WebFetch yalnız WebSearch sonucunda çıkan adresleri okuyabiliyor, kaynaklar.json'daki adresleri doğrudan açınca 'onay-zaman-asimi' veriyor. ÇÖZÜM (sonraki taramada ilk adım): WebSearch'e allowed_domains ile resmi alan adını ver (paycell.com.tr, hayatpay.com.tr, tami.com.tr, papara.com, troyodeme.com, vodafonepay.com.tr, hepsipay.com), çıkan adresleri oku; tosla.com aramada sonuç vermedi. LİSANS / DURUM: TCMB faal e-para listesi 27.11.2026'da okundu (53 faal; iptal bölümünde 17 kuruluş: Paybull, IQ Money, Paypole, İninal, Vizyon, BSM, Vepara, Fzypay, TTM, ParaQR, Parolapara, Junomoney, Payco, Papel, Parakolay, A Ödeme, Ozan; liste tarihsiz). 12.11.2026 sonrası yeni iptal/izin haberi bulunamadı (son olaylar 10–11.11.2026: A Ödeme ve Ozan iptali). Yeni izinler: NXT (karar 29.09.2026, RG 03.10.2026), Sağlam/SağlamPay (haber 18.06.2026), Hangipara ve Logo Ödeme (RG 25.02.2026); THY Elektronik Para (TKPAY) ve Hayhay Elektronik Para (haber 28.03.2025). 01.02.2026 haberinde Vizyon, BSM, Vepara ve Tasfiye Halinde Mypayz iptal edilmiş (Mypayz e-para iptal listesinde yok). PAPARA (önceki not düzeltildi): TCMB iptal kararı (30.10.2025) 21.01.2026'da kaldırıldı; TMSF 22.01.2026'da PPR Holding'i satışa çıkardı, ihaleyi Emlak Katılım kazandı (SPK 16.04.2026; Rekabet Kurulu 07.05.2026); kart/ödeme hizmetleri 15.09.2026'da yeniden açıldı (Timeturk, tek kaynak). PARAM: TMSF kayyımı sürüyor (13.07.2026), param.com.tr ana sayfasında duyuru var; bireysel ParamCüzdan bakiye ödemeleri 27.10.2026'da başladı (dolaylı kaynak); kampanya okunamadı. PAPEL: izin iptali (RG 23.09.2026). MORPARA: kendi sitesi 10.11.2026 iptalini duyuruyor, TCMB listesinde adı yok (teyitsiz). TOSLA: iptal/kapanma haberi bulunamadı. KAMPANYA BULGULARI: Paycell resmi sayfası ilk kez okundu: Netflix %50 (en fazla 129,99 TL, 31.12.2026), fatura talimatı 50–300 TL (30.11.2026), Sticker Kart 200 TL (31.12.2026), Okulyo 50 TL (gerçek bitiş 30.11.2026; önceki kayıt 31.12 yazıyordu). Paycell listesi 8 sayfa, yalnız 1. sayfa okunabildi. Tami resmi listesi: 26 aktif kampanya (25'i 30.11.2026'da bitiyor; PlayStation Aralık'ta). Hayat Pay resmi listesi: 15 kampanya, çoğu 30.11.2026'da bitiyor. Midas yeni kullanıcı kademeli ödül dönemi 26.11–30.12.2026 (500.000 TL net yatırım ve 90 gün bakiye şartı, ürün ödülü). KAPSAM DIŞI/EKLENMEDİ: İşPay %5 iade (ihtiyaç kredisi/ek hesapla yükleme şartı = faizli kredi); kişisel davet kodlu kampanyalar (Hayat Pay referans PR37PZ, Payfour 'yaz koduyla 1000/500 TL'); Papara Altın Cuma blogu (robots; '29 Kasım' büyük olasılıkla 2024'e ait). DOĞRULANAMAYAN MEVCUT KAYITLAR: sosyal/baslangic parçalarındaki Paycell Kasım kayıtları (Sticker Kart %20, Trendyol/DeFacto/Mavi/Watsons, PlayStation/Xbox/ChatGPT/Amazon Prime iadeleri), Getir Finans abonelik/harcama iadeleri, Vodafone Pay Kasım kampanyaları, Tami Kasım kayıtlarının koşulları (Tami resmi listesi bu kampanyaların varlığını ve 30.11.2026 bitişini doğruladı) olduğu gibi bırakıldı. MoneyPay/Migros Money'de geçerli kampanya doğrulanamadı. Tosla ve ZiraatPay kayıtları teyitsiz korundu."
+ "not": "Fintech taraması #3 (01.12.2026). YÖNTEM: WebSearch (allowed_domains ile resmi alan adı) ile bulunan adresler sayfa okuma aracıyla açıldı; arama sonucunda çıkmayan adresler (papara.com/kampanyalar, tosla.com, migros.com.tr/moneypay, ziraatpay.com.tr, tkpay.com, marsneo.com, param.com.tr, tr.zip.co, cashbackverenler.com, getirfinans getirpara sayfası) onay isteği nedeniyle açılamadı (onay-zaman-asimi); hepsipay.com kampanya sayfaları sunucu hatası verdi; Technopat ve Paratic sayfaları client_error verdi. SONRAKİ TARAMADA İLK ADIM: önce Payfour (sigortam.net/payfour-kullanicilarina-ozel-firsatlar), iyzico (iyzico.com/en/personal/mastercard-<marka>), Oliz ve Pttcell/İşPay'i dene; sonra Hayat Pay 'Hayat Finans'/'GastroClub' sekmeleri ve Tami 'Biten Kampanyalar'; WebSearch'te allowed_domains kullan (paycell.com.tr, tami.com.tr, hayatpay.com.tr, troyodeme.com, vodafonepay.com.tr, getirfinans.com, uption.com.tr, ahlpay.com.tr). LİSANS / DURUM: TCMB faal e-para listesi 01.12.2026'da okundu (tarihsiz): 53 faal; iptal listesi 17 (Paybull, IQ Money, Paypole, İninal, Vizyon, BSM, Vepara, Fzypay, TTM, ParaQR, Parolapara, Junomoney, Payco, Papel, Parakolay, A Ödeme, Ozan) ve son taramadan beri değişmedi. A Ödeme (karar 12113/21712) ve Ozan (karar 12111/21710): TCMB 10.11.2026, RG 11.11.2026 (CNBC-e); haberlerde marka yok, MorPara ile eşleşme teyitsiz (MorPara kendi sitesinde 10.11.2026 iptalini duyuruyor). 12.11.2026 sonrası yeni iptal/izin haberi bulunamadı. Yeni izinler (önceki taramada eklendi, tarihleri doğrulandı): NXT (kod 939; karar 29.09.2026, RG 03.10.2026), Sağlam/SağlamPay (kod 938; RG 18.06.2026), Hangipara (kod 936) ve Logo Ödeme (ödeme kuruluşu), Paratika kapsam genişletme (hepsi RG 25.02.2026); THY EP/TKPAY (kod 932) ve Hayhay (kod 931). TCMB ödeme kuruluşları sayfası (tarihsiz): 20 faal (Albaraka, BRQ Link, Efix, Faturakom, Global, Lidio, Logo, MoneyGram Turkey, Mps, Octet Express, Ödeal, Paragram, Paratika, Payhoppa, Paytrek, Qnbpay, Sender, Trend, Tronapay, Western Union Turkey), iptal 10 (Buradaöde, Misyon, Tam Fatura, Ria Turkey, Aypara, Pay Fix, Mypayz, Klon, Vezne24, TRPOS); PayU ve Paynet iyzico ile birleşmiş. 'Ria Turkey' iptal listesinde olduğundan UPTION'ın Ria 'Hesaba Al' kampanyası etkilenebilir (teyitsiz). PAPARA: TCMB faal listesinde (kod 829); TCMB iptali 21.01.2026'da kalktı; Emlak Katılım devri (SPK 16.04.2026, Rekabet Kurulu 07.05.2026); kart/ödeme hizmetleri 15.09.2026'da yeniden açıldı (Timeturk, tek kaynak). PARAM: Turk Elektronik Para (kod 827) faal listede; TMSF kayyımı 13.07.2026 (TMSF basın duyurusu 05.08.2026); bireysel ParamCüzdan bakiye ödeme talimatı 27.10.2026'dan beri açık (avukat blogu, güncelleme 20.11.2026), anonim ve ticari cüzdanlar için henüz açılmadı; kampanya beklenmez. PAPEL: izin iptali (RG 23.09.2026). TOSLA: iptal/kapanış haberi bulunamadı, resmi site ve Technopat konusu açılamadı; kayıt teyitsiz. ZiraatPay: TCMB listesinde Ziraat Finansal Teknolojiler E-Para (kod 922) (eşleşme teyitsiz). KAMPANYA BULGULARI: Paycell 9 kayıt (Netflix %50, Spotify Premium %50, Amazon Prime %50 [başlıkta 01.10–31.12, koşul metninde 01.07–30.09: tarih çelişkisi, teyitsiz], Sticker Kart 200 TL, D&R TROY200, Evidea 300 TL [06.12'de biter], Harcadıkça Puan, DeFactoFIT 2 ay hediye, PUBG seti); Kasım kampanyaları (Biletinial, fatura talimatı, Okulyo) 30.11'de bitti; sosyal parçadaki 'Paycell TR Karekod 100 TL (31.12)' kaydı resmi sayfayla uyuşmuyor (resmi TR Karekod 500 TL kampanyası 31.10.2026'da bitti). Tami 23 Aralık kampanyası (hepsi 31.12.2026; detay sayfalarında koşul yok). Hayat Pay 7 yeni Aralık kampanyası (hayatpara/FreeByte; TL karşılığı sayfalarda yok, '1 GB = 500 hayatpara' sayfalarda doğrulanamadı) + 8 devam eden. Vodafone Pay: Anında Bakiye %20 (en fazla 250 TL, 01–31.12), 5 GB Hediye, Telefonu Çevir (tarih çelişkisi); Kasım kampanyaları 30.11'de, Eylül–Ekim kampanyaları 31.10'da bitti. TROY 6 kampanya (D&R, Evidea, idefix 500 TL, Chippin, Getir/GetirBüyük 250/500 TL, MATİK). Getir Finans: ChatGPT/Claude %20 kampanyası 31.10.2026'da bitmiş (başlangıç parçasındaki 30.11 kaydı hatalı); getirpara %3 durumu doğrulanamadı (teyitsiz korundu); 8 peşin fiyatına taksit kampanyası (kredi kartı) eklendi. Midas kademeli ödül (26.11–30.12) ve iki iPhone 18 Pro çekilişi doğrulandı. UPT Aralık kampanyaları yıl yazmadığı için teyitsiz. KAPSAM DIŞI/EKLENMEDİ: TROY–Avansas (yalnız kurumsal hesap); Hayat Pay ve Getir Finans arkadaşını getir (bitti, kişisel kodlu); AHL 'Network'de %10' ve 'U1'de %10' (tarihsiz, 2025); UPTION Hop/Temu/Amazon/DonanımHaber (bitmiş); İşPay %5 (faizli ek hesap şartı, 30.11.2026'da bitti). DOĞRULANAMAYAN MEVCUT KAYITLAR (korundu, teyitsiz): Papara Cashback (genel), Tosla Tosback, ZiraatPay bakiye yükleme (forum), TKPAY TK Para, AHL Card 200 TL, UPT arkadaşını davet et, Getir %3 getirpara; sosyal/başlangıç parçalarındaki diğer fintech kayıtları (Paycell Kasım, Getir Finans %1/abonelik iadeleri, Payfour, MARS, Oliz, Hepsipay) bu taramada yeniden doğrulanamadı."
 }
