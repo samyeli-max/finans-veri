@@ -111,6 +111,43 @@ def cek(x):
         return x, "hata", str(e)[:120], []
 
 
+JS_OKU = """() => {
+  const a = {};
+  for (const e of document.querySelectorAll('a[href]')) { const t = (e.innerText || '').replace(/\\s+/g, ' ').trim(); if (t) a[t] = e.href; }
+  return { text: document.body ? document.body.innerText : '', a };
+}"""
+
+
+def tarayici(liste):
+    """urllib ile okunamayan (engelli ya da JavaScript'le yüklenen) sayfalar için gerçek tarayıcı (Playwright). Yoksa atlanır."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        return {}
+    out = {}
+    with sync_playwright() as pw:
+        b = pw.chromium.launch()
+        ctx = b.new_context(user_agent=UA, locale="tr-TR", viewport={"width": 412, "height": 900})
+        for x in liste:
+            pg = ctx.new_page()
+            try:
+                pg.goto(x["url"], timeout=30000, wait_until="domcontentloaded")
+                pg.wait_for_timeout(3500)
+                r = pg.evaluate(JS_OKU)
+                sat = []
+                for t in r["text"].split("\n"):
+                    t = re.sub(r"\s+", " ", t).strip()
+                    if 12 <= len(t) <= 400 and ANAHTAR.search(t):
+                        sat.append((t, r["a"].get(t)))
+                out[x["url"]] = ("ok" if sat else "bos", None, sat)
+            except Exception as e:  # noqa: BLE001
+                out[x["url"]] = ("hata", str(e)[:120], [])
+            finally:
+                pg.close()
+        b.close()
+    return out
+
+
 def oku(p, bos):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else bos
 
@@ -124,6 +161,9 @@ def main():
     liste = kaynaklar()
     with ThreadPoolExecutor(16) as ex:
         sonuc = list(ex.map(cek, liste))
+    tekrar = tarayici([x for x, d, _, _ in sonuc if d != "ok"])
+    sonuc = [(x, *tekrar[x["url"]], ) if x["url"] in tekrar and tekrar[x["url"]][0] == "ok" else (x, d, h, s) for x, d, h, s in sonuc]
+    tarayicili = sum(1 for x, d, _, _ in sonuc if x["url"] in tekrar and d == "ok")
     yeni_top = 0
     for x, d, hata, sat in sonuc:
         durum[x["id"]] = {"ad": x["ad"], "alan": x["alan"], "url": x["url"], "durum": d, "satir": len(sat), "tarih": bugun, **({"hata": hata} if hata else {})}
@@ -150,6 +190,7 @@ def main():
     for ad, v in (("gorulen.json", gorulen), ("bekleyen.json", bekleyen), ("durum.json", durum)):
         (IZ / ad).write_text(json.dumps(v, ensure_ascii=False, indent=0 if ad != "gorulen.json" else None, sort_keys=True) + "\n", encoding="utf-8")
     say = {k: sum(1 for v in durum.values() if v["durum"] == k) for k in ("ok", "bos", "hata")}
+    print(f"Tarayıcıyla kurtarılan: {tarayicili}")
     print(f"İzleme: {len(liste)} sayfa · ok {say['ok']} · boş {say['bos']} · hata {say['hata']} · yeni satır {yeni_top} · bekleyen kaynak {len(bekleyen['kaynaklar'])}")
 
 
