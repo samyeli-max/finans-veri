@@ -1,3 +1,16 @@
+# Kampanya güncelleme düzeni (Aralık 2026'dan itibaren)
+
+Eski alan bazlı zamanlanmış taramalar (web'i baştan gezen, haftada ~14 çalışma) kapatıldı: kullanım sınırını çok yiyordu. Yeni düzen:
+
+1. **Her gün, bedava — GitHub Actions** (`.github/workflows/izle.yml` → `scripts/izle.py`): `kaynaklar.json`'daki kurum/derleme/forum sayfalarını çeker, kampanyaya benzeyen satırlardan daha önce hiç görülmemiş olanları `izleme/bekleyen.json`'a yazar. Ardından `birlestir.py` bitmiş kampanyaları çıkarır. Yapay zekâ kullanılmaz.
+2. **Haftada bir — tek zamanlanmış görev (ucuz model)**: `python3 scripts/bekleyen.py` çıktısını okur, gerçek kampanyaları `/tmp/yeni.json`'a yazar, `python3 scripts/ekle.py /tmp/yeni.json` ile parçalara ekler (parça tarihleri tazelenir, bekleyen boşalır), gönderir. Web'de gezinmez; dosyaları baştan sona okumaz.
+- Okunamayan sayfalar `izleme/durum.json`'da (`hata` / `bos`). Bir kurumun asıl kampanya sayfası farklıysa `kaynaklar.json`'da o kuruma `ek_url: [...]` ekle; ayrıca izlenecek forum bölümü vb. için kökte `izle: [{ad, alan, url}]` listesi kullanılabilir.
+- Bitiş tarihi olmayan kampanyalar 120 gün sonra listeden düşer.
+
+Aşağıdaki eski talimat, alan/etiket/biçim kuralları için başvuru olarak duruyor.
+
+---
+
 # Kampanya tarama talimatı (zamanlanmış görevler için)
 
 Bu dosya, kullanıcının (İbrahim Samet Gündüz) Finans uygulamasını besleyen zamanlanmış tarama görevlerinin ortak talimatıdır. Her görev kendine verilen **ALAN** için bu adımları uygular. Görev sırasında kimse soru cevaplamaz; belirsizlikte makul varsayım yap ve kayda not düş. Tüm metinler Türkçe.
