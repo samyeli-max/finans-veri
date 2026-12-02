@@ -117,6 +117,7 @@ def oku(p, bos):
 
 def main():
     bugun = date.today().isoformat()
+    IZ.mkdir(exist_ok=True)
     gorulen = oku(IZ / "gorulen.json", {})
     bekleyen = oku(IZ / "bekleyen.json", {"kaynaklar": {}})
     durum = {}
