@@ -1,32 +1,7 @@
 {
-"kaynak": "Kampanya taraması – 01.12.2026",
-"tarih": "2026-12-01",
+"kaynak": "Kampanya taraması – 02.12.2026",
+"tarih": "2026-12-02",
 "kampanyalar": [
-{
-"kurum": "Amazon TR",
-"kampanya": "HEDIYE75: 500 TL+ Amazon hediye kartı alımına 75 TL promosyon",
-"tur": "indirim",
-"fayda": "En az 500 TL'lik Amazon.com.tr Hediye Kartı alışverişinde 75 TL promosyon kredisi",
-"baslangic": null,
-"bitis": "2026-12-01",
-"kosul": "Kod HEDIYE75; Amazon.com.tr Hediye Kartı alımında geçerli.",
-"teyitsiz": true,
-"uygunluk": "uygun",
-"link": "https://indigodergisi.com/2026/11/e-ticaret-kasim-indirimleri-2026/#hediye75",
-"kaynak": "haber",
-"oneCikan": true,
-"etiketler": [
-"amazon",
-"eticaret"
-],
-"id": "06fbccb60a",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"amazon tr"
-],
-"eklenme": "2026-11-21"
-},
 {
 "kurum": "Qumpara",
 "kampanya": "Perwoll ikili bakım setine 50 TL nakit iade",
@@ -880,102 +855,6 @@
 "shell clubsmart"
 ],
 "eklenme": "2026-11-24"
-},
-{
-"kurum": "MoneyPay / Migros Money",
-"kampanya": "Her 100 TL Kitkat'a 1 çekiliş hakkı",
-"tur": "çekiliş",
-"fayda": "Çekiliş hakkı",
-"baslangic": null,
-"bitis": "2026-12-01",
-"kosul": "Bitiş tahmini",
-"teyitsiz": true,
-"uygunluk": "uygun",
-"uygunlukMetni": "Uygun",
-"link": "https://www.money.com.tr/Kampanyalar/Detay/cms/100-tl-ve-katlari-kitkat-alisverisine-1-cekilis-hakki/6860",
-"oneCikan": false,
-"id": "1b73e42e9e",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"migros money",
-"moneypay",
-"moneypay migros money"
-]
-},
-{
-"kurum": "Qumpara",
-"kampanya": "200 TL+ Hobby'ye 100 QumPuan",
-"tur": "cashback",
-"fayda": "100 TL",
-"baslangic": null,
-"bitis": "2026-12-01",
-"kosul": "Fiş yükle",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"uygunlukMetni": "Uygun",
-"link": "https://www.qumpara.com/kampanyalar/200-tl-ve-uzeri-hobby-cilt-bakim-alisverisinize-100-qumpuan-71dfbd03",
-"oneCikan": false,
-"id": "fb75697206",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"qumpara"
-]
-},
-{
-"kurum": "THY",
-"kampanya": "Amerika'ya özel fiyatlar (ABD, Kanada ve diğer noktalar)",
-"tur": "indirim",
-"fayda": "Amerika uçuşlarında avantajlı fiyat (oran yazmıyor)",
-"baslangic": "2026-11-23",
-"bitis": "2026-12-01",
-"kosul": "Satış 23 Kasım – 1 Aralık; seyahat 1 Aralık 2026 – 31 Mart 2027. Kod/ödeme yöntemi sayfada yok. THY kampanya sayfasında oran belirtilmiyor, fiyat ('avantajlı fiyat') uçuşa göre değişir.",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.turkishairlines.com/tr-tr/ucus-firsatlari-turkiye-den-amerika-yi-avantajli-fiyatlarla-kesfedin",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"seyahat"
-],
-"id": "27023d38f2",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"thy",
-"thy miles smiles",
-"tkpay",
-"turk hava yollari"
-],
-"eklenme": "2026-11-23"
-},
-{
-"kurum": "THY",
-"kampanya": "Marakez Piramitler Yarı Maraton: Mısır uçuşlarında %10–15 indirim (TKRUNCAI26)",
-"tur": "indirim",
-"fayda": "Baz ücret üzerinden Ekonomi %10, Business %15",
-"bitis": "2026-12-01",
-"kosul": "TKRUNCAI26 kodu; satış son günü 01.12.2026, seyahat 01–20 Aralık 2026; Avrupa, Afrika, Türkiye ve bazı Asya çıkışlı Mısır uçuşları.",
-"uygunluk": "uygun",
-"link": "https://www.turkishairlines.com/tr/ucus-firsatlari-misir-varisli-ucuslarda-avantajli-firsatlar",
-"kaynak": "resmi",
-"etiketler": [
-"seyahat"
-],
-"teyitsiz": false,
-"oneCikan": false,
-"baslangic": null,
-"id": "6e0d4553ba",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"thy",
-"thy miles smiles",
-"tkpay",
-"turk hava yollari"
-],
-"eklenme": "2026-11-26"
 },
 {
 "kurum": "Paycell",
