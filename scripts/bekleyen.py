@@ -19,5 +19,14 @@ for kid, v in sorted(b["kaynaklar"].items(), key=lambda x: (x[1]["alan"], x[1]["
     if mev:
         print("  Mevcut: " + " | ".join(mev[:20]))
 d = json.loads((ROOT / "izleme/durum.json").read_text(encoding="utf-8")) if (ROOT / "izleme/durum.json").exists() else {}
-oku = [v for v in d.values() if v["durum"] != "ok"]
-print(f"\n(İzleme: {len(d)} sayfa, {len(oku)} tanesi okunamadı/boş)")
+oku = sorted((v for v in d.values() if v["durum"] != "ok"), key=lambda v: v["url"])
+print(f"\n(İzleme: {len(d)} sayfa, {len(oku)} tanesi otomatik okunamadı)")
+# Otomatik okunamayanlar: her hafta sırayla en fazla 12 tanesi elle (WebFetch) açılır
+from datetime import date
+if oku:
+    n = 12
+    parca = len(oku) // n + (1 if len(oku) % n else 0)
+    i = date.today().isocalendar()[1] % parca
+    print("\n## Bu hafta elle açılacak sayfalar (en fazla 12):")
+    for v in oku[i * n:(i + 1) * n]:
+        print(f"- [{v['alan']}] {v['ad']} — {v['url']}")
