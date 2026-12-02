@@ -171,6 +171,7 @@ def main(argv):
     if "--bugun" in argv:
         bugun = argv[argv.index("--bugun") + 1]
     eski_tarih = (date.fromisoformat(bugun) - timedelta(days=21)).isoformat()
+    cok_eski = (date.fromisoformat(bugun) - timedelta(days=120)).isoformat()
     tipler = banka_turleri()
     gruplar = alias_gruplari()
 
@@ -195,7 +196,9 @@ def main(argv):
             if c["bitis"] and c["bitis"] < bugun:
                 cikan["biten"] += 1
                 continue
-            if not c["bitis"] and pt < eski_tarih:
+            # Bitiş tarihi olmayanlar: parça 21 günden eskiyse ya da kampanya 120 günden uzun süredir listedeyse
+            ilk = onceki.get(kid(c["kurum"], c["kampanya"]))
+            if not c["bitis"] and (pt < eski_tarih or (ilk and ilk < cok_eski)):
                 cikan["eski"] += 1
                 continue
             if faizli(c, tipler):
