@@ -1,0 +1,45 @@
+{
+  "surum": 1,
+  "guncellendi": "2026-12-03",
+  "not": "Gösterge niteliğindedir; bağlayıcı teklif değildir. Kaynak: kullanıcının karşılaştırma ekranı görüntüleri.",
+  "politika_faizi": 36.0,
+  "sektor_ort_tl": 32.68,
+  "finansman": {
+    "tarih": "2026-11-28",
+    "kolonlar": [
+      { "id": "tasit24", "etiket": "Taşıt 24 ay" },
+      { "id": "ihtiyac12", "etiket": "İhtiyaç 12 ay" },
+      { "id": "ihtiyac24", "etiket": "İhtiyaç 24 ay" }
+    ],
+    "bankalar": [
+      { "ad": "Türkiye Finans", "oranlar": { "tasit24": 3.35, "ihtiyac12": 3.82, "ihtiyac24": 3.82 } },
+      { "ad": "Ziraat Katılım", "oranlar": { "tasit24": 3.49, "ihtiyac12": 4.19, "ihtiyac24": 4.09 } },
+      { "ad": "Albaraka Türk", "oranlar": { "tasit24": 3.27, "ihtiyac12": 4.0, "ihtiyac24": 4.0 } },
+      { "ad": "Vakıf Katılım", "oranlar": { "tasit24": 3.29, "ihtiyac12": 3.99, "ihtiyac24": 3.99 } },
+      { "ad": "Kuveyt Türk", "oranlar": { "tasit24": 3.39, "ihtiyac12": 3.61, "ihtiyac24": 3.61 } },
+      { "ad": "Dünya Katılım", "oranlar": { "tasit24": 3.39, "ihtiyac12": 3.79, "ihtiyac24": 3.79 } },
+      { "ad": "Emlak Katılım", "oranlar": { "tasit24": 4.29, "ihtiyac12": 3.89, "ihtiyac24": 3.89 } },
+      { "ad": "Hayat Finans", "oranlar": {} },
+      { "ad": "Hadi Katılım", "oranlar": { "ihtiyac12": 3.99, "ihtiyac24": 3.99 } },
+      { "ad": "Adil Katılım", "oranlar": {} },
+      { "ad": "Fuzul Katılım", "oranlar": {} }
+    ]
+  },
+  "katilma": {
+    "tarih": "2026-11-27",
+    "vade": "1 ay (brüt yıllık %, standart hesap)",
+    "bankalar": [
+      { "ad": "Hadi Katılım", "tl": { "oran": 39.51, "pay": 93.4 }, "usd": { "oran": 3.0, "pay": 84.1 }, "eur": { "oran": 1.75, "pay": 43.7 } },
+      { "ad": "Hayat Finans", "tl": { "oran": 36.45, "pay": 90 }, "usd": { "oran": 2.42, "pay": 70 }, "eur": { "oran": 2.18, "pay": 70 } },
+      { "ad": "Dünya Katılım", "tl": { "oran": 36.38, "pay": 90 }, "usd": { "oran": 1.74, "pay": 40 }, "eur": { "oran": 1.75, "pay": 40 }, "altin": { "oran": 1.67, "pay": 50 } },
+      { "ad": "Kuveyt Türk", "tl": { "oran": 32.22, "pay": 92 }, "usd": { "oran": 1.38, "pay": 40 }, "eur": { "oran": 1.05, "pay": 40 }, "altin": { "oran": 0.14, "pay": 40 } },
+      { "ad": "Vakıf Katılım", "tl": { "oran": 30.87, "pay": 90 }, "usd": { "oran": 1.1, "pay": 40 }, "eur": { "oran": 0.68, "pay": 40 } },
+      { "ad": "Albaraka Türk", "tl": { "oran": 30.75, "pay": 90 }, "usd": { "oran": 0.93, "pay": 40 }, "eur": { "oran": 0.6, "pay": 40 } },
+      { "ad": "Emlak Katılım", "tl": { "oran": 30.61, "pay": 90 }, "usd": { "oran": 0.7, "pay": 50 }, "eur": { "oran": 0.6, "pay": 50 }, "altin": { "oran": 0.1, "pay": 50 } },
+      { "ad": "Türkiye Finans", "tl": { "oran": 29.29, "pay": 98 }, "usd": { "oran": 0.62, "pay": 25 }, "eur": { "oran": 0.44, "pay": 25 }, "altin": { "oran": 0.04, "pay": 2 } },
+      { "ad": "Ziraat Katılım", "tl": { "oran": 28.0, "pay": 90 }, "usd": { "oran": 0.8, "pay": 30 }, "eur": { "oran": 0.5, "pay": 30 } },
+      { "ad": "Adil Katılım" },
+      { "ad": "Fuzul Katılım" }
+    ]
+  }
+}
