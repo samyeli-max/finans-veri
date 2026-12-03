@@ -1500,6 +1500,58 @@
     "abonelik",
     "spotify"
    ]
+  },
+  {
+   "kurum": "Paycell",
+   "kampanya": "Paycell'de fatura talimatlarına 300 TL'ye varan nakit iade",
+   "tur": "cashback",
+   "fayda": "300 TL'ye varan nakit iade",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Paycell uygulamasında fatura talimatı verme; talimat sayısı/tutar kademeleri liste sayfasında yazmıyor, detay sayfasından kontrol edilmeli.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.paycell.com.tr/kampanyalar/fatura-talimatlarina-nakit-iade-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "fatura"
+   ]
+  },
+  {
+   "kurum": "Paycell",
+   "kampanya": "Paycell Kart'la uygulama mağazası (store) harcamasına 100 TL nakit iade",
+   "tur": "cashback",
+   "fayda": "100 TL nakit iade",
+   "baslangic": null,
+   "bitis": "2026-12-15",
+   "kosul": "Paycell Kart (ön ödemeli) ile App Store/Google Play gibi store harcaması; alt limit liste sayfasında yok.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.paycell.com.tr/kampanyalar/paycell-kartla-store-harcamana-100-tl-nakit-iade",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "eglence"
+   ]
+  },
+  {
+   "kurum": "Paycell",
+   "kampanya": "Paycell Sticker Kart harcamalarına %20, 300 TL'ye kadar nakit iade",
+   "tur": "cashback",
+   "fayda": "%20 nakit iade, en fazla 300 TL",
+   "baslangic": null,
+   "bitis": "2026-12-15",
+   "kosul": "Paycell Sticker Kart ile temassız harcama (Sticker Kart'ın uygulamada aktive edilmesi gerekir; kart ücreti iadesi ayrı kampanya).",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.paycell.com.tr/kampanyalar/sticker-kart-ile300-tl-nakit-iade",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "tum-harcamalar"
+   ]
   }
  ]
 }
