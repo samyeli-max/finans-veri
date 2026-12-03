@@ -4187,6 +4187,31 @@
 "kaynak": "haber"
 },
 {
+"kurum": "Migros",
+"kampanya": "Migros Hemen 'Arkadaşına Öner, Kazan': her davete sen ve arkadaşın 100 TL indirim",
+"tur": "arkadaşını getir",
+"fayda": "Davet edilen ilk siparişini tamamlayınca iki tarafa 300 TL+ siparişte 100 TL indirim; en fazla 5 arkadaş, toplam 500 TL",
+"baslangic": "2025-03-01",
+"bitis": "2026-12-31",
+"kosul": "Davet eden en az 1 Migros Hemen siparişi vermiş olmalı; davet linkiyle kayıt + ilk sipariş; yalnız Migros Hemen'de, başka kampanyayla birleşmez, 100.000 kullanım kotası; bazı ürünler (ayçiçek yağı, kırmızı et, enerji içeceği vb.) hariç. Kart şartı yok.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.migros.com.tr/hemen/arkadasina-oner-kazan-x-1786",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market",
+"migros"
+],
+"id": "f69fbec200",
+"uygunlukMetni": "Uygun",
+"alan": "ekgelir",
+"ka": [
+"migros"
+],
+"eklenme": "2026-12-03"
+},
+{
 "kurum": "Migros Money",
 "kampanya": "Migros Tıkla Gel Al siparişlerine toplam 375 TL indirim (100+125+150 TL)",
 "tur": "indirim",
@@ -11439,6 +11464,33 @@
 "eklenme": "2026-11-25"
 },
 {
+"kurum": "MediaMarkt",
+"kampanya": "Uygulamadan MediaMarkt CLUB'a yeni üye olana 100 TL kupon",
+"tur": "yeni müşteri bonusu",
+"fayda": "100 TL alışveriş kuponu (+ doğum gününde 2.000 CLUB puanı)",
+"baslangic": null,
+"bitis": null,
+"kosul": "MediaMarkt uygulamasından ilk kez CLUB üyeliği; kart şartı yok; kupon alt limiti ve süresi uygulamada yazar. Aralık ayında CLUB üyelerine puan çekilişi de duyuruluyor.",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.mediamarkt.com.tr/tr/specials/download-app",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik",
+"mediamarkt"
+],
+"id": "cbbbbd43c3",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "alisveris",
+"ka": [
+"media markt",
+"mediamarkt",
+"mediamarkt club"
+],
+"eklenme": "2026-12-03"
+},
+{
 "kurum": "N Kolay",
 "kampanya": "N Kolay'a müşteri ol, Passo sanal banka kartıyla ilk alışverişin %50'si (1.000 TL'ye kadar)",
 "tur": "yeni müşteri bonusu",
@@ -12290,6 +12342,27 @@
 "papara"
 ],
 "eklenme": "2026-11-21"
+},
+{
+"kurum": "Param",
+"kampanya": "Hak: Param Cüzdan bakiyeni internet şubesinden ödeme talimatıyla geri al (TMSF kayyım süreci)",
+"tur": "diğer",
+"fayda": "Param Cüzdan'da kalan bakiyenin limit dahilinde kendi banka hesabına aktarılması",
+"baslangic": "2026-10-27",
+"bitis": null,
+"kosul": "Kategori: hak | PARAM'a 13.07.2026'da TMSF kayyım atandı. 14.07.2026'dan önce kimlik doğrulaması yapmış bireysel cüzdan sahipleri PARAM internet şubesinden ödeme talimatı verebiliyor (27.10.2026'dan beri, talimattan sonraki ilk iş günü). Kredi kartıyla yüklenen bakiye aynı karta iade edilir. Anonim/ticari cüzdanlar için ekran henüz yok. Yeni para yüklemeden önce durumu kontrol et. Kaynak: hukukcularevi.com ve foreks.com (TMSF açıklaması), resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://hukukcularevi.com/param-tmsf-kayyim-parampos-uye-isyeri-paramcuzdan-musterisi-ne-yapmali-kalan-hak-edis-koruma-hesabi-6493-22-7145-gecici-2-2026/",
+"oneCikan": false,
+"kaynak": "haber",
+"id": "0b199d764b",
+"uygunlukMetni": "Kontrol et",
+"alan": "ekgelir",
+"ka": [
+"param"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "Paribu",

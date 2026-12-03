@@ -1725,6 +1725,38 @@
    "link": "https://www.opentrain.ai/tr/jobs/country/turkiye/",
    "oneCikan": false,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "Migros",
+   "kampanya": "Migros Hemen 'Arkadaşına Öner, Kazan': her davete sen ve arkadaşın 100 TL indirim",
+   "tur": "arkadaşını getir",
+   "fayda": "Davet edilen ilk siparişini tamamlayınca iki tarafa 300 TL+ siparişte 100 TL indirim; en fazla 5 arkadaş, toplam 500 TL",
+   "baslangic": "2025-03-01",
+   "bitis": "2026-12-31",
+   "kosul": "Davet eden en az 1 Migros Hemen siparişi vermiş olmalı; davet linkiyle kayıt + ilk sipariş; yalnız Migros Hemen'de, başka kampanyayla birleşmez, 100.000 kullanım kotası; bazı ürünler (ayçiçek yağı, kırmızı et, enerji içeceği vb.) hariç. Kart şartı yok.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.migros.com.tr/hemen/arkadasina-oner-kazan-x-1786",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "migros"
+   ]
+  },
+  {
+   "kurum": "Param",
+   "kampanya": "Hak: Param Cüzdan bakiyeni internet şubesinden ödeme talimatıyla geri al (TMSF kayyım süreci)",
+   "tur": "diğer",
+   "fayda": "Param Cüzdan'da kalan bakiyenin limit dahilinde kendi banka hesabına aktarılması",
+   "baslangic": "2026-10-27",
+   "bitis": null,
+   "kosul": "Kategori: hak | PARAM'a 13.07.2026'da TMSF kayyım atandı. 14.07.2026'dan önce kimlik doğrulaması yapmış bireysel cüzdan sahipleri PARAM internet şubesinden ödeme talimatı verebiliyor (27.10.2026'dan beri, talimattan sonraki ilk iş günü). Kredi kartıyla yüklenen bakiye aynı karta iade edilir. Anonim/ticari cüzdanlar için ekran henüz yok. Yeni para yüklemeden önce durumu kontrol et. Kaynak: hukukcularevi.com ve foreks.com (TMSF açıklaması), resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://hukukcularevi.com/param-tmsf-kayyim-parampos-uye-isyeri-paramcuzdan-musterisi-ne-yapmali-kalan-hak-edis-koruma-hesabi-6493-22-7145-gecici-2-2026/",
+   "oneCikan": false,
+   "kaynak": "haber"
   }
  ]
 }
