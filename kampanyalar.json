@@ -49,6 +49,30 @@
 ]
 },
 {
+"kurum": "Ziraat Katılım",
+"kampanya": "TROY banka kartıyla market alışverişine 500 TL iade",
+"tur": "cashback",
+"fayda": "Tek seferde 2.500 TL ve üzeri market harcamasına 500 TL iade (kişi başı 1 kez)",
+"baslangic": "2026-11-17",
+"bitis": "2026-12-07",
+"kosul": "Ziraat Katılım banka kartı; alışverişten ÖNCE Ziraat Katılım Mobil/İnternet Şube'den katıl. Fiziki market üye işyerleri, e-ticaret hariç. Diğer kampanyalarla birleşmez. İade 21.12.2026'da.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.ziraatkatilim.com.tr/kart-kampanyalari/troy-banka-kartiyla-market-alisverislerine-500-tl-iade",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"market"
+],
+"id": "1db727332f",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"ziraat katilim"
+],
+"eklenme": "2026-11-26"
+},
+{
 "kurum": "Midas",
 "kampanya": "iPhone 18 Pro çekilişi (ilk bakiye aktarımı, 23.11–13.12)",
 "tur": "çekiliş",
@@ -533,6 +557,33 @@
 "eklenme": "2026-12-03"
 },
 {
+"kurum": "N Kolay",
+"kampanya": "beIN CONNECT 12 aylık paketlerde 1.500 TL'ye varan avantaj (N Kolay banka kartı)",
+"tur": "indirim",
+"fayda": "888 TL indirim + 612 TL iade (Taraftar Paketi 5.100 TL, Full Paket 6.300 TL)",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "N Kolay banka kartı veya dijital banka kartı (sanal kart hariç); kampanya sayfasındaki beIN bağlantısından satın al. Kod teslim edildikten sonra iptal/iade yok. Yeni müşteri şartı yok.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.nkolay.com/kampanyalar/digiturk-bein-connect-kampanyasi",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"bein"
+],
+"id": "ba6d3b3e37",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"aktif bank",
+"n kolay",
+"n kolay aktif bank"
+],
+"eklenme": "2026-12-03"
+},
+{
 "kurum": "n11",
 "kampanya": "Yeni mağazalara 90 gün %0 komisyon + 3.500 TL reklam puanı (BirFatura x n11 Yeni İş Ortağı)",
 "tur": "satış platformu",
@@ -715,6 +766,30 @@
 "ka": [
 "enpara"
 ]
+},
+{
+"kurum": "Akbank",
+"kampanya": "Davet Et Kazan",
+"tur": "arkadaşını getir",
+"fayda": "Davet başına 100–1.200 chip-para (seviyeye göre)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Akbank Mobil davet kodu; 75.000 TL'ye kadar chip-para",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"uygunlukMetni": "Uygun",
+"link": "https://www.akbank.com/kampanyalar/davet-et-kazan",
+"oneCikan": true,
+"id": "71526b8bb3",
+"eklenme": "2026-11-16",
+"alan": "baslangic",
+"ka": [
+"akbank",
+"akbank axess",
+"axess",
+"wings"
+],
+"kaynak": "resmi"
 },
 {
 "kurum": "Ata Yatırım",
@@ -967,30 +1042,6 @@
 "etiketler": [
 "eticaret"
 ]
-},
-{
-"kurum": "Ziraat Katılım",
-"kampanya": "TROY banka kartıyla market alışverişine 500 TL iade",
-"tur": "cashback",
-"fayda": "2.500 TL ve üzeri tek seferde market harcamasına 500 TL iade (kişi başı en fazla 500 TL); iade 21.12.2026",
-"baslangic": "2026-11-17",
-"bitis": "2026-12-07",
-"kosul": "DonanımHaber forumundaki Ziraat Katılım konusunun özetinden (resmi sayfa okunamadı): BANKA kartıyla geçerli; önceden katılım gerekli (Ziraat Katılım Mobil/web/İnternet Şube); e-ticaret hariç; yalnız asıl kart sahipleri.",
-"teyitsiz": true,
-"uygunluk": "uygun",
-"link": "https://forum.donanimhaber.com/ziraat-katilim-bankkart-troy-kart-google-play-kampanyasi--161944250",
-"oneCikan": false,
-"kaynak": "forum",
-"etiketler": [
-"market"
-],
-"id": "1db727332f",
-"uygunlukMetni": "Uygun",
-"alan": "bankalar",
-"ka": [
-"ziraat katilim"
-],
-"eklenme": "2026-11-26"
 },
 {
 "kurum": "THY",
@@ -1287,6 +1338,32 @@
 "wings"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "N Kolay",
+"kampanya": "Ayın 20'sinde banka kartı harcamasına %50 iade (250 TL'ye kadar)",
+"tur": "cashback",
+"fayda": "%50, en fazla 250 TL",
+"baslangic": "2026-12-20",
+"bitis": "2026-12-20",
+"kosul": "Yalnız 20 Aralık günü yapılan harcamalar; önceki ay sonu itibarıyla N Kolay'da en az 50.000 TL yatırım ürünü bakiyesi (bono, fon, hisse, repo, kıymetli maden) şartı. N Kolay banka/dijital banka kartı (sanal kart hariç); online ve karekod dahil; fatura, vergi, kuyum, nakit benzeri hariç.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.nkolay.com/kampanyalar/ayin-20sinde-yuzde-50-iade-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"tum-harcamalar"
+],
+"id": "7f63a7da69",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"aktif bank",
+"n kolay",
+"n kolay aktif bank"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "Qumpara",
@@ -7190,6 +7267,29 @@
 "eklenme": "2026-11-27"
 },
 {
+"kurum": "N Kolay",
+"kampanya": "İlk kez hisse hesabı açana Borsa İstanbul'da %0 aracılık komisyonu (Aralık–Ocak)",
+"tur": "komisyon indirimi",
+"fayda": "BIST pay işlemlerinde %0 aracılık komisyonu, hacim sınırı yok (borsa/takas/BSMV kesintileri devam eder)",
+"baslangic": "2026-12-01",
+"bitis": "2027-01-31",
+"kosul": "Kampanya süresinde N Kolay Mobil'den ilk kez hisse senedi hesabı açan 18 yaş üstü müşteriler; işlemler N Kolay Trader / Aktif Yatırım İnternet Şube'den. VİOP ve ABD borsası hariç. Müşteri başına bir kez.",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.nkolay.com/kampanyalar/komisyonsuz-hisse-senedi-alim-satim",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "2700832271",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "yatirim",
+"ka": [
+"aktif bank",
+"n kolay",
+"n kolay aktif bank"
+],
+"eklenme": "2026-12-03"
+},
+{
 "kurum": "THY",
 "kampanya": "KKTC (Ercan) ailece seyahatte %25 indirim",
 "tur": "indirim",
@@ -7567,29 +7667,6 @@
 "wings"
 ],
 "eklenme": "2026-12-03"
-},
-{
-"kurum": "Akbank",
-"kampanya": "Davet Et Kazan",
-"tur": "arkadaşını getir",
-"fayda": "Davet başına 100–1.200 chip-para (seviyeye göre)",
-"baslangic": null,
-"bitis": null,
-"kosul": "Akbank Mobil davet kodu; 75.000 TL'ye kadar chip-para",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"uygunlukMetni": "Uygun",
-"link": "https://www.akbank.com/kampanyalar/davet-et-kazan",
-"oneCikan": false,
-"id": "71526b8bb3",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"akbank",
-"akbank axess",
-"axess",
-"wings"
-]
 },
 {
 "kurum": "Akbank",

@@ -1540,6 +1540,20 @@
    "link": "https://www.gate.tr/tr/announcements/article/103010",
    "oneCikan": false,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "N Kolay",
+   "kampanya": "İlk kez hisse hesabı açana Borsa İstanbul'da %0 aracılık komisyonu (Aralık–Ocak)",
+   "tur": "komisyon indirimi",
+   "fayda": "BIST pay işlemlerinde %0 aracılık komisyonu, hacim sınırı yok (borsa/takas/BSMV kesintileri devam eder)",
+   "baslangic": "2026-12-01",
+   "bitis": "2027-01-31",
+   "kosul": "Kampanya süresinde N Kolay Mobil'den ilk kez hisse senedi hesabı açan 18 yaş üstü müşteriler; işlemler N Kolay Trader / Aktif Yatırım İnternet Şube'den. VİOP ve ABD borsası hariç. Müşteri başına bir kez.",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.nkolay.com/kampanyalar/komisyonsuz-hisse-senedi-alim-satim",
+   "oneCikan": false,
+   "kaynak": "resmi"
   }
  ]
 }
