@@ -1452,6 +1452,24 @@
    "oneCikan": false,
    "baslangic": null,
    "bitis": null
+  },
+  {
+   "kurum": "ETS Tur",
+   "kampanya": "Maximum kartla ETS rezervasyonuna 7.500 TL'ye varan MaxiPuan",
+   "tur": "puan",
+   "fayda": "7.500 TL'ye varan MaxiPuan",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "İş Bankası Maximum kartla ETS Tur ödemesi; puan kazanımı kredi kartı kampanyası (ayrıntı sayfada).",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.etstur.com/Kampanyalar/Maximum-ile-7500-TL-ye-Varan-Maxipuan-Kazanim-Kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "etstur"
+   ]
   }
  ]
 }

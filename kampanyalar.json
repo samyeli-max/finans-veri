@@ -1975,6 +1975,28 @@
 },
 {
 "kurum": "DenizBank",
+"kampanya": "MobilDeniz'den ilk kez müşteri olana faizsiz 100.000 TL'ye varan nakit (kredi + kurtaran hesap)",
+"tur": "faizsiz kredi",
+"fayda": "%0 faizli 50.000 TL'ye kadar ihtiyaç kredisi (4 ay) + 25.000 TL taksitli Kurtaran Hesap (3 ay) + 25.000 TL taksitli nakit avans (yalnız kredi kartıyla). Net kazanç paranın nasıl değerlendirildiğine bağlı; tahsis ücreti binde 5.",
+"baslangic": "2026-11-01",
+"bitis": "2026-12-31",
+"kosul": "Yalnız ilk kez DenizBanklı olan ve müşteriliği MobilDeniz'den uzaktan tamamlayan gerçek kişiler. Kredi banka değerlendirmesine tabi (KKB notu şartı, hayat sigortası). Nakit avans kısmı kredi kartı ister; banka kartı kapsam dışı.",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.denizbank.com/kampanya/mobildeniz-firsatlari/denizbankli-olanlara-nakit-firsati-103651",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "7c9245694e",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "bankalar",
+"ka": [
+"bonus flexi",
+"denizbank"
+],
+"eklenme": "2026-12-03"
+},
+{
+"kurum": "DenizBank",
 "kampanya": "Emekli promosyonu (Kasım 2026)",
 "tur": "emekli promosyonu",
 "fayda": "Ek ödüllerle birlikte 30.000 TL'ye varan; derlemeye göre maaşını taşıyan SGK emeklisine 2 fatura talimatıyla ayrıca 5.000–8.000 TL",
@@ -2340,6 +2362,31 @@
 "enuygun"
 ],
 "eklenme": "2026-11-26"
+},
+{
+"kurum": "ETS Tur",
+"kampanya": "Maximum kartla ETS rezervasyonuna 7.500 TL'ye varan MaxiPuan",
+"tur": "puan",
+"fayda": "7.500 TL'ye varan MaxiPuan",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "İş Bankası Maximum kartla ETS Tur ödemesi; puan kazanımı kredi kartı kampanyası (ayrıntı sayfada).",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.etstur.com/Kampanyalar/Maximum-ile-7500-TL-ye-Varan-Maxipuan-Kazanim-Kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"etstur",
+"seyahat"
+],
+"id": "7348fcb481",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "alisveris",
+"ka": [
+"ets tur"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "Fibabanka",
@@ -2751,6 +2798,31 @@
 "tum-harcamalar"
 ],
 "id": "6a82977cb1",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"getir finans"
+],
+"eklenme": "2026-12-03"
+},
+{
+"kurum": "Getir Finans",
+"kampanya": "Spotify Premium ödemesine Getir Finans kartıyla %20 iade",
+"tur": "cashback",
+"fayda": "Spotify harcamasının %20'si anında nakit iade (üst limit sayfada)",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Getir Finans hesap (banka) kartıyla Spotify ödemesi; yeni müşteri şartı yok.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.getirfinans.com/kampanyalar/spotify-nakit-iade/",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"spotify"
+],
+"id": "b747961067",
 "uygunlukMetni": "Uygun",
 "alan": "fintech",
 "ka": [
@@ -6260,6 +6332,56 @@
 },
 {
 "kurum": "Ziraat Dinamik",
+"kampanya": "Aralık harcamalarına 5 kampanyadan toplam 5.000 TL'ye varan Bankkart Lira",
+"tur": "puan",
+"fayda": "5.000 TL'ye varan Bankkart Lira (5 ayrı harcama kampanyası toplamı)",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Ziraat Dinamik kredi kartıyla Aralık harcamaları; ayrıntılar sayfada.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/aralik-harcamalarinizi-ziraat-dinamik-le-yapin--5-000-tl-ye-varan-bankkart-lira-firsatini-yakalayin-",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"tum-harcamalar"
+],
+"id": "3d5196aa38",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"ziraat dinamik"
+],
+"eklenme": "2026-12-03"
+},
+{
+"kurum": "Ziraat Dinamik",
+"kampanya": "Aralık'ta 2.500 TL harcayana 1 ay ücretsiz TOD Taraftar + Eğlence Paketi",
+"tur": "ücretsiz hizmet",
+"fayda": "1 aylık TOD Taraftar Paketi + Eğlence Paketi ücretsiz",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Aralık ayında Ziraat Dinamik kredi kartıyla toplam 2.500 TL harcama.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/taraftari-oldugunuz-takimin-mac-coskusunu-tod-taraftar-paketiyle-yakalayin-",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"eglence",
+"tod"
+],
+"id": "5e6d4df7f6",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"ziraat dinamik"
+],
+"eklenme": "2026-12-03"
+},
+{
+"kurum": "Ziraat Dinamik",
 "kampanya": "Ziraat Dinamiklilere özel hisse komisyonu onbinde 6 + BSMV",
 "tur": "komisyon indirimi",
 "fayda": "Hisse alım-satımında onbinde 6 + BSMV komisyon (31.12.2026'ya kadar yapılan işlemler)",
@@ -6300,6 +6422,58 @@
 "ziraatpay"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "ZiraatPay",
+"kampanya": "ZiraatPay Mastercard ile Harcayan Kazanır çekilişi (MacBook Pro, iPad Pro, PS5 Pro)",
+"tur": "çekiliş",
+"fayda": "Her 2.500 TL harcamaya 1 çekiliş hakkı; 10 MacBook Pro, 5 iPad Pro, 5 PS5 Pro, 10 Apple Watch, 30 Stanley termos. Çekiliş 25.01.2027.",
+"baslangic": "2026-10-01",
+"bitis": "2026-12-31",
+"kosul": "ZiraatPay uygulaması > Fırsatlar > Katıl (katılımdan önceki harcamalar sayılmaz). Yalnız Mastercard logolu ZiraatPay kartı (ön ödemeli, fiziksel/dijital). Fatura Öde ödemeleri sayılmaz. Harcama 15.01.2027'ye kadar iade edilmemeli.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.ziraatpay.com.tr/kampanyalar/ziraatpay-mastercard-ile-harcayan-kazanir-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"tum-harcamalar"
+],
+"id": "ce88f1ab60",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"ziraat finansal teknolojiler elektronik para ve odeme hizmetleri",
+"ziraatpay"
+],
+"eklenme": "2026-12-03"
+},
+{
+"kurum": "ZiraatPay",
+"kampanya": "Pamukkale Turizm otobüs biletinde bilet başı 50 TL indirim (ZiraatPay Mastercard)",
+"tur": "indirim",
+"fayda": "Bilet başı 50 TL, en fazla 400 TL (sepette 8 bilet)",
+"baslangic": "2026-08-10",
+"bitis": "2026-12-31",
+"kosul": "Masterpass'e kayıtlı ZiraatPay Mastercard ile; Masterpass'ten kupon kodu alınıp Pamukkale Turizm web/mobilde kullanılır. Kullanıcı başına 1 kez, ilk 5.000 biletle sınırlı.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.ziraatpay.com.tr/kampanyalar/yola-indirimli-cikmanin-yolu-ziraatpay",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"pamukkale",
+"seyahat",
+"ulasim"
+],
+"id": "e412d6eb52",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"ziraat finansal teknolojiler elektronik para ve odeme hizmetleri",
+"ziraatpay"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "Zubizu",
@@ -6860,6 +7034,30 @@
 "wings"
 ],
 "eklenme": "2026-11-26"
+},
+{
+"kurum": "Akbank",
+"kampanya": "Yeni müşteriye %0 faizli 125.000 TL'ye varan kredi (Enuygun Finans üzerinden)",
+"tur": "faizsiz kredi",
+"fayda": "125.000 TL'ye varan, bir kısmı %0 faizli kredi (oran/tutar dağılımı teyit edilemedi)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kaynak: Enuygun Finans yeni müşterilere özel kampanyalar sayfası. Akbank'a ilk kez müşteri olma şartı; kredi değerlendirmesine tabi.",
+"teyitsiz": true,
+"uygunluk": "yeni-musteri",
+"link": "https://www.enuygunfinans.com/kampanyalar/yeni-musterilere-ozel/akbank-kampanya/",
+"oneCikan": false,
+"kaynak": "derleme",
+"id": "71bccc834b",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "bankalar",
+"ka": [
+"akbank",
+"akbank axess",
+"axess",
+"wings"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "Akbank",
@@ -12002,6 +12200,31 @@
 "uption"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "Vakıf Katılım",
+"kampanya": "Tamamla Kazan: ayda 10 görevden 6'sını yap, ödül seç (Hepsiburada 500 TL çek vb.)",
+"tur": "diğer",
+"fayda": "Her ay 1 ödül: Hepsiburada 500 TL hediye çeki ya da Espressolab 2 kahve / tabii 1 ay Premium / ücretsiz HGS etiketi / ArabamON yıkama kuponu / 98-2 kâr payı oranı",
+"baslangic": null,
+"bitis": null,
+"kosul": "Mevcut bireysel Vakıf Katılım müşterisi; Vakıf Katılım Mobil'den katılım. 10 kriterden en az 6'sı (ör. 500 TL+ transfer, 3 banka kartı harcaması, 1.000 TL cari bakiye; 3 kredi kartı harcaması da kriterlerden biri ama zorunlu değil). Kriterler her ay sıfırlanır.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/tamamla-kazan",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret",
+"hepsiburada"
+],
+"id": "bca46228f8",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"vakif katilim"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "Vakıf Katılım",
