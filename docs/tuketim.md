@@ -1,0 +1,7 @@
+# Haftalık tarama tüketim kaydı
+
+Her haftalık çalışmanın sonunda bir satır eklenir: kullanılan araç çağrıları ve listeye etkisi.
+
+`GG.AA.YYYY | WebFetch N | WebSearch M | eklenen X | güncellenen Y | biten Z | elenen S | yarım kalan aşama: ...`
+
+03.12.2026 | WebFetch 155 | WebSearch 61 | eklenen 30 | güncellenen 4 | biten 0 | elenen 9 | yarım kalan aşama: yok (TÜFE atlandı: Kasım verisi 03.12 saat 10:00'da açıklanacak; ~20 sayfa izin onayı beklediği için açılamadı)
