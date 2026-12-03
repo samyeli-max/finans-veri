@@ -1554,6 +1554,20 @@
    "link": "https://www.nkolay.com/kampanyalar/komisyonsuz-hisse-senedi-alim-satim",
    "oneCikan": false,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "Türkiye Sigorta",
+   "kampanya": "Yeni BES'e 3.500 TL ek fayda (aylık 3.500 TL katkıyla)",
+   "tur": "BES ek katkı",
+   "fayda": "Toplam 3.500 TL: 6. ay sonunda 1.750 TL + 12. ay sonunda 1.750 TL",
+   "baslangic": "2026-10-01",
+   "bitis": "2026-12-31",
+   "kosul": "Sözleşme 01.10–31.12.2026 arasında Dijital BES, Katılım Esaslı Dijital BES veya 18 Yaş Altı Birikim BES planlarında başlatılmalı; aylık en az 3.500 TL düzenli katkı (3/6/12 aylık ödeme seçilebilir). Aktarımla gelen sözleşmeler hariç.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.turkiyesigorta.com.tr/aktif-kampanyalar/3500-tl-ek-fayda-kampanyasi",
+   "oneCikan": true,
+   "kaynak": "resmi"
   }
  ]
 }

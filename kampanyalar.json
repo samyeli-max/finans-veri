@@ -651,6 +651,27 @@
 "kaynak": "resmi"
 },
 {
+"kurum": "Türkiye Sigorta",
+"kampanya": "Yeni BES'e 3.500 TL ek fayda (aylık 3.500 TL katkıyla)",
+"tur": "bes ek katkı",
+"fayda": "Toplam 3.500 TL: 6. ay sonunda 1.750 TL + 12. ay sonunda 1.750 TL",
+"baslangic": "2026-10-01",
+"bitis": "2026-12-31",
+"kosul": "Sözleşme 01.10–31.12.2026 arasında Dijital BES, Katılım Esaslı Dijital BES veya 18 Yaş Altı Birikim BES planlarında başlatılmalı; aylık en az 3.500 TL düzenli katkı (3/6/12 aylık ödeme seçilebilir). Aktarımla gelen sözleşmeler hariç.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.turkiyesigorta.com.tr/aktif-kampanyalar/3500-tl-ek-fayda-kampanyasi",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "80fcedc5cc",
+"uygunlukMetni": "Uygun",
+"alan": "yatirim",
+"ka": [
+"turkiye sigorta"
+],
+"eklenme": "2026-12-03"
+},
+{
 "kurum": "Vakıf Katılım",
 "kampanya": "Mobilden Vakıf Katılımlı olana Hepsiburada'dan (veya BİM'den) 500 TL hediye çeki",
 "tur": "yeni müşteri bonusu",
@@ -1314,6 +1335,33 @@
 "turk hava yollari"
 ],
 "eklenme": "2026-11-23"
+},
+{
+"kurum": "Hepsiburada",
+"kampanya": "Hepsiburada Premium'daki HBO Max Temel (reklamlı) hediyesi 16 Aralık'ta bitiyor",
+"tur": "ücretsiz hizmet",
+"fayda": "HBO Max reklamlı temel paket (Premium üyeliğe dahil) – son gün 16.12.2026",
+"baslangic": null,
+"bitis": "2026-12-16",
+"kosul": "Hepsiburada Premium üyeleri; 16 Aralık 2026'dan sonra avantaj sona eriyor, o tarihe kadar etkinleştirilmemişse kullanılmaz. Kaynak: teknoblog.com (HBO Max yardım sayfasına dayanıyor), resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.teknoblog.com/hepsiburada-premium-hbo-max-hediyesini-bitiriyor",
+"oneCikan": false,
+"kaynak": "haber",
+"etiketler": [
+"abonelik",
+"eglence",
+"hbo max",
+"hepsiburada"
+],
+"id": "74ca75a22e",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"hepsiburada"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "Akbank",
@@ -2756,6 +2804,33 @@
 "enuygun"
 ],
 "eklenme": "2026-11-26"
+},
+{
+"kurum": "Enuygun",
+"kampanya": "Vodafone abonelerine otobüs biletinde 200 TL'ye varan indirim",
+"tur": "indirim",
+"fayda": "750–1.000 TL bilete 100 TL, 1.000–1.500 TL'ye 150 TL, 1.500 TL üstüne 200 TL",
+"baslangic": "2026-01-01",
+"bitis": "2026-12-31",
+"kosul": "Kod Vodafone Yanımda > Fırsatlar Dünyası'ndan alınır; yalnız ENUYGUN uygulamasında, ilk alışverişte, kampanya boyunca 1 kez. Faturalı Vodafone, Red Premium/Elite üyeleri. Metro Turizm hariç. Sefer 31.03.2027'ye kadar.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.enuygun.com/kampanyalar/otobus/otobus-biletlerinde-vodafone-abonelerine-ozel-200-tlye-varan-indirim/",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"enuygun",
+"seyahat",
+"ulasim",
+"vodafone"
+],
+"id": "48ee7aac1f",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"enuygun"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "ETS Tur",
@@ -5703,6 +5778,34 @@
 "eklenme": "2026-11-16"
 },
 {
+"kurum": "THY",
+"kampanya": "Tayvan uçuşlarında SAKURA10 koduyla %10 indirim",
+"tur": "indirim",
+"fayda": "Bilet fiyatında %10 indirim",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "SAKURA10 promosyon kodu; satın alma 31.12.2026'ya kadar; uçuş dönemi ve sınıf koşulları kampanya sayfasında",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.turkishairlines.com/tr/ucus-firsatlari-tayvan-sakura10-sakura-mevsimi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"seyahat",
+"thy"
+],
+"id": "452fea0dfd",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"thy",
+"thy miles smiles",
+"tkpay",
+"turk hava yollari"
+],
+"eklenme": "2026-12-03"
+},
+{
 "kurum": "Ticaret Bakanlığı",
 "kampanya": "Hak: Tüketici Hakem Heyeti'ne e-Devlet/TÜBİS'ten başvuru (2026 sınırı 186.000 TL)",
 "tur": "diğer",
@@ -6849,6 +6952,33 @@
 "thy"
 ],
 "id": "9ee3cbf48d",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"bankkart",
+"ziraat bankasi",
+"ziraat bankasi bankkart"
+],
+"eklenme": "2026-12-03"
+},
+{
+"kurum": "Ziraat Bankası",
+"kampanya": "Süper Platform kodu ile Sosyopix'te seçili ürünlerde ek %25 indirim",
+"tur": "indirim",
+"fayda": "Ek %25 indirim",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Kod Ziraat Süper Platform'dan alınır; tek kullanımlık, 10.000 kodla sınırlı, diğer Ziraat kampanyalarıyla birleşmez. Başvuru formu kart bilgisi istiyor; banka kartıyla alınıp alınamadığı yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.ziraatbank.com.tr/tr/super-platform/sosyopix-indirim-kampanyasi-2026",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret",
+"sosyopix"
+],
+"id": "8cc8cd9ef9",
 "uygunlukMetni": "Kontrol et",
 "alan": "bankalar",
 "ka": [
@@ -9689,6 +9819,32 @@
 "eklenme": "2026-11-24"
 },
 {
+"kurum": "Google Play",
+"kampanya": "Google Play Puan (Play Points): Play harcamalarına puan, Türkiye'de geçerli",
+"tur": "puan",
+"fayda": "Bronz seviyede her 1 USD karşılığı harcamaya 1 puan; seviye yükseldikçe oran artar, Gümüş ve üzerinde haftalık ödül",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ücretsiz katılım; Google Play ülkesi ve fatura adresi Türkiye olmalı, kişisel hesap. Puanlar Play kredisi/kuponlara çevrilir; 12 ay hareketsiz kalınca silinir. Özel puan çarpanı dönemleri Play Store'daki Puan sekmesinde duyurulur.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://support.google.com/googleplay/answer/9077312",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"eglence",
+"google play"
+],
+"id": "1800b4db94",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"google play"
+],
+"eklenme": "2026-12-03"
+},
+{
 "kurum": "Halkbank / Paraf",
 "kampanya": "Gusto'da ilk alışverişe 1.000 TL ParafPara",
 "tur": "puan",
@@ -12465,6 +12621,32 @@
 "alan": "ekgelir",
 "ka": [
 "sivil havacilik genel mudurlugu"
+],
+"eklenme": "2026-12-03"
+},
+{
+"kurum": "Storytel",
+"kampanya": "Storytel öğrenci üyeliği %50 indirimli",
+"tur": "indirim",
+"fayda": "%50 indirim (sayfada ayda 124,99 TL)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Öğrenci olmak; SheerID ile yılda bir doğrulama, en fazla 4 yıl. Kaynak: anbeankampus.co, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://anbeankampus.co/ogrenci-indirimleri/storytel-sinirsiz-abonelik/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik",
+"egitim",
+"storytel"
+],
+"id": "6ca4404c0a",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"storytel"
 ],
 "eklenme": "2026-12-03"
 },

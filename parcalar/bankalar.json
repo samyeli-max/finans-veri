@@ -2955,6 +2955,24 @@
     "eticaret",
     "hizlicicek"
    ]
+  },
+  {
+   "kurum": "Ziraat Bankası",
+   "kampanya": "Süper Platform kodu ile Sosyopix'te seçili ürünlerde ek %25 indirim",
+   "tur": "indirim",
+   "fayda": "Ek %25 indirim",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Kod Ziraat Süper Platform'dan alınır; tek kullanımlık, 10.000 kodla sınırlı, diğer Ziraat kampanyalarıyla birleşmez. Başvuru formu kart bilgisi istiyor; banka kartıyla alınıp alınamadığı yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.ziraatbank.com.tr/tr/super-platform/sosyopix-indirim-kampanyasi-2026",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "sosyopix"
+   ]
   }
  ]
 }

@@ -1614,6 +1614,102 @@
     "market",
     "migros"
    ]
+  },
+  {
+   "kurum": "Google Play",
+   "kampanya": "Google Play Puan (Play Points): Play harcamalarına puan, Türkiye'de geçerli",
+   "tur": "puan",
+   "fayda": "Bronz seviyede her 1 USD karşılığı harcamaya 1 puan; seviye yükseldikçe oran artar, Gümüş ve üzerinde haftalık ödül",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ücretsiz katılım; Google Play ülkesi ve fatura adresi Türkiye olmalı, kişisel hesap. Puanlar Play kredisi/kuponlara çevrilir; 12 ay hareketsiz kalınca silinir. Özel puan çarpanı dönemleri Play Store'daki Puan sekmesinde duyurulur.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://support.google.com/googleplay/answer/9077312",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "eglence",
+    "google play"
+   ]
+  },
+  {
+   "kurum": "THY",
+   "kampanya": "Tayvan uçuşlarında SAKURA10 koduyla %10 indirim",
+   "tur": "indirim",
+   "fayda": "Bilet fiyatında %10 indirim",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "SAKURA10 promosyon kodu; satın alma 31.12.2026'ya kadar; uçuş dönemi ve sınıf koşulları kampanya sayfasında",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.turkishairlines.com/tr/ucus-firsatlari-tayvan-sakura10-sakura-mevsimi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "thy"
+   ]
+  },
+  {
+   "kurum": "Enuygun",
+   "kampanya": "Vodafone abonelerine otobüs biletinde 200 TL'ye varan indirim",
+   "tur": "indirim",
+   "fayda": "750–1.000 TL bilete 100 TL, 1.000–1.500 TL'ye 150 TL, 1.500 TL üstüne 200 TL",
+   "baslangic": "2026-01-01",
+   "bitis": "2026-12-31",
+   "kosul": "Kod Vodafone Yanımda > Fırsatlar Dünyası'ndan alınır; yalnız ENUYGUN uygulamasında, ilk alışverişte, kampanya boyunca 1 kez. Faturalı Vodafone, Red Premium/Elite üyeleri. Metro Turizm hariç. Sefer 31.03.2027'ye kadar.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.enuygun.com/kampanyalar/otobus/otobus-biletlerinde-vodafone-abonelerine-ozel-200-tlye-varan-indirim/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "ulasim",
+    "seyahat",
+    "enuygun",
+    "vodafone"
+   ]
+  },
+  {
+   "kurum": "Hepsiburada",
+   "kampanya": "Hepsiburada Premium'daki HBO Max Temel (reklamlı) hediyesi 16 Aralık'ta bitiyor",
+   "tur": "ücretsiz hizmet",
+   "fayda": "HBO Max reklamlı temel paket (Premium üyeliğe dahil) – son gün 16.12.2026",
+   "baslangic": null,
+   "bitis": "2026-12-16",
+   "kosul": "Hepsiburada Premium üyeleri; 16 Aralık 2026'dan sonra avantaj sona eriyor, o tarihe kadar etkinleştirilmemişse kullanılmaz. Kaynak: teknoblog.com (HBO Max yardım sayfasına dayanıyor), resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.teknoblog.com/hepsiburada-premium-hbo-max-hediyesini-bitiriyor",
+   "oneCikan": false,
+   "kaynak": "haber",
+   "etiketler": [
+    "abonelik",
+    "eglence",
+    "hepsiburada",
+    "hbo max"
+   ]
+  },
+  {
+   "kurum": "Storytel",
+   "kampanya": "Storytel öğrenci üyeliği %50 indirimli",
+   "tur": "indirim",
+   "fayda": "%50 indirim (sayfada ayda 124,99 TL)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Öğrenci olmak; SheerID ile yılda bir doğrulama, en fazla 4 yıl. Kaynak: anbeankampus.co, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://anbeankampus.co/ogrenci-indirimleri/storytel-sinirsiz-abonelik/",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "abonelik",
+    "egitim",
+    "storytel"
+   ]
   }
  ]
 }
