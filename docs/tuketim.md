@@ -2,6 +2,7 @@
 
 Her haftalık çalışmanın sonunda bir satır eklenir: kullanılan araç çağrıları ve listeye etkisi.
 
-`GG.AA.YYYY | WebFetch N | WebSearch M | eklenen X | güncellenen Y | biten Z | elenen S | yarım kalan aşama: ...`
+`GG.AA.YYYY | WebFetch N | WebSearch M | eklenen X | güncellenen Y | biten Z | elenen S | erişilemeyen site E | yarım kalan aşama: ...`
 
 03.12.2026 | WebFetch 155 | WebSearch 61 | eklenen 30 | güncellenen 4 | biten 0 | elenen 9 | yarım kalan aşama: yok (TÜFE atlandı: Kasım verisi 03.12 saat 10:00'da açıklanacak; ~20 sayfa izin onayı beklediği için açılamadı)
+03.12.2026 | WebFetch 129 | WebSearch 85 | eklenen 16 | güncellenen 2 | biten 0 | elenen 5 | erişilemeyen site 23 | yarım kalan aşama: yok (2. tur; Aşama A boştu. TÜFE atlandı: Kasım verisi 03.12 saat 10:00'da açıklanacak, tarama 07:40'ta bitti)
