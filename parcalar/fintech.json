@@ -1308,7 +1308,7 @@
    "tur": "cashback",
    "fayda": "%20 anında nakit iade (üst limit okunamadı)",
    "baslangic": null,
-   "bitis": "2026-12-31",
+   "bitis": "2026-12-02",
    "kosul": "Getir Finans hesap kartıyla yapılan Spotify harcaması; yeni müşteri şartı belirtilmemiş",
    "teyitsiz": false,
    "uygunluk": "uygun",
@@ -1445,6 +1445,60 @@
    "etiketler": [
     "giyim",
     "massimo dutti"
+   ]
+  },
+  {
+   "kurum": "ZiraatPay",
+   "kampanya": "ZiraatPay Mastercard ile Harcayan Kazanır çekilişi (MacBook Pro, iPad Pro, PS5 Pro)",
+   "tur": "çekiliş",
+   "fayda": "Her 2.500 TL harcamaya 1 çekiliş hakkı; 10 MacBook Pro, 5 iPad Pro, 5 PS5 Pro, 10 Apple Watch, 30 Stanley termos. Çekiliş 25.01.2027.",
+   "baslangic": "2026-10-01",
+   "bitis": "2026-12-31",
+   "kosul": "ZiraatPay uygulaması > Fırsatlar > Katıl (katılımdan önceki harcamalar sayılmaz). Yalnız Mastercard logolu ZiraatPay kartı (ön ödemeli, fiziksel/dijital). Fatura Öde ödemeleri sayılmaz. Harcama 15.01.2027'ye kadar iade edilmemeli.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.ziraatpay.com.tr/kampanyalar/ziraatpay-mastercard-ile-harcayan-kazanir-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "tum-harcamalar"
+   ]
+  },
+  {
+   "kurum": "ZiraatPay",
+   "kampanya": "Pamukkale Turizm otobüs biletinde bilet başı 50 TL indirim (ZiraatPay Mastercard)",
+   "tur": "indirim",
+   "fayda": "Bilet başı 50 TL, en fazla 400 TL (sepette 8 bilet)",
+   "baslangic": "2026-08-10",
+   "bitis": "2026-12-31",
+   "kosul": "Masterpass'e kayıtlı ZiraatPay Mastercard ile; Masterpass'ten kupon kodu alınıp Pamukkale Turizm web/mobilde kullanılır. Kullanıcı başına 1 kez, ilk 5.000 biletle sınırlı.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.ziraatpay.com.tr/kampanyalar/yola-indirimli-cikmanin-yolu-ziraatpay",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "ulasim",
+    "seyahat",
+    "pamukkale"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "Spotify Premium ödemesine Getir Finans kartıyla %20 iade",
+   "tur": "cashback",
+   "fayda": "Spotify harcamasının %20'si anında nakit iade (üst limit sayfada)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Getir Finans hesap (banka) kartıyla Spotify ödemesi; yeni müşteri şartı yok.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.getirfinans.com/kampanyalar/spotify-nakit-iade/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "spotify"
    ]
   }
  ]

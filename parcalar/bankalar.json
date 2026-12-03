@@ -2631,6 +2631,88 @@
     "market",
     "carrefoursa"
    ]
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "kampanya": "Tamamla Kazan: ayda 10 görevden 6'sını yap, ödül seç (Hepsiburada 500 TL çek vb.)",
+   "tur": "diğer",
+   "fayda": "Her ay 1 ödül: Hepsiburada 500 TL hediye çeki ya da Espressolab 2 kahve / tabii 1 ay Premium / ücretsiz HGS etiketi / ArabamON yıkama kuponu / 98-2 kâr payı oranı",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Mevcut bireysel Vakıf Katılım müşterisi; Vakıf Katılım Mobil'den katılım. 10 kriterden en az 6'sı (ör. 500 TL+ transfer, 3 banka kartı harcaması, 1.000 TL cari bakiye; 3 kredi kartı harcaması da kriterlerden biri ama zorunlu değil). Kriterler her ay sıfırlanır.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/tamamla-kazan",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "hepsiburada"
+   ]
+  },
+  {
+   "kurum": "DenizBank",
+   "kampanya": "MobilDeniz'den ilk kez müşteri olana faizsiz 100.000 TL'ye varan nakit (kredi + kurtaran hesap)",
+   "tur": "faizsiz kredi",
+   "fayda": "%0 faizli 50.000 TL'ye kadar ihtiyaç kredisi (4 ay) + 25.000 TL taksitli Kurtaran Hesap (3 ay) + 25.000 TL taksitli nakit avans (yalnız kredi kartıyla). Net kazanç paranın nasıl değerlendirildiğine bağlı; tahsis ücreti binde 5.",
+   "baslangic": "2026-11-01",
+   "bitis": "2026-12-31",
+   "kosul": "Yalnız ilk kez DenizBanklı olan ve müşteriliği MobilDeniz'den uzaktan tamamlayan gerçek kişiler. Kredi banka değerlendirmesine tabi (KKB notu şartı, hayat sigortası). Nakit avans kısmı kredi kartı ister; banka kartı kapsam dışı.",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.denizbank.com/kampanya/mobildeniz-firsatlari/denizbankli-olanlara-nakit-firsati-103651",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Ziraat Dinamik",
+   "kampanya": "Aralık harcamalarına 5 kampanyadan toplam 5.000 TL'ye varan Bankkart Lira",
+   "tur": "puan",
+   "fayda": "5.000 TL'ye varan Bankkart Lira (5 ayrı harcama kampanyası toplamı)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Ziraat Dinamik kredi kartıyla Aralık harcamaları; ayrıntılar sayfada.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/aralik-harcamalarinizi-ziraat-dinamik-le-yapin--5-000-tl-ye-varan-bankkart-lira-firsatini-yakalayin-",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "tum-harcamalar"
+   ]
+  },
+  {
+   "kurum": "Ziraat Dinamik",
+   "kampanya": "Aralık'ta 2.500 TL harcayana 1 ay ücretsiz TOD Taraftar + Eğlence Paketi",
+   "tur": "ücretsiz hizmet",
+   "fayda": "1 aylık TOD Taraftar Paketi + Eğlence Paketi ücretsiz",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Aralık ayında Ziraat Dinamik kredi kartıyla toplam 2.500 TL harcama.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/taraftari-oldugunuz-takimin-mac-coskusunu-tod-taraftar-paketiyle-yakalayin-",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "eglence",
+    "tod"
+   ]
+  },
+  {
+   "kurum": "Akbank",
+   "kampanya": "Yeni müşteriye %0 faizli 125.000 TL'ye varan kredi (Enuygun Finans üzerinden)",
+   "tur": "faizsiz kredi",
+   "fayda": "125.000 TL'ye varan, bir kısmı %0 faizli kredi (oran/tutar dağılımı teyit edilemedi)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "(teyitsiz) Kaynak: Enuygun Finans yeni müşterilere özel kampanyalar sayfası. Akbank'a ilk kez müşteri olma şartı; kredi değerlendirmesine tabi.",
+   "teyitsiz": true,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.enuygunfinans.com/kampanyalar/yeni-musterilere-ozel/akbank-kampanya/",
+   "oneCikan": false,
+   "kaynak": "derleme"
   }
  ]
 }
