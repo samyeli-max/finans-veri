@@ -508,6 +508,31 @@
 "eklenme": "2026-11-21"
 },
 {
+"kurum": "Migros Money",
+"kampanya": "Migros Sanal Market'e Hoş Geldin: ilk 2 siparişe 300+300 TL indirim (HOSGELDIN)",
+"tur": "yeni müşteri bonusu",
+"fayda": "1.250 TL ve üzeri siparişe 300 TL, toplam 600 TL + ilk siparişte ücretsiz teslimat",
+"baslangic": "2026-10-01",
+"bitis": "2026-12-31",
+"kosul": "Sepette HOSGELDIN kuponu; kişi/telefon/cihaz başına 2 kez. Sayfada 'yalnız ilk sipariş' ifadesi de geçiyor, 2. kullanım net değil. Elektronik ve altın hariç. Kart şartı yok.",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.migros.com.tr/migros-sanal-markete-hos-geldin-x-1fac",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"market",
+"migros"
+],
+"id": "4a9d4299d4",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "ekgelir",
+"ka": [
+"migros money"
+],
+"eklenme": "2026-12-03"
+},
+{
 "kurum": "n11",
 "kampanya": "Yeni mağazalara 90 gün %0 komisyon + 3.500 TL reklam puanı (BirFatura x n11 Yeni İş Ortağı)",
 "tur": "satış platformu",
@@ -3932,6 +3957,31 @@
 "metlife emeklilik ve hayat"
 ],
 "kaynak": "haber"
+},
+{
+"kurum": "Migros Money",
+"kampanya": "Migros Tıkla Gel Al siparişlerine toplam 375 TL indirim (100+125+150 TL)",
+"tur": "indirim",
+"fayda": "1.100 TL+ Tıkla Gel Al siparişlerinde 1. siparişte 100, 2.'de 125, 3.'de 150 TL (toplam 375 TL)",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Yalnız Tıkla Gel Al teslimat; kuponlar ilk Tıkla Gel Al alışverişinden sonra hesaba tanımlanır. Kişi başı 1 kez. Elektronik, altın, yağ, Nutella, şeker, dökme çay, enerji içeceği hesaba katılmaz. Kart şartı yok.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.migros.com.tr/tikla-gel-al-siparisine-ozel-toplamda-350-tl-indirim-x-2a56",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market",
+"migros"
+],
+"id": "acca253add",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"migros money"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "Obilet",
@@ -12239,6 +12289,30 @@
 "sekerbank"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "Sivil Havacılık Genel Müdürlüğü",
+"kampanya": "Hak: Uçuş iptali ya da fazla rezervasyonda 250–600 EUR tazminat (SHY-YOLCU)",
+"tur": "diğer",
+"fayda": "Mesafeye göre 1.500 km'ye kadar 250 EUR, 1.500–3.500 km 400 EUR, 3.500 km üstü 600 EUR + bilet iadesi/alternatif uçuş ve ikram/konaklama hakkı",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: hak | Uçağa kabul edilmeme ve iptalde geçerli; uzun gecikmede nakit tazminat yerine ikram/konaklama/iade hakkı. En az 2 hafta önce bildirilen iptal, uygun alternatif uçuş ve olağanüstü haller (hava, grev, güvenlik) tazminat dışı. Önce havayoluna yazılı başvur, sonuç alamazsan SHGM'ye şikâyet et. Kaynak: corendonairlines.com (havayolu özeti), resmi SHGM sayfasından teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.corendonairlines.com/docs/yolcu-haklari-ozeti.pdf",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"seyahat"
+],
+"id": "b9d9d19c94",
+"uygunlukMetni": "Kontrol et",
+"alan": "ekgelir",
+"ka": [
+"sivil havacilik genel mudurlugu"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "Surveyeah",
