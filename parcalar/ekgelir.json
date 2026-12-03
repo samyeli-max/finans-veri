@@ -1641,6 +1641,20 @@
    "etiketler": [
     "seyahat"
    ]
+  },
+  {
+   "kurum": "Akbank",
+   "kampanya": "Davet Et Kazan (Akbank Mobil): görevlerle 100.000 TL'ye varan chip-para",
+   "tur": "arkadaşını getir",
+   "fayda": "Davet görevleri başına 300–800 chip-para (seviye 2'de 2 kat, seviye 3'te 3 kat) + puan hedeflerinde 1.000 / 15.000 / 50.000 chip-para ek ödül; toplam 100.000 TL'ye varan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Akbank Mobil > Kazandıran Kampanyalar'dan davet kodu al; davet edilen ilk kez Akbank Mobil'den Akbanklı olmalı. Bazı görevler Axess kredi kartı veya otomatik fatura talimatı gerektirir. Sayfada bitiş tarihi yok; ilk hedef puanı metinde 1.000/1.500 olarak çelişkili.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.akbank.com/kampanyalar/davet-et-kazan",
+   "oneCikan": true,
+   "kaynak": "resmi"
   }
  ]
 }

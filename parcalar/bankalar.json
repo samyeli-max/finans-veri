@@ -556,15 +556,15 @@
    "kurum": "Ziraat Katılım",
    "kampanya": "TROY banka kartıyla market alışverişine 500 TL iade",
    "tur": "cashback",
-   "fayda": "2.500 TL ve üzeri tek seferde market harcamasına 500 TL iade (kişi başı en fazla 500 TL); iade 21.12.2026",
+   "fayda": "Tek seferde 2.500 TL ve üzeri market harcamasına 500 TL iade (kişi başı 1 kez)",
    "baslangic": "2026-11-17",
    "bitis": "2026-12-07",
-   "kosul": "(teyitsiz) DonanımHaber forumundaki Ziraat Katılım konusunun özetinden (resmi sayfa okunamadı): BANKA kartıyla geçerli; önceden katılım gerekli (Ziraat Katılım Mobil/web/İnternet Şube); e-ticaret hariç; yalnız asıl kart sahipleri.",
-   "teyitsiz": true,
+   "kosul": "Ziraat Katılım banka kartı; alışverişten ÖNCE Ziraat Katılım Mobil/İnternet Şube'den katıl. Fiziki market üye işyerleri, e-ticaret hariç. Diğer kampanyalarla birleşmez. İade 21.12.2026'da.",
+   "teyitsiz": false,
    "uygunluk": "uygun",
-   "link": "https://forum.donanimhaber.com/ziraat-katilim-bankkart-troy-kart-google-play-kampanyasi--161944250",
-   "oneCikan": false,
-   "kaynak": "forum",
+   "link": "https://www.ziraatkatilim.com.tr/kart-kampanyalari/troy-banka-kartiyla-market-alisverislerine-500-tl-iade",
+   "oneCikan": true,
+   "kaynak": "resmi",
    "etiketler": [
     "market"
    ]
@@ -2865,6 +2865,41 @@
    "etiketler": [
     "eglence",
     "steam"
+   ]
+  },
+  {
+   "kurum": "N Kolay",
+   "kampanya": "beIN CONNECT 12 aylık paketlerde 1.500 TL'ye varan avantaj (N Kolay banka kartı)",
+   "tur": "indirim",
+   "fayda": "888 TL indirim + 612 TL iade (Taraftar Paketi 5.100 TL, Full Paket 6.300 TL)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "N Kolay banka kartı veya dijital banka kartı (sanal kart hariç); kampanya sayfasındaki beIN bağlantısından satın al. Kod teslim edildikten sonra iptal/iade yok. Yeni müşteri şartı yok.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.nkolay.com/kampanyalar/digiturk-bein-connect-kampanyasi",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "bein"
+   ]
+  },
+  {
+   "kurum": "N Kolay",
+   "kampanya": "Ayın 20'sinde banka kartı harcamasına %50 iade (250 TL'ye kadar)",
+   "tur": "cashback",
+   "fayda": "%50, en fazla 250 TL",
+   "baslangic": "2026-12-20",
+   "bitis": "2026-12-20",
+   "kosul": "Yalnız 20 Aralık günü yapılan harcamalar; önceki ay sonu itibarıyla N Kolay'da en az 50.000 TL yatırım ürünü bakiyesi (bono, fon, hisse, repo, kıymetli maden) şartı. N Kolay banka/dijital banka kartı (sanal kart hariç); online ve karekod dahil; fatura, vergi, kuyum, nakit benzeri hariç.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.nkolay.com/kampanyalar/ayin-20sinde-yuzde-50-iade-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "tum-harcamalar"
    ]
   }
  ]
