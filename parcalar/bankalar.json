@@ -2735,17 +2735,54 @@
    "kurum": "Akbank",
    "kampanya": "Akbank Kart (banka kartı) ile market harcamalarına 500 TL'ye varan chip-para",
    "tur": "cashback",
-   "fayda": "500 TL'ye varan chip-para",
-   "baslangic": null,
+   "fayda": "2.500 TL+ market harcamalarında her 2. harcamaya 75 TL (Juzdan QR ile ödersen +25 TL) chip-para; en fazla 500 TL",
+   "baslangic": "2026-12-01",
    "bitis": "2026-12-31",
-   "kosul": "Akbank Kart (Akbank banka kartı) ile market harcaması; harcama alt limiti ve katılım yolu sayfada okunamadı, Akbank Mobil > Kampanyalar'dan kontrol edilmeli.",
+   "kosul": "TROY logolu Akbank Kart (banka kartı) ile market/manav/kasap/şarküteri; tek seferde 2.500 TL ve üzeri, aynı gün aynı işyerinde yalnız ilk işlem sayılır. Axess/Wings/Free hariç. Katılım: Juzdan veya Akbank Mobil'de Hemen Katıl ya da MARKET3 yazıp 4566'ya SMS.",
    "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://www.akbank.com/tr-tr/kampanyalar/Sayfalar/akbank-kart-ile-market-harcamalariniza-chip-para.aspx",
+   "uygunluk": "uygun",
+   "link": "https://www.akbank.com/kampanyalar/akbank-kart-market-kampanyasi",
    "oneCikan": false,
    "kaynak": "resmi",
    "etiketler": [
     "market"
+   ]
+  },
+  {
+   "kurum": "Garanti BBVA",
+   "kampanya": "MYEMEK26: Garanti BBVA'ya ilk kez müşteri olana Migros'ta 650 TL indirim kodu (+650 TL bonus kredi kartıyla)",
+   "tur": "yeni müşteri bonusu",
+   "fayda": "650 TL Migros indirim kodu (min. sepet 650 TL, kod 15.01.2027'ye kadar); Bonus kredi kartı alınırsa ilk 650 TL harcamaya ek 650 TL bonus",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Yalnız ilk kez Garanti BBVA müşterisi olanlar (18 yaş üstü). Garanti BBVA Mobil > Müşteri Olmak İstiyorum, sonra Profil ve Ayarlar > Promosyon Kodu Gir: MYEMEK26. Kod Migros online ödemede, kişi başı 1. Bonus kısmı kredi kartı ister. Diğer 'müşteri ol' kodlarıyla birlikte kullanılamayabilir.",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://garantibbva.com.tr/kampanyalar/musteri-ol-migros-kampanyasi",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "migros",
+    "eticaret"
+   ]
+  },
+  {
+   "kurum": "Yapı Kredi",
+   "kampanya": "XPREMIUM: ilk kez Yapı Kredili olana X Premium yıllık paket ücreti iadesi",
+   "tur": "cashback",
+   "fayda": "X Premium yıllık paket tutarı, en fazla 1.979,99 TL kredi kartına iade (iade en geç 08.01.2027)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Yalnız ilk kez Yapı Kredi müşterisi olanlar; müşteri olurken referans kodu XPREMIUM. Paket alımı onaylı Yapı Kredi kredi kartıyla 1-31 Aralık arası; kişi başı 1 kez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.yapikredi.com.tr/kampanyalar/detay/257004",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "x"
    ]
   }
  ]
