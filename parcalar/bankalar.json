@@ -2713,6 +2713,40 @@
    "link": "https://www.enuygunfinans.com/kampanyalar/yeni-musterilere-ozel/akbank-kampanya/",
    "oneCikan": false,
    "kaynak": "derleme"
+  },
+  {
+   "kurum": "Akbank",
+   "kampanya": "Akbanklı yakınlarını otomatik fatura talimatına davet et: kişi başı 900 TL'ye varan chip-para",
+   "tur": "arkadaşını getir",
+   "fayda": "Davet edilen her Akbanklı yakının fatura talimatı için seviyeye göre 300/600/900 TL chip-para + 300 skor puanı; seviye başına en fazla 3 kişi, toplam 5.400 TL'ye kadar",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Bireysel Akbank müşterisi. Davet edilen kişi zaten Akbanklı olmalı ve son 90 günde Akbank'ta fatura talimatı olmamalı; talimatı Akbank Mobil > Davet Et Kazan'dan davet koduyla vermeli. Chip-para aktif Akbank Kart (banka kartı) ya da Axess/Wings'e yüklenir.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.akbank.com/kampanyalar/akbankli-yakinlarini-otomatik-fatura-talimatina-davet-et",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "fatura"
+   ]
+  },
+  {
+   "kurum": "Akbank",
+   "kampanya": "Akbank Kart (banka kartı) ile market harcamalarına 500 TL'ye varan chip-para",
+   "tur": "cashback",
+   "fayda": "500 TL'ye varan chip-para",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Akbank Kart (Akbank banka kartı) ile market harcaması; harcama alt limiti ve katılım yolu sayfada okunamadı, Akbank Mobil > Kampanyalar'dan kontrol edilmeli.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.akbank.com/tr-tr/kampanyalar/Sayfalar/akbank-kart-ile-market-harcamalariniza-chip-para.aspx",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market"
+   ]
   }
  ]
 }

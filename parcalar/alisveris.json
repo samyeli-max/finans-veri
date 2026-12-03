@@ -1470,6 +1470,24 @@
     "seyahat",
     "etstur"
    ]
+  },
+  {
+   "kurum": "Mastercard / Masterpass",
+   "kampanya": "Masterpass'e kayıtlı Mastercard ile Yemeksepeti'nde 600 TL'ye 150 TL indirim",
+   "tur": "indirim",
+   "fayda": "600 TL ve üzeri siparişe 150 TL indirim",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "(teyitsiz) Kaynak: DonanımHaber forumu. Masterpass'e kayıtlı Mastercard (banka kartı Mastercard'lar da genelde geçerli) ile Yemeksepeti online ödeme.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://forum.donanimhaber.com/masterpass-e-kayitli-mastercard-sahiplerine-yemeksepetinde-600-150-indirim--164424326",
+   "oneCikan": false,
+   "kaynak": "forum",
+   "etiketler": [
+    "yeme",
+    "yemeksepeti"
+   ]
   }
  ]
 }

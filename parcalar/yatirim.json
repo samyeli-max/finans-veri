@@ -1498,6 +1498,20 @@
    "oneCikan": true,
    "kaynak": "resmi",
    "etiketler": []
+  },
+  {
+   "kurum": "Ak Yatırım (Akbank)",
+   "kampanya": "Mobilden Akbanklı olup ilk Ak Yatırım hesabını açana 3 ay %0 hisse komisyonu",
+   "tur": "komisyon indirimi",
+   "fayda": "90 gün boyunca BIST hisse işlemlerinde aracı kurum komisyonu yok (yalnız binde 0,25 civarı borsa payı)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Akbank Mobil'den Akbanklı olup ilk kez Ak Yatırım hesabı açmak (inaktif Akbanklılar da katılabilir); yalnız dijital kanallardan yurt içi hisse işlemleri; kod ve min. tutar yok.",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.akbank.com/kampanyalar/mobilden-akbankli-olanlar-hisse-senedi-islemlerinde-komisyon-odemiyor",
+   "oneCikan": false,
+   "kaynak": "resmi"
   }
  ]
 }

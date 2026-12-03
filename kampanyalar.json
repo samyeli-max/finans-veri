@@ -142,6 +142,33 @@
 "kaynak": "resmi"
 },
 {
+"kurum": "Akbank",
+"kampanya": "Akbanklı yakınlarını otomatik fatura talimatına davet et: kişi başı 900 TL'ye varan chip-para",
+"tur": "arkadaşını getir",
+"fayda": "Davet edilen her Akbanklı yakının fatura talimatı için seviyeye göre 300/600/900 TL chip-para + 300 skor puanı; seviye başına en fazla 3 kişi, toplam 5.400 TL'ye kadar",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Bireysel Akbank müşterisi. Davet edilen kişi zaten Akbanklı olmalı ve son 90 günde Akbank'ta fatura talimatı olmamalı; talimatı Akbank Mobil > Davet Et Kazan'dan davet koduyla vermeli. Chip-para aktif Akbank Kart (banka kartı) ya da Axess/Wings'e yüklenir.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.akbank.com/kampanyalar/akbankli-yakinlarini-otomatik-fatura-talimatina-davet-et",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"fatura"
+],
+"id": "191c5cc144",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"akbank",
+"akbank axess",
+"axess",
+"wings"
+],
+"eklenme": "2026-12-03"
+},
+{
 "kurum": "Amazon TR",
 "kampanya": "Yeni satıcılara 90 gün %1 satış komisyonu + 4.000 TL reklam kredisi",
 "tur": "satış platformu",
@@ -1245,6 +1272,32 @@
 "eklenme": "2026-11-21"
 },
 {
+"kurum": "Ak Yatırım (Akbank)",
+"kampanya": "Mobilden Akbanklı olup ilk Ak Yatırım hesabını açana 3 ay %0 hisse komisyonu",
+"tur": "komisyon indirimi",
+"fayda": "90 gün boyunca BIST hisse işlemlerinde aracı kurum komisyonu yok (yalnız binde 0,25 civarı borsa payı)",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Akbank Mobil'den Akbanklı olup ilk kez Ak Yatırım hesabı açmak (inaktif Akbanklılar da katılabilir); yalnız dijital kanallardan yurt içi hisse işlemleri; kod ve min. tutar yok.",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.akbank.com/kampanyalar/mobilden-akbankli-olanlar-hisse-senedi-islemlerinde-komisyon-odemiyor",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "d0f8ed4588",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "yatirim",
+"ka": [
+"ak yatirim",
+"ak yatirim akbank",
+"akbank",
+"akbank axess",
+"axess",
+"wings"
+],
+"eklenme": "2026-12-03"
+},
+{
 "kurum": "Akbank",
 "kampanya": "Üniversiteli Akbanklı: dijital platform üyeliklerinde %50 iade",
 "tur": "cashback",
@@ -1305,6 +1358,33 @@
 "wings"
 ],
 "eklenme": "2026-11-26"
+},
+{
+"kurum": "Akbank",
+"kampanya": "Akbank Kart (banka kartı) ile market harcamalarına 500 TL'ye varan chip-para",
+"tur": "cashback",
+"fayda": "500 TL'ye varan chip-para",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Akbank Kart (Akbank banka kartı) ile market harcaması; harcama alt limiti ve katılım yolu sayfada okunamadı, Akbank Mobil > Kampanyalar'dan kontrol edilmeli.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.akbank.com/tr-tr/kampanyalar/Sayfalar/akbank-kart-ile-market-harcamalariniza-chip-para.aspx",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market"
+],
+"id": "9240dec8dc",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"akbank",
+"akbank axess",
+"axess",
+"wings"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "Akbank",
@@ -3613,6 +3693,33 @@
 "kuveyt turk yatirim"
 ],
 "eklenme": "2026-11-25"
+},
+{
+"kurum": "Mastercard / Masterpass",
+"kampanya": "Masterpass'e kayıtlı Mastercard ile Yemeksepeti'nde 600 TL'ye 150 TL indirim",
+"tur": "indirim",
+"fayda": "600 TL ve üzeri siparişe 150 TL indirim",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Kaynak: DonanımHaber forumu. Masterpass'e kayıtlı Mastercard (banka kartı Mastercard'lar da genelde geçerli) ile Yemeksepeti online ödeme.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://forum.donanimhaber.com/masterpass-e-kayitli-mastercard-sahiplerine-yemeksepetinde-600-150-indirim--164424326",
+"oneCikan": false,
+"kaynak": "forum",
+"etiketler": [
+"yeme",
+"yemeksepeti"
+],
+"id": "3098e643df",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"mastercard",
+"mastercard masterpass",
+"masterpass"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "MetLife Emeklilik",
