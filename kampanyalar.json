@@ -1843,6 +1843,58 @@
 },
 {
 "kurum": "Albaraka",
+"kampanya": "Albarakalılara ayda 2 kez ücretsiz İSPARK otopark",
+"tur": "ücretsiz hizmet",
+"fayda": "Ayda 2 kez ücretsiz park (yol üstü günde 2 saat, bariyerli otoparkta günde 4 saat)",
+"baslangic": "2026-01-01",
+"bitis": "2026-12-31",
+"kosul": "Bireysel müşteri; cari hesapta en az 10.000 TL bakiye. Albaraka Mobil > Kampanyalar > 'Kod Al'; otoparkta görevliye kodu ve plakayı söyle. Bazı otoparklar ve maç günleri hariç.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/albarakalilara-ozel-ucretsiz-ispark-kampanyasi-1",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"ispark",
+"ulasim"
+],
+"id": "f8e8ff3261",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"albaraka",
+"albaraka turk"
+],
+"eklenme": "2026-12-03"
+},
+{
+"kurum": "Albaraka",
+"kampanya": "Hızlı Çiçek'te %20 indirim kodu (Albaraka Mobil)",
+"tur": "indirim",
+"fayda": "%20 indirim, ayda 1 kez",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Albaraka Mobil > Kampanyalar > 'Kod Al'; kodu Hızlı Çiçek ödeme adımında gir. Aylık 500 kodla sınırlı. Sayfa başlığında bitiş 23.09.2026, metinde 31.12.2026 yazıyor; kodun alınabildiğini uygulamada kontrol et.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/hizli-cicek-20-indirim-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret",
+"hizlicicek"
+],
+"id": "db4b26b1cd",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"albaraka",
+"albaraka turk"
+],
+"eklenme": "2026-12-03"
+},
+{
+"kurum": "Albaraka",
 "kampanya": "Vade Farkız 150.000 TL'ye varan destek",
 "tur": "faizsiz kredi",
 "fayda": "Umre finansmanı 50.000 TL'ye kadar 4 ay vade farkız + finansman kart",
@@ -2354,6 +2406,31 @@
 "dunya katilim"
 ],
 "eklenme": "2026-11-16"
+},
+{
+"kurum": "Dünya Katılım",
+"kampanya": "DKart Debit ile Koton mağazalarında %8 nakit iade",
+"tur": "cashback",
+"fayda": "%8 nakit iade (üst sınır sayfada yok)",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "DKart Debit (banka kartı) ile Koton fiziki mağazaları; online hariç. İlk alışverişten önce kayıtlı telefondan KOTON1 yazıp 6066'ya SMS gönder. Bireysel müşteriler.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://dunyakatilim.com.tr/kampanyalar/koton",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim",
+"koton"
+],
+"id": "3e3d4ac69f",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"dunya katilim"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "Dünya Katılım",
