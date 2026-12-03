@@ -1710,6 +1710,25 @@
     "egitim",
     "storytel"
    ]
+  },
+  {
+   "kurum": "Steam",
+   "kampanya": "Ucuz alım: Steam Kış İndirimi (17 Aralık 2026 – 4 Ocak 2027)",
+   "tur": "indirim",
+   "fayda": "Mağaza genelinde oyun indirimleri (oranlar oyuna göre)",
+   "baslangic": "2026-12-17",
+   "bitis": "2027-01-04",
+   "kosul": "Kategori: ucuz-alim | Başlangıç 17 Aralık, Türkiye saatiyle 21:00 (10:00 Pasifik). Steam ödemesine iade veren kart/cüzdan kampanyalarıyla (Papara, Tami, Enpara, Akbank üniversiteli) birlikte kullanılabilir; her birinin kendi şartlarına bak.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence",
+    "eticaret",
+    "steam"
+   ]
   }
  ]
 }

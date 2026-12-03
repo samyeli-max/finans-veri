@@ -1655,6 +1655,76 @@
    "link": "https://www.akbank.com/kampanyalar/davet-et-kazan",
    "oneCikan": true,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "SGK",
+   "kampanya": "Hak: e-Devlet'te bekleyen SGK ödemelerini sorgula (Şahıs Ödemeleri Sorgulama)",
+   "tur": "diğer",
+   "fayda": "Ödenmemiş rapor parası, doğum/emzirme yardımı, cenaze ödeneği, yol gideri ve katılım payı iadesi gibi alacakların tahsili",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: hak | e-Devlet > SGK > 'Şahıs Ödemeleri Sorgulama'; bekleyen tutar varsa 'Şahıs Ödemeleri Banka Hesabı Tanımlama' ile yalnız kendi adına açık IBAN tanımlanır. Ücretsiz; aracı/site gerekmez. Haberlere göre talep edilmeyen ödemeler 5 yılda zamanaşımına uğrar.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.turkiye.gov.tr/sgk-sahis-odemeleri-sorgulama",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "TCMB",
+   "kampanya": "Hak: Unutulan e-cüzdan/ödeme kuruluşu hesaplarını e-Devlet'te sorgula",
+   "tur": "diğer",
+   "fayda": "Kendi ya da mirasçısı olunan kişinin ödeme/e-para kuruluşlarındaki aktif ve pasif hesaplarını bakiyeleriyle görme",
+   "baslangic": "2026-08-01",
+   "bitis": null,
+   "kosul": "Kategori: hak | e-Devlet'te 'Ödeme ve Elektronik Para Kuruluşu Hesap Sahipliği Sorgulama' hizmeti; hesap sahipleri ve yasal mirasçılar. Ücretsiz. Kaynak: ntv.com.tr / cnnturk.com (Ağustos 2026), resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.ntv.com.tr/ntvpara/galeri-e-devlet-unutulan-para-sorgulamasi-basladi-unuttugunuz-paralar-ortaya-cikabilir-mirascilari-da-ilgilendiriyor-1735608",
+   "oneCikan": false,
+   "kaynak": "haber"
+  },
+  {
+   "kurum": "İŞKUR",
+   "kampanya": "Destek: İŞKUR Gençlik Programı – üniversitelilere günlük 1.375 TL cep harçlığı",
+   "tur": "diğer",
+   "fayda": "Günlük 1.375 TL; haftada en fazla 3 gün çalışmayla ayda yaklaşık 19.000 TL, en fazla 10 ay",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: devlet-vergi | Devlet üniversitelerinde örgün öğrenci (ön lisans–doktora); açık/uzaktan öğretim hariç. 2026-2027 başvuruları üniversiteye göre değişiyor, İŞKUR e-Şube ve üniversite duyurularını takip et. Kaynak: milligazete.com.tr / haberturk.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.milligazete.com.tr/iskur-genclik-programi-2026-2027-devam-edecek-mi-yeni-donem-basvurusu-odeme-ve-calisma-gunleri",
+   "oneCikan": false,
+   "kaynak": "haber"
+  },
+  {
+   "kurum": "Aile ve Gençlik Fonu",
+   "kampanya": "Destek: Evleneceklere 250.000 TL'ye kadar faizsiz evlilik kredisi",
+   "tur": "faizsiz kredi",
+   "fayda": "İki eş 18–25 yaşta 250.000 TL, biri 26–29 yaşta 200.000 TL; 48 ay vade, ilk 24 ay ödemesiz, faiz yok",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: devlet-vergi | Başvuruda 18–29 yaş, Türkiye'de ikamet, hane geliri brüt asgari ücretin 2,5 katının altında, belirli değerin üstünde taşınmazı olmamak, nikâh başvurudan 2–6 ay sonra; çocuk olursa geri ödeme 12 ay ertelenir. Başvuru dijital (e-Devlet). Kaynak: dunya.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.dunya.com/ekonomi/evlenecek-genclere-250-bin-tl-faizsiz-kredi-destegi-basvuru-sartlari-degisti-gelir-siniri-yukseltildi-haberi-836640",
+   "oneCikan": false,
+   "kaynak": "haber"
+  },
+  {
+   "kurum": "OpenTrain AI",
+   "kampanya": "Freelance: Türkiye'den başvurulabilen uzaktan yapay zekâ veri/değerlendirme işleri",
+   "tur": "anket/görev",
+   "fayda": "İlana göre saatlik 10–110 USD ya da görev başı sabit ücret (ör. 100 USD)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: icerik-freelance | Ücretsiz hesap; işçiden ücret alınmıyor (komisyonu işveren öder). İlanların çoğu İngilizce/başka dil ve uzmanlık istiyor; Türkçe ilanlar dönemsel. Önceden para isteyen 'iş' tekliflerine itibar etme.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.opentrain.ai/tr/jobs/country/turkiye/",
+   "oneCikan": false,
+   "kaynak": "resmi"
   }
  ]
 }

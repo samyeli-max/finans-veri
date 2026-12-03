@@ -7301,6 +7301,32 @@
 "eklenme": "2026-12-03"
 },
 {
+"kurum": "Steam",
+"kampanya": "Ucuz alım: Steam Kış İndirimi (17 Aralık 2026 – 4 Ocak 2027)",
+"tur": "indirim",
+"fayda": "Mağaza genelinde oyun indirimleri (oranlar oyuna göre)",
+"baslangic": "2026-12-17",
+"bitis": "2027-01-04",
+"kosul": "Kategori: ucuz-alim | Başlangıç 17 Aralık, Türkiye saatiyle 21:00 (10:00 Pasifik). Steam ödemesine iade veren kart/cüzdan kampanyalarıyla (Papara, Tami, Enpara, Akbank üniversiteli) birlikte kullanılabilir; her birinin kendi şartlarına bak.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eglence",
+"eticaret",
+"steam"
+],
+"id": "72f7460c7c",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"steam"
+],
+"eklenme": "2026-12-03"
+},
+{
 "kurum": "Turkcell",
 "kampanya": "Salla Kazan: her hafta ücretsiz hediye internet",
 "tur": "ücretsiz hizmet",
@@ -7755,6 +7781,27 @@
 "ahl pay"
 ],
 "eklenme": "2026-11-27"
+},
+{
+"kurum": "Aile ve Gençlik Fonu",
+"kampanya": "Destek: Evleneceklere 250.000 TL'ye kadar faizsiz evlilik kredisi",
+"tur": "faizsiz kredi",
+"fayda": "İki eş 18–25 yaşta 250.000 TL, biri 26–29 yaşta 200.000 TL; 48 ay vade, ilk 24 ay ödemesiz, faiz yok",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: devlet-vergi | Başvuruda 18–29 yaş, Türkiye'de ikamet, hane geliri brüt asgari ücretin 2,5 katının altında, belirli değerin üstünde taşınmazı olmamak, nikâh başvurudan 2–6 ay sonra; çocuk olursa geri ödeme 12 ay ertelenir. Başvuru dijital (e-Devlet). Kaynak: dunya.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.dunya.com/ekonomi/evlenecek-genclere-250-bin-tl-faizsiz-kredi-destegi-basvuru-sartlari-degisti-gelir-siniri-yukseltildi-haberi-836640",
+"oneCikan": false,
+"kaynak": "haber",
+"id": "2963f9fb21",
+"uygunlukMetni": "Kontrol et",
+"alan": "ekgelir",
+"ka": [
+"aile ve genclik fonu"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "Aile ve Sosyal Hizmetler Bakanlığı",
@@ -11156,6 +11203,27 @@
 "eklenme": "2026-11-25"
 },
 {
+"kurum": "İŞKUR",
+"kampanya": "Destek: İŞKUR Gençlik Programı – üniversitelilere günlük 1.375 TL cep harçlığı",
+"tur": "diğer",
+"fayda": "Günlük 1.375 TL; haftada en fazla 3 gün çalışmayla ayda yaklaşık 19.000 TL, en fazla 10 ay",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: devlet-vergi | Devlet üniversitelerinde örgün öğrenci (ön lisans–doktora); açık/uzaktan öğretim hariç. 2026-2027 başvuruları üniversiteye göre değişiyor, İŞKUR e-Şube ve üniversite duyurularını takip et. Kaynak: milligazete.com.tr / haberturk.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.milligazete.com.tr/iskur-genclik-programi-2026-2027-devam-edecek-mi-yeni-donem-basvurusu-odeme-ve-calisma-gunleri",
+"oneCikan": false,
+"kaynak": "haber",
+"id": "2cad75c377",
+"uygunlukMetni": "Kontrol et",
+"alan": "ekgelir",
+"ka": [
+"iskur"
+],
+"eklenme": "2026-12-03"
+},
+{
 "kurum": "İstanbulkart",
 "kampanya": "İstanbulkart Plus harcama iadeleri",
 "tur": "cashback",
@@ -12073,6 +12141,27 @@
 "eklenme": "2026-12-03"
 },
 {
+"kurum": "OpenTrain AI",
+"kampanya": "Freelance: Türkiye'den başvurulabilen uzaktan yapay zekâ veri/değerlendirme işleri",
+"tur": "anket/görev",
+"fayda": "İlana göre saatlik 10–110 USD ya da görev başı sabit ücret (ör. 100 USD)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: icerik-freelance | Ücretsiz hesap; işçiden ücret alınmıyor (komisyonu işveren öder). İlanların çoğu İngilizce/başka dil ve uzmanlık istiyor; Türkçe ilanlar dönemsel. Önceden para isteyen 'iş' tekliflerine itibar etme.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.opentrain.ai/tr/jobs/country/turkiye/",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "c495d679ed",
+"uygunlukMetni": "Kontrol et",
+"alan": "ekgelir",
+"ka": [
+"opentrain ai"
+],
+"eklenme": "2026-12-03"
+},
+{
 "kurum": "Opinion World",
 "kampanya": "Opinion World: anket doldur, hediye kartı al",
 "tur": "anket/görev",
@@ -12600,6 +12689,27 @@
 "eklenme": "2026-11-24"
 },
 {
+"kurum": "SGK",
+"kampanya": "Hak: e-Devlet'te bekleyen SGK ödemelerini sorgula (Şahıs Ödemeleri Sorgulama)",
+"tur": "diğer",
+"fayda": "Ödenmemiş rapor parası, doğum/emzirme yardımı, cenaze ödeneği, yol gideri ve katılım payı iadesi gibi alacakların tahsili",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: hak | e-Devlet > SGK > 'Şahıs Ödemeleri Sorgulama'; bekleyen tutar varsa 'Şahıs Ödemeleri Banka Hesabı Tanımlama' ile yalnız kendi adına açık IBAN tanımlanır. Ücretsiz; aracı/site gerekmez. Haberlere göre talep edilmeyen ödemeler 5 yılda zamanaşımına uğrar.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.turkiye.gov.tr/sgk-sahis-odemeleri-sorgulama",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "f88f76d271",
+"uygunlukMetni": "Kontrol et",
+"alan": "ekgelir",
+"ka": [
+"sgk"
+],
+"eklenme": "2026-12-03"
+},
+{
 "kurum": "Sivil Havacılık Genel Müdürlüğü",
 "kampanya": "Hak: Uçuş iptali ya da fazla rezervasyonda 250–600 EUR tazminat (SHY-YOLCU)",
 "tur": "diğer",
@@ -12689,6 +12799,27 @@
 "ka": [
 "tami"
 ]
+},
+{
+"kurum": "TCMB",
+"kampanya": "Hak: Unutulan e-cüzdan/ödeme kuruluşu hesaplarını e-Devlet'te sorgula",
+"tur": "diğer",
+"fayda": "Kendi ya da mirasçısı olunan kişinin ödeme/e-para kuruluşlarındaki aktif ve pasif hesaplarını bakiyeleriyle görme",
+"baslangic": "2026-08-01",
+"bitis": null,
+"kosul": "Kategori: hak | e-Devlet'te 'Ödeme ve Elektronik Para Kuruluşu Hesap Sahipliği Sorgulama' hizmeti; hesap sahipleri ve yasal mirasçılar. Ücretsiz. Kaynak: ntv.com.tr / cnnturk.com (Ağustos 2026), resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.ntv.com.tr/ntvpara/galeri-e-devlet-unutulan-para-sorgulamasi-basladi-unuttugunuz-paralar-ortaya-cikabilir-mirascilari-da-ilgilendiriyor-1735608",
+"oneCikan": false,
+"kaynak": "haber",
+"id": "658d5e48f1",
+"uygunlukMetni": "Kontrol et",
+"alan": "ekgelir",
+"ka": [
+"tcmb"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "TEB",
