@@ -846,10 +846,10 @@
    "kurum": "Migros Money",
    "kampanya": "Migros Sanal Market'e Hoş Geldin: ilk 2 siparişe 300+300 TL indirim (HOSGELDIN)",
    "tur": "yeni müşteri bonusu",
-   "fayda": "Toplam 600 TL indirim (ilk siparişe 300 TL + ikinci siparişe 300 TL) + ilk siparişte ücretsiz teslimat",
+   "fayda": "1.250 TL ve üzeri siparişe 300 TL, toplam 600 TL + ilk siparişte ücretsiz teslimat",
    "baslangic": "2026-10-01",
-   "bitis": "2026-11-30",
-   "kosul": "Migros uygulamasında yeni üye ol. 1.250 TL ve üzeri ilk siparişte ödeme adımında Kupon Kodu Ekle'ye HOSGELDIN yazıp Kullan'a bas (300 TL); 1.250 TL+ ikinci siparişte tekrar kullan (300 TL). Kişi/telefon/cihaz başına 2 kullanım; aynı adrese günde 1 sipariş. Elektronik, altın, ayçiçek/zeytinyağı, Nutella, toz/küp şeker, dökme çay, enerji içeceği hariç. Kart türü şartı yazmıyor (banka kartıyla ödenebilir). 30 Kasım 23:59'da bitiyor.",
+   "bitis": "2026-12-31",
+   "kosul": "Sepette HOSGELDIN kuponu; kişi/telefon/cihaz başına 2 kez. Sayfada 'yalnız ilk sipariş' ifadesi de geçiyor, 2. kullanım net değil. Elektronik ve altın hariç. Kart şartı yok.",
    "teyitsiz": false,
    "uygunluk": "yeni-musteri",
    "link": "https://www.migros.com.tr/migros-sanal-markete-hos-geldin-x-1fac",
@@ -857,7 +857,6 @@
    "kaynak": "resmi",
    "etiketler": [
     "market",
-    "eticaret",
     "migros"
    ]
   },
@@ -1625,6 +1624,23 @@
    "link": "https://www.youtube.com/intl/tr/creators/partner-program/",
    "oneCikan": false,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "Sivil Havacılık Genel Müdürlüğü",
+   "kampanya": "Hak: Uçuş iptali ya da fazla rezervasyonda 250–600 EUR tazminat (SHY-YOLCU)",
+   "tur": "diğer",
+   "fayda": "Mesafeye göre 1.500 km'ye kadar 250 EUR, 1.500–3.500 km 400 EUR, 3.500 km üstü 600 EUR + bilet iadesi/alternatif uçuş ve ikram/konaklama hakkı",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: hak | Uçağa kabul edilmeme ve iptalde geçerli; uzun gecikmede nakit tazminat yerine ikram/konaklama/iade hakkı. En az 2 hafta önce bildirilen iptal, uygun alternatif uçuş ve olağanüstü haller (hava, grev, güvenlik) tazminat dışı. Önce havayoluna yazılı başvur, sonuç alamazsan SHGM'ye şikâyet et. Kaynak: corendonairlines.com (havayolu özeti), resmi SHGM sayfasından teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.corendonairlines.com/docs/yolcu-haklari-ozeti.pdf",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "seyahat"
+   ]
   }
  ]
 }

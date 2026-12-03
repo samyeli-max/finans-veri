@@ -1596,6 +1596,24 @@
     "abonelik",
     "spotify"
    ]
+  },
+  {
+   "kurum": "Migros Money",
+   "kampanya": "Migros Tıkla Gel Al siparişlerine toplam 375 TL indirim (100+125+150 TL)",
+   "tur": "indirim",
+   "fayda": "1.100 TL+ Tıkla Gel Al siparişlerinde 1. siparişte 100, 2.'de 125, 3.'de 150 TL (toplam 375 TL)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Yalnız Tıkla Gel Al teslimat; kuponlar ilk Tıkla Gel Al alışverişinden sonra hesaba tanımlanır. Kişi başı 1 kez. Elektronik, altın, yağ, Nutella, şeker, dökme çay, enerji içeceği hesaba katılmaz. Kart şartı yok.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.migros.com.tr/tikla-gel-al-siparisine-ozel-toplamda-350-tl-indirim-x-2a56",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "migros"
+   ]
   }
  ]
 }
