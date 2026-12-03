@@ -396,13 +396,34 @@
 },
 {
 "kurum": "Kuveyt Türk",
+"kampanya": "Mobilden müşteri olana toplam 6.000 TL hediye",
+"tur": "yeni müşteri bonusu",
+"fayda": "Davet koduyla müşteri olana 500 TL harcama iadesi + 10 kişiyi davet edene 5.000 TL + ilk otomatik ödeme talimatlarına 100+150+250 TL (banka kartıyla toplam 6.000 TL; kredi kartıyla yurt dışı çıkış harcı iadesiyle sayfa toplamı 7.250 TL)",
+"baslangic": "2024-02-01",
+"bitis": "2026-12-31",
+"kosul": "Yalnız Kuveyt Türk Mobil veya Self Nokta'dan bireysel müşteri olanlar; ilk 30.000 kişi; hediyeler aktif banka veya kredi kartına yüklenir; diğer kampanyalarla birleşmez. Harç iadesi kısmı bireysel kredi kartı ister.",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.kuveytturk.com.tr/en/campaigns/campaign-individual/become-a-customer-campaign/total-of-try-7250-gift-for-those-who-become-kuveyt-turk-customers-via-mobile",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "e19ed4d896",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "bankalar",
+"ka": [
+"kuveyt turk"
+],
+"eklenme": "2026-11-16"
+},
+{
+"kurum": "Kuveyt Türk",
 "kampanya": "Yakınını Kuveyt Türk'e davet et, toplam 5.000 TL'ye kadar hediye",
 "tur": "arkadaşını getir",
-"fayda": "Davet başına hediye; toplam en fazla 5.000 TL",
+"fayda": "Davet ettiğin her yeni müşteri için 500 TL (en fazla 10 kişi, toplam 5.000 TL); davet edilene de ilk 500 TL+ alışverişine 500 TL iade",
 "baslangic": "2025-06-15",
 "bitis": "2026-12-31",
-"kosul": "Davet edilenin yeni müşteri olması gerekir; ayrıntı koşullar detay sayfasında, sayfa okunamadı.",
-"teyitsiz": true,
+"kosul": "Davet eden mevcut Kuveyt Türk müşterisi; davetli kodla Kuveyt Türk Mobil veya Self Nokta'dan hesap açmalı ve Sağlam Nakit Kart (banka kartı) ile en az 1 harcama yapmalı. Dijital cüzdan/mail-order harcamaları sayılmaz. Kod: Mobil > Daha Fazla > Davet Et ve Kazan.",
+"teyitsiz": false,
 "uygunluk": "uygun",
 "link": "https://www.kuveytturk.com.tr/en/campaigns/campaign-individual/become-a-customer-campaign/invite-your-loved-ones-to-kuveyt-turk-and-earn-gifts-up-to-try-5000-in-total",
 "oneCikan": true,
@@ -435,27 +456,6 @@
 "kuveyt turk"
 ],
 "eklenme": "2026-11-16"
-},
-{
-"kurum": "Kuveyt Türk",
-"kampanya": "Mobilden Kuveyt Türklü olanlara toplam 6.000 TL",
-"tur": "yeni müşteri bonusu",
-"fayda": "500 TL iade + davetlere 5.000 TL + fatura talimatına 500 TL",
-"baslangic": "2024-02-01",
-"bitis": "2026-12-31",
-"kosul": "Mobil veya Self Nokta'dan bireysel müşteri olma",
-"teyitsiz": false,
-"uygunluk": "yeni-musteri",
-"uygunlukMetni": "Yeni müşteri şartı",
-"link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/musteri-ol-kampanyalari/mobilden-kuveyt-turklu-olanlara-toplamda-6000-tl-hediye",
-"oneCikan": true,
-"id": "58d418ee27",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"kuveyt turk"
-],
-"kaynak": "resmi"
 },
 {
 "kurum": "MetLife Emeklilik",
@@ -526,14 +526,14 @@
 "kampanya": "Mobilden Vakıf Katılımlı olana Hepsiburada'dan (veya BİM'den) 500 TL hediye çeki",
 "tur": "yeni müşteri bonusu",
 "fayda": "500 TL hediye çeki: Hepsiburada (HB500 kodu) veya BİM (BİM kodu); yalnız biri",
-"baslangic": "2026-11-06",
+"baslangic": "2026-11-09",
 "bitis": "2026-12-31",
 "kosul": "Vakıf Katılım Mobil'i indir, uzaktan müşteri olurken davet/kampanya kodu alanına HB500 (Hepsiburada, 09.11–31.12.2026) ya da BİM (06.11–31.12.2026) yaz; çek SMS ile gelir, kişi başı 1 kez. Hepsiburada çeki yalnız Hepsiburada satıcılı ürünlerde (altın, takı, dijital hariç), bölünerek kullanılabilir. BİM çeki 16 haneli kod + 4 haneli şifre, tüm BİM'lerde (kontör hariç), kazanıldıktan 1 ay sonra geçersiz.",
 "teyitsiz": true,
 "uygunluk": "yeni-musteri",
 "link": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/vakif-katilimli-olanlara-hepsiburadadan-500-tl-hediye-ceki",
 "oneCikan": true,
-"kaynak": "forum",
+"kaynak": "resmi",
 "id": "ffdd7996ce",
 "uygunlukMetni": "Yeni müşteri şartı",
 "alan": "ekgelir",
@@ -546,29 +546,6 @@
 "hepsiburada"
 ],
 "eklenme": "2026-11-24"
-},
-{
-"kurum": "Ziraat Bankası",
-"kampanya": "Ziraat Mobil'den müşteri ol: 5.000 TL'ye kadar Jest Lira + faizsiz taksitli nakit avans",
-"tur": "yeni müşteri bonusu",
-"fayda": "2.500 TL+ her alışverişe 250, 5.000 TL+ her alışverişe 500 Jest Lira (toplam 5.000 TL); ek olarak %0 faizli 25.000 TL'ye kadar taksitli nakit avans (2–3 taksit, 1 kez)",
-"baslangic": "2026-07-01",
-"bitis": "2026-12-31",
-"kosul": "Ziraat Mobil'den uzaktan ilk kez müşteri olup Bankkart KREDİ kartı onaylananlar (Başak/Business/Ücretsiz hariç); min. 2.500 TL tek işlem; katılım Bankkart Mobil'den ve alışverişten önce.",
-"teyitsiz": true,
-"uygunluk": "yeni-musteri",
-"link": "https://www.ziraatbank.com.tr/tr/kampanyalar/ziraat-mobil-musteri-avantajlar",
-"oneCikan": true,
-"kaynak": "resmi",
-"id": "59426789a5",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "bankalar",
-"ka": [
-"bankkart",
-"ziraat bankasi",
-"ziraat bankasi bankkart"
-],
-"eklenme": "2026-11-16"
 },
 {
 "kurum": "Ziraat Bankası",
@@ -3510,27 +3487,6 @@
 },
 {
 "kurum": "Kuveyt Türk",
-"kampanya": "Mobilden müşteri olana toplam 6.000 TL hediye",
-"tur": "yeni müşteri bonusu",
-"fayda": "Toplam 6.000 TL hediye (kampanya başlığı ve tarih aralığı resmi liste sayfasından)",
-"baslangic": "2024-02-01",
-"bitis": "2026-12-31",
-"kosul": "Kuveyt Türk Mobil'den müşteri olanlara. Hediyenin dağılımı ve harcama/ürün şartları detay sayfasında; sayfa okunamadı. Forum ipucu (DonanımHaber, 2025 tarihli, doğrulanmadı): müşteri olduktan sonra banka (debit) kartıyla yapılan harcamalar ödül için sayılıyor; ödül gelmezse fiziki kartla market alışverişi öneriliyor.",
-"teyitsiz": true,
-"uygunluk": "yeni-musteri",
-"link": "https://www.kuveytturk.com.tr/en/campaigns/campaign-individual/become-a-customer-campaign/total-of-try-6000-gift-for-those-who-become-kuveyt-turk-customers-via-mobile",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "e19ed4d896",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "bankalar",
-"ka": [
-"kuveyt turk"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "Kuveyt Türk",
 "kampanya": "Kuveyt Türk Campus'a katılana toplam 7.250 TL ödül",
 "tur": "yeni müşteri bonusu",
 "fayda": "Toplam 7.250 TL ödül (referans kodu, kart harcaması ve ilk e-ticaret alışverişi alt kampanyalarıyla)",
@@ -3619,6 +3575,26 @@
 "kuveyt turk"
 ],
 "eklenme": "2026-11-26"
+},
+{
+"kurum": "Kuveyt Türk",
+"kampanya": "Mobilden Kuveyt Türklü olanlara toplam 6.000 TL",
+"tur": "yeni müşteri bonusu",
+"fayda": "500 TL iade + davetlere 5.000 TL + fatura talimatına 500 TL",
+"baslangic": "2024-02-01",
+"bitis": "2026-12-31",
+"kosul": "Mobil veya Self Nokta'dan bireysel müşteri olma",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"uygunlukMetni": "Yeni müşteri şartı",
+"link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/musteri-ol-kampanyalari/mobilden-kuveyt-turklu-olanlara-toplamda-6000-tl-hediye",
+"oneCikan": false,
+"id": "58d418ee27",
+"eklenme": "2026-11-16",
+"alan": "baslangic",
+"ka": [
+"kuveyt turk"
+]
 },
 {
 "kurum": "Kuveyt Türk",
@@ -6262,6 +6238,29 @@
 "ziraat bankasi bankkart"
 ],
 "eklenme": "2026-11-23"
+},
+{
+"kurum": "Ziraat Bankası",
+"kampanya": "Ziraat Mobil'den müşteri ol: 5.000 TL'ye kadar Jest Lira + faizsiz taksitli nakit avans",
+"tur": "yeni müşteri bonusu",
+"fayda": "2.500 TL+ her alışverişe 250, 5.000 TL+ her alışverişe 500 Jest Lira (toplam 5.000 TL); ek olarak %0 faizli 25.000 TL'ye kadar taksitli nakit avans (2–3 taksit, 1 kez)",
+"baslangic": "2026-07-01",
+"bitis": "2026-12-31",
+"kosul": "Resmi sayfadan teyitli: yalnız Ziraat Mobil'den uzaktan ilk kez müşteri olup Bankkart KREDİ kartı başvurusu onaylananlar (Başak/Business/Ücretsiz hariç). Jest Lira için tek seferde min. 2.500 TL Bankkart POS harcaması; alışverişten önce Bankkart Mobil'den katılım. Banka kartıyla olmaz.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://www.ziraatbank.com.tr/tr/kampanyalar/ziraat-mobil-musteri-avantajlar",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "59426789a5",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"bankkart",
+"ziraat bankasi",
+"ziraat bankasi bankkart"
+],
+"eklenme": "2026-11-16"
 },
 {
 "kurum": "Ziraat Bankası",
