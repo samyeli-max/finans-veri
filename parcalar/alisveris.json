@@ -1560,6 +1560,24 @@
     "seyahat",
     "etstur"
    ]
+  },
+  {
+   "kurum": "Akbank",
+   "kampanya": "Bilet.com'da 10.000 TL+ otel alışverişine 2.500 TL indirim (Akbank Mobil kodu)",
+   "tur": "indirim",
+   "fayda": "2.500 TL (10.000 TL ve üzeri otel rezervasyonu)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Akbank Mobil'den alınan tek kullanımlık kodu bilet.com otel aramasında 'İndirim Kodu' alanına gir. Kişi başı bir kod; diğer kampanyalarla birleşmez; banka limit dolunca durdurabilir. Kart türü sayfada belirtilmemiş.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.akbank.com/kampanyalar/biletcom-otel-indirimi-akbank-mobilde",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "biletcom"
+   ]
   }
  ]
 }

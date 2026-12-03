@@ -143,6 +143,34 @@
 },
 {
 "kurum": "Akbank",
+"kampanya": "Bilet.com'da 10.000 TL+ otel alışverişine 2.500 TL indirim (Akbank Mobil kodu)",
+"tur": "indirim",
+"fayda": "2.500 TL (10.000 TL ve üzeri otel rezervasyonu)",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Akbank Mobil'den alınan tek kullanımlık kodu bilet.com otel aramasında 'İndirim Kodu' alanına gir. Kişi başı bir kod; diğer kampanyalarla birleşmez; banka limit dolunca durdurabilir. Kart türü sayfada belirtilmemiş.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.akbank.com/kampanyalar/biletcom-otel-indirimi-akbank-mobilde",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"biletcom",
+"seyahat"
+],
+"id": "520274da46",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"akbank",
+"akbank axess",
+"axess",
+"wings"
+],
+"eklenme": "2026-12-03"
+},
+{
+"kurum": "Akbank",
 "kampanya": "Akbanklı yakınlarını otomatik fatura talimatına davet et: kişi başı 900 TL'ye varan chip-para",
 "tur": "arkadaşını getir",
 "fayda": "Davet edilen her Akbanklı yakının fatura talimatı için seviyeye göre 300/600/900 TL chip-para + 300 skor puanı; seviye başına en fazla 3 kişi, toplam 5.400 TL'ye kadar",
