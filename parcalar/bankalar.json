@@ -2830,6 +2830,42 @@
     "flo",
     "hotic"
    ]
+  },
+  {
+   "kurum": "İş Bankası",
+   "kampanya": "Mobilya alışverişine 2.000 TL'ye varan MaxiPuan (Aralık)",
+   "tur": "puan",
+   "fayda": "En fazla 2.000 TL MaxiPuan",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "İşCep veya Maximum Mobil'den katıl, Maximum Kart ile öde. Bankamatik (banka kartı) geçerliliği sayfada net değil; katılmadan önce İşCep'te kontrol et. Aynı sayfada IKEA'da 20.000 TL+ alışverişe 9 taksit ve Yatsan'da 6 taksit (kredi kartı) da var.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.isbank.com.tr/kampanyalar/dekorasyon-mobilya-kampanyalari",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "tum-harcamalar",
+    "ikea"
+   ]
+  },
+  {
+   "kurum": "Akbank",
+   "kampanya": "Üniversiteli Akbanklı: Steam ve Epic Games harcamalarına %50 iade",
+   "tur": "cashback",
+   "fayda": "%50, aylık en fazla 100 TL",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "18–26 yaş öğrenci, Üniversiteli Akbanklı programına Akbank Mobil'den katılım. Akbank Kart/Axess/Wings geçerli; ödeme platformun kendi site/uygulamasından (uygulama mağazası hariç). İade izleyen ayın ilk 10 iş gününde.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.akbank.com/kampanyalar/oyun-platformlari-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence",
+    "steam"
+   ]
   }
  ]
 }
