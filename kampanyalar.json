@@ -529,7 +529,7 @@
 "baslangic": "2026-11-09",
 "bitis": "2026-12-31",
 "kosul": "Vakıf Katılım Mobil'i indir, uzaktan müşteri olurken davet/kampanya kodu alanına HB500 (Hepsiburada, 09.11–31.12.2026) ya da BİM (06.11–31.12.2026) yaz; çek SMS ile gelir, kişi başı 1 kez. Hepsiburada çeki yalnız Hepsiburada satıcılı ürünlerde (altın, takı, dijital hariç), bölünerek kullanılabilir. BİM çeki 16 haneli kod + 4 haneli şifre, tüm BİM'lerde (kontör hariç), kazanıldıktan 1 ay sonra geçersiz.",
-"teyitsiz": true,
+"teyitsiz": false,
 "uygunluk": "yeni-musteri",
 "link": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/vakif-katilimli-olanlara-hepsiburadadan-500-tl-hediye-ceki",
 "oneCikan": true,
@@ -1064,6 +1064,55 @@
 "getir"
 ],
 "eklenme": "2026-11-26"
+},
+{
+"kurum": "Paycell",
+"kampanya": "Paycell Kart'la uygulama mağazası (store) harcamasına 100 TL nakit iade",
+"tur": "cashback",
+"fayda": "100 TL nakit iade",
+"baslangic": null,
+"bitis": "2026-12-15",
+"kosul": "Paycell Kart (ön ödemeli) ile App Store/Google Play gibi store harcaması; alt limit liste sayfasında yok.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.paycell.com.tr/kampanyalar/paycell-kartla-store-harcamana-100-tl-nakit-iade",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"eglence"
+],
+"id": "e94e3b5218",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"paycell"
+],
+"eklenme": "2026-12-03"
+},
+{
+"kurum": "Paycell",
+"kampanya": "Paycell Sticker Kart harcamalarına %20, 300 TL'ye kadar nakit iade",
+"tur": "cashback",
+"fayda": "%20 nakit iade, en fazla 300 TL",
+"baslangic": null,
+"bitis": "2026-12-15",
+"kosul": "Paycell Sticker Kart ile temassız harcama (Sticker Kart'ın uygulamada aktive edilmesi gerekir; kart ücreti iadesi ayrı kampanya).",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.paycell.com.tr/kampanyalar/sticker-kart-ile300-tl-nakit-iade",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"tum-harcamalar"
+],
+"id": "468f96db34",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"paycell"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "Qumpara",
@@ -4300,6 +4349,30 @@
 "paycell"
 ],
 "eklenme": "2026-12-01"
+},
+{
+"kurum": "Paycell",
+"kampanya": "Paycell'de fatura talimatlarına 300 TL'ye varan nakit iade",
+"tur": "cashback",
+"fayda": "300 TL'ye varan nakit iade",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Paycell uygulamasında fatura talimatı verme; talimat sayısı/tutar kademeleri liste sayfasında yazmıyor, detay sayfasından kontrol edilmeli.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.paycell.com.tr/kampanyalar/fatura-talimatlarina-nakit-iade-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"fatura"
+],
+"id": "9364ee489e",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"paycell"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "Paycell",
