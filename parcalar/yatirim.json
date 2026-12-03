@@ -1,6 +1,6 @@
 {
  "alan": "yatirim",
- "tarih": "2026-11-25",
+ "tarih": "2026-12-03",
  "kampanyalar": [
   {
    "kurum": "Stablex",
@@ -1483,6 +1483,21 @@
    "link": "https://www.osmanlimenkul.com.tr/finansal-planlama/hesap-acilis-islemleri/ucret-ve-komisyonlar",
    "oneCikan": false,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "Binance TR",
+   "kampanya": "Altın Cuma: ilk kripto alımında 1.000 TL dijital hediye çeki",
+   "tur": "kripto bonus",
+   "fayda": "Kampanya döneminde ilk uygun kripto alımında 1.000 TL değerinde dijital hediye çeki (daha önce işlem yapmış kullanıcılara Altın Endeksli Kripto Varlıklar menüsünden ilk alımda 300 TL)",
+   "baslangic": "2026-11-23",
+   "bitis": "2026-12-14",
+   "kosul": "\"Etkinliğe katıl\" butonuna basmak zorunlu (katılım öncesi işlemler sayılmaz); 18+ bireysel hesap; 1.000 TL grubu: kampanya öncesi kripto işlemi yapmamış mevcut kullanıcılar ve dönemde üye olanlar; ödül 12.01.2027'ye kadar Ödül Merkezi'ne tanımlanır, çek 12.02.2027'ye kadar kullanılır; nakde çevrilemez; asgari alım tutarı sayfada yok",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.binance.tr/tr/blog/gelişmeler/binance-tr-altın-cuma-kampanyası-1744",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": []
   }
  ]
 }

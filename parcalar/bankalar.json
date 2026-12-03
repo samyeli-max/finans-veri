@@ -1,6 +1,6 @@
 {
  "alan": "bankalar",
- "tarih": "2026-11-26",
+ "tarih": "2026-12-03",
  "kampanyalar": [
   {
    "kurum": "Kuveyt Türk",
@@ -2429,6 +2429,202 @@
    "teyitsiz": true,
    "uygunluk": "kontrol",
    "link": "https://www.hayhay.com/Kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "carrefoursa"
+   ]
+  },
+  {
+   "kurum": "Ziraat Bankası",
+   "kampanya": "Yeni Yıl Alışverişlerinize Toplam 3.000 TL Jest Lira",
+   "tur": "puan",
+   "fayda": "5.000 TL ve üzeri tek alışverişte 500 TL Jest Lira, toplam en fazla 3.000 TL",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Önce Bankkart Mobil / bankkart.com.tr / SMS ile katılım şart; yalnız bireysel Bankkart kredi kartı (Jest, Prestij, Prestij Plus, Genç); giyim, ayakkabı, oyuncak, kozmetik, ev tekstili (e-ticaret dahil)",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.bankkart.com.tr/kampanyalar/diger-kampanyalar/yeni-yil-alisverislerinize-toplam-3000-tl-jest-lira",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "eticaret"
+   ]
+  },
+  {
+   "kurum": "Ziraat Bankası",
+   "kampanya": "Pegasus'ta 1.000 TL Jest Lira",
+   "tur": "puan",
+   "fayda": "4.000 TL ve üzeri harcamada 400 TL, 10.000 TL ve üzeri harcamada 1.000 TL Jest Lira (müşteri başına bir kez)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Katılım şart; yalnız bireysel Bankkart kredi kartı (Jest, Prestij, Genç); sadece Pegasus'ta Bankkart POS ile, bilet aracı firmalardan alınan biletler hariç",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/pegasusta-1000-tl-jest-lira",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "pegasus"
+   ]
+  },
+  {
+   "kurum": "Ziraat Bankası",
+   "kampanya": "Shell'de 550 TL Jest Lira",
+   "tur": "puan",
+   "fayda": "Farklı günlerde tek seferde 1.650 TL ve üzeri 4. akaryakıt/otogaz alışverişinde 550 TL Jest Lira (müşteri başına bir kez)",
+   "baslangic": "2026-11-16",
+   "bitis": "2026-12-31",
+   "kosul": "Bankkart Jest, Genç, Prestij: kredi kartı VEYA banka kartı özelliğiyle katılabilir; Bankkart Mobil, bankkart.com.tr veya 4757'ye SHELL yazarak SMS ile katılım; Jest Lira 7 Ocak 2027'de yüklenir",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.bankkart.com.tr/kampanyalar/akaryakit/shellde-550-tl-jest-lira",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "akaryakit",
+    "shell"
+   ]
+  },
+  {
+   "kurum": "Ziraat Bankası",
+   "kampanya": "TKPAY Cüzdan Yüklemenize 1.250 TL Jest Lira ve 1.250 TL TK Para",
+   "tur": "puan",
+   "fayda": "Farklı günlerde tek seferde her 5.000 TL ve üzeri TKPAY cüzdan yüklemesinde 250 TL Jest Lira + 250 TL TK Para; toplam en fazla 1.250 TL Jest Lira + 1.250 TL TK Para",
+   "baslangic": "2026-11-01",
+   "bitis": "2026-12-31",
+   "kosul": "Katılım şart; yalnız bireysel Bankkart kredi kartı (Jest, Prestij, Prestij Plus, Genç); müşteri başına bir kez; TK Para takip eden ayın 15. iş gününe kadar yüklenir",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/tkpayde-cuzdan-yuklemenize-1250-tl-jest-lira-ve-1250-tl-tk-para",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "tkpay"
+   ]
+  },
+  {
+   "kurum": "Ziraat Bankası",
+   "kampanya": "Monster'da 10.000 TL Jest Lira ve 6 Taksit",
+   "tur": "puan",
+   "fayda": "50.000-99.999 TL tek alışverişte 5.000 TL, 100.000 TL ve üzerinde 10.000 TL Jest Lira; ayrıca 60.000 TL'ye kadar 3, 60.000 TL üstü 6 taksit",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Katılım şart; yalnız bireysel Bankkart kredi kartı; Monster Notebook mağazası veya monsternotebook.com.tr; müşteri başına bir kez; Jest Lira 1 Ocak 2027'de yüklenir",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.bankkart.com.tr/kampanyalar/elektronik-ve-telekomunikasyon/monsterda-10000-tl-jest-lira-ve-6-taksit",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "monster"
+   ]
+  },
+  {
+   "kurum": "Ziraat Bankası",
+   "kampanya": "Hava Yolu Bilet Alımınızda 6.000 TL Jest Lira",
+   "tur": "puan",
+   "fayda": "6.000 TL'ye varan Jest Lira (harcama eşikleri okunamadı)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Koşullar okunamadı (liste sayfasında yalnız ad ve bitiş tarihi var); Bankkart kampanyalarında genelde katılım gerekir, kart türünü linkten kontrol et",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/hava-yolu-bilet-aliminizda-6000-tl-jest-lira",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat"
+   ]
+  },
+  {
+   "kurum": "Ziraat Bankası",
+   "kampanya": "Hava Yolu Bilet Alımınızda 1.500 TL Jest Lira",
+   "tur": "puan",
+   "fayda": "1.500 TL'ye varan Jest Lira (harcama eşikleri okunamadı)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Koşullar okunamadı (liste sayfasında yalnız ad ve bitiş tarihi var); kart türünü linkten kontrol et",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/hava-yolu-bilet-aliminizda-1500-tl-jest-lira",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat"
+   ]
+  },
+  {
+   "kurum": "Ziraat Bankası",
+   "kampanya": "Türk Hava Yolları'nda 6 Taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "THY biletlerinde 6 taksit",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Koşullar okunamadı (liste sayfasında yalnız ad ve bitiş tarihi var); Bankkart kredi kartı gerekir diye varsayma, linkten kontrol et",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/turk-hava-yollarinda-6-taksit",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "thy"
+   ]
+  },
+  {
+   "kurum": "Hayhay",
+   "kampanya": "Akaryakıt harcamana %4 nakit iade (Petrol Ofisi)",
+   "tur": "cashback",
+   "fayda": "Petrol Ofisi'nde benzin, motorin ve dizel alımlarında %4 nakit iade (üst limit okunamadı)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Uygulamaya kayıtlı kredi kartıyla ödeme; akaryakıt kartı başvurusu ve plaka kaydı gerekir; LPG'li araçlar hariç; sayfada tarih yok",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.hayhay.com/kampanyalar/akaryakit-harcamana-4-nakit-iade",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "akaryakit",
+    "petrol ofisi"
+   ]
+  },
+  {
+   "kurum": "Hayhay",
+   "kampanya": "FLO'da anında %10 nakit iade",
+   "tur": "cashback",
+   "fayda": "%10 anında nakit iade, TL olarak Hayhay cüzdanına yüklenir (üst limit okunamadı)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Yalnız uygulamadan \"Kampanyadan Yararlan\" ile oluşturulan QR kodla, fiziksel mağazada; ödeme yöntemi (kart/bakiye) belirtilmemiş; sayfada tarih yok",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.hayhay.com/kampanyalar/flo-alisverislerinde-aninda-10-nakit-iade",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "flo"
+   ]
+  },
+  {
+   "kurum": "Hayhay",
+   "kampanya": "CarrefourSA harcamalarına anında %5 cüzdana iade",
+   "tur": "cashback",
+   "fayda": "%5 anında Hayhay cüzdanına iade (üst limit okunamadı)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kasada uygulamadaki QR kod/şifre gösterilip ödeme iWallet üzerinden yapılır (bakiye yüklenerek olduğu anlaşılıyor); başka kampanyalarla birleşmez; sayfada tarih yok",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.hayhay.com/kampanyalar/carrefoursa-harcamalarina-aninda-5-cuzdana-iade",
    "oneCikan": false,
    "kaynak": "resmi",
    "etiketler": [
