@@ -1,6 +1,6 @@
 {
  "alan": "fintech",
- "tarih": "2026-12-01",
+ "tarih": "2026-12-03",
  "kampanyalar": [
   {
    "kurum": "Paycell",
@@ -1280,6 +1280,171 @@
    "etiketler": [
     "seyahat",
     "thy"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "Amazon Prime / Prime Video harcamasında %20 nakit iade",
+   "tur": "cashback",
+   "fayda": "%20 anında nakit iade (üst limit okunamadı)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Getir Finans hesap kartıyla yapılan Amazon Prime harcaması; yeni müşteri şartı belirtilmemiş",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.getirfinans.com/kampanyalar/prime-video-nakit-iade/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "eglence",
+    "amazon",
+    "prime video"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "Spotify harcamasında %20 nakit iade",
+   "tur": "cashback",
+   "fayda": "%20 anında nakit iade (üst limit okunamadı)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Getir Finans hesap kartıyla yapılan Spotify harcaması; yeni müşteri şartı belirtilmemiş",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.getirfinans.com/kampanyalar/spotify-nakit-iade/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "eglence",
+    "spotify"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "ChatGPT / Claude harcamasında %20 nakit iade",
+   "tur": "cashback",
+   "fayda": "%20 anında nakit iade (üst limit okunamadı)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Getir Finans hesap kartıyla yapılan ChatGPT veya Claude harcaması; yeni müşteri şartı belirtilmemiş",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.getirfinans.com/kampanyalar/chatgpt-claude-nakit-iade/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "chatgpt",
+    "claude"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "Hesap kartıyla fiziksel harcamalarda %1 nakit iade",
+   "tur": "cashback",
+   "fayda": "Tüm fiziksel harcamalarda anında %1 nakit iade (üst limit okunamadı)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Getir Finans hesap kartı; yalnız fiziksel (kartlı) harcamalar",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.getirfinans.com/kampanyalar/hesap-kart-nakit-iade/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "tum-harcamalar"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "S Sport Plus ilk ay ücretsiz (ssplus kodu)",
+   "tur": "ücretsiz hizmet",
+   "fayda": "S Sport Plus'ı ilk ay ücretsiz izleme",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "\"ssplus\" kodu ile; yeni abonelik varsayımıyla, ayrıntı okunamadı",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.getirfinans.com/kampanyalar/ssport/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "eglence"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "Samsonite'ta peşin fiyatına 6 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "Peşin fiyatına 6 taksit",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Kart türü ve katılım koşulu listede belirtilmemiş",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.getirfinans.com/kampanyalar/samsonite-taksit/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "samsonite"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "Under Armour'da peşin fiyatına 6 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "Peşin fiyatına 6 taksit",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Kart türü ve katılım koşulu listede belirtilmemiş",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.getirfinans.com/kampanyalar/under-armour-taksit/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "under armour"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "Mavi'de peşin fiyatına 6 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "Peşin fiyatına 6 taksit",
+   "baslangic": null,
+   "bitis": "2027-02-28",
+   "kosul": "Kart türü ve katılım koşulu listede belirtilmemiş",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.getirfinans.com/kampanyalar/mavi-taksit/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "mavi"
+   ]
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "Massimo Dutti'de peşin fiyatına 6 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "Peşin fiyatına 6 taksit (mağazalarda)",
+   "baslangic": null,
+   "bitis": "2027-01-31",
+   "kosul": "Kart türü ve katılım koşulu listede belirtilmemiş",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.getirfinans.com/kampanyalar/massimo-dutti-pesin-fiyatina-taksit/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "massimo dutti"
    ]
   }
  ]

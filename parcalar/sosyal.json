@@ -1,6 +1,6 @@
 {
  "alan": "sosyal",
- "tarih": "2026-11-25",
+ "tarih": "2026-12-03",
  "kampanyalar": [
   {
    "kurum": "İş Bankası",
@@ -3862,6 +3862,41 @@
    ],
    "baslangic": null,
    "oneCikan": false
+  },
+  {
+   "kurum": "ON Dijital Bankacılık",
+   "kampanya": "ON Maximum Kart ile harca, 1.000 TL iade",
+   "tur": "cashback",
+   "fayda": "1.000 TL iade (harcama eşiği okunamadı)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Enuygun Finans listesinde kredi kartı kampanyası olarak geçiyor; tarih ve koşullar detay sayfasından okunamadı",
+   "teyitsiz": true,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.enuygunfinans.com/kampanyalar/kredi-karti/on-maximum-kartla-harca-1000-tl-iade-firsati/",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "tum-harcamalar"
+   ]
+  },
+  {
+   "kurum": "Garanti BBVA",
+   "kampanya": "Garanti Bonus dijital harcama kampanyaları (3 adet, toplam 1.800 TL)",
+   "tur": "puan",
+   "fayda": "3 kampanya, toplamda 1.800 TL'ye kadar bonus (kişiye özel olabilir)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Forum paylaşımı (ekran görüntüleri); bazıları kişiye özel; yorumlara göre Netflix/Steam gibi dijital harcamalarda bonus, bir kullanıcı 31 Aralık 2026 diyor; resmi koşul ve kart türü doğrulanamadı, Garanti BBVA uygulamasından kontrol et",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://forum.donanimarsivi.com/konu/garanti-bonus-kampanyasi-3-adet-toplam-1800tl.1276380/",
+   "oneCikan": false,
+   "kaynak": "forum",
+   "etiketler": [
+    "abonelik",
+    "eglence"
+   ]
   }
  ]
 }
