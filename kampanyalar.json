@@ -7422,6 +7422,27 @@
 "eklenme": "2026-12-03"
 },
 {
+"kurum": "Aile ve Sosyal Hizmetler Bakanlığı",
+"kampanya": "Devlet desteği: Sosyal yardım programları (yaşlı/engelli aylığı, işe başlama yardımı, elektrik-doğalgaz desteği) ve e-Devlet ödeme sorgulama",
+"tur": "diğer",
+"fayda": "Örn. 2026: 65 yaş aylığı 7.257,36 TL/ay; engelli aylığı 5.793,31–8.689,97 TL/ay; işe başlama yardımı 11.010 TL (tek sefer); vefat yardımı 5.018,72 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: devlet-vergi | Çoğu gelir/ihtiyaç koşuluna bağlı (Sosyal Yardımlaşma ve Dayanışma Vakfı başvurusu). Alınan ödemeler e-Devlet'te 'Sosyal ve Ekonomik Destek Ödeme Bilgileri Sorgulama' ekranından görülür.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.aile.gov.tr/btgmd/e-hizmetler-yeni/sosyal-ve-ekonomik-destek-odeme-bilgileri-sorgulama/",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "68917a4877",
+"uygunlukMetni": "Kontrol et",
+"alan": "ekgelir",
+"ka": [
+"aile ve sosyal hizmetler bakanligi"
+],
+"eklenme": "2026-12-03"
+},
+{
 "kurum": "Akbank",
 "kampanya": "Mobilin Akbanklısı ile ücretsiz YouTube üyeliği",
 "tur": "ücretsiz hizmet",
