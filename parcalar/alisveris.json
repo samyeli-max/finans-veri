@@ -1729,6 +1729,24 @@
     "eticaret",
     "steam"
    ]
+  },
+  {
+   "kurum": "MediaMarkt",
+   "kampanya": "Uygulamadan MediaMarkt CLUB'a yeni üye olana 100 TL kupon",
+   "tur": "yeni müşteri bonusu",
+   "fayda": "100 TL alışveriş kuponu (+ doğum gününde 2.000 CLUB puanı)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "MediaMarkt uygulamasından ilk kez CLUB üyeliği; kart şartı yok; kupon alt limiti ve süresi uygulamada yazar. Aralık ayında CLUB üyelerine puan çekilişi de duyuruluyor.",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.mediamarkt.com.tr/tr/specials/download-app",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "mediamarkt"
+   ]
   }
  ]
 }
