@@ -6785,6 +6785,31 @@
 "eklenme": "2026-11-26"
 },
 {
+"kurum": "ETS Tur",
+"kampanya": "Yurt dışı turlarda ETS avantajı (indirim)",
+"tur": "indirim",
+"fayda": "Yurt dışı turlarda indirim (oran sayfada)",
+"baslangic": null,
+"bitis": "2027-01-04",
+"kosul": "Seçili yurt dışı turlarında; ayrıntı kampanya sayfasında.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.etstur.com/Kampanyalar/Yurt-Disi-Turlarda-indirim",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"etstur",
+"seyahat"
+],
+"id": "2d96a88f5a",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"ets tur"
+],
+"eklenme": "2026-12-03"
+},
+{
 "kurum": "Turkcell",
 "kampanya": "Salla Kazan: her hafta ücretsiz hediye internet",
 "tur": "ücretsiz hizmet",
@@ -8678,6 +8703,81 @@
 "eklenme": "2026-11-26"
 },
 {
+"kurum": "ETS Tur",
+"kampanya": "Termal otellerde 1.500 TL'ye varan indirim kuponu",
+"tur": "indirim",
+"fayda": "1.500 TL'ye varan kupon",
+"baslangic": null,
+"bitis": null,
+"kosul": "Seçili termal otellerde kupon; kart şartı ve son tarih kampanya sayfasında.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.etstur.com/Kampanyalar/Termal-Otellerde-Indirim-Firsati",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"etstur",
+"seyahat"
+],
+"id": "61ca7d39f0",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"ets tur"
+],
+"eklenme": "2026-12-03"
+},
+{
+"kurum": "ETS Tur",
+"kampanya": "Erken rezervasyonda %50'ye varan indirim",
+"tur": "indirim",
+"fayda": "%50'ye varan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Seçili otellerde erken rezervasyon; esnek ödeme (%50 şimdi, kalanı tatilden önce) seçeneği var.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.etstur.com/Kampanyalar/Erken-Rezervasyon-Basladi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"etstur",
+"seyahat"
+],
+"id": "8de03ca0b2",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"ets tur"
+],
+"eklenme": "2026-12-03"
+},
+{
+"kurum": "ETS Tur",
+"kampanya": "Aroya Cruises turlarında 2. misafir ücretsiz",
+"tur": "indirim",
+"fayda": "İkinci kişi ücretsiz",
+"baslangic": null,
+"bitis": null,
+"kosul": "Seçili Aroya Cruises turları; ayrıntı ve tarih kampanya sayfasında.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.etstur.com/Kampanyalar/Aroya-Cruises-ile-2.-Misafir-Icin-Ucretsiz-Tur-Firsati",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"etstur",
+"seyahat"
+],
+"id": "f342867ac6",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"ets tur"
+],
+"eklenme": "2026-12-03"
+},
+{
 "kurum": "Fiverr",
 "kampanya": "Fiverr Affiliates: yeni alıcı getirene ilk siparişin %25'i + 12 ay %10 gelir payı",
 "tur": "arkadaşını getir",
@@ -8987,7 +9087,7 @@
 "kampanya": "Pieverse (PIEVERSE) Airdrop etkinliği – 500.000 TRY ödül havuzu",
 "tur": "kripto bonus",
 "fayda": "500.000 TRY ödül havuzundan pay",
-"baslangic": null,
+"baslangic": "2026-12-01",
 "bitis": null,
 "kosul": "Resmi etkinlik listesinde en üstte ('18 saat önce', yaklaşık 24.11.2026); görev, bitiş ve kişi başı tutar okunamadı (duyuru sayfası robots.txt nedeniyle kapalı); yalnız spot görevler dikkate alınmalı",
 "teyitsiz": true,
@@ -9004,6 +9104,29 @@
 "gatetr"
 ],
 "eklenme": "2026-11-25"
+},
+{
+"kurum": "Gate TR",
+"kampanya": "Süper Cuma, Süper Fırsatlar – 500.000 TRY ödül havuzu",
+"tur": "kripto bonus",
+"fayda": "500.000 TRY ödül havuzu (kişi başı pay koşullara bağlı)",
+"baslangic": "2026-11-26",
+"bitis": null,
+"kosul": "Koşullar ve bitiş tarihi duyuru sayfasında; detay sayfası otomatik okunamadı.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.gate.tr/tr/announcements/article/103010",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "5b31488143",
+"uygunlukMetni": "Kontrol et",
+"alan": "yatirim",
+"ka": [
+"gate kripto varlik alim satim platformu as",
+"gate tr",
+"gatetr"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "Getir",
@@ -9261,6 +9384,70 @@
 "giyim"
 ],
 "id": "bdc379f684",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"hahay",
+"hayhay",
+"hayhay aktif bank"
+],
+"eklenme": "2026-12-03"
+},
+{
+"kurum": "Hayhay",
+"kampanya": "Mudo, Journey, Tuğba ve Madame Coco'da anında %4–%5 cüzdana iade",
+"tur": "cashback",
+"fayda": "Mudo/Mudo Concept %4; Journey, Tuğba, Madame Coco %5 anında cüzdana iade",
+"baslangic": null,
+"bitis": null,
+"kosul": "Hayhay cüzdan/kartla ödeme; kampanya sayfalarında tarih ve üst sınır belirtilmemiş, uygulamadan kontrol et.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.hayhay.com/Kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim",
+"journey",
+"madamecoco",
+"market",
+"mudo",
+"tugba"
+],
+"id": "7c5d95a05d",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"hahay",
+"hayhay",
+"hayhay aktif bank"
+],
+"eklenme": "2026-12-03"
+},
+{
+"kurum": "Hayhay",
+"kampanya": "Kiğılı, U.S. Polo, İpekyol, Koton, Network, Jack & Jones, Hotiç ve 15+ markada anında %10 cüzdana iade",
+"tur": "cashback",
+"fayda": "%10 anında cüzdana iade",
+"baslangic": null,
+"bitis": null,
+"kosul": "Hayhay cüzdan/kartla ödeme. Markalar: Abdullah Kiğılı, Etichet Sport, Damat Tween, D'S Damat, Gencallar, INSTREET, Pierre Cardin, Kiğılı, U.S. Polo Assn., Ayakkabı Dünyası, İpekyol, Cacharel, Twist, Network, FLO, Divarese, Hatemoğlu, Koton, Jack & Jones, Hotiç, Paulmark, İmza. Tarih/üst sınır sayfada yok.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.hayhay.com/Kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"flo",
+"giyim",
+"hotic",
+"ipekyol",
+"kigili",
+"koton",
+"network",
+"uspolo"
+],
+"id": "a3cb41dc0a",
 "uygunlukMetni": "Kontrol et",
 "alan": "bankalar",
 "ka": [

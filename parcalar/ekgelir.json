@@ -1485,6 +1485,20 @@
    "link": "https://www.fiverr.com/partnerships/affiliates",
    "oneCikan": false,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "Allianz",
+   "kampanya": "Davet Et Kazan: getirdiğin her yeni sağlık sigortası müşterisine 1.000 TL Sağlıklı Puan",
+   "tur": "arkadaşını getir",
+   "fayda": "Her yeni müşteri için 1.000 TL değerinde Sağlıklı Puan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Davet eden mevcut Allianz sağlık sigortası müşterisi olmalı; puan Allianz'ım uygulamasında.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.allianz.com.tr/tr_TR/faaliyetlerimiz/kampanyalar/davet-et-kazan.html",
+   "oneCikan": false,
+   "kaynak": "resmi"
   }
  ]
 }

@@ -2784,6 +2784,52 @@
     "abonelik",
     "x"
    ]
+  },
+  {
+   "kurum": "Hayhay",
+   "kampanya": "Mudo, Journey, Tuğba ve Madame Coco'da anında %4–%5 cüzdana iade",
+   "tur": "cashback",
+   "fayda": "Mudo/Mudo Concept %4; Journey, Tuğba, Madame Coco %5 anında cüzdana iade",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Hayhay cüzdan/kartla ödeme; kampanya sayfalarında tarih ve üst sınır belirtilmemiş, uygulamadan kontrol et.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.hayhay.com/Kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "market",
+    "mudo",
+    "journey",
+    "tugba",
+    "madamecoco"
+   ]
+  },
+  {
+   "kurum": "Hayhay",
+   "kampanya": "Kiğılı, U.S. Polo, İpekyol, Koton, Network, Jack & Jones, Hotiç ve 15+ markada anında %10 cüzdana iade",
+   "tur": "cashback",
+   "fayda": "%10 anında cüzdana iade",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Hayhay cüzdan/kartla ödeme. Markalar: Abdullah Kiğılı, Etichet Sport, Damat Tween, D'S Damat, Gencallar, INSTREET, Pierre Cardin, Kiğılı, U.S. Polo Assn., Ayakkabı Dünyası, İpekyol, Cacharel, Twist, Network, FLO, Divarese, Hatemoğlu, Koton, Jack & Jones, Hotiç, Paulmark, İmza. Tarih/üst sınır sayfada yok.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.hayhay.com/Kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "kigili",
+    "uspolo",
+    "ipekyol",
+    "koton",
+    "network",
+    "flo",
+    "hotic"
+   ]
   }
  ]
 }

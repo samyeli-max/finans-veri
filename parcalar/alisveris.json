@@ -1488,6 +1488,78 @@
     "yeme",
     "yemeksepeti"
    ]
+  },
+  {
+   "kurum": "ETS Tur",
+   "kampanya": "Termal otellerde 1.500 TL'ye varan indirim kuponu",
+   "tur": "indirim",
+   "fayda": "1.500 TL'ye varan kupon",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Seçili termal otellerde kupon; kart şartı ve son tarih kampanya sayfasında.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.etstur.com/Kampanyalar/Termal-Otellerde-Indirim-Firsati",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "etstur"
+   ]
+  },
+  {
+   "kurum": "ETS Tur",
+   "kampanya": "Yurt dışı turlarda ETS avantajı (indirim)",
+   "tur": "indirim",
+   "fayda": "Yurt dışı turlarda indirim (oran sayfada)",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "kosul": "Seçili yurt dışı turlarında; ayrıntı kampanya sayfasında.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.etstur.com/Kampanyalar/Yurt-Disi-Turlarda-indirim",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "etstur"
+   ]
+  },
+  {
+   "kurum": "ETS Tur",
+   "kampanya": "Erken rezervasyonda %50'ye varan indirim",
+   "tur": "indirim",
+   "fayda": "%50'ye varan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Seçili otellerde erken rezervasyon; esnek ödeme (%50 şimdi, kalanı tatilden önce) seçeneği var.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.etstur.com/Kampanyalar/Erken-Rezervasyon-Basladi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "etstur"
+   ]
+  },
+  {
+   "kurum": "ETS Tur",
+   "kampanya": "Aroya Cruises turlarında 2. misafir ücretsiz",
+   "tur": "indirim",
+   "fayda": "İkinci kişi ücretsiz",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Seçili Aroya Cruises turları; ayrıntı ve tarih kampanya sayfasında.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.etstur.com/Kampanyalar/Aroya-Cruises-ile-2.-Misafir-Icin-Ucretsiz-Tur-Firsati",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "etstur"
+   ]
   }
  ]
 }
