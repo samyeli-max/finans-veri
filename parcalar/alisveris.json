@@ -1578,6 +1578,24 @@
     "seyahat",
     "biletcom"
    ]
+  },
+  {
+   "kurum": "Spotify",
+   "kampanya": "Deneme üyeliği: Spotify Premium Bireysel ilk 3 ay 0 TL",
+   "tur": "ücretsiz hizmet",
+   "fayda": "3 ay ücretsiz Premium (sonra 115 TL/ay)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Kategori: cekilis | Yalnız daha önce Premium denememiş hesaplar; yalnız Premium Bireysel. Deneme bitmeden iptal etmezsen aylık 115 TL çekilir. Öğrenci planında ilk 1 ay ücretsiz.",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.spotify.com/tr/intro/",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "spotify"
+   ]
   }
  ]
 }
