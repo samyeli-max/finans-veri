@@ -438,14 +438,14 @@
    "kampanya": "Mobilden Vakıf Katılımlı olana Hepsiburada'dan (veya BİM'den) 500 TL hediye çeki",
    "tur": "yeni müşteri bonusu",
    "fayda": "500 TL hediye çeki: Hepsiburada (HB500 kodu) veya BİM (BİM kodu); yalnız biri",
-   "baslangic": "2026-11-06",
+   "baslangic": "2026-11-09",
    "bitis": "2026-12-31",
    "kosul": "Vakıf Katılım Mobil'i indir, uzaktan müşteri olurken davet/kampanya kodu alanına HB500 (Hepsiburada, 09.11–31.12.2026) ya da BİM (06.11–31.12.2026) yaz; çek SMS ile gelir, kişi başı 1 kez. Hepsiburada çeki yalnız Hepsiburada satıcılı ürünlerde (altın, takı, dijital hariç), bölünerek kullanılabilir. BİM çeki 16 haneli kod + 4 haneli şifre, tüm BİM'lerde (kontör hariç), kazanıldıktan 1 ay sonra geçersiz.",
-   "teyitsiz": true,
+   "teyitsiz": false,
    "uygunluk": "yeni-musteri",
    "link": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/vakif-katilimli-olanlara-hepsiburadadan-500-tl-hediye-ceki",
    "oneCikan": true,
-   "kaynak": "forum"
+   "kaynak": "resmi"
   },
   {
    "kurum": "Vakıf Katılım",
