@@ -1733,6 +1733,24 @@
    "etiketler": [
     "ulasim"
    ]
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "Prime Evde İnternet'e (100 Mbps+) yeni geçenlere 3 ay ücretsiz YouTube Premium",
+   "tur": "ücretsiz hizmet",
+   "fayda": "3 ay ücretsiz YouTube Premium",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Yalnız 100 Mbps ve üzeri limitsiz Prime Evde İnternet paketini yeni alanlara; daha önce YouTube Premium/Music denememiş olmak; internet aktivasyonundan sonra 30 gün içinde PRIME YOUTUBE <TCKN> 6262 SMS; 3 ay sonra ücretli devam eder; ayda 2.000 kişiyle sınırlı",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/prime-evde-internet-youtube-premium-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "youtube"
+   ]
   }
  ]
 }
