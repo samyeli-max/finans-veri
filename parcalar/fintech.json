@@ -1751,6 +1751,40 @@
     "abonelik",
     "youtube"
    ]
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "Prime tarifeye yeni gelene 6 ay Muud Premium + 6 ay Tivibu GO Süper + 20 GB Wi-Fi kodu",
+   "tur": "ücretsiz hizmet",
+   "fayda": "6 ay ücretsiz Muud Premium, 6 ay ücretsiz Tivibu GO Süper Paket, Türk Telekom Wi-Fi 20 GB kodu",
+   "baslangic": null,
+   "bitis": "2027-12-31",
+   "kosul": "Prime mobil tarifelere aktivasyon ya da tarife değişikliğiyle yeni gelenlere; Muud ve Tivibu GO'yu ilk kez kullananlara; PRİME DİJİTAL yazıp 5555'e SMS ya da 'Bana Özel'; Tivibu GO kodu en geç 31.01.2027'de aktive edilmeli",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/prime-a-ozel-dijital-servisler",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik"
+   ]
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "Prime Evde İnternet'e (100 Mbps+) 6 ay ücretsiz Tivibu GO Süper Paket",
+   "tur": "ücretsiz hizmet",
+   "fayda": "6 ay ücretsiz Tivibu GO Süper Paket, kişi başı 1 kez",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "100 Mbps ve üzeri limitsiz Prime Evde İnternet müşterilerine (yeni ve mevcut); PRIME TIVIBUGO <TCKN> 6262 SMS (ücretli); kod tivibu.com.tr/aktivasyon-kodu'nda en geç 31.01.2027'de aktive edilir",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/prime-ile-evde-internette-tivibu-go-ayricaligi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik"
+   ]
   }
  ]
 }

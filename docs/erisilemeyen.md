@@ -9,11 +9,9 @@ Haftalık taramada WebFetch ile açılamayan (izin onayı bekleyen, engellenen, 
 07.12.2026 | papara.com | /cashback/yapay-zeka-cashback yine client_error; /en/cashback/gaming-cashback tarihi belirsiz kayıtlı kopyayla açıldı
 07.12.2026 | blog.papara.com | robots.txt okunamadı (kampanya etiketi ve Aralık yazısı)
 07.12.2026 | tosla.com | /kampanyalar robots.txt okunamadı (aramayla bulundu, açılmadı)
-07.12.2026 | ziraatdinamik.com.tr | açılıyor ama kampanya listesi script ile yükleniyor, boş geliyor; forum üzerinden bakıldı
-07.12.2026 | dolap.com | client_error (/satici-ol); aramada kampanya sayfası çıkmadı
-07.12.2026 | infoyatirim.com | onlinehesapac.infoyatirim.com robots.txt okunamadı
+07.12.2026 | dolap.com | 3. tur: /nasil-calisir de client_error; aramada kampanya sayfası çıkmadı
 07.12.2026 | flypgs.com | aramada sonuç çıkmadı (A1 Capital iş birliği sayfası)
-07.12.2026 | fintables.com | client_error (/kampanyalar/herkese-borsa-ile-3-ay-hediye-pro)
+07.12.2026 | fintables.com | 3. tur: /kampanyalar ve /kampanyalar/odeabank-kampanyasi client_error
 07.12.2026 | techolay.net | bu tur denenmedi (önceki: client_error)
 07.12.2026 | technopat.net | robots.txt engeli (yine)
 07.12.2026 | outlier.ai | aramada sonuç çıkmadı
@@ -23,14 +21,13 @@ Haftalık taramada WebFetch ile açılamayan (izin onayı bekleyen, engellenen, 
 07.12.2026 | paycell.com.tr (detay sayfaları) | 2. tur: yeni-yil-hediyelerini-salla-topla ve market 200 TL sayfası client_error; /kampanyalar listesi script ile yükleniyor, boş geliyor
 07.12.2026 | hisse.btcturk.com | bu tur denenmedi (önceki: izin onayı bekledi)
 07.12.2026 | ayricaliklar.btcturk.com | robots.txt okunamadı (BtcTurk Hisse ayrıcalıkları)
-07.12.2026 | chippin.com | 'Request Rejected' (site güvenlik engeli)
-07.12.2026 | money.com.tr | client_error (marka ayrıcalığı detay sayfası)
-07.12.2026 | gardrops.com | client_error (/campaigns)
+07.12.2026 | chippin.com | 3. tur: kampanya detayları yine 'Request Rejected' (site güvenlik engeli)
+07.12.2026 | money.com.tr | 3. tur: /mc/money-kampanyalari/... client_error; bazı eski detay sayfaları açılıyor
+07.12.2026 | gardrops.com | 3. tur: /pages/gardropsta-toplu-satis de client_error
 07.12.2026 | veriportali.tuik.gov.tr | robots.txt okunamadı (TÜFE TCMB sayfasından alındı)
 07.12.2026 | jobs.lever.co | client_error (jobs.eu.lever.co açılıyor)
 07.12.2026 | turkgun.com | client_error
 07.12.2026 | emlakkulisi.com | client_error
-07.12.2026 | enuygunfinans.com (bazı kampanya sayfaları) | client_error
 07.12.2026 | bireysel.turkiyesigorta.com.tr | robots.txt okunamadı (www.turkiyesigorta.com.tr açıldı)
 07.12.2026 | param.com.tr | kampanya detay adresleri ana sayfaya düşüyor (TMSF kayyım uyarısı var)
 07.12.2026 | turktelekom.com.tr (tt-yardim PDF'leri) | client_error (bireysel.turktelekom.com.tr açılıyor)
@@ -45,3 +42,14 @@ Haftalık taramada WebFetch ile açılamayan (izin onayı bekleyen, engellenen, 
 07.12.2026 | pttavm.com | bekleyen.py bağlantısı izin/PROVENANCE engeline takıldı; aramadaki /kampanyalar/super-aralik-firsatlari sayfası client_error
 07.12.2026 | teknosa.com | bekleyen.py bağlantısı izin/PROVENANCE engeline takıldı; aramadaki /kampanyalar ve Yorum Yap 200 TL sayfası client_error
 07.12.2026 | akbank.com (bazı kampanya adresleri) | hesap-kodlu, mobilden-akbankli-carrefoursa, likecard adresleri genel kampanya listesine düşüyor
+07.12.2026 | pazarama.com | client_error (kampanya detayları: ilk-alisverise-kupon, troy-kart, plus; sigorta.pazarama.com da)
+07.12.2026 | a101.com.tr | client_error (/kapida/kampanyalar ve kampanya detayı)
+07.12.2026 | n11.com | client_error (/kampanyalar/indirim-kuponu, mastercard kampanyası)
+07.12.2026 | on.com.tr (bazı detay sayfaları) | client_error (yilbasi-restoran, arac-kiralama); liste sayfası açılıyor
+07.12.2026 | qnbfinansbank.enpara.com | robots.txt okunamadı (enpara.com açılıyor)
+07.12.2026 | zubizu.com (bazı detay sayfaları) | client_error (populer-etkinlik-biletlerinde-25-hediye); diğerleri açılıyor
+07.12.2026 | vodafonepay.com.tr | client_error (fatura kampanyası)
+07.12.2026 | yardim.sahibinden.com | client_error (Tami ve oyuncu kampanyası yardım sayfaları)
+07.12.2026 | tod.tv | /en/plans 'Request Rejected'; support.tod.tv kampanya makalesi client_error
+07.12.2026 | eksisozluk.com | client_error
+07.12.2026 | hayatpay.com.tr (bazı detay sayfaları) | client_error (nakitpara-hayatpara-iade); liste açılıyor
