@@ -1030,6 +1030,31 @@
 ]
 },
 {
+"kurum": "Spotify",
+"kampanya": "Spotify Premium ilk 4 ay ücretsiz – özel teklif bağlantısı (Premium'u hiç denememiş olanlara)",
+"tur": "ücretsiz hizmet",
+"fayda": "4 ay ücretsiz (yaklaşık 460 TL), sonra ayda 115 TL",
+"baslangic": null,
+"bitis": "2028-03-12",
+"kosul": "Yalnız daha önce Spotify Premium denememiş hesaplar; bu bağlantıdan katılım; istediğin zaman iptal; ücretsiz dönem bitmeden iptal etmezsen aylık ücret başlar (standart teklif 3 ay)",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.spotify.com/tr-tr/ppt/trendyol-plus",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"spotify"
+],
+"id": "e48db6599c",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "alisveris",
+"ka": [
+"spotify"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "Akbank",
 "kampanya": "Davet Et Kazan",
 "tur": "arkadaşını getir",
@@ -14739,6 +14764,30 @@
 "trendyol"
 ],
 "eklenme": "2026-12-03"
+},
+{
+"kurum": "Türk Telekom",
+"kampanya": "Tivibu Online'a özel: yeni müşteriye ilk 3 ay paket ücretsiz (18 ay taahhüt)",
+"tur": "ücretsiz hizmet",
+"fayda": "Aile, Sinema, Spor ya da Süper paketinde ilk 3 ay ücretsiz; Android TV kutusu alana 3 ay YouTube Premium + Muud Premium",
+"baslangic": null,
+"bitis": null,
+"kosul": "Yalnız web/uygulamadan online başvuran yeni Tivibu müşterilerine, 18 ay taahhütle. Kaynak: dha.com.tr ve karar.com (23 Temmuz 2026 haberi), resmi sayfadan teyit edilemedi; hâlâ sürdüğünü Tivibu'dan kontrol et",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.dha.com.tr/kurumsal/tivibudan-yeni-musterilere-ozel-ilk-3-ay-ucretsiz-eglence-paketi-2914705",
+"oneCikan": false,
+"kaynak": "haber",
+"etiketler": [
+"abonelik"
+],
+"id": "7c58b05caf",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"turk telekom"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Türk Telekom",
