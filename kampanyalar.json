@@ -1,53 +1,7 @@
 {
-"kaynak": "Kampanya taraması – 06.12.2026",
-"tarih": "2026-12-06",
+"kaynak": "Kampanya taraması – 07.12.2026",
+"tarih": "2026-12-07",
 "kampanyalar": [
-{
-"kurum": "Midas",
-"kampanya": "iPhone 18 Pro çekilişi (BIST + ABD + Avrupa işlemi, mevcut müşterilere açık)",
-"tur": "çekiliş",
-"fayda": "3 dönemde birer iPhone 18 Pro 256 GB (birim değeri 137.999 TL); her dönem 1 kişi. 1. dönem (16–22 Kasım) kapandı, 23–29 Kasım ve 30 Kasım–6 Aralık dönemleri kaldı.",
-"baslangic": "2026-11-16",
-"bitis": "2026-12-06",
-"kosul": "Midas uygulaması (v2.83+) > Menü > Ayrıcalıklar'dan kampanyaya katılım onayı ver. Her haftalık dönemde BIST, ABD ve Avrupa borsalarının HER BİRİNDE en az 1 gerçekleşmiş hisse alım/satımı yap (min. tutar yok; kaldıraçlı, VİOP, varant, TEFAS fon, ABD opsiyon hariç). Maliyet: ABD işlemi 1,5 USD, Avrupa 1,5 EUR komisyon, BIST komisyonsuz. Her dönem 1 çekiliş hakkı. Çekilişler 11, 18, 25 Aralık 2026; sonuçlar 17/24/30 Aralık (Midas sitesi + Takvim).",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.getmidas.com/ayricaliklar/iphone-18-pro-cekilis-kosullari-16-11-2026-06-12-2026/",
-"oneCikan": true,
-"kaynak": "resmi",
-"id": "10a2c88f13",
-"uygunlukMetni": "Uygun",
-"alan": "ekgelir",
-"ka": [
-"midas"
-],
-"eklenme": "2026-11-21"
-},
-{
-"kurum": "TROY",
-"kampanya": "Evidea'da 300 TL",
-"tur": "indirim",
-"fayda": "1.500 TL+ alışverişe 300 TL",
-"baslangic": "2026-10-22",
-"bitis": "2026-12-06",
-"kosul": "TROY logolu banka kartı",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"uygunlukMetni": "Uygun",
-"link": "https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar/evideada-troy-karta-1500-tlye-300-tl-indirim",
-"oneCikan": true,
-"id": "db25232bbd",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"troy"
-],
-"kaynak": "resmi",
-"etiketler": [
-"eticaret",
-"evidea"
-]
-},
 {
 "kurum": "Ziraat Katılım",
 "kampanya": "TROY banka kartıyla market alışverişine 500 TL iade",
@@ -1039,30 +993,6 @@
 "shell clubsmart"
 ],
 "eklenme": "2026-11-24"
-},
-{
-"kurum": "Paycell",
-"kampanya": "Evidea'da Paycell TROY kartla 300 TL",
-"tur": "indirim",
-"fayda": "1.500 TL+ alışverişe 300 TL",
-"baslangic": "2026-10-22",
-"bitis": "2026-12-06",
-"kosul": "Paycell TROY kart gerekir",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"uygunlukMetni": "Kontrol et",
-"link": "https://www.paycell.com.tr/kampanyalar",
-"oneCikan": false,
-"id": "adb24bb850",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"paycell"
-],
-"kaynak": "resmi",
-"etiketler": [
-"eticaret"
-]
 },
 {
 "kurum": "THY",
