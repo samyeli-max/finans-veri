@@ -27,6 +27,28 @@
 "eklenme": "2026-11-26"
 },
 {
+"kurum": "Binance TR",
+"kampanya": "Kendi Kripto Şehrini Yarat, Hediyeyi Kap! (X yarışması, 8 Aralık'a kadar)",
+"tur": "çekiliş",
+"fayda": "10 kişiye toplam 6.500 TL dijital hediye çeki (1.250 / 1.000 / 750 / 7×500 TL)",
+"baslangic": "2026-12-03",
+"bitis": "2026-12-08",
+"kosul": "Binance TR X hesabını takip et, gönderiyi beğen, yorumda verilen cümleyi tamamla; jüri seçer; işlem ya da yeni üyelik şartı yok; 18 yaş üstü; kazananlar 10 Aralık'ta",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.binance.tr/tr/blog/geli%C5%9Fmeler/kendi-kripto-%C5%9Fehrini-yarat-hediyeyi-kap-1749",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "b85ffbb68f",
+"uygunlukMetni": "Uygun",
+"alan": "yatirim",
+"ka": [
+"binance tr",
+"binance turkey kripto varlik alim satim platformu as"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "Midas",
 "kampanya": "iPhone 18 Pro çekilişi (ilk bakiye aktarımı, 23.11–13.12)",
 "tur": "çekiliş",
@@ -54,10 +76,10 @@
 "fayda": "1.000 TL dijital hediye çeki",
 "baslangic": "2026-11-23",
 "bitis": "2026-12-14",
-"kosul": "Kampanyadan önce Binance TR'de hiç kripto alım-satımı yapmamış kullanıcılar (hesabı olup işlem yapmamışlar ve yeni kayıtlar); etkinlik sayfasında 'Etkinliğe katıl'a bas; katıldıktan sonra yapılan ilk kripto alımı (Altın menüsünden olması şart değil); kampanya 23.11.2026 14:00 - 14.12.2026 13:59; 18+, bireysel hesap; çek 12.01.2027'ye kadar Ödül Merkezi'ne gelir, 12.02.2027 13:59'a kadar kullanılır; TL'ye çevrilemez; kişi başı bir ödül",
+"kosul": "Kampanya 23.11.2026 14:00 – 14.12.2026 13:59; önce etkinlik sayfasında 'Etkinliğe katıl'a bas, sonra ilk kripto alımını yap; 1.000 TL dijital hediye çeki (yeni alım yapanlar) ya da 300 TL (Altın Endeksli menüden ilk alım) – ikisi birlikte alınmaz; 18 yaş üstü bireysel hesap",
 "teyitsiz": false,
 "uygunluk": "yeni-musteri",
-"link": "https://www.binance.tr/tr/blog/gelişmeler/binance-tr-altın-cuma-kampanyası-1744",
+"link": "https://www.binance.tr/tr/blog/geli%C5%9Fmeler/binance-tr-alt%C4%B1n-cuma-kampanyas%C4%B1-1744",
 "oneCikan": true,
 "kaynak": "resmi",
 "id": "4d18081ee2",
@@ -3572,6 +3594,31 @@
 "eklenme": "2026-12-03"
 },
 {
+"kurum": "Google One",
+"kampanya": "Google One öğrenci teklifi: 12 ay ücretsiz (son kullanım 31 Aralık)",
+"tur": "ücretsiz hizmet",
+"fayda": "12 ay ücretsiz abonelik",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "18 yaş üstü, yükseköğretim öğrencisi; SheerID ile öğrencilik doğrulaması ve geçerli ödeme yöntemi gerekir; Türkiye'nin destekli ülkeler arasında olup olmadığı şartlarda açık değil; süre bitince ücretli devam eder, istemiyorsan iptal et",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://one.google.com/offer/studentoffer8?hl=tr-TR",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"google"
+],
+"id": "337ff0f525",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"google one"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "Halkbank / Paraf",
 "kampanya": "Paraf Platinum/Parafly Platinum/Paraf Genç/Paraf Premium ile Amazon Prime üyelik ödemesi her ay iade",
 "tur": "cashback",
@@ -4948,6 +4995,31 @@
 "on dijital bankacilik"
 ],
 "eklenme": "2026-11-26"
+},
+{
+"kurum": "Papara",
+"kampanya": "Gaming Cashback: oyun platformu harcamalarına aylık 250 TL iade",
+"tur": "cashback",
+"fayda": "Aylık 250 TL iade",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Papara Card ile Steam, Epic Games, Riot Games, Xbox, PUBG Mobile, PlayStation'da toplam 750 TL harcama, doğrulanmış hesap. Sayfa tarihi belirsiz kayıtlı kopyadan okundu; forumda Papara kartla ödemenin çalışmadığı bildirimleri var, kullanmadan önce uygulamada kontrol et",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.papara.com/en/cashback/gaming-cashback",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eglence",
+"steam"
+],
+"id": "863fa3e166",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"papara"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Paribu",
@@ -10080,6 +10152,30 @@
 },
 {
 "kurum": "Enuygun",
+"kampanya": "Öğrencilere her otobüs biletinde net %10 indirim",
+"tur": "indirim",
+"fayda": "%10 indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Öğrenci doğrulaması gerekir; ayrıntı ve süre kampanya sayfasında (liste sayfasında görüldü, detay açılmadı)",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.enuygun.com/kampanyalar/otobus/ogrencilere-ozel-her-otobus-biletinde-net-10-indirim/",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"seyahat"
+],
+"id": "e5491ff3bf",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"enuygun"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Enuygun",
 "kampanya": "Masterpass'li Mastercard ile uçak/otobüs indirimi",
 "tur": "indirim",
 "fayda": "Uçakta 1.000 TL",
@@ -10783,13 +10879,13 @@
 "kurum": "Google Play",
 "kampanya": "Google Play Puan (Play Points): Play harcamalarına puan, Türkiye'de geçerli",
 "tur": "puan",
-"fayda": "Bronz seviyede 1 TL = 1 puan, Gümüş'te 1 TL = 1,10 puan; Gümüş ve üstünde haftalık ödül; promosyon dönemlerinde 1 TL'ye 3 puana varan çarpan",
+"fayda": "Bronz 1 puan/TL, Gümüş (500+) 1,1, Altın (2.000+) 1,2, Platin (10.000+) 1,4 puan/TL; Gümüş ve üstüne haftalık ödüller; puanlar 1 yıl geçerli",
 "baslangic": null,
 "bitis": null,
-"kosul": "Play Store > profil > Play Puanları'ndan ücretsiz katıl; puanlar Google Play kredisine ya da uygulama içi öğelere çevrilir (nakde çevrilmez, devredilmez); son kazanım/kullanımdan 1 yıl sonra silinir; seviye her yıl başında yenilenir; haftalık ödül Cuma sıfırlanır. Türkiye'de Play Pass yok. 07.12.2026'da Google Play Yardım (TR) sayfasından okundu",
+"kosul": "Play Store > Play Puan'a ücretsiz katıl; seviye yıl sonu puanına göre belirlenir ve bir sonraki yılın sonuna kadar korunur; oyunlara özel çarpanlı teklifler Play Puan 'Kazan' sekmesinde, kişiye göre değişir; Play Pass Türkiye'de yok",
 "teyitsiz": false,
 "uygunluk": "uygun",
-"link": "https://support.google.com/googleplay/answer/9077192?hl=tr&co=GENIE.CountryCode%3DTR",
+"link": "https://support.google.com/googleplay/answer/9080348?hl=tr&co=GENIE.CountryCode%3DTR",
 "oneCikan": false,
 "kaynak": "resmi",
 "etiketler": [
@@ -13387,6 +13483,31 @@
 "ka": [
 "payfour"
 ]
+},
+{
+"kurum": "Payfour",
+"kampanya": "Payfour ile marka harcamalarına CarrefourSA Puan (Türk Telekom, Aygaz, Madame Coco, Oliz, Gastroclub)",
+"tur": "puan",
+"fayda": "Türk Telekom 1.000 TL'ye 100 TL; Aygaz 1.000 TL'ye 150 TL (2 kez); Madame Coco ve Oliz 1.500 TL'ye 200 TL; Gastroclub 1.500 TL'ye 300 TL'ye varan puan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kaynak: forum.donanimhaber.com (4 Aralık 2026 kullanıcı mesajı), resmi sayfadan teyit edilemedi; Payfour ile ödeme, tarih aralığı belirsiz",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://forum.donanimhaber.com/carrefoursa-payfour-dijital-cuzdan--162527466",
+"oneCikan": false,
+"kaynak": "forum",
+"etiketler": [
+"fatura",
+"tum-harcamalar"
+],
+"id": "b932b62283",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"payfour"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Paysend",
