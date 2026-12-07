@@ -3090,6 +3090,77 @@
     "abonelik",
     "yemeksepeti"
    ]
+  },
+  {
+   "kurum": "Yapı Kredi",
+   "kampanya": "World ile idefix'te 3.500 TL'ye 235 TL Worldpuan (banka kartı da geçerli)",
+   "tur": "puan",
+   "fayda": "Tek seferde 3.500 TL ve üzeri alışverişe 235 TL Worldpuan",
+   "baslangic": "2026-12-03",
+   "bitis": "2026-12-31",
+   "kosul": "Bireysel World kredi kartı ve banka kartı (debit) ile; World Mobil'den 'Katıl' gerekli; Worldpay, altın ve dijital ürünler hariç",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.idefix.com/aralik-banka-kampanyalari",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "idefix"
+   ]
+  },
+  {
+   "kurum": "Garanti BBVA",
+   "kampanya": "UBEREATS: Garanti BBVA'ya ilk kez müşteri olana Trendyol Go (Uber Eats) yemekte 1.000 TL indirim kodu",
+   "tur": "yeni müşteri bonusu",
+   "fayda": "1.000 TL yemek siparişi indirim kodu (+ Bonus kredi kartıyla ilk 1.000 TL harcamaya 1.000 TL bonus)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Daha önce Garanti BBVA müşterisi olmamış 18 yaş üstü; Garanti BBVA Mobil > Profil ve Ayarlar > Promosyon Kodu Gir: UBEREATS; kod 31 Aralık 23:59'a kadar kullanılır; bonus kısmı yalnız kredi kartıyla",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.garantibbva.com.tr/kampanyalar/musteri-ol-trendyol-go-kampanyasi",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "trendyol"
+   ]
+  },
+  {
+   "kurum": "Garanti BBVA",
+   "kampanya": "ENUYGUN1: Garanti BBVA'ya ilk kez müşteri olana Enuygun'da 1.500 TL indirim kodu",
+   "tur": "yeni müşteri bonusu",
+   "fayda": "1.500 TL uçak/otobüs/araç kiralama indirim kodu (+ Bonus kredi kartıyla 1.000 TL bonus)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "İlk kez Garanti BBVA müşterisi olan 18 yaş üstü; Mobil'de Promosyon Kodu Gir: ENUYGUN1 (katılım 31 Aralık'a kadar), indirim kodu 20 Ocak 2027'ye kadar Enuygun ödeme sayfasında; ödeme kartı türü sayfada net değil, bonus kısmı kredi kartıyla",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.garantibbva.com.tr/kampanyalar/musteri-ol-enuygun-kampanyasi",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat"
+   ]
+  },
+  {
+   "kurum": "Akbank",
+   "kampanya": "Üniversiteli Akbanklı: Steam ve Epic Games harcamalarının %50'si iade (ayda 100 TL'ye kadar)",
+   "tur": "cashback",
+   "fayda": "%50, ayda en fazla 100 TL",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "18–26 yaş üniversite öğrencisi ve Üniversiteli Akbanklı programına katılım; Akbank kartlarıyla oyun platformunun kendi sitesinden ödeme (uygulama mağazası hariç); banka kartının geçerliliği sayfada net değil",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.akbank.com/kampanyalar/oyun-platformlari-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence",
+    "steam"
+   ]
   }
  ]
 }

@@ -1624,6 +1624,34 @@
    "link": "https://www.binance.tr/tr/blog/geli%C5%9Fmeler/kendi-kripto-%C5%9Fehrini-yarat-hediyeyi-kap-1749",
    "oneCikan": true,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "TransferGo",
+   "kampanya": "Yurtdışı: TransferGo arkadaşını davet et – 100 € transfer yapan her arkadaş için 20 €",
+   "tur": "arkadaşını getir",
+   "fayda": "Her uygun arkadaş için 20 € (dönemsel 30–50 €'ya kadar)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: yurtdisi-kripto | Arkadaş kayıtta davetle gelip 6 ay içinde iki farklı para birimi arasında 100 € transfer yapmalı; ödül uygulamada 'Ödülümü topla' ile alınır; Türkiye'de yaşayanların katılabildiği sayfada açık değil",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.transfergo.com/tr/arkadas-davet",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Wise",
+   "kampanya": "Yurtdışı: Wise davet programı – davetliye 15 GBP indirim kredisi, davet edene 15 GBP",
+   "tur": "arkadaşını getir",
+   "fayda": "Davetliye 15 GBP transfer indirimi; davet ettiklerin toplam 200 GBP uluslararası transfer yapınca sana 15 GBP",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: yurtdisi-kripto | Aynı para biriminde transferler sayılmaz; Türkiye'de yaşayanların katılabildiği sayfada açıkça yazmıyor",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://wise.com/tr/help/articles/15pQs9ywU6OkL4plmbk908/indirim-kredisi-davetiye-program%C4%B1-nas%C4%B1l-cal%C4%B1s%C4%B1r",
+   "oneCikan": false,
+   "kaynak": "resmi"
   }
  ]
 }
