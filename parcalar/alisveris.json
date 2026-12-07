@@ -2363,6 +2363,93 @@
    "etiketler": [
     "abonelik"
    ]
+  },
+  {
+   "kurum": "Hopi",
+   "kampanya": "Rentone araç kiralamada online ödemeye %25 daha az öde + %5 Paracık",
+   "tur": "indirim",
+   "fayda": "%25 indirim + %5 Paracık (1 Paracık = 1 TL)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Hopi üyesi; rentone.com.tr'de online ödemede Hopi QR kodunu tanıt; kullanım sayısı sınırsız",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://hopi.com.tr/kampanya/kiralamalarinda-25-daha-az-ode-5-paracik-kazan/1689482",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "ulasim",
+    "seyahat"
+   ]
+  },
+  {
+   "kurum": "Zubizu",
+   "kampanya": "SushiCo'da 1.500 TL ve üzeri siparişe 250 TL indirim (Zubizu kodu)",
+   "tur": "indirim",
+   "fayda": "1.500 TL+ siparişe 250 TL indirim; SushiCo'ya ilk üyelikte ayrıca 500 SushiCo Puan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Zubizu uygulamasından alınan kodla; SushiCo uygulamasında paket sipariş ya da restoranda masa QR ile; süre sayfada yazmıyor",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.zubizu.com/kampanyalar/sushico-da-250-tl-hediye",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme"
+   ]
+  },
+  {
+   "kurum": "Zubizu",
+   "kampanya": "Puma online alışverişte %15 hediye (ZUBIZUPUMA15)",
+   "tur": "indirim",
+   "fayda": "%15 indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Yalnız online, indirimli ürünler hariç; kod ZUBIZUPUMA15; süre sayfada yazmıyor",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.zubizu.com/kampanyalar/puma-da-15-hediye",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Zubizu",
+   "kampanya": "Moshiqa'da %30 hediye (ZUBIZU30)",
+   "tur": "indirim",
+   "fayda": "%30 indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Evcil hayvan ve moda ürünleri; kod ZUBIZU30; süre sayfada yazmıyor",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.zubizu.com/kampanyalar/moshiqa-da-30-hediye-ayricaligi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret"
+   ]
+  },
+  {
+   "kurum": "CarrefourSA Kart",
+   "kampanya": "Bozuk para hesabına atılan tutarın %25'i kadar CarrefourSA puan",
+   "tur": "puan",
+   "fayda": "%25 puan, ayda en fazla 100 TL",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "CarrefourSA Kart ile mağazada nakit alışverişte para üstünü bozuk para hesabına attırınca; online alışverişler hariç; sayfa tarih vermiyor (kayıtlı kopya)",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.carrefoursa.com/kampanya/bozukpara",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "carrefoursa"
+   ]
   }
  ]
 }
