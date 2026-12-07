@@ -1570,6 +1570,52 @@
     "eticaret",
     "pttavm"
    ]
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "Dijital Puan: uygulamada görev yap, puanı GB, Muud ve TivibuGO'ya çevir",
+   "tur": "puan",
+   "fayda": "Puanlar haftalık 2-10 GB, aylık 5-10 GB, 1 ay McAfee, 3 ay Muud, 3 ay Muud+TivibuGO ya da 1 ay Jetders'e çevrilir",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Türk Telekom uygulaması > Oyunlar; tüm bireysel faturalı/faturasız TT hatları (Teknosacell/BİMcell/PTTcell hariç); puanlar 12 ay içinde kullanılmalı; sayfaya göre önce iOS'ta açıldı, Android sırada",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/dijital-puan",
+   "oneCikan": true,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "Yeni Nesil Prime tarifeye geçene 500 TL dijital hediye çeki (Google Play, App Store, idefix ya da Amazon) + 3 ay YouTube Premium",
+   "tur": "puan",
+   "fayda": "500 TL hediye çeki (birini seç) + 3 ay YouTube Premium + 6 ay Muud ve TivibuGO",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Yeni Nesil Prime 75 GB (1.100 TL/ay, 12 ay taahhüt) gibi tarifelere geçenlere; geçişten sonraki 30 gün içinde 5555'e 'GOOGLE PLAY' (ya da APPLE STORE/IDEFIX/AMAZON) SMS; müşteri başı 1 kez, stokla sınırlı; sayfada 'süresi dolmuştur' rozeti var, geçmeden önce teyit et; tarife değişikliği ve taahhüt gerektirir",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/yeni-nesil-tarifelere-ozel-dijital-hediye-ceki-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "google play"
+   ]
+  },
+  {
+   "kurum": "Turkcell",
+   "kampanya": "Dijitalden Turkcell'e gelene 12 ay boyunca 10 GB hediye",
+   "tur": "yeni müşteri bonusu",
+   "fayda": "12 ay her ay 10 GB",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Yeni Turkcell müşterisi (dijital kanaldan hat/numara taşıma); Türk Telekom'dan geçiş gerektirir; koşul metni sayfada eksik",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.turkcell.com.tr/kampanyalar/mobil-hat-data-hatti-kampanyalari/yeni-turkcell-musterisi/dijitalden-gelene-12-ay-10-gb",
+   "oneCikan": false,
+   "kaynak": "resmi"
   }
  ]
 }
