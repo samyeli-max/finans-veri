@@ -1840,6 +1840,34 @@
    "etiketler": [
     "fatura"
    ]
+  },
+  {
+   "kurum": "SEDDK",
+   "kampanya": "Hak: Ürün/hizmet alırken yanında satılan 'bütünleşik sigorta' zorunlu değil; iptal edersen sigorta da kendiliğinden biter",
+   "tur": "diğer",
+   "fayda": "İstemediğin cihaz/hizmet sigortası primini ödememe; ana sözleşmeden cayınca sigorta tazminat ve ceza ödemeden sona erer",
+   "baslangic": "2026-11-12",
+   "bitis": null,
+   "kosul": "Kategori: hak | Bütünleşik Sigortalar Hakkında Yönetmelik (Resmî Gazete 12.11.2026, sayı 33428): mal/hizmet alımı sigortaya bağlanamaz; fesih uzaktan iletilebilir; prim ayrı makbuzla gösterilmeli; yıllık prim tavanı ve en fazla 2 yıl süre var; DASK, konut, sağlık, hayat ve kredi sigortaları kapsam dışı; prim iadesinin nasıl yapılacağı metinde düzenlenmemiş. Kaynak: alomaliye.com (Resmî Gazete metni), resmi sayfadan teyit edilemedi",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.alomaliye.com/2026/11/12/butunlesik-sigortalar-hakkinda-yonetmelik/",
+   "oneCikan": false,
+   "kaynak": "haber"
+  },
+  {
+   "kurum": "Sigorta şirketleri",
+   "kampanya": "Hak: Kredi erken kapanınca hayat sigortası prim iadesini iste; kendi poliçeni 1 ay içinde sunarsan prim kesintisiz iade",
+   "tur": "diğer",
+   "fayda": "Krediyi erken kapatınca kalan süreye düşen hayat sigortası primi (gün esaslı ya da ayrılma değeri); kendi poliçeni sunarsan bankanın kestiği primin tamamı",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: hak | Kredi bağlantılı hayat sigortasında: poliçeyi düzenleyen şirkete ya da bankaya yazılı/kalıcı kanaldan başvur, hesap dökümü iste; iade otomatik değil; cayma 15 gün (bildirilmediyse 1 ay); anlaşmazlıkta Sigorta Tahkim Komisyonu ya da e-Devlet'ten Tüketici Hakem Heyeti. Kaynak: enuygunfinans.com rehberi (6502 s. Kanun md.29 ve Tüketici Kredisi Sözleşmeleri Yönetmeliği md.25'e dayanıyor), resmi sayfadan teyit edilemedi",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.enuygunfinans.com/finans-rehberi/kredi-hayat-sigortasi-iptali-ve-prim-iadesi-nasil-alinir/",
+   "oneCikan": false,
+   "kaynak": "derleme"
   }
  ]
 }
