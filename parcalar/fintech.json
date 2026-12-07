@@ -1663,6 +1663,42 @@
    "link": "https://bireysel.turktelekom.com.tr/mobil/yeni-musteri-kampanyalari/tum-faturasiz-kampanyalar/sil-supur-kampanyasi",
    "oneCikan": false,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "Papara",
+   "kampanya": "Gaming Cashback: oyun platformu harcamalarına aylık 250 TL iade",
+   "tur": "cashback",
+   "fayda": "Aylık 250 TL iade",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Papara Card ile Steam, Epic Games, Riot Games, Xbox, PUBG Mobile, PlayStation'da toplam 750 TL harcama, doğrulanmış hesap. Sayfa tarihi belirsiz kayıtlı kopyadan okundu; forumda Papara kartla ödemenin çalışmadığı bildirimleri var, kullanmadan önce uygulamada kontrol et",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.papara.com/en/cashback/gaming-cashback",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence",
+    "steam"
+   ]
+  },
+  {
+   "kurum": "Payfour",
+   "kampanya": "Payfour ile marka harcamalarına CarrefourSA Puan (Türk Telekom, Aygaz, Madame Coco, Oliz, Gastroclub)",
+   "tur": "puan",
+   "fayda": "Türk Telekom 1.000 TL'ye 100 TL; Aygaz 1.000 TL'ye 150 TL (2 kez); Madame Coco ve Oliz 1.500 TL'ye 200 TL; Gastroclub 1.500 TL'ye 300 TL'ye varan puan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kaynak: forum.donanimhaber.com (4 Aralık 2026 kullanıcı mesajı), resmi sayfadan teyit edilemedi; Payfour ile ödeme, tarih aralığı belirsiz",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://forum.donanimhaber.com/carrefoursa-payfour-dijital-cuzdan--162527466",
+   "oneCikan": false,
+   "kaynak": "forum",
+   "etiketler": [
+    "fatura",
+    "tum-harcamalar"
+   ]
   }
  ]
 }
