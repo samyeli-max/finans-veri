@@ -2121,6 +2121,110 @@
     "seyahat",
     "enuygun"
    ]
+  },
+  {
+   "kurum": "Elle",
+   "kampanya": "Türk Telekom'lulara Elle'de tüm indirimlere ek %10",
+   "tur": "indirim",
+   "fayda": "%10 ek indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Türk Telekom abonelerine (Bi' Dünya Fırsat); kod Online İşlemler / uygulama 'Bana Özel' menüsünden alınır",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/elle-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "elle"
+   ]
+  },
+  {
+   "kurum": "Aslı Coffee in Bakery",
+   "kampanya": "Türk Telekom'lulara Aslı Coffee in Bakery'de %15 indirim",
+   "tur": "indirim",
+   "fayda": "%15 indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Türk Telekom abonelerine (Bi' Dünya Fırsat); kod Online İşlemler / uygulama 'Bana Özel' menüsünden",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/asli",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme"
+   ]
+  },
+  {
+   "kurum": "In Street",
+   "kampanya": "Türk Telekom'lulara In Street mağazalarında %10 indirim (Lumberjack, Lotto, Reebok, U.S. Polo Assn.)",
+   "tur": "indirim",
+   "fayda": "%10 indirim, ayda 5 kez",
+   "baslangic": "2026-09-09",
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom bireysel mobil/internet/ev telefonu/Tivibu abonelerine; kod Online İşlemler 'Bana Özel'den ya da INSTREET <TCKN> yazıp 6262'ye SMS; yalnız fiziksel mağazalarda (web/uygulamada geçmez)",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/in-street",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Madame Coco",
+   "kampanya": "Türk Telekom'lulara Madame Coco'da 3.000 TL'ye 250 TL indirim",
+   "tur": "indirim",
+   "fayda": "3.000 TL ve üzeri alışverişte 250 TL indirim, ayda 3 kez",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom bireysel abonelerine; kod Online İşlemler 'Bana Özel'den ya da MADAMECOCO <TCKN> yazıp 6262'ye SMS; mağaza ve madamecoco.com; 50.000 kodla sınırlı",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/madame-coco-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "madamecoco"
+   ]
+  },
+  {
+   "kurum": "Setur",
+   "kampanya": "Türk Telekom Prime'lılara Setur'da otellerde ek %7, yurt dışı turlarda 5.000 TL'ye varan indirim",
+   "tur": "indirim",
+   "fayda": "Yurt içi seçili otellerde ek %7; yurt dışı turda 80.000 TL+ 3.000 TL, 160.000 TL+ 5.000 TL indirim",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom abonelerine, yalnız Prime Mobil ya da Prime Evde İnternet tarifesindekilere; şifre TT uygulamasından ya da PRIME SETUR <TCKN> yazıp 6262'ye SMS",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/setur",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "setur"
+   ]
+  },
+  {
+   "kurum": "Ino Beauty",
+   "kampanya": "Türk Telekom Prime'lılara Ino Beauty'de 1.000 TL'ye %20 indirim",
+   "tur": "indirim",
+   "fayda": "1.000 TL ve üzeri alışverişte %20",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Türk Telekom abonelerine, yalnız Prime tarifesindekilere; ayrıntı Prime Ayrıcalıkları sayfasında",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
   }
  ]
 }

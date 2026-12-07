@@ -4069,6 +4069,30 @@
 "eklenme": "2026-12-07"
 },
 {
+"kurum": "In Street",
+"kampanya": "Türk Telekom'lulara In Street mağazalarında %10 indirim (Lumberjack, Lotto, Reebok, U.S. Polo Assn.)",
+"tur": "indirim",
+"fayda": "%10 indirim, ayda 5 kez",
+"baslangic": "2026-09-09",
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom bireysel mobil/internet/ev telefonu/Tivibu abonelerine; kod Online İşlemler 'Bana Özel'den ya da INSTREET <TCKN> yazıp 6262'ye SMS; yalnız fiziksel mağazalarda (web/uygulamada geçmez)",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/in-street",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim"
+],
+"id": "d4b578147c",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"in street"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "ING",
 "kampanya": "Kredi kartı harcamalarına faizsiz, masrafsız taksit (kamu, sağlık, eğitim, sigorta)",
 "tur": "faizsiz taksit",
@@ -4429,6 +4453,30 @@
 "alan": "alisveris",
 "ka": [
 "lc waikiki"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Madame Coco",
+"kampanya": "Türk Telekom'lulara Madame Coco'da 3.000 TL'ye 250 TL indirim",
+"tur": "indirim",
+"fayda": "3.000 TL ve üzeri alışverişte 250 TL indirim, ayda 3 kez",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom bireysel abonelerine; kod Online İşlemler 'Bana Özel'den ya da MADAMECOCO <TCKN> yazıp 6262'ye SMS; mağaza ve madamecoco.com; 50.000 kodla sınırlı",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/madame-coco-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"madamecoco"
+],
+"id": "94e4618890",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"madame coco"
 ],
 "eklenme": "2026-12-07"
 },
@@ -5461,6 +5509,31 @@
 "alan": "ekgelir",
 "ka": [
 "qumpara"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Setur",
+"kampanya": "Türk Telekom Prime'lılara Setur'da otellerde ek %7, yurt dışı turlarda 5.000 TL'ye varan indirim",
+"tur": "indirim",
+"fayda": "Yurt içi seçili otellerde ek %7; yurt dışı turda 80.000 TL+ 3.000 TL, 160.000 TL+ 5.000 TL indirim",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine, yalnız Prime Mobil ya da Prime Evde İnternet tarifesindekilere; şifre TT uygulamasından ya da PRIME SETUR <TCKN> yazıp 6262'ye SMS",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/setur",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"setur",
+"seyahat"
+],
+"id": "dcde0cd543",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"setur"
 ],
 "eklenme": "2026-12-07"
 },
@@ -9088,6 +9161,30 @@
 "eklenme": "2026-11-26"
 },
 {
+"kurum": "Aslı Coffee in Bakery",
+"kampanya": "Türk Telekom'lulara Aslı Coffee in Bakery'de %15 indirim",
+"tur": "indirim",
+"fayda": "%15 indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Türk Telekom abonelerine (Bi' Dünya Fırsat); kod Online İşlemler / uygulama 'Bana Özel' menüsünden",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/asli",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"yeme"
+],
+"id": "06d401e261",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"asli coffee in bakery"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "Bana Bak",
 "kampanya": "P&G ürünlerinde fiş yükle, nakit iade al",
 "tur": "cashback",
@@ -9515,6 +9612,31 @@
 "easycep"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "Elle",
+"kampanya": "Türk Telekom'lulara Elle'de tüm indirimlere ek %10",
+"tur": "indirim",
+"fayda": "%10 ek indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Türk Telekom abonelerine (Bi' Dünya Fırsat); kod Online İşlemler / uygulama 'Bana Özel' menüsünden alınır",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/elle-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"elle",
+"giyim"
+],
+"id": "7b07242bed",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"elle"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Emlak Katılım",
@@ -11803,6 +11925,30 @@
 "ing"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "Ino Beauty",
+"kampanya": "Türk Telekom Prime'lılara Ino Beauty'de 1.000 TL'ye %20 indirim",
+"tur": "indirim",
+"fayda": "1.000 TL ve üzeri alışverişte %20",
+"baslangic": null,
+"bitis": null,
+"kosul": "Türk Telekom abonelerine, yalnız Prime tarifesindekilere; ayrıntı Prime Ayrıcalıkları sayfasında",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim"
+],
+"id": "0eb51af9e7",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"ino beauty"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Ipsos",
@@ -14188,6 +14334,48 @@
 "trendyol"
 ],
 "eklenme": "2026-12-03"
+},
+{
+"kurum": "Türk Telekom",
+"kampanya": "Hediye İnternet Gönder, günlük 1 GB kazan",
+"tur": "diğer",
+"fayda": "Her başarılı hediye internet gönderiminde kendine günlük 1 GB (aylık alım+gönderim limiti 8 GB); gönderilen paket ücretli (1 GB 115 TL)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Faturalı ya da faturasız Türk Telekom hattı; HEDIYE <numara> 1 GB yazıp 9433'e SMS, *100# ya da Online İşlemler; ödenmemiş faturası olan gönderemez",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/hediye-internet-gonder-1-gb-kazan-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "82168cd43f",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"turk telekom"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Türk Telekom",
+"kampanya": "Sil Süpür: faturasız hatlara her hafta sürpriz hediye (internet, Muud, Hızlıgo)",
+"tur": "ücretsiz hizmet",
+"fayda": "Haftalık sürpriz hediye: cepten internet, gece paketi, Muud Premium/McAfee 3 ay, Hızlıgo 1 ay, dakika",
+"baslangic": null,
+"bitis": null,
+"kosul": "Yalnız bireysel FATURASIZ Türk Telekom hatlarına (BİMcell, POCELL, Pttcell, Teknosa Mobil hariç); Online İşlemler uygulamasında oyun oynanır; faturalı hatta geçerli değil",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://bireysel.turktelekom.com.tr/mobil/yeni-musteri-kampanyalari/tum-faturasiz-kampanyalar/sil-supur-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "a15b60bf05",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"turk telekom"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Türk Telekom",
