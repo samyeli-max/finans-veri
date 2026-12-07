@@ -2825,6 +2825,78 @@
 "eklenme": "2026-11-21"
 },
 {
+"kurum": "Brillant Store",
+"kampanya": "Türk Telekom'lulara Brillant Store'da tüm ürünlerde %40 indirim",
+"tur": "indirim",
+"fayda": "%40 indirim, tek kullanımlık kod",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine (Prime gerekmez); kod uygulama 'Bana Özel/Mağaza'dan ya da BRILLANT <TCKN> 6262 SMS (ücretli); yalnız brillantstore.com.tr; 30.000 kodla sınırlı",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/brillant-store",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret"
+],
+"id": "ac175a4fe0",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"brillant store"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Chakra",
+"kampanya": "Türk Telekom Prime'lılara Chakra online'da ek %10",
+"tur": "indirim",
+"fayda": "Tüm ürün ve indirimlere ek %10, ayda 1 kez",
+"baslangic": "2026-03-11",
+"bitis": "2026-12-31",
+"kosul": "Yalnız Prime Mobil ya da Prime Evde İnternet müşterilerine; kod uygulamadan ya da PRIME CHAKRA 6262 SMS; yalnız chakra.com.tr",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/chakra",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret"
+],
+"id": "01e54e294d",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"chakra"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Civil",
+"kampanya": "Türk Telekom'lulara Civil mağazalarında 1.000 TL'ye 100 TL indirim",
+"tur": "indirim",
+"fayda": "1.000 TL ve üzeri alışverişte 100 TL",
+"baslangic": "2026-04-20",
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine; yalnız fiziksel Civil mağazaları (outlet, web, uygulama hariç); kod uygulama 'Bana Özel'den ya da CİVİL <TCKN> 6262 SMS (ücretli); tek kullanımlık",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/civil",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim"
+],
+"id": "0f146aa280",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"civil"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "D&R",
 "kampanya": "Türk Telekom'lulara D&R'da 1.000 TL'ye 150 TL indirim",
 "tur": "indirim",
@@ -2982,6 +3054,30 @@
 "ka": [
 "dunya katilim"
 ]
+},
+{
+"kurum": "Dürümle",
+"kampanya": "Türk Telekom'lulara Dürümle restoranlarında %15 indirim",
+"tur": "indirim",
+"fayda": "%15, ayda 5 kez",
+"baslangic": "2025-09-01",
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine; şifre uygulamadaki 'Bana Özel'den ücretsiz ya da DURUMLE <TCKN> 6262 SMS (ücretli); indirimli menüler (Doya Doya, Çıtır Çıtır) hariç; 10.000 kodla sınırlı",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/durumle-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"yeme"
+],
+"id": "0795b30e75",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"durumle"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Enpara",
@@ -3224,6 +3320,31 @@
 "enpara"
 ],
 "eklenme": "2026-11-21"
+},
+{
+"kurum": "Enterprise",
+"kampanya": "Türk Telekom Prime'lılara Enterprise'da yurt içi araç kiralamada %40 indirim",
+"tur": "indirim",
+"fayda": "Yurt içi %40, yurt dışı %10 (tek seferde en fazla 15 gün)",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Yalnız Prime Mobil ya da Prime Evde İnternet müşterilerine; şifre PRIME ENTERPRISE <TCKN> 6262 SMS; online kiralamada Promosyon Kodu alanına",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/enterprise-arac-kiralama",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"seyahat",
+"ulasim"
+],
+"id": "9b605a5413",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"enterprise"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Enterprise",
@@ -4267,6 +4388,30 @@
 "eklenme": "2026-12-01"
 },
 {
+"kurum": "HD İskender",
+"kampanya": "Türk Telekom'lulara HD İskender'de %20 indirim",
+"tur": "indirim",
+"fayda": "Sepette %20",
+"baslangic": "2026-07-01",
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine; restoran ve gel-al (bazı şubeler, havalimanı, paket servis hariç); kod 'Bana Özel'den ya da HDISKENDER <TCKN> 6262 SMS (ücretli); 10.000 kodla sınırlı",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/hd-iskender-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"yeme"
+],
+"id": "ce7310fe05",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"hd iskender"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "Hopi",
 "kampanya": "Rentone araç kiralamada online ödemeye %25 daha az öde + %5 Paracık",
 "tur": "indirim",
@@ -4607,6 +4752,54 @@
 "eklenme": "2026-12-07"
 },
 {
+"kurum": "King",
+"kampanya": "Türk Telekom'lulara King'de seçili ürünlerde %50 indirim",
+"tur": "indirim",
+"fayda": "Seçili ürünlerde %50",
+"baslangic": "2026-01-07",
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine; king.com.tr/turktelekom sayfasındaki ürünlerde; kod uygulama 'Bana Özel'den ya da KING <TCKN> 6262 SMS (ücretli); 50.000 kodla sınırlı",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/king-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik"
+],
+"id": "cf19abd3f5",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"king"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Koçak Baklava",
+"kampanya": "Türk Telekom Prime'lılara Koçak Baklava online'da %10",
+"tur": "indirim",
+"fayda": "%10 (fıstık ve kargo hariç), ayda 1 kez",
+"baslangic": "2026-03-10",
+"bitis": "2026-12-31",
+"kosul": "Yalnız Prime Mobil ya da Prime Evde İnternet müşterilerine; kod uygulamadan ya da PRIME KOCAK 6262 SMS; yalnız kocakbaklava.com.tr",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/kocak-baklava",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"yeme"
+],
+"id": "43ef38cbd2",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"kocak baklava"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "Kuveyt Türk",
 "kampanya": "Kuveyt Türk Campus'a katılana toplam 7.250 TL ödül",
 "tur": "yeni müşteri bonusu",
@@ -4864,6 +5057,30 @@
 "alan": "alisveris",
 "ka": [
 "madame coco"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Makarnam",
+"kampanya": "Türk Telekom'lulara Makarnam'da %20 indirim",
+"tur": "indirim",
+"fayda": "Sepette %20",
+"baslangic": "2026-07-01",
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine (Prime gerekmez); restoran ve gel-al (paket servis, havalimanı hariç); kod 'Bana Özel'den ya da MAKARNAM <TCKN> 6262 SMS (ücretli); 10.000 kodla sınırlı",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/makarnam-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"yeme"
+],
+"id": "695c23e0eb",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"makarnam"
 ],
 "eklenme": "2026-12-07"
 },
@@ -5335,6 +5552,27 @@
 "on dijital bankacilik"
 ],
 "eklenme": "2026-11-26"
+},
+{
+"kurum": "Online Lostra",
+"kampanya": "Türk Telekom Prime'lılara Online Lostra'da %40 indirim",
+"tur": "indirim",
+"fayda": "%40 (kargo hariç), ayda 1 kez",
+"baslangic": "2026-04-28",
+"bitis": "2026-12-31",
+"kosul": "Yalnız Prime Mobil ya da Prime Evde İnternet müşterilerine; kod Türk Telekom uygulamasından ya da PRIME LOSTRA <TCKN> 6262 SMS; yalnız onlinelostra.com",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/online-lostra",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "e308f2e482",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"online lostra"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Papara",
@@ -5813,6 +6051,27 @@
 "eklenme": "2026-12-07"
 },
 {
+"kurum": "Porty",
+"kampanya": "Türk Telekom Prime'lılara Porty'de ayda 3 kez 2 saat ücretsiz powerbank",
+"tur": "ücretsiz hizmet",
+"fayda": "Ayda 3 × 2 saat ücretsiz powerbank kiralama",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Yalnız Prime Mobil ya da Prime Evde İnternet müşterilerine; şifre PRIME PORTY <TCKN> 6262 SMS; Porty uygulamasında 'Kupon Kodu Ekle'; 50.000 adetle sınırlı",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/porty",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "b80c7e1a30",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"porty"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "QNB",
 "kampanya": "Yeni müşteriye ücretsiz EFT + Kazananlar Kulübü",
 "tur": "ücretsiz hizmet",
@@ -5921,6 +6180,30 @@
 "alan": "ekgelir",
 "ka": [
 "qumpara"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Saloon Burger",
+"kampanya": "Türk Telekom'lulara Saloon Burger'de %15 indirim",
+"tur": "indirim",
+"fayda": "Sepette %15",
+"baslangic": "2026-06-25",
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine; ekonomik menüler, Chicken Burger ve Köfte Burger menü hariç; kod 'Bana Özel'den ya da SALOON BURGER <TCKN> 6262 SMS (ücretli); tek kullanımlık",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/saloon-burger",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"yeme"
+],
+"id": "2bcf1882be",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"saloon burger"
 ],
 "eklenme": "2026-12-07"
 },
@@ -7046,6 +7329,31 @@
 },
 {
 "kurum": "Türk Telekom",
+"kampanya": "Prime Evde İnternet'e (100 Mbps+) yeni geçenlere 3 ay ücretsiz YouTube Premium",
+"tur": "ücretsiz hizmet",
+"fayda": "3 ay ücretsiz YouTube Premium",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Yalnız 100 Mbps ve üzeri limitsiz Prime Evde İnternet paketini yeni alanlara; daha önce YouTube Premium/Music denememiş olmak; internet aktivasyonundan sonra 30 gün içinde PRIME YOUTUBE <TCKN> 6262 SMS; 3 ay sonra ücretli devam eder; ayda 2.000 kişiyle sınırlı",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/prime-evde-internet-youtube-premium-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"youtube"
+],
+"id": "a274d3f209",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"turk telekom"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Türk Telekom",
 "kampanya": "Türk Telekom Prime ile Mavi'de %20 indirim",
 "tur": "indirim",
 "fayda": "2.500 TL+ ilk indirimsiz sezon alışverişinde %20, en fazla 1.000 TL",
@@ -7707,6 +8015,30 @@
 "ka": [
 "vakifbank",
 "vakifkart"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Vestel",
+"kampanya": "Türk Telekom'lulara vestel.com.tr'de seçili küçük ev aleti ve elektronikte %25 indirim",
+"tur": "indirim",
+"fayda": "%25, tek sepette en fazla 2 ürün, 1 kez",
+"baslangic": "2025-10-01",
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine; seçili küçük ev aletleri, süpürge, hoparlör, kulaklık, tablet; vestel.com.tr üyeliği; kod 'Bana Özel'den ya da VESTEL <TCKN> 6262 SMS (ücretli); 10.000 kodla sınırlı",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/vestel-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik"
+],
+"id": "41356e235f",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"vestel"
 ],
 "eklenme": "2026-12-07"
 },
@@ -8967,6 +9299,30 @@
 "gedik yatirim"
 ],
 "kaynak": "resmi"
+},
+{
+"kurum": "Havabus",
+"kampanya": "Türk Telekom Prime'lılara Havabus ile Sabiha Gökçen transferi ücretsiz",
+"tur": "ücretsiz hizmet",
+"fayda": "Taksim, Kadıköy ve Yenisahra – Sabiha Gökçen arası ücretsiz transfer (her kullanımda yeni şifre)",
+"baslangic": null,
+"bitis": "2027-10-31",
+"kosul": "Yalnız Prime Mobil ya da Prime Evde İnternet müşterilerine; şifre PRIME HAVABUS <TCKN> 6262 SMS ya da uygulamadan; binmeden önce görevliye gösterilir; kullanılmayan aylık hak devretmez",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/havabus",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"ulasim"
+],
+"id": "d0b2d1a368",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"havabus"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Kuveyt Türk",
