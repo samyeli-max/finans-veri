@@ -340,6 +340,32 @@
 },
 {
 "kurum": "Garanti BBVA",
+"kampanya": "Garanti BBVA Müşteri Ol x Enuygun: uçak/otobüs biletinde 1.500 TL (ENUYGUN1)",
+"tur": "yeni müşteri bonusu",
+"fayda": "1.500 TL uçak/otobüs/araç kiralama indirim kodu (+ Bonus kredi kartıyla 1.000 TL bonus)",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "İlk kez Garanti BBVA müşterisi olan 18 yaş üstü; Mobil'de Promosyon Kodu Gir: ENUYGUN1 (katılım 31 Aralık'a kadar), indirim kodu 20 Ocak 2027'ye kadar Enuygun ödeme sayfasında; ödeme kartı türü sayfada net değil, bonus kısmı kredi kartıyla",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.garantibbva.com.tr/kampanyalar/musteri-ol-enuygun-kampanyasi",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"seyahat"
+],
+"id": "423c32a287",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "bankalar",
+"ka": [
+"bonus",
+"garanti",
+"garanti bbva"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Garanti BBVA",
 "kampanya": "HZLCICEK: Hızlı Çiçek'te 750 TL indirim ve 750 TL bonus",
 "tur": "yeni müşteri bonusu",
 "fayda": "750 TL Hızlı Çiçek indirim kodu + Bonus kartla ilk harcamaya 750 TL bonus (toplam 1.500 TL)",
@@ -3152,6 +3178,30 @@
 "enuygun"
 ],
 "eklenme": "2026-12-03"
+},
+{
+"kurum": "Enuygun",
+"kampanya": "KazandıRio kodu: Enuygun mobil uygulamada ilk otobüs alışverişinde kademeli indirim (1.500 TL üstü 200 TL)",
+"tur": "indirim",
+"fayda": "Bilet tutarına göre 25–200 TL (1.500 TL üstü 200 TL)",
+"baslangic": "2026-07-17",
+"bitis": "2026-12-31",
+"kosul": "Yalnız ENUYGUN mobil uygulamasında, KazandıRio üyeliğiyle alınan kodla ilk otobüs alışverişinde; tek kullanımlık, stokla sınırlı; Metro firması hariç",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.enuygun.com/kampanyalar/otobus/otobus-biletini-enuygun-comdan-alanlara-kazandirioda-200-tlye-varan-indirim/",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"seyahat"
+],
+"id": "014ba91d08",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "alisveris",
+"ka": [
+"enuygun"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "ETS Tur",
