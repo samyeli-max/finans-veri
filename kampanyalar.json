@@ -401,6 +401,31 @@
 "eklenme": "2026-11-25"
 },
 {
+"kurum": "İş Bankası",
+"kampanya": "İş Bankası'nı arkadaşına öner: ikinize de 500'er TL MaxiPuan (Aralık)",
+"tur": "arkadaşını getir",
+"fayda": "Davet eden ve davet edilen 500'er TL MaxiPuan (davet eden en fazla 1 yeni müşteri için)",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Davet edilen daha önce İş Bankası müşterisi olmamalı; İşCep'te 'Müşteri Olmak İstiyorum' akışını görüntülü görüşmeyle tamamlayıp davet kodunu girmeli (şubeden olursa geçersiz); puan için 15.01.2027'ye kadar açık Bankamatik ya da kredi kartı yeterli (Bankamatik varsa puan önce ona yüklenir); MaxiPuan 15.01.2027 sonrası yüklenir, son kullanım 01.02.2027",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.isbank.com.tr/kampanyalar/is-bankasini-arkadasiniza-onerin-maxipuan-kazanin",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "031f7fa3c8",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"is bankasi",
+"is bankasi maximum",
+"iscep",
+"maximum",
+"maximum mobil"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "Kuveyt Türk",
 "kampanya": "Mobilden müşteri olana toplam 6.000 TL hediye",
 "tur": "yeni müşteri bonusu",
@@ -584,6 +609,31 @@
 "eklenme": "2026-12-03"
 },
 {
+"kurum": "TROY",
+"kampanya": "PttAVM'de TROY ile 5 kez 200 TL indirim (kod TROY200)",
+"tur": "indirim",
+"fayda": "Kargo hariç 1.000 TL+ sepete anında 200 TL; en fazla 5 kez, toplam 1.000 TL",
+"baslangic": "2026-12-07",
+"bitis": "2026-12-31",
+"kosul": "TROY logolu banka kartı, kredi kartı ya da ön ödemeli kart; PttAVM'ye üye girişi şart; sepette kupon seç ya da TROY200 kodunu gir; havale/EFT, alışveriş kredisi, GarantiPay ve linkle ödeme hariç; altın ve dijital ürünlerde geçmez",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar/troy-kartla-pttavmde-1000-tlye-varan-indirim-firsati",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret",
+"pttavm"
+],
+"id": "5d870d215c",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"troy"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "Türkiye Hayat Emeklilik",
 "kampanya": "3.500 TL ek fayda (Dijital BES)",
 "tur": "bes ek katkı",
@@ -650,6 +700,56 @@
 "hepsiburada"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "VakıfBank",
+"kampanya": "TROY Bankomat Kart (banka kartı) ile elektronik/beyaz eşya/mobilya/yapı market: 2.000 TL Bankomat Para",
+"tur": "cashback",
+"fayda": "Her 15.000 TL+ tek alışverişe 1.000 TL, toplam en fazla 2.000 TL Bankomat Para",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Yalnız bireysel TROY logolu Bankomat Kart (banka kartı); VakıfBank Mobil > Kartınla Kazan > Hemen Katıl; aynı gün yalnız 1 alışveriş sayılır; internet alışverişi ve sanal Bankomat Kart dahil, mobil temassız/karekod/FAST hariç; para 10.01.2027'de yüklenir",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.vakifkart.com.tr/kampanyalar/troy-bankomat-kart-ile-elektronik-beyaz-esya-mobilya-ve-yapi-marketi-alisverislerinize-2000-tl-bankomat-para-41306",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik"
+],
+"id": "9ff9271e42",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"vakifbank",
+"vakifkart"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "VakıfBank",
+"kampanya": "Gıda marketinde her 2.000 TL'ye 100 TL Bankomat Para (TROY Bankomat)",
+"tur": "cashback",
+"fayda": "Her 2.000 TL+ alışverişe 100 TL, toplam en fazla 500 TL Bankomat Para",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Yalnız bireysel TROY logolu Bankomat Kart (fiziki); VakıfBank Mobil > Kartınla Kazan > Hemen Katıl; aynı gün 1 alışveriş sayılır; e-ticaret, sanal kart, mobil temassız ve karekod hariç; para 10.01.2027'de yüklenir",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.vakifkart.com.tr/kampanyalar/troy-bankomat-kart-ile-gida-marketi-alisverislerinize-500-tl-bankomat-para-41302",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"market"
+],
+"id": "8d80ba580a",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"vakifbank",
+"vakifkart"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Ziraat Bankası",
@@ -1391,6 +1491,27 @@
 "obilet"
 ],
 "eklenme": "2026-11-23"
+},
+{
+"kurum": "Midas",
+"kampanya": "Pegasus BolBol puan çekilişi: 5 kişiye 500.000'er BolPuan (7–27 Aralık)",
+"tur": "çekiliş",
+"fayda": "5 kazanana kişi başı 500.000 Pegasus BolBol puanı (sayfada değeri 84.000 TL)",
+"baslangic": "2026-12-07",
+"bitis": "2026-12-27",
+"kosul": "Midas'ta Menü > Ayrıcalıklar'dan kampanyaya onay ver; dönemde BIST/ABD/Almanya/Hollanda pay piyasasında en az 3 alım-satım işlemi (VİOP, varant, TEFAS fonu, opsiyon ve kaldıraçlı işlem sayılmaz); mevcut müşteriler de katılabilir; kişi başı 1 hak; kazanmak için Midas'taki telefonla kayıtlı Pegasus BolBol üyeliği gerekir; çekiliş 15.01.2027",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.getmidas.com/ayricaliklar/pegasus-bolbol-puan-cekilis-kosullari-7-aralik-27-aralik-2026",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "79e214b1ab",
+"uygunlukMetni": "Uygun",
+"alan": "yatirim",
+"ka": [
+"midas"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Midas",
@@ -4459,6 +4580,32 @@
 "eklenme": "2026-11-26"
 },
 {
+"kurum": "ON Dijital",
+"kampanya": "ON banka ve kredi kartıyla Pamukkale Seyahat'te 400 TL'ye varan indirim",
+"tur": "indirim",
+"fayda": "Bilet başına 150 TL, işlem başı en fazla 4 bilet (600 TL)",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Masterpass'e kayıtlı Mastercard (banka kartı da olur) ile ödeme; kupon Masterpass uygulamasından alınıp Pamukkale web/uygulamada 'İndirim/Kampanya Kodu' alanına girilir; kullanıcı başına 1 kez; ilk 2.000 biletle sınırlı. 07.12.2026'da resmi sayfadan okundu",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://on.com.tr/kampanyalar/on-kredi-karti-pamukkale-seyahat-indirim-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"pamukkale",
+"ulasim"
+],
+"id": "2d7a6281f4",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"on dijital",
+"on dijital bankacilik"
+],
+"eklenme": "2026-11-26"
+},
+{
 "kurum": "Paribu",
 "kampanya": "Cineverse: Çarşamba sinema günü",
 "tur": "indirim",
@@ -6544,6 +6691,31 @@
 "eklenme": "2026-11-24"
 },
 {
+"kurum": "VakıfBank",
+"kampanya": "Akaryakıtta 1.500 TL'lik 4 alışverişe 400 TL Bankomat Para (TROY Bankomat)",
+"tur": "cashback",
+"fayda": "1.500 TL+ 4 ayrı akaryakıt alışverişine toplam 400 TL Bankomat Para",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Yalnız bireysel TROY logolu Bankomat Kart; VakıfBank Mobil > Kartınla Kazan > Hemen Katıl; aynı gün 1 alışveriş sayılır; mobil temassız ve karekod hariç; para 10.01.2027'de yüklenir",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.vakifkart.com.tr/kampanyalar/troy-bankomat-kart-ile-akaryakit-alisverislerinize-400-tl-bankomat-41305",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"akaryakit"
+],
+"id": "7e12b514b7",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"vakifbank",
+"vakifkart"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "Vodafone Pay",
 "kampanya": "Anında Bakiye'de ilk kullanıma %20 indirim (Aralık)",
 "tur": "indirim",
@@ -7301,6 +7473,34 @@
 "turkcell"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "Akbank",
+"kampanya": "Üniversiteli Akbanklılara Yemeksepeti Pro 3 ay 1 TL",
+"tur": "indirim",
+"fayda": "Yemeksepeti Pro üyeliği 3 ay boyunca 1 TL",
+"baslangic": null,
+"bitis": "2027-01-31",
+"kosul": "Üniversite öğrencisi Akbank müşterilerine özel; ayrıntılar Akbank Mobil'de. Akbank kampanya listesinden okundu",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.akbank.com/kampanyalar/universiteli-akbanklilara-ozel-yemeksepeti-pro-3-ay-1-tl",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"yemeksepeti"
+],
+"id": "f0be5953e5",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"akbank",
+"akbank axess",
+"axess",
+"wings"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Akbank",
@@ -11853,32 +12053,6 @@
 },
 {
 "kurum": "ON Dijital",
-"kampanya": "ON banka ve kredi kartıyla Pamukkale Seyahat'te 400 TL'ye varan indirim",
-"tur": "indirim",
-"fayda": "Otobüs biletinde 400 TL'ye varan indirim",
-"baslangic": null,
-"bitis": null,
-"kosul": "ON liste sayfası özeti: kredi ve banka kartı; tarih ve şartlar okunmadı.",
-"teyitsiz": true,
-"uygunluk": "uygun",
-"link": "https://on.com.tr/kampanyalar/on-kredi-karti-pamukkale-seyahat-indirim-kampanyasi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"pamukkale",
-"seyahat"
-],
-"id": "2d7a6281f4",
-"uygunlukMetni": "Uygun",
-"alan": "bankalar",
-"ka": [
-"on dijital",
-"on dijital bankacilik"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "ON Dijital",
 "kampanya": "ON Kredi Kartı ile elektrikli araç şarjında %20 iade (500 TL'ye kadar)",
 "tur": "cashback",
 "fayda": "Her ödemede %20, toplam 500 TL'ye varan iade",
@@ -13493,6 +13667,56 @@
 "ka": [
 "vakif katilim"
 ]
+},
+{
+"kurum": "VakıfBank",
+"kampanya": "Restoran ve kafe harcamalarında 300 TL Bankomat Para kazan",
+"tur": "cashback",
+"fayda": "Toplam en fazla 300 TL Bankomat Para",
+"baslangic": null,
+"bitis": null,
+"kosul": "Yalnız TROY logolu Bankomat Kart; katılım VakıfBank Mobil > Kartınla Kazan; harcama kademeleri ve tarih detay sayfasında (Vakıfkart kampanya listesinde görüldü, detay okunmadı)",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.vakifkart.com.tr/kampanyalar/troy-bankomat-kart-ile-restoran-alisverislerinize-300-tl-bankomat-para-41304",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"yeme"
+],
+"id": "aa0552f634",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"vakifbank",
+"vakifkart"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "VakıfBank",
+"kampanya": "Giyim ve kozmetik alışverişinde 300 TL Bankomat Para",
+"tur": "cashback",
+"fayda": "Toplam en fazla 300 TL Bankomat Para",
+"baslangic": null,
+"bitis": null,
+"kosul": "Yalnız TROY logolu Bankomat Kart; katılım VakıfBank Mobil > Kartınla Kazan; harcama kademeleri ve tarih detay sayfasında (Vakıfkart kampanya listesinde görüldü, detay okunmadı)",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.vakifkart.com.tr/kampanyalar/troy-bankomat-kart-ile-giyim-ve-kozmetik-alisverislerinize-300-tl-bankomat-para-41303",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim"
+],
+"id": "239eb68a9c",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"vakifbank",
+"vakifkart"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "VakıfBank / Vakıfkart",
