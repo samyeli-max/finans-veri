@@ -1,0 +1,28 @@
+name: Fonlar ve piyasa araçları
+on:
+  schedule:
+    - cron: '13 17 * * 1-5'          # 20:13 TR: TEFAS fiyatları açıklandıktan sonra (fonlar + araçlar)
+    - cron: '37 6-18/2 * * *'        # 2 saatte bir: yalnız döviz/altın/kripto/endeks
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: veri-yaz, cancel-in-progress: false }
+jobs:
+  piyasa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Çek
+        run: |
+          if [ "${{ github.event.schedule }}" = "37 6-18/2 * * *" ]; then python3 scripts/piyasa.py --fonsuz; else python3 scripts/piyasa.py; fi
+      - name: Gönder
+        run: |
+          git config user.name "izleme-bot"
+          git config user.email "izleme-bot@users.noreply.github.com"
+          git add piyasa
+          git diff --cached --quiet && exit 0
+          git commit -m "Piyasa: $(date +%d.%m.%Y %H:%M)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
