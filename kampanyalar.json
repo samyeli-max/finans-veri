@@ -33,7 +33,7 @@
 "fayda": "3 dönemde birer iPhone 18 Pro 256 GB (birim değeri 137.999 TL)",
 "baslangic": "2026-11-23",
 "bitis": "2026-12-13",
-"kosul": "İlgili dönemde (23–29 Kas, 30 Kas–6 Ara, 7–13 Ara) hesaba İLK KEZ bakiye aktarımı (havale, başka kurumdan virman veya Midas Kripto transferi); kampanya başlangıcından önce bakiye aktarmış hesaplar katılamaz (yeni müşteri ya da hiç fonlama yapmamış hesap); işlem hacmi şartı yok; Menü > Ayrıcalıklar'dan katılım onayı, uygulama v2.83+; ad-soyad ve telefon kayıtlı olmalı; kişi başı dönem başına 1 hak, tek kazanç; çekilişler 18 Aralık, 25 Aralık ve 6 Ocak 2027 (kazanan ilanları 24.12, 31.12, 12.01); Milli Piyango İdaresi izni 19.11.2026. 02.11–22.11 tarihli önceki çekilişin devamı niteliğindeki yeni dönem",
+"kosul": "Midas hesabına İLK KEZ bakiye aktarımı (banka, başka aracıdan virman ya da Midas Kripto) yapanlar; daha önce hesap açmış ama hiç bakiye aktarmamış mevcut müşteriler de katılabilir; Ayrıcalıklar sayfasından onay şart; 3 haftalık dönemde her dönem 1 iPhone 18 Pro 256 GB (07–13.12 dönemi çekilişi 06.01.2027); kişi başı 1 hak. 07.12.2026'da resmi sayfadan okundu",
 "teyitsiz": false,
 "uygunluk": "yeni-musteri",
 "link": "https://www.getmidas.com/ayricaliklar/iphone-18-pro-cekilis-kosullari-23-11-2026-13-12-2026",
@@ -1253,33 +1253,6 @@
 "btcturk hisse",
 "btcturk yatirim menkul degerler",
 "btcturk yatirim menkul degerler as"
-],
-"eklenme": "2026-11-21"
-},
-{
-"kurum": "Akbank",
-"kampanya": "HangiKredi koduyla Akbanklı olana 2.500 TL chip-para",
-"tur": "yeni müşteri bonusu",
-"fayda": "Her 1.000 TL kredi kartı harcamasına 500 TL, toplam 2.500 TL chip-para",
-"baslangic": "2026-11-20",
-"bitis": "2026-12-13",
-"kosul": "Akbank Mobil'de 'Akbanklı olmak istiyorum' adımında HANGIKREDI kampanya kodu (yeni ya da uygulamayı hiç kullanmamış pasif müşteri); yalnız bireysel asıl Wings/Axess kredi kartı harcaması (Free, ek, ticari kart hariç); nakit, fatura, cüzdan yükleme, BES/fon vb. hariç; ödül 14 Aralık haftası.",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"link": "https://www.akbank.com/kampanyalar/hangikredi-kodlu-kampanya",
-"oneCikan": false,
-"kaynak": "haber",
-"etiketler": [
-"tum-harcamalar"
-],
-"id": "98ed0cc03c",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "sosyal",
-"ka": [
-"akbank",
-"akbank axess",
-"axess",
-"wings"
 ],
 "eklenme": "2026-11-21"
 },
@@ -13605,6 +13578,27 @@
 "eklenme": "2026-11-24"
 },
 {
+"kurum": "SEDDK",
+"kampanya": "Hak: Ürün/hizmet alırken yanında satılan 'bütünleşik sigorta' zorunlu değil; iptal edersen sigorta da kendiliğinden biter",
+"tur": "diğer",
+"fayda": "İstemediğin cihaz/hizmet sigortası primini ödememe; ana sözleşmeden cayınca sigorta tazminat ve ceza ödemeden sona erer",
+"baslangic": "2026-11-12",
+"bitis": null,
+"kosul": "Kategori: hak | Bütünleşik Sigortalar Hakkında Yönetmelik (Resmî Gazete 12.11.2026, sayı 33428): mal/hizmet alımı sigortaya bağlanamaz; fesih uzaktan iletilebilir; prim ayrı makbuzla gösterilmeli; yıllık prim tavanı ve en fazla 2 yıl süre var; DASK, konut, sağlık, hayat ve kredi sigortaları kapsam dışı; prim iadesinin nasıl yapılacağı metinde düzenlenmemiş. Kaynak: alomaliye.com (Resmî Gazete metni), resmi sayfadan teyit edilemedi",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.alomaliye.com/2026/11/12/butunlesik-sigortalar-hakkinda-yonetmelik/",
+"oneCikan": false,
+"kaynak": "haber",
+"id": "67abdc16de",
+"uygunlukMetni": "Kontrol et",
+"alan": "ekgelir",
+"ka": [
+"seddk"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "Şekerbank",
 "kampanya": "Emekli promosyonu (Kasım 2026)",
 "tur": "emekli promosyonu",
@@ -13645,6 +13639,27 @@
 "sgk"
 ],
 "eklenme": "2026-12-03"
+},
+{
+"kurum": "Sigorta şirketleri",
+"kampanya": "Hak: Kredi erken kapanınca hayat sigortası prim iadesini iste; kendi poliçeni 1 ay içinde sunarsan prim kesintisiz iade",
+"tur": "diğer",
+"fayda": "Krediyi erken kapatınca kalan süreye düşen hayat sigortası primi (gün esaslı ya da ayrılma değeri); kendi poliçeni sunarsan bankanın kestiği primin tamamı",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: hak | Kredi bağlantılı hayat sigortasında: poliçeyi düzenleyen şirkete ya da bankaya yazılı/kalıcı kanaldan başvur, hesap dökümü iste; iade otomatik değil; cayma 15 gün (bildirilmediyse 1 ay); anlaşmazlıkta Sigorta Tahkim Komisyonu ya da e-Devlet'ten Tüketici Hakem Heyeti. Kaynak: enuygunfinans.com rehberi (6502 s. Kanun md.29 ve Tüketici Kredisi Sözleşmeleri Yönetmeliği md.25'e dayanıyor), resmi sayfadan teyit edilemedi",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.enuygunfinans.com/finans-rehberi/kredi-hayat-sigortasi-iptali-ve-prim-iadesi-nasil-alinir/",
+"oneCikan": false,
+"kaynak": "derleme",
+"id": "982811d930",
+"uygunlukMetni": "Kontrol et",
+"alan": "ekgelir",
+"ka": [
+"sigorta sirketleri"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Sivil Havacılık Genel Müdürlüğü",
