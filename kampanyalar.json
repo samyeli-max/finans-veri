@@ -1279,6 +1279,33 @@
 "eklenme": "2026-11-21"
 },
 {
+"kurum": "THY",
+"kampanya": "Miles&Smiles: 1–10 Aralık'ta mil süresini uzatana uzattığı kadar ek mil",
+"tur": "puan",
+"fayda": "Uzatılan mil kadar ek mil (üst sınır yok); uzatma ücreti 1.000 mil için 20 USD",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-10",
+"kosul": "Miles&Smiles üyesi; süresi dolacak millerini ücretli 'Mil Uzat' işlemiyle uzatanlara; uzatılan miller 3 yıl geçerli; ek miller kampanya bitiminden 7 gün içinde yüklenir, Statü Miline sayılmaz; yalnız süresi dolacak mili olana mantıklı",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.turkishairlines.com/ja-jp/miles-and-smiles/campaigns/extend-the-validity-of-your-miles-double-your-earnings/",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"seyahat"
+],
+"id": "8fc5a27003",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"thy",
+"thy miles smiles",
+"tkpay",
+"turk hava yollari"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "Binance TR",
 "kampanya": "Altın Cuma: Altın Endeksli menüden ilk alıma 300 TL",
 "tur": "kripto bonus",
@@ -9463,6 +9490,30 @@
 "eklenme": "2026-11-24"
 },
 {
+"kurum": "Canva",
+"kampanya": "Canva for Campus: üniversite e-postasıyla Canva Pro ücretsiz",
+"tur": "ücretsiz hizmet",
+"fayda": "Canva Pro ücretsiz",
+"baslangic": null,
+"bitis": null,
+"kosul": "Üniversitenin Canva for Campus anlaşması olmalı; .edu.tr e-postasıyla canva.com'a giriş. Kaynak: youthall.com, resmi sayfadan teyit edilemedi",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.youthall.com/en/privileges/canva-canva-for-campus-universite-ogrencilerine-ucretsiz-1/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik"
+],
+"id": "e3d73ce8b0",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"canva"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "CarrefourSA Kart",
 "kampanya": "Üni Kart ile üniversitelilere alışverişin %10'u kadar CarrefourSA Puanı",
 "tur": "puan",
@@ -14221,10 +14272,10 @@
 "fayda": "Kredi Karnesi Al 1.000 TG Para = 10 TL (tekrarlanabilir); Kimlik Bilgilerini Doğrula 1.000 TG Para = 10 TL (bir kez)",
 "baslangic": null,
 "bitis": null,
-"kosul": "Teklifimgelsin > TG Para Kazan > Hızlı Görevler'den Kredi Karnesi Al ve Kimlik Bilgilerini Doğrula görevlerini tamamla. Üye Ol (1.000 TG Para) yalnız ilk üyelikte verilir. Çekim eşiği 200.000 TG Para (2.000 TL), IBAN'a haftalık.",
+"kosul": "Üyelik, kimlik bilgisi, Kredi Karnesi, uygulama anketi, davet ve ÖdülümGelsin yarışmasıyla TG Para kazanılır (tutarlar uygulamada). 100 TG Para = 1 TL; cüzdanda en az 2.000 TL birikince kendi adına IBAN'a çekilir (talepler haftalık); kazanılan TG Para ertesi yılın 31 Aralık'ına kadar geçerli; yılda en fazla 130.000 TL",
 "teyitsiz": false,
 "uygunluk": "uygun",
-"link": "https://teklifimgelsin.com/tg-para-kazan#hizli-gorevler",
+"link": "https://teklifimgelsin.com/tg-para-sartname",
 "oneCikan": false,
 "kaynak": "resmi",
 "id": "a53f9fd649",
