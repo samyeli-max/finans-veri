@@ -2311,6 +2311,23 @@
    "etiketler": [
     "abonelik"
    ]
+  },
+  {
+   "kurum": "Samsung",
+   "kampanya": "Samsung Fırsatları yıl sonu: seçili TV alımında 100.000 TL'ye varan S Wallet bakiye",
+   "tur": "cashback",
+   "fayda": "S Wallet hediye bakiye (100.000 TL'ye varan, modele göre)",
+   "baslangic": "2026-10-30",
+   "bitis": "2027-01-06",
+   "kosul": "Samsung Fırsatları uygulaması üyelerine; uygulamadan katılım, TV kurulumu ve S Wallet üyeliği gerekir; tutar modele ve soundbar/monitör birlikte alımına göre değişir",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.samsung.com/tr/offer/yearend-26/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik"
+   ]
   }
  ]
 }

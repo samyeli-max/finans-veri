@@ -313,6 +313,33 @@
 },
 {
 "kurum": "Garanti BBVA",
+"kampanya": "UBEREATS: Garanti BBVA'ya ilk kez müşteri olana Trendyol Go (Uber Eats) yemekte 1.000 TL indirim kodu",
+"tur": "yeni müşteri bonusu",
+"fayda": "1.000 TL yemek siparişi indirim kodu (+ Bonus kredi kartıyla ilk 1.000 TL harcamaya 1.000 TL bonus)",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Daha önce Garanti BBVA müşterisi olmamış 18 yaş üstü; Garanti BBVA Mobil > Profil ve Ayarlar > Promosyon Kodu Gir: UBEREATS; kod 31 Aralık 23:59'a kadar kullanılır; bonus kısmı yalnız kredi kartıyla",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.garantibbva.com.tr/kampanyalar/musteri-ol-trendyol-go-kampanyasi",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"trendyol",
+"yeme"
+],
+"id": "b89ab88caa",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "bankalar",
+"ka": [
+"bonus",
+"garanti",
+"garanti bbva"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Garanti BBVA",
 "kampanya": "HZLCICEK: Hızlı Çiçek'te 750 TL indirim ve 750 TL bonus",
 "tur": "yeni müşteri bonusu",
 "fayda": "750 TL Hızlı Çiçek indirim kodu + Bonus kartla ilk harcamaya 750 TL bonus (toplam 1.500 TL)",
@@ -7442,6 +7469,33 @@
 "eklenme": "2026-12-03"
 },
 {
+"kurum": "Yapı Kredi",
+"kampanya": "World ile idefix'te 3.500 TL'ye 235 TL Worldpuan (banka kartı da geçerli)",
+"tur": "puan",
+"fayda": "Tek seferde 3.500 TL ve üzeri alışverişe 235 TL Worldpuan",
+"baslangic": "2026-12-03",
+"bitis": "2026-12-31",
+"kosul": "Bireysel World kredi kartı ve banka kartı (debit) ile; World Mobil'den 'Katıl' gerekli; Worldpay, altın ve dijital ürünler hariç",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.idefix.com/aralik-banka-kampanyalari",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret",
+"idefix"
+],
+"id": "2dd5ffe97b",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"world",
+"worldcard",
+"yapi kredi"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "Yapı Kredi / Worldcard",
 "kampanya": "Silver Mastercard yurt dışı otelde %10",
 "tur": "indirim",
@@ -8109,6 +8163,30 @@
 "turkcell"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "Samsung",
+"kampanya": "Samsung Fırsatları yıl sonu: seçili TV alımında 100.000 TL'ye varan S Wallet bakiye",
+"tur": "cashback",
+"fayda": "S Wallet hediye bakiye (100.000 TL'ye varan, modele göre)",
+"baslangic": "2026-10-30",
+"bitis": "2027-01-06",
+"kosul": "Samsung Fırsatları uygulaması üyelerine; uygulamadan katılım, TV kurulumu ve S Wallet üyeliği gerekir; tutar modele ve soundbar/monitör birlikte alımına göre değişir",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.samsung.com/tr/offer/yearend-26/",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik"
+],
+"id": "0300ec0cf5",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"samsung"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Akbank",
@@ -12532,6 +12610,27 @@
 "eklenme": "2026-11-24"
 },
 {
+"kurum": "Lionbridge",
+"kampanya": "Freelance: Lionbridge Türkçe arama alaka değerlendiricisi (uzaktan, görev bazlı)",
+"tur": "anket/görev",
+"fayda": "Saatte yaklaşık 5–7,5 USD (görev sayısına göre)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: icerik-freelance | Türkçe ve akıcı İngilizce; uzaktan, esnek saat; başvuru ücretsiz; ilan kayıtlı kopyadan okundu, hâlâ açık olduğu doğrulanamadı",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://jobs.eu.lever.co/lionbridge/da462bbb-39f2-47a6-a23b-ef1a8ea37634",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "7358294f26",
+"uygunlukMetni": "Kontrol et",
+"alan": "ekgelir",
+"ka": [
+"lionbridge"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "Macellan / Paraşüt",
 "kampanya": "Macellan SuperApp: seçili markalarda yükleme yapana hediye puan kampanyaları (KidZania'da İş Bankası kartına %20 puan vb.)",
 "tur": "puan",
@@ -14071,6 +14170,27 @@
 ]
 },
 {
+"kurum": "Tarım ve Orman Bakanlığı",
+"kampanya": "Hibe: 2027 kırsal kalkınma desteğinde genç, kadın ve girişimcilere %50–70 hibe (30 milyon TL'ye kadar)",
+"tur": "diğer",
+"fayda": "Proje tutarının %50–70'i, 30 milyon TL'ye kadar hibe",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: devlet-vergi | Kaynak: milliyet.com.tr (4 Aralık 2026, Bakan açıklaması), resmi sayfadan teyit edilemedi; tarımsal üretim yapanlara; başvuru tarihleri henüz açıklanmadı",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.milliyet.com.tr/7714339",
+"oneCikan": false,
+"kaynak": "haber",
+"id": "a6b163277e",
+"uygunlukMetni": "Kontrol et",
+"alan": "ekgelir",
+"ka": [
+"tarim ve orman bakanligi"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "TCMB",
 "kampanya": "Hak: Unutulan e-cüzdan/ödeme kuruluşu hesaplarını e-Devlet'te sorgula",
 "tur": "diğer",
@@ -14439,6 +14559,27 @@
 "tum-harcamalar"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "TransferGo",
+"kampanya": "Yurtdışı: TransferGo arkadaşını davet et – 100 € transfer yapan her arkadaş için 20 €",
+"tur": "arkadaşını getir",
+"fayda": "Her uygun arkadaş için 20 € (dönemsel 30–50 €'ya kadar)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: yurtdisi-kripto | Arkadaş kayıtta davetle gelip 6 ay içinde iki farklı para birimi arasında 100 € transfer yapmalı; ödül uygulamada 'Ödülümü topla' ile alınır; Türkiye'de yaşayanların katılabildiği sayfada açık değil",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.transfergo.com/tr/arkadas-davet",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "7405ef5b59",
+"uygunlukMetni": "Kontrol et",
+"alan": "yatirim",
+"ka": [
+"transfergo"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Trendyol",
@@ -14947,6 +15088,27 @@
 "vodafone pay"
 ],
 "eklenme": "2026-11-25"
+},
+{
+"kurum": "Wise",
+"kampanya": "Yurtdışı: Wise davet programı – davetliye 15 GBP indirim kredisi, davet edene 15 GBP",
+"tur": "arkadaşını getir",
+"fayda": "Davetliye 15 GBP transfer indirimi; davet ettiklerin toplam 200 GBP uluslararası transfer yapınca sana 15 GBP",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: yurtdisi-kripto | Aynı para biriminde transferler sayılmaz; Türkiye'de yaşayanların katılabildiği sayfada açıkça yazmıyor",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://wise.com/tr/help/articles/15pQs9ywU6OkL4plmbk908/indirim-kredisi-davetiye-program%C4%B1-nas%C4%B1l-cal%C4%B1s%C4%B1r",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "c56e39c653",
+"uygunlukMetni": "Kontrol et",
+"alan": "yatirim",
+"ka": [
+"wise"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Yandex Tasks",
