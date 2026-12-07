@@ -1699,6 +1699,23 @@
     "fatura",
     "tum-harcamalar"
    ]
+  },
+  {
+   "kurum": "iyzico",
+   "kampanya": "Galataport deniz dolmuşunda Mastercard temassız ödemeye %50 indirim",
+   "tur": "indirim",
+   "fayda": "%50 (250 TL bilet 125 TL), günde 4 kez",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Galataport İstanbul iskelesindeki deniz dolmuşu kioskunda Mastercard logolu temassız kartla (kredi, banka ya da ön ödemeli) ödeme; diğer indirimlerle birleşmez",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.iyzico.com/kendim-icin-kampanyalar/galataport-istanbul-deniz-dolmuslarinda-50-indirim",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "ulasim"
+   ]
   }
  ]
 }
