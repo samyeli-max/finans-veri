@@ -1635,6 +1635,34 @@
     "chatgpt",
     "google play"
    ]
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "Hediye İnternet Gönder, günlük 1 GB kazan",
+   "tur": "diğer",
+   "fayda": "Her başarılı hediye internet gönderiminde kendine günlük 1 GB (aylık alım+gönderim limiti 8 GB); gönderilen paket ücretli (1 GB 115 TL)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Faturalı ya da faturasız Türk Telekom hattı; HEDIYE <numara> 1 GB yazıp 9433'e SMS, *100# ya da Online İşlemler; ödenmemiş faturası olan gönderemez",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/hediye-internet-gonder-1-gb-kazan-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "Sil Süpür: faturasız hatlara her hafta sürpriz hediye (internet, Muud, Hızlıgo)",
+   "tur": "ücretsiz hizmet",
+   "fayda": "Haftalık sürpriz hediye: cepten internet, gece paketi, Muud Premium/McAfee 3 ay, Hızlıgo 1 ay, dakika",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Yalnız bireysel FATURASIZ Türk Telekom hatlarına (BİMcell, POCELL, Pttcell, Teknosa Mobil hariç); Online İşlemler uygulamasında oyun oynanır; faturalı hatta geçerli değil",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://bireysel.turktelekom.com.tr/mobil/yeni-musteri-kampanyalari/tum-faturasiz-kampanyalar/sil-supur-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi"
   }
  ]
 }
