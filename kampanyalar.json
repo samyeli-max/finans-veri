@@ -729,6 +729,29 @@
 "eklenme": "2026-11-24"
 },
 {
+"kurum": "QNB",
+"kampanya": "Yeni müşteriye %0 faizli 25.000 TL ihtiyaç kredisi + 100.000 TL taksitli ek hesap",
+"tur": "faizsiz kredi",
+"fayda": "25.000 TL ihtiyaç kredisi + 100.000 TL taksitli ek hesap, 3 ay %0 (25.000 TL nakit avansla birlikte 150.000 TL'ye varan)",
+"baslangic": "2026-07-01",
+"bitis": "2026-12-31",
+"kosul": "Görüntülü görüşmeyle ilk kez QNB müşterisi olanlara; ihtiyaç kredisi 25.000 TL'ye kadar 3 ay vadede %0 (yalnız sigortalı seçimde), 30 gün içinde kullanılmalı; taksitli ek hesap 100.000 TL'ye kadar bir kez %0; ayrıca yeni QNB kredi kartına 25.000 TL'ye kadar 3 ay %0 taksitli nakit avans. Daha önce QNB kredi kartı olmayanlar; kredi skoru ve gelir değerlendirilir",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.enuygunfinans.com/kampanyalar/yeni-musterilere-ozel/qnb-kampanya/",
+"oneCikan": true,
+"kaynak": "derleme",
+"id": "1117907781",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "sosyal",
+"ka": [
+"cardfinans",
+"qnb",
+"qnb finansbank"
+],
+"eklenme": "2026-11-16"
+},
+{
 "kurum": "Qumpara",
 "kampanya": "Bildirime Tıkla, Sürpriz Ödülü Kazan (Aralık)",
 "tur": "puan",
@@ -1263,29 +1286,6 @@
 "eklenme": "2026-11-21"
 },
 {
-"kurum": "QNB",
-"kampanya": "Yeni müşteriye %0 faizli 25.000 TL ihtiyaç kredisi + 100.000 TL taksitli ek hesap",
-"tur": "faizsiz kredi",
-"fayda": "25.000 TL ihtiyaç kredisi + 100.000 TL taksitli ek hesap, 3 ay %0 (25.000 TL nakit avansla birlikte 150.000 TL'ye varan)",
-"baslangic": null,
-"bitis": null,
-"kosul": "Yeni müşteri; kredi onayı bankanın takdirinde. Kaynak: Hesapkurdu Kasım Fırsatları",
-"teyitsiz": true,
-"uygunluk": "yeni-musteri",
-"link": "https://www.hesapkurdu.com/kasim-firsatlari",
-"oneCikan": true,
-"kaynak": "derleme",
-"id": "1117907781",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "sosyal",
-"ka": [
-"cardfinans",
-"qnb",
-"qnb finansbank"
-],
-"eklenme": "2026-11-16"
-},
-{
 "kurum": "Shell ClubSmart",
 "kampanya": "Shell mobil uygulamasından ClubSmart üyesi olana 200 TL değerinde Yakıt Puan",
 "tur": "yeni müşteri bonusu",
@@ -1795,6 +1795,30 @@
 "midas"
 ],
 "eklenme": "2026-11-27"
+},
+{
+"kurum": "Ziraat Dinamik",
+"kampanya": "Soul Kitchen Organik ürünlerde %15 indirim kodu (Ziraat Dinamik Mobil)",
+"tur": "indirim",
+"fayda": "%15 indirim, tek kullanımlık",
+"baslangic": "2026-03-12",
+"bitis": "2026-12-30",
+"kosul": "Kod yalnız Ziraat Dinamik Mobil'den alınır; kişi başı 1 kez; ilk 10.000 müşteriyle sınırlı; kart şartı yok",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/organik-urunlerde-indirim-firsati-",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market"
+],
+"id": "6136ee5499",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"ziraat dinamik"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "A101 Kapıda / A101 uygulama",
@@ -4172,6 +4196,31 @@
 },
 {
 "kurum": "Hopi",
+"kampanya": "Rentone araç kiralamada online ödemeye %25 daha az öde + %5 Paracık",
+"tur": "indirim",
+"fayda": "%25 indirim + %5 Paracık (1 Paracık = 1 TL)",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Hopi üyesi; rentone.com.tr'de online ödemede Hopi QR kodunu tanıt; kullanım sayısı sınırsız",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://hopi.com.tr/kampanya/kiralamalarinda-25-daha-az-ode-5-paracik-kazan/1689482",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"seyahat",
+"ulasim"
+],
+"id": "39e2236a1e",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"hopi"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Hopi",
 "kampanya": "KazandıRio'da kodu gir, Paracık çarkını çevir (100 veya 500 Paracık)",
 "tur": "puan",
 "fayda": "Çarktan 100 veya 500 Paracık (1 Paracık = 1 TL); kazanmak garanti değil, kişi başı 1 kez.",
@@ -4436,6 +4485,30 @@
 "maximum mobil"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "iyzico",
+"kampanya": "Galataport deniz dolmuşunda Mastercard temassız ödemeye %50 indirim",
+"tur": "indirim",
+"fayda": "%50 (250 TL bilet 125 TL), günde 4 kez",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Galataport İstanbul iskelesindeki deniz dolmuşu kioskunda Mastercard logolu temassız kartla (kredi, banka ya da ön ödemeli) ödeme; diğer indirimlerle birleşmez",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.iyzico.com/kendim-icin-kampanyalar/galataport-istanbul-deniz-dolmuslarinda-50-indirim",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"ulasim"
+],
+"id": "82bb12fde7",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"iyzico"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Kuveyt Türk",
@@ -9733,6 +9806,31 @@
 "eklenme": "2026-11-26"
 },
 {
+"kurum": "CarrefourSA Kart",
+"kampanya": "Bozuk para hesabına atılan tutarın %25'i kadar CarrefourSA puan",
+"tur": "puan",
+"fayda": "%25 puan, ayda en fazla 100 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "CarrefourSA Kart ile mağazada nakit alışverişte para üstünü bozuk para hesabına attırınca; online alışverişler hariç; sayfa tarih vermiyor (kayıtlı kopya)",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.carrefoursa.com/kampanya/bozukpara",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"carrefoursa",
+"market"
+],
+"id": "00ee4ba4aa",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"carrefoursa kart"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "Çek Kazan",
 "kampanya": "Çek Kazan: fiş fotoğrafı yükle, kupon/puan kazan",
 "tur": "cashback",
@@ -13443,6 +13541,32 @@
 },
 {
 "kurum": "ON Dijital",
+"kampanya": "ON'lulara Europcar araç kiralamada %35 indirim",
+"tur": "indirim",
+"fayda": "%35 indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "ON müşterilerine; ON kampanya listesinde görüldü, detay sayfası açılmadı (kart türü ve süre için ON uygulamasına bak)",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://on.com.tr/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"seyahat",
+"ulasim"
+],
+"id": "ff8c84ac84",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"on dijital",
+"on dijital bankacilik"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "ON Dijital",
 "kampanya": "Migros harcamalarına %50 nakit iade (1.000 TL'ye kadar)",
 "tur": "cashback",
 "fayda": "%50, en fazla 1.000 TL",
@@ -15605,6 +15729,78 @@
 "ziraat yatirim"
 ],
 "eklenme": "2026-11-25"
+},
+{
+"kurum": "Zubizu",
+"kampanya": "SushiCo'da 1.500 TL ve üzeri siparişe 250 TL indirim (Zubizu kodu)",
+"tur": "indirim",
+"fayda": "1.500 TL+ siparişe 250 TL indirim; SushiCo'ya ilk üyelikte ayrıca 500 SushiCo Puan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Zubizu uygulamasından alınan kodla; SushiCo uygulamasında paket sipariş ya da restoranda masa QR ile; süre sayfada yazmıyor",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.zubizu.com/kampanyalar/sushico-da-250-tl-hediye",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"yeme"
+],
+"id": "18f470e953",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"zubizu"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Zubizu",
+"kampanya": "Puma online alışverişte %15 hediye (ZUBIZUPUMA15)",
+"tur": "indirim",
+"fayda": "%15 indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Yalnız online, indirimli ürünler hariç; kod ZUBIZUPUMA15; süre sayfada yazmıyor",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.zubizu.com/kampanyalar/puma-da-15-hediye",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim"
+],
+"id": "7fb55b0c06",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"zubizu"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Zubizu",
+"kampanya": "Moshiqa'da %30 hediye (ZUBIZU30)",
+"tur": "indirim",
+"fayda": "%30 indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Evcil hayvan ve moda ürünleri; kod ZUBIZU30; süre sayfada yazmıyor",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.zubizu.com/kampanyalar/moshiqa-da-30-hediye-ayricaligi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret"
+],
+"id": "2ae5624087",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"zubizu"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Zubizu",
