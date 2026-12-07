@@ -1,6 +1,6 @@
 {
  "alan": "fintech",
- "tarih": "2026-12-03",
+ "tarih": "2026-12-07",
  "kampanyalar": [
   {
    "kurum": "Paycell",
@@ -1551,6 +1551,24 @@
    "kaynak": "resmi",
    "etiketler": [
     "tum-harcamalar"
+   ]
+  },
+  {
+   "kurum": "TROY",
+   "kampanya": "PttAVM'de TROY ile 5 kez 200 TL indirim (kod TROY200)",
+   "tur": "indirim",
+   "fayda": "Kargo hariç 1.000 TL+ sepete anında 200 TL; en fazla 5 kez, toplam 1.000 TL",
+   "baslangic": "2026-12-07",
+   "bitis": "2026-12-31",
+   "kosul": "TROY logolu banka kartı, kredi kartı ya da ön ödemeli kart; PttAVM'ye üye girişi şart; sepette kupon seç ya da TROY200 kodunu gir; havale/EFT, alışveriş kredisi, GarantiPay ve linkle ödeme hariç; altın ve dijital ürünlerde geçmez",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar/troy-kartla-pttavmde-1000-tlye-varan-indirim-firsati",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "pttavm"
    ]
   }
  ]

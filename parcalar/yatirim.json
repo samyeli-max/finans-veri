@@ -1,6 +1,6 @@
 {
  "alan": "yatirim",
- "tarih": "2026-12-03",
+ "tarih": "2026-12-07",
  "kampanyalar": [
   {
    "kurum": "Stablex",
@@ -1567,6 +1567,20 @@
    "uygunluk": "uygun",
    "link": "https://www.turkiyesigorta.com.tr/aktif-kampanyalar/3500-tl-ek-fayda-kampanyasi",
    "oneCikan": true,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Midas",
+   "kampanya": "Pegasus BolBol puan çekilişi: 5 kişiye 500.000'er BolPuan (7–27 Aralık)",
+   "tur": "çekiliş",
+   "fayda": "5 kazanana kişi başı 500.000 Pegasus BolBol puanı (sayfada değeri 84.000 TL)",
+   "baslangic": "2026-12-07",
+   "bitis": "2026-12-27",
+   "kosul": "Midas'ta Menü > Ayrıcalıklar'dan kampanyaya onay ver; dönemde BIST/ABD/Almanya/Hollanda pay piyasasında en az 3 alım-satım işlemi (VİOP, varant, TEFAS fonu, opsiyon ve kaldıraçlı işlem sayılmaz); mevcut müşteriler de katılabilir; kişi başı 1 hak; kazanmak için Midas'taki telefonla kayıtlı Pegasus BolBol üyeliği gerekir; çekiliş 15.01.2027",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.getmidas.com/ayricaliklar/pegasus-bolbol-puan-cekilis-kosullari-7-aralik-27-aralik-2026",
+   "oneCikan": false,
    "kaynak": "resmi"
   }
  ]
