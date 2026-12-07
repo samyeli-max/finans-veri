@@ -1,13 +1,13 @@
 {
  "surum": 2,
- "guncellendi": "2026-12-06",
+ "guncellendi": "2026-12-07",
  "kaynak": "karpayihesapla.com",
  "not": "Brüt yıllık kâr payı oranı (%), standart hesap; gösterge niteliğindedir, taahhüt değildir.",
  "oranlar": {
   "tl": {
    "1": [
     {
-     "ad": "Hadi Katılım",
+     "ad": "Hadi Katılım (TOM Bank)",
      "oran": 39.02
     },
     {
@@ -45,7 +45,7 @@
    ],
    "3": [
     {
-     "ad": "Hadi Katılım",
+     "ad": "Hadi Katılım (TOM Bank)",
      "oran": 39.92
     },
     {
@@ -83,7 +83,7 @@
    ],
    "6": [
     {
-     "ad": "Hadi Katılım",
+     "ad": "Hadi Katılım (TOM Bank)",
      "oran": 40.48
     },
     {
@@ -157,7 +157,7 @@
   "usd": {
    "1": [
     {
-     "ad": "Hadi Katılım",
+     "ad": "Hadi Katılım (TOM Bank)",
      "oran": 3.0
     },
     {
@@ -195,7 +195,7 @@
    ],
    "3": [
     {
-     "ad": "Hadi Katılım",
+     "ad": "Hadi Katılım (TOM Bank)",
      "oran": 3.5
     },
     {
@@ -233,7 +233,7 @@
    ],
    "6": [
     {
-     "ad": "Hadi Katılım",
+     "ad": "Hadi Katılım (TOM Bank)",
      "oran": 3.73
     },
     {
@@ -311,7 +311,7 @@
      "oran": 1.76
     },
     {
-     "ad": "Hadi Katılım",
+     "ad": "Hadi Katılım (TOM Bank)",
      "oran": 1.75
     },
     {
@@ -345,7 +345,7 @@
      "oran": 2.18
     },
     {
-     "ad": "Hadi Katılım",
+     "ad": "Hadi Katılım (TOM Bank)",
      "oran": 2.01
     },
     {
