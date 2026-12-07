@@ -3161,6 +3161,41 @@
     "eglence",
     "steam"
    ]
+  },
+  {
+   "kurum": "ON Dijital",
+   "kampanya": "ON'lulara Europcar araç kiralamada %35 indirim",
+   "tur": "indirim",
+   "fayda": "%35 indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "ON müşterilerine; ON kampanya listesinde görüldü, detay sayfası açılmadı (kart türü ve süre için ON uygulamasına bak)",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://on.com.tr/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "ulasim",
+    "seyahat"
+   ]
+  },
+  {
+   "kurum": "Ziraat Dinamik",
+   "kampanya": "Soul Kitchen Organik ürünlerde %15 indirim kodu (Ziraat Dinamik Mobil)",
+   "tur": "indirim",
+   "fayda": "%15 indirim, tek kullanımlık",
+   "baslangic": "2026-03-12",
+   "bitis": "2026-12-30",
+   "kosul": "Kod yalnız Ziraat Dinamik Mobil'den alınır; kişi başı 1 kez; ilk 10.000 müşteriyle sınırlı; kart şartı yok",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/organik-urunlerde-indirim-firsati-",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market"
+   ]
   }
  ]
 }
