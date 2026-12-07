@@ -1582,6 +1582,20 @@
    "link": "https://www.getmidas.com/ayricaliklar/pegasus-bolbol-puan-cekilis-kosullari-7-aralik-27-aralik-2026",
    "oneCikan": false,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "Türkiye Hayat Emeklilik",
+   "kampanya": "Yıl sonu ek katkı: 2026 devlet katkısını tamamlamak için son ödeme 30 Aralık (kredi kartına 4 taksit)",
+   "tur": "BES ek katkı",
+   "fayda": "Yatırılan katkının %20'si devlet katkısı; 2026'da en fazla 79.272 TL (yıl içi toplam 396.360 TL katkıyla); Ziraat Bankkart ya da VakıfBank TROY kredi kartıyla faizsiz 4 taksit",
+   "baslangic": "2026-12-02",
+   "bitis": "2026-12-30",
+   "kosul": "Türkiye Hayat Emeklilik BES sahiplerine; ödeme Türkiye Sigorta Mobil/web/çağrı merkezinden 30.12.2026 23:00'e kadar, havale/talimatla 31.12.2026 17:00'ye kadar; taksit yalnız kredi kartında (banka kartıyla peşin ödenir); şube ve banka mobilinden yapılan ödemeler taksitlenmez",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.turkiyesigorta.com.tr/aktif-kampanyalar/yil-sonu-ek-katki-payi-kampanyasi",
+   "oneCikan": true,
+   "kaynak": "resmi"
   }
  ]
 }

@@ -1619,13 +1619,13 @@
    "kurum": "Google Play",
    "kampanya": "Google Play Puan (Play Points): Play harcamalarına puan, Türkiye'de geçerli",
    "tur": "puan",
-   "fayda": "Bronz seviyede her 1 USD karşılığı harcamaya 1 puan; seviye yükseldikçe oran artar, Gümüş ve üzerinde haftalık ödül",
+   "fayda": "Bronz seviyede 1 TL = 1 puan, Gümüş'te 1 TL = 1,10 puan; Gümüş ve üstünde haftalık ödül; promosyon dönemlerinde 1 TL'ye 3 puana varan çarpan",
    "baslangic": null,
    "bitis": null,
-   "kosul": "Ücretsiz katılım; Google Play ülkesi ve fatura adresi Türkiye olmalı, kişisel hesap. Puanlar Play kredisi/kuponlara çevrilir; 12 ay hareketsiz kalınca silinir. Özel puan çarpanı dönemleri Play Store'daki Puan sekmesinde duyurulur.",
+   "kosul": "Play Store > profil > Play Puanları'ndan ücretsiz katıl; puanlar Google Play kredisine ya da uygulama içi öğelere çevrilir (nakde çevrilmez, devredilmez); son kazanım/kullanımdan 1 yıl sonra silinir; seviye her yıl başında yenilenir; haftalık ödül Cuma sıfırlanır. Türkiye'de Play Pass yok. 07.12.2026'da Google Play Yardım (TR) sayfasından okundu",
    "teyitsiz": false,
    "uygunluk": "uygun",
-   "link": "https://support.google.com/googleplay/answer/9077312",
+   "link": "https://support.google.com/googleplay/answer/9077192?hl=tr&co=GENIE.CountryCode%3DTR",
    "oneCikan": false,
    "kaynak": "resmi",
    "etiketler": [
@@ -2066,6 +2066,60 @@
    "kaynak": "resmi",
    "etiketler": [
     "eglence"
+   ]
+  },
+  {
+   "kurum": "Enuygun",
+   "kampanya": "İlk uçak biletine özel %5, 400 TL'ye varan indirim",
+   "tur": "yeni müşteri bonusu",
+   "fayda": "İlk uçak biletinde %5, en fazla 400 TL",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Enuygun'da ilk kez uçak bileti alanlara; kod ve satış dönemi detay sayfasında (07.12.2026'da kampanya listesinde aktif görüldü, detay açılamadı)",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.enuygun.com/kampanyalar/ucak-bileti/ilk-ucak-biletine-ozel-5-400tlye-varan-indirim/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "enuygun"
+   ]
+  },
+  {
+   "kurum": "Enuygun",
+   "kampanya": "İlk otobüs biletinde 150 TL'ye varan indirim",
+   "tur": "yeni müşteri bonusu",
+   "fayda": "İlk otobüs biletinde 150 TL'ye varan indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Enuygun'da ilk kez otobüs bileti alanlara; ayrıntı detay sayfasında (07.12.2026'da kampanya listesinde aktif görüldü)",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.enuygun.com/kampanyalar/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "ulasim",
+    "enuygun"
+   ]
+  },
+  {
+   "kurum": "Enuygun",
+   "kampanya": "Masterpass'e kayıtlı Mastercard ile uçak biletinde 1.000 TL indirim",
+   "tur": "indirim",
+   "fayda": "Uçak biletinde 1.000 TL indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Masterpass'e kayıtlı Mastercard (banka kartı da olabilir) ile ödeme; alt limit ve tarih detay sayfasında (07.12.2026'da kampanya listesinde aktif görüldü)",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.enuygun.com/kampanyalar/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "enuygun"
    ]
   }
  ]
