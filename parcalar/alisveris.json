@@ -2450,6 +2450,141 @@
     "market",
     "carrefoursa"
    ]
+  },
+  {
+   "kurum": "Biletinial",
+   "kampanya": "Biletinial BiPuan yüklemelerine %5–6 hediye BiPuan (5.000 TL'ye 300 TL)",
+   "tur": "puan",
+   "fayda": "500 TL'ye 25, 1.000'e 50, 1.500'e 75, 2.000'e 100, 5.000 TL'ye 300 TL hediye BiPuan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Üye girişi ve doğrulanmış telefon; kod Profilim > Puanlarım > Kod ile Puan Yükle'ye girilir; hediye BiPuan 60 gün geçerli, iade yok; yalnız yakında bilet alacaksan mantıklı",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://biletinial.com/tr-tr/etkinlik/biletinial-hediye-bipuan-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence"
+   ]
+  },
+  {
+   "kurum": "Bilet.com",
+   "kampanya": "Türk Telekom'lulara Bilet.com'da uçak biletinde 150 TL (yurt içi) / 300 TL (yurt dışı) indirim",
+   "tur": "indirim",
+   "fayda": "Tek yön yurt içi biletde 150 TL, yurt dışında 300 TL indirim",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom abonelerine (Prime gerekmez); kod Online İşlemler 'Bana Özel'den ya da BILET <TCKN> yazıp 6262'ye SMS (ücretli); yalnız Bilet.com mobil uygulamasında 'İndirim Kodum Var'; 10.000 katılımla sınırlı",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/biletcom",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat"
+   ]
+  },
+  {
+   "kurum": "Yemeksepeti",
+   "kampanya": "Türk Telekom'lulara Yemeksepeti'nde 450 TL'ye 350 TL indirim (ilk sipariş ya da 1 yıldır sipariş vermeyenler)",
+   "tur": "indirim",
+   "fayda": "450 TL ve üzeri siparişte 350 TL indirim",
+   "baslangic": "2026-10-06",
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom abonelerine (Prime gerekmez); Yemeksepeti uygulamasından ilk kez ya da son 365 gündür sipariş vermemiş hesaplar; kod Online İşlemler 'Bana Özel'den ya da YEMEKSEPETI <TCKN> 6262 SMS (ücretli); online kart/cüzdan ödemesi, Market ve Mahalle hariç; hesap başına 1 kez",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/yemeksepeti",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "yemeksepeti"
+   ]
+  },
+  {
+   "kurum": "Dagi",
+   "kampanya": "Türk Telekom'lulara dagi.com.tr'de tüm indirimlere ek %15",
+   "tur": "indirim",
+   "fayda": "Ek %15 indirim, ayda 2 kez",
+   "baslangic": "2026-03-13",
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom abonelerine; kod Online İşlemler 'Bana Özel'den ya da DAGI <TCKN> 6262 SMS (ücretli); yalnız dagi.com.tr",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/dagi-kampanyasi2",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Sürat Kargo",
+   "kampanya": "Türk Telekom'lulara Sürat Kargo şubelerinde yurt içi gönderilerde %30 indirim",
+   "tur": "indirim",
+   "fayda": "Liste fiyatından %30 indirim",
+   "baslangic": "2025-08-01",
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom abonelerine; kod Online İşlemler 'Bana Özel'den ya da SURAT <TCKN> 6262 SMS (ücretli); şubede ödemede kullanılır, online geçmez; kupon 1 kez",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/surat-kargo-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Atasun Optik",
+   "kampanya": "Türk Telekom'lulara Atasun Optik'te indirimsiz güneş gözlüklerinde %5 indirim",
+   "tur": "indirim",
+   "fayda": "%5 indirim",
+   "baslangic": "2026-06-09",
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom abonelerine; kod Online İşlemler 'Bana Özel'den ya da ATASUN <TCKN> 6262 SMS (ücretli); yalnız mağazalarda, indirimsiz güneş gözlüğü",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/atasun-optik",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "saglik"
+   ]
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "GAMEON ev internetine Google Play 200 TL hediye çeki ve Game Pass 300 TL hediye kodu",
+   "tur": "diğer",
+   "fayda": "Google Play 200 TL hediye çeki; Xbox Game Pass 300 TL hediye kodu",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom'un oyuncu ev interneti GAMEON abonelerine yönelik; Türk Telekom mevcut müşteri ev interneti sayfasında listeleniyor, ayrıntılı koşullar gameon.com.tr'de (açılmadı) – GAMEON paketin yoksa geçerli değil",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://bireysel.turktelekom.com.tr/evde-internet/mevcut-musteri-kampanyalari",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence",
+    "google"
+   ]
+  },
+  {
+   "kurum": "THY",
+   "kampanya": "Yurt içi aile indirimi: aynı soyadlı 3+ yolcuya %15",
+   "tur": "indirim",
+   "fayda": "Yurt içi ekonomi biletlerde net ücretten %15",
+   "baslangic": "2026-04-23",
+   "bitis": "2027-03-29",
+   "kosul": "Aynı rezervasyonda aynı soyadlı en az 3 (bebekle 4), en fazla 9 yolcu; seyahat 1 Ekim 2026–31 Mart 2027; U/W/P/V/L sınıfları, codeshare, AJet ve Kıbrıs hariç; uçuştan 2 gün öncesine kadar",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.turkishairlines.com/tr-tr/ucus-firsatlari-aile-indirimi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat"
+   ]
   }
  ]
 }

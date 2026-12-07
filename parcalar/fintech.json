@@ -1716,6 +1716,23 @@
    "etiketler": [
     "ulasim"
    ]
+  },
+  {
+   "kurum": "İstanbulkart",
+   "kampanya": "İstanbulkart Plus ile İspark ödemelerinin %10'u nakit iade (kişi başı 100 TL'ye kadar)",
+   "tur": "cashback",
+   "fayda": "%10 iade, kampanya boyunca en fazla 100 TL",
+   "baslangic": "2026-04-01",
+   "bitis": "2026-12-31",
+   "kosul": "Fiziki İstanbulkart Plus ile İspark otoparklarında çıkışta tek seferde ödeme; iade haftalık dijital hesaba yatar; katılım öncesi açık rıza ve en az bir ticari ileti izni gerekir",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.istanbulkart.istanbul/kampanyalar/detay?id=2483",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "ulasim"
+   ]
   }
  ]
 }
