@@ -1619,13 +1619,13 @@
    "kurum": "Google Play",
    "kampanya": "Google Play Puan (Play Points): Play harcamalarına puan, Türkiye'de geçerli",
    "tur": "puan",
-   "fayda": "Bronz seviyede 1 TL = 1 puan, Gümüş'te 1 TL = 1,10 puan; Gümüş ve üstünde haftalık ödül; promosyon dönemlerinde 1 TL'ye 3 puana varan çarpan",
+   "fayda": "Bronz 1 puan/TL, Gümüş (500+) 1,1, Altın (2.000+) 1,2, Platin (10.000+) 1,4 puan/TL; Gümüş ve üstüne haftalık ödüller; puanlar 1 yıl geçerli",
    "baslangic": null,
    "bitis": null,
-   "kosul": "Play Store > profil > Play Puanları'ndan ücretsiz katıl; puanlar Google Play kredisine ya da uygulama içi öğelere çevrilir (nakde çevrilmez, devredilmez); son kazanım/kullanımdan 1 yıl sonra silinir; seviye her yıl başında yenilenir; haftalık ödül Cuma sıfırlanır. Türkiye'de Play Pass yok. 07.12.2026'da Google Play Yardım (TR) sayfasından okundu",
+   "kosul": "Play Store > Play Puan'a ücretsiz katıl; seviye yıl sonu puanına göre belirlenir ve bir sonraki yılın sonuna kadar korunur; oyunlara özel çarpanlı teklifler Play Puan 'Kazan' sekmesinde, kişiye göre değişir; Play Pass Türkiye'de yok",
    "teyitsiz": false,
    "uygunluk": "uygun",
-   "link": "https://support.google.com/googleplay/answer/9077192?hl=tr&co=GENIE.CountryCode%3DTR",
+   "link": "https://support.google.com/googleplay/answer/9080348?hl=tr&co=GENIE.CountryCode%3DTR",
    "oneCikan": false,
    "kaynak": "resmi",
    "etiketler": [
@@ -2224,6 +2224,58 @@
    "kaynak": "resmi",
    "etiketler": [
     "giyim"
+   ]
+  },
+  {
+   "kurum": "Google One",
+   "kampanya": "Google One öğrenci teklifi: 12 ay ücretsiz (son kullanım 31 Aralık)",
+   "tur": "ücretsiz hizmet",
+   "fayda": "12 ay ücretsiz abonelik",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "18 yaş üstü, yükseköğretim öğrencisi; SheerID ile öğrencilik doğrulaması ve geçerli ödeme yöntemi gerekir; Türkiye'nin destekli ülkeler arasında olup olmadığı şartlarda açık değil; süre bitince ücretli devam eder, istemiyorsan iptal et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://one.google.com/offer/studentoffer8?hl=tr-TR",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "google"
+   ]
+  },
+  {
+   "kurum": "Enuygun",
+   "kampanya": "KazandıRio üyelerine Enuygun'da ilk otobüs biletinde 200 TL'ye varan indirim",
+   "tur": "indirim",
+   "fayda": "Bilet tutarına göre 25–200 TL (1.500 TL üstü 200 TL)",
+   "baslangic": "2026-07-17",
+   "bitis": "2026-12-31",
+   "kosul": "Yalnız ENUYGUN mobil uygulamasında, KazandıRio üyeliğiyle alınan kodla ilk otobüs alışverişinde; tek kullanımlık, stokla sınırlı; Metro firması hariç",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.enuygun.com/kampanyalar/otobus/otobus-biletini-enuygun-comdan-alanlara-kazandirioda-200-tlye-varan-indirim/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat"
+   ]
+  },
+  {
+   "kurum": "Enuygun",
+   "kampanya": "Öğrencilere her otobüs biletinde net %10 indirim",
+   "tur": "indirim",
+   "fayda": "%10 indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Öğrenci doğrulaması gerekir; ayrıntı ve süre kampanya sayfasında (liste sayfasında görüldü, detay açılmadı)",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.enuygun.com/kampanyalar/otobus/ogrencilere-ozel-her-otobus-biletinde-net-10-indirim/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat"
    ]
   }
  ]
