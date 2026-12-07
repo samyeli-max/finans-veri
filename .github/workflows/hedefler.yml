@@ -1,0 +1,26 @@
+name: Hedef fiyatlar (tüm hisseler)
+on:
+  schedule:
+    - cron: '17 4 * * 1-6'    # 07:17 TR, pazartesi-cumartesi
+    - cron: '47 15 * * 1-5'   # 18:47 TR, kapanıştan sonra (güncel kapanış)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: veri-yaz, cancel-in-progress: false }
+jobs:
+  hedefler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python3 scripts/hedefler.py
+      - name: Gönder
+        run: |
+          git config user.name "izleme-bot"
+          git config user.email "izleme-bot@users.noreply.github.com"
+          git add hedef
+          git diff --cached --quiet && exit 0
+          git commit -m "Hedef fiyatlar: $(date +%d.%m.%Y)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
