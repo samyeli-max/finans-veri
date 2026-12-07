@@ -205,12 +205,12 @@
    "fayda": "Haftalık 25.000 ya da aylık 100.000 adım hedefinde günlük/haftalık hediye mobil internet paketi + Muud, Tivibu GO, McAfee ücretsiz erişim (GB miktarı açıklanmadı)",
    "baslangic": null,
    "bitis": "2026-12-31",
-   "kosul": "Türk Telekom uygulamasına giriş yap, Kazandıran Adımlar'da telefonun sağlık uygulamasına adım verisi izni ver; haftalık 25.000 ya da aylık 100.000 adım hedefi seç, hedefe ulaşınca ödül tanımlanır. Türk Telekom mobil hattı gerekebilir; faturalı/faturasız ayrımı açıklanmadı.",
-   "teyitsiz": true,
-   "uygunluk": "kontrol",
-   "link": "https://kartavantaj.com/kampanya/turk-telekom-kazandiran-adimlar-kampanyasi",
+   "kosul": "Türk Telekom uygulaması > Oyunlar; haftalık/aylık adım hedefi tutunca günlük 2-4 GB, haftalık 2-5 GB, 1-3 aylık Muud ya da TivibuGO; ödül 3 gün içinde alınmalı; Teknosacell/BİMcell/PTTcell hariç tüm bireysel faturalı/faturasız TT hatları; sağlık verisi izni gerekir. 07.12.2026'da resmi sayfadan okundu",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/kazandiran-adimlar",
    "oneCikan": false,
-   "kaynak": "haber"
+   "kaynak": "resmi"
   },
   {
    "kurum": "Hayat Pay",
