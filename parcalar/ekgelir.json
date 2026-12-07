@@ -1806,6 +1806,40 @@
     "market",
     "yeme"
    ]
+  },
+  {
+   "kurum": "Milli Eğitim Bakanlığı",
+   "kampanya": "Burs: MEB 1416 yurt dışı lisansüstü bursu 2026 (son başvuru 22 Aralık)",
+   "tur": "diğer",
+   "fayda": "Mecburi hizmet karşılığı yurt dışında yüksek lisans/doktora masrafları devletten; 509 kontenjan",
+   "baslangic": "2026-12-03",
+   "bitis": "2026-12-22",
+   "kosul": "Kategori: devlet-vergi | Lisans mezunu; tercih alanında ALES en az 75; GNO en az 2,50/4 (65/100); yüksek lisans için en fazla 30, doktora için 33 yaş; başvuru rebus.meb.gov.tr; karşılığında Türkiye'de mecburi hizmet yükümlülüğü var",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://meb.gov.tr/quot2026-yili-1416-burslariquot-icin-basvurular-basladi/haber/42757/tr",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "egitim"
+   ]
+  },
+  {
+   "kurum": "Aile ve Sosyal Hizmetler Bakanlığı",
+   "kampanya": "Devlet desteği: Doğal gaz tüketim desteği – yıllık 3.500 TL'ye kadar (e-Devlet, SYDV)",
+   "tur": "diğer",
+   "fayda": "Yıllık 3.500 TL'ye kadar doğal gaz yardımı (haberlere göre aylık ~438 TL; güncel tutar SYDV kararına bağlı)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: devlet-vergi | Doğal gaz olan yerleşimde mesken abonesi, Sosyal Yardımlaşma ve Dayanışma Vakfı (SYDV) hak sahipliği kararı gerekir; gelir şartı SYDV değerlendirmesine bağlı; başvuru e-Devlet ya da SYDV; ödeme PTT'ye. Kaynak: istiklal.com.tr ve memur365.com (Aralık 2026 haberi), resmi sayfadan teyit edilemedi",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.istiklal.com.tr/foto-galeri/yillik-3500-tl-dogalgaz-yardimi-kimler-alabiliyor-nasil-basvurulur-937937h",
+   "oneCikan": false,
+   "kaynak": "haber",
+   "etiketler": [
+    "fatura"
+   ]
   }
  ]
 }

@@ -1393,9 +1393,9 @@
    "fayda": "Hisse alım-satımında onbinde 6 + BSMV komisyon",
    "baslangic": null,
    "bitis": "2026-12-31",
-   "kosul": "Ziraat Süper Şube müşterisi olmak (mevcut Ziraat müşterisi Ziraat Mobil > Başvurular > Süper Şube ile başvurabilir) ve 01.01.2026 sonrası İLK KEZ Ziraat Yatırım hesabı açmak; kanal bazlı minimum komisyon uygulanır; Süper Şube'den ayrılınca standart tarife; 25.11.2026'da yeniden doğrulandı (bitiş 31.12.2026)",
+   "kosul": "Süper Şube müşterisi olup 01.01.2026'dan sonra Ziraat Yatırım'da ilk kez hesap açanlara; hesap açarken Süper Şube müşterisi olmak şart; asgari komisyon uygulanır; Süper Şube'den çıkılırsa cari oranlar geçerli. 07.12.2026'da resmi sayfadan okundu",
    "teyitsiz": false,
-   "uygunluk": "uygun",
+   "uygunluk": "yeni-musteri",
    "link": "https://www.ziraatbank.com.tr/tr/super-platform/ziraat-yatirim-kampanyasi",
    "oneCikan": false,
    "kaynak": "resmi"
@@ -1595,6 +1595,20 @@
    "uygunluk": "kontrol",
    "link": "https://www.turkiyesigorta.com.tr/aktif-kampanyalar/yil-sonu-ek-katki-payi-kampanyasi",
    "oneCikan": true,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Paysend",
+   "kampanya": "Yurtdışı transfer: Paysend arkadaşını davet et (davet edene 50 USD, yeni üyeye ilk transfer ücretsiz + 10 USD)",
+   "tur": "arkadaşını getir",
+   "fayda": "Davet edilen 30 gün içinde 200 USD+ gönderirse davet edene 50 USD; davet edilene ilk transfer ücretsiz ve 200 USD+ transferde 10 USD bonus",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: yurtdisi-kripto | Paysend (İngiltere FCA lisanslı uluslararası para transferi) hesabı; bonus Paysend Bonus bakiyesine yatar; arkadaş sayısı sınırsız; yalnız gerçekten yurtdışına para gönderecekler için anlamlı; döviz kuru farkını kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://paysend.com/tr/bonus",
+   "oneCikan": false,
    "kaynak": "resmi"
   }
  ]
