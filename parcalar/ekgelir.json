@@ -135,12 +135,12 @@
    "fayda": "10 EUR'da Amazon.com.tr hediye kartı; 50 EUR'da MoneyGram/Western Union/Skrill nakit (TL karşılığı kura göre)",
    "baslangic": null,
    "bitis": null,
-   "kosul": "Surveyeah'a Türkiye profiliyle üye ol, anketleri doldur; 10 EUR'da Amazon.com.tr kartı iste. Bilgi derlemeden (19.11.2026), resmi sayfadan teyit edilemedi.",
-   "teyitsiz": true,
+   "kosul": "Surveyeah'a Türkiye profiliyle üye ol, anketleri doldur. Resmi ödeme sayfasındaki ülke tablosunda Türkiye için: Amazon.com.tr hediye kartı 180 TL, PayPal 20 EUR, VISA 20 USD eşik (sayfa 2023 tarihli, eşikler değişmiş olabilir)",
+   "teyitsiz": false,
    "uygunluk": "uygun",
-   "link": "https://www.surveyeah.com",
+   "link": "https://www.surveyeah.com/en/paid-surveys-payment-and-rewards/",
    "oneCikan": false,
-   "kaynak": "derleme"
+   "kaynak": "resmi"
   },
   {
    "kurum": "Opinion World",
@@ -191,10 +191,10 @@
    "fayda": "Görev başına küçük USD tutarları (görev listesinde yazar); Papara'ya %2 komisyonla, 0,1 USD'den itibaren TCMB kuruyla TL olarak çekilir",
    "baslangic": null,
    "bitis": null,
-   "kosul": "Yandex Tasks'a kaydol, veri etiketleme/değerlendirme görevlerini yap; Papara cüzdanını pasaporttaki ad-soyadla bir kez bağla, her çekimde SMS kodu gir; para genelde dakikalar içinde geçer. Papara kayyım yönetiminde, risk. Papara hesabı yoksa açman gerekir; Türkiye'den görev erişimi teyit edilemedi.",
-   "teyitsiz": true,
+   "kosul": "Yandex Tasks'a kaydol, veri etiketleme/değerlendirme görevlerini yap. Resmi yardım sayfasına göre çekim: Papara (%2 komisyon, en az 0,1 USD haftada bir; USD, TCMB kuruyla TL'ye çevrilir), OSON ya da Qplus; ilk çekimde doğrulama gecikmesi olabilir. Papara hesabının çalıştığını önce kontrol et",
+   "teyitsiz": false,
    "uygunluk": "kontrol",
-   "link": "https://yandex.com/support/global-tasks/en/money/papara",
+   "link": "https://yandex.com/support/global-tasks/en/my-money",
    "oneCikan": false,
    "kaynak": "resmi"
   },
@@ -1894,6 +1894,34 @@
    "teyitsiz": true,
    "uygunluk": "kontrol",
    "link": "https://www.milliyet.com.tr/7714339",
+   "oneCikan": false,
+   "kaynak": "haber"
+  },
+  {
+   "kurum": "Teklifimgelsin",
+   "kampanya": "DenizBank'a Teklifimgelsin üzerinden ilk kez müşteri olana 75.000 TG Para (750 TL)",
+   "tur": "yeni müşteri bonusu",
+   "fayda": "75.000 TG Para (100 TG Para = 1 TL, yani 750 TL değerinde)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "İlk kez DenizBank müşterisi olmak; başvuruyu Teklifimgelsin'deki kampanya alanından başlatıp müşteri olma adımlarını tamamlamak; bir kez yararlanılır, ödül 4 gün içinde tanımlanır. TG Para cüzdanda en az 2.000 TL birikince IBAN'a çekilebilir. Kredi/kart kullanma şartı sayfada yok (aynı sayfadaki %0 faizli kredi, kurtaran hesap ve nakit avans ayrı tekliflerdir)",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://teklifimgelsin.com/ayin-urunleri/denizbank-tg-para",
+   "oneCikan": true,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Gelir İdaresi Başkanlığı",
+   "kampanya": "Vergi-harç: 1 Ocak 2027'de maktu harçlar %27,83 artıyor – pasaport, ehliyet, IMEI kaydı işlemini yıl bitmeden yap",
+   "tur": "diğer",
+   "fayda": "Tahmini tasarruf: 10 yıllık pasaportta ~3.700 TL (13.410 → ~17.142 TL), IMEI kaydında ~15.100 TL (54.258 → ~69.358 TL), yurt dışı çıkış harcında ~350 TL (1.250 → ~1.598 TL)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Kategori: devlet-vergi | Kaynak: cnbce.com (24 Kasım 2026; 2026 yeniden değerleme oranı %27,83, VUK Genel Tebliği), resmi sayfadan teyit edilemedi (gib.gov.tr ve resmigazete.gov.tr açılamadı); 2027 tutarları tahmini. Harcı yatırıp başvuruyu Ocak'a bırakırsan fark istenip istenmeyeceği net değil, işlemi yıl içinde tamamla",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.cnbce.com/haberler/yeniden-degerleme-orani-resmilesti-pasaport-ehliyet-mtv-ve-imei-ucretleri-ne-kadar-olacak-g42474",
    "oneCikan": false,
    "kaynak": "haber"
   }
