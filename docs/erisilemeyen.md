@@ -4,26 +4,31 @@ Haftalık taramada WebFetch ile açılamayan (izin onayı bekleyen, engellenen, 
 
 `GG.AA.YYYY | alan adı | neden`
 
-03.12.2026 | hangikredi.com | client_error; aramada resmi kampanya sayfası çıkmadı
-03.12.2026 | ekonomipolitikasi.com.tr | client_error; aramada site sonucu çıkmadı
-03.12.2026 | papara.com | izin onayı bekledi (PROVENANCE_REQUIRED); yalnız forum üzerinden bakıldı
-03.12.2026 | tosla.com | izin onayı bekledi; aramada resmi kampanya sayfası çıkmadı
-03.12.2026 | ziraatdinamik.com.tr | izin onayı bekledi; forum üzerinden bakıldı
-03.12.2026 | ziraatpay.com.tr | izin onayı bekledi; forum üzerinden bakıldı
-03.12.2026 | dolap.com | izin onayı bekledi; aramada sonuç çıkmadı
-03.12.2026 | iyzico.com (/en/personal) | izin onayı bekledi; arama sonucundaki iş yeri ve Mastercard sayfaları açıldı
-03.12.2026 | turkishairlines.com (/tr-tr/kampanyalar, /tr-int/tkpay-cuzdan) | izin onayı bekledi; /tr-int/kampanyalar arama sonucuyla açıldı
-03.12.2026 | infoyatirim.com | sunucu hatası
-03.12.2026 | flypgs.com | client_error (A1 Capital iş birliği sayfası)
-03.12.2026 | fintables.com | client_error
-03.12.2026 | koctas.com.tr | sunucu hatası
-03.12.2026 | techolay.net | client_error
-03.12.2026 | technopat.net | robots.txt engeli
-03.12.2026 | outlier.ai | client_error
-03.12.2026 | job-boards.greenhouse.io | client_error
-03.12.2026 | ensonhaber.com | client_error
-03.12.2026 | kampanyamerkezi.com | client_error
-03.12.2026 | paycell.com.tr (kampanya detay sayfaları) | izin onayı bekledi
-03.12.2026 | ziraatkatilim.com.tr | izin onayı bekledi
-03.12.2026 | hisse.btcturk.com | izin onayı bekledi
-03.12.2026 | akbank.com (bazı kampanya detay sayfaları) | izin onayı bekledi ya da liste sayfasına yönleniyor
+07.12.2026 | hangikredi.com | client_error (/kampanyalar arama sonucuyla da açılmadı)
+07.12.2026 | ekonomipolitikasi.com.tr | client_error (arama sonucundaki kampanya sayfası açılmadı)
+07.12.2026 | papara.com | /cashback/yapay-zeka-cashback client_error; /en/cashback/play-store eski kopyayla açıldı
+07.12.2026 | tosla.com | aramada resmi kampanya sayfası çıkmadı
+07.12.2026 | ziraatdinamik.com.tr | açılıyor ama kampanya listesi script ile yükleniyor, boş geliyor; forum üzerinden bakıldı
+07.12.2026 | dolap.com | client_error (/satici-ol)
+07.12.2026 | iyzico.com (/en/personal) | aramada yalnız iş yeri sayfaları çıktı
+07.12.2026 | turkishairlines.com | kampanya sayfaları doğrudan açılmadı (izin/PROVENANCE); Miles&Smiles kampanya listesi script ile yükleniyor, boş geliyor
+07.12.2026 | infoyatirim.com | onlinehesapac.infoyatirim.com robots.txt okunamadı
+07.12.2026 | flypgs.com | aramada sonuç çıkmadı (A1 Capital iş birliği sayfası)
+07.12.2026 | fintables.com | client_error (/kampanyalar/herkese-borsa-ile-3-ay-hediye-pro)
+07.12.2026 | techolay.net | bu tur denenmedi (önceki: client_error)
+07.12.2026 | technopat.net | robots.txt engeli (yine)
+07.12.2026 | outlier.ai | aramada sonuç çıkmadı
+07.12.2026 | job-boards.greenhouse.io | client_error (yine)
+07.12.2026 | ensonhaber.com | aramada sonuç çıkmadı
+07.12.2026 | kampanyamerkezi.com | aramada sonuç çıkmadı
+07.12.2026 | paycell.com.tr (bazı kampanya detay sayfaları) | client_error (yeni-yil-hediyelerini-salla-topla); diğer detay sayfaları açıldı
+07.12.2026 | hisse.btcturk.com | bu tur denenmedi (önceki: izin onayı bekledi)
+07.12.2026 | chippin.com | 'Request Rejected' (site güvenlik engeli)
+07.12.2026 | money.com.tr | client_error (marka ayrıcalığı detay sayfası)
+07.12.2026 | gardrops.com | client_error (/campaigns)
+07.12.2026 | veriportali.tuik.gov.tr | robots.txt okunamadı (TÜFE TCMB sayfasından alındı)
+07.12.2026 | jobs.lever.co | client_error
+07.12.2026 | turkgun.com | client_error
+07.12.2026 | emlakkulisi.com | client_error
+07.12.2026 | enuygunfinans.com (bazı kampanya sayfaları) | client_error
+07.12.2026 | bireysel.turkiyesigorta.com.tr | robots.txt okunamadı (www.turkiyesigorta.com.tr açıldı)
