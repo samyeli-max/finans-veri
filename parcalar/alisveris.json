@@ -1747,6 +1747,326 @@
     "elektronik",
     "mediamarkt"
    ]
+  },
+  {
+   "kurum": "Getmobil",
+   "kampanya": "Türk Telekom'lulara yenilenmiş telefonda 15.000 TL'ye 2.000 TL indirim",
+   "tur": "indirim",
+   "fayda": "15.000 TL+ yenilenmiş telefon alışverişinde 2.000 TL indirim",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat); kod Türk Telekom uygulamasından alınır",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/getmobil",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "getmobil"
+   ]
+  },
+  {
+   "kurum": "idefix",
+   "kampanya": "Türk Telekom'lulara idefix'te 1.500 TL'ye 200 TL indirim",
+   "tur": "indirim",
+   "fayda": "1.500 TL+ alışverişte 200 TL",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat); kod Türk Telekom uygulamasından",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/idefix",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "idefix"
+   ]
+  },
+  {
+   "kurum": "D&R",
+   "kampanya": "Türk Telekom'lulara D&R'da 1.000 TL'ye 150 TL indirim",
+   "tur": "indirim",
+   "fayda": "1.000 TL+ alışverişte 150 TL",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat); kod Türk Telekom uygulamasından",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/dr-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "d&r"
+   ]
+  },
+  {
+   "kurum": "D&R",
+   "kampanya": "Türk Telekom'lulara D&R Cafe'de 1 kahve hediye",
+   "tur": "ücretsiz hizmet",
+   "fayda": "1 kahve ücretsiz",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat); kod Türk Telekom uygulamasından",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/dr-cafe-kahve-kampanyasi",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme"
+   ]
+  },
+  {
+   "kurum": "LC Waikiki",
+   "kampanya": "Türk Telekom'lulara LC Waikiki Outlet'te 1.500 TL'ye 300 TL indirim",
+   "tur": "indirim",
+   "fayda": "1.500 TL harcamaya 300 TL",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat); kod Türk Telekom uygulamasından; yalnız LC Waikiki Outlet",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/lc-waikiki-outlet",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "lc waikiki"
+   ]
+  },
+  {
+   "kurum": "Tavuk Dünyası",
+   "kampanya": "Türk Telekom'lulara Tavuk Dünyası tava tavuk + içecek menüsü 415 TL",
+   "tur": "indirim",
+   "fayda": "Tava tavuk ve içecek menüsü 415 TL",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat); kod Türk Telekom uygulamasından",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/tavuk-dunyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "tavuk dünyası"
+   ]
+  },
+  {
+   "kurum": "DeFacto",
+   "kampanya": "Türk Telekom'lulara DeFacto'da 3.000 TL'ye 500 TL indirim",
+   "tur": "indirim",
+   "fayda": "3.000 TL+ alışverişte 500 TL",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat); kod Türk Telekom uygulamasından; bitiş tarihi listede yazmıyor",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "defacto"
+   ]
+  },
+  {
+   "kurum": "Jolly",
+   "kampanya": "Türk Telekom'lulara Jolly tatilde 500 TL indirim",
+   "tur": "indirim",
+   "fayda": "500 TL indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat); kod Türk Telekom uygulamasından; alt limit ve bitiş listede yazmıyor",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "jolly"
+   ]
+  },
+  {
+   "kurum": "Koçtaş",
+   "kampanya": "Türk Telekom'lulara Koçtaş Online'da %10 indirim (10.000 TL'ye kadar)",
+   "tur": "indirim",
+   "fayda": "%10 indirim, 10.000 TL'ye kadar",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat); yalnız Koçtaş online; kod Türk Telekom uygulamasından",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "koçtaş"
+   ]
+  },
+  {
+   "kurum": "English Home",
+   "kampanya": "Türk Telekom'lulara English Home'da 1.500 TL'ye %15 indirim",
+   "tur": "indirim",
+   "fayda": "1.500 TL+ alışverişte %15",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat); kod Türk Telekom uygulamasından",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "english home"
+   ]
+  },
+  {
+   "kurum": "bfit",
+   "kampanya": "Türk Telekom'lulara bfit 3/6/9 aylık üyelikte %20 indirim",
+   "tur": "indirim",
+   "fayda": "Spor salonu üyeliğinde %20",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat); 3, 6 ya da 9 aylık üyelikte; kod Türk Telekom uygulamasından",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "saglik",
+    "bfit"
+   ]
+  },
+  {
+   "kurum": "Hızlı Çiçek",
+   "kampanya": "Türk Telekom'lulara Hızlı Çiçek'te %20 indirim",
+   "tur": "indirim",
+   "fayda": "%20 indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat); kod Türk Telekom uygulamasından",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret"
+   ]
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "Prime'lılara ayda bir sinema bileti alana 1 bilet hediye",
+   "tur": "ücretsiz hizmet",
+   "fayda": "1 alana 1 sinema bileti bedava (ayda 1 kez)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Yalnız Türk Telekom Prime mobil abonelerine (Prime etiketli tarife gerekir); seçili salonlar, bazı filmler hariç; şifre Türk Telekom uygulaması 'Bana Özel'den ya da 6262 SMS (ücretli); sayfada 'süresi dolmuştur' rozeti de var",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/turk-telekom-prime-hediye-sinema-bileti-ayricaligi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence"
+   ]
+  },
+  {
+   "kurum": "Migros",
+   "kampanya": "Türk Telekom Prime'lılara Migros'ta 1.000 TL'ye 200 Money hediye",
+   "tur": "puan",
+   "fayda": "1.000 TL+ alışverişte 200 Money",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom Prime abonelerine (Prime etiketli tarife ya da 100 Mbps+ fiber); kod Türk Telekom uygulamasından",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "migros"
+   ]
+  },
+  {
+   "kurum": "Biletix",
+   "kampanya": "Türk Telekom Prime'lılara Biletix'te her çarşamba %50 indirim",
+   "tur": "indirim",
+   "fayda": "Biletix.com'da çarşamba günleri %50",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom Prime abonelerine; kod Türk Telekom uygulamasından; seçili etkinlikler",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/biletix-ayricaligi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence",
+    "biletix"
+   ]
+  },
+  {
+   "kurum": "MediaMarkt",
+   "kampanya": "Türk Telekom Prime'lılara MediaMarkt'ta 1.000 TL'ye varan kupon",
+   "tur": "indirim",
+   "fayda": "1.000 TL'ye varan indirim kuponu",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom Prime abonelerine; kupon Türk Telekom uygulamasından; alt limit kupona göre değişir",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "mediamarkt"
+   ]
+  },
+  {
+   "kurum": "Petrol Ofisi",
+   "kampanya": "Türk Telekom Prime'lılara Petrol Ofisi'nde 250 TL akaryakıt",
+   "tur": "indirim",
+   "fayda": "250 TL akaryakıt",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom Prime abonelerine; kod Türk Telekom uygulamasından; alt limit detayda",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "akaryakit",
+    "petrol ofisi"
+   ]
+  },
+  {
+   "kurum": "Atatürk Kültür Merkezi",
+   "kampanya": "Türk Telekom Prime'lılara AKM'de seçili etkinliklerde %50 indirimli bilet",
+   "tur": "indirim",
+   "fayda": "%50 indirimli bilet",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom Prime abonelerine; seçili etkinlikler",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence"
+   ]
   }
  ]
 }
