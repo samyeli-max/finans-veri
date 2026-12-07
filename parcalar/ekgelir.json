@@ -1757,6 +1757,55 @@
    "link": "https://hukukcularevi.com/param-tmsf-kayyim-parampos-uye-isyeri-paramcuzdan-musterisi-ne-yapmali-kalan-hak-edis-koruma-hesabi-6493-22-7145-gecici-2-2026/",
    "oneCikan": false,
    "kaynak": "haber"
+  },
+  {
+   "kurum": "Qumpara",
+   "kampanya": "Atıştırmalık, dondurma ve içecek alışverişine QumPuan (Aralık)",
+   "tur": "puan",
+   "fayda": "Kampanyalı ürün alışverişinde QumPuan",
+   "baslangic": "2026-12-03",
+   "bitis": "2026-12-31",
+   "kosul": "Marketten kampanyalı ürünü al, fişi Qumpara uygulamasına yükle; kart şartı yok",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://qumpara.com/en/explore-campaigns/atistirmalik-dondurma-ve-icecek-alisverisinize-qumpuan-4281af2a",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market"
+   ]
+  },
+  {
+   "kurum": "Qumpara",
+   "kampanya": "Bildirime Tıkla, Sürpriz Ödülü Kazan (Aralık)",
+   "tur": "puan",
+   "fayda": "Sürpriz ödül (QumPuan/hediye)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Qumpara uygulamasından gelen kampanya bildirimine tıkla; ücretsiz",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://qumpara.com/en/explore-campaigns/bildirime-tikla-surpriz-odulu-kazan-04a62c0d",
+   "oneCikan": true,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Qumpara",
+   "kampanya": "Kınık maden suyu alana Popeyes indirim kodu",
+   "tur": "indirim",
+   "fayda": "Popeyes indirim kodu",
+   "baslangic": "2026-11-16",
+   "bitis": "2026-12-15",
+   "kosul": "Kınık maden suyu al, fişi Qumpara'ya yükle",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://qumpara.com/en/explore-campaigns/kinik-maden-suyu-popeyes-indirim-kodu-d00cbc14",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "yeme"
+   ]
   }
  ]
 }

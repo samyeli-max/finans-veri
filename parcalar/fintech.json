@@ -1616,6 +1616,25 @@
    "link": "https://www.turkcell.com.tr/kampanyalar/mobil-hat-data-hatti-kampanyalari/yeni-turkcell-musterisi/dijitalden-gelene-12-ay-10-gb",
    "oneCikan": false,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "Enpara",
+   "kampanya": "ChatGPT ve Gemini üyeliklerinin yarısı Enpara'dan (ayda 250 TL'ye kadar, Encard dahil)",
+   "tur": "cashback",
+   "fayda": "ChatGPT/Gemini üyelik ödemesinin %50'si; aylık en fazla 250 TL, kampanya boyunca toplam 2.750 TL",
+   "baslangic": "2026-02-01",
+   "bitis": "2026-12-31",
+   "kosul": "Enpara Kredi Kartı ya da Encard (banka kartı, sanal kart dahil) ile ödeme; harcama ayının sonuna kadar 'Ayın Enparalısı' olmak şart; ChatGPT Go/Plus/Pro ve Gemini Plus/Pro/Ultra; Google Play ve App Store üzerinden ödenen üyelikler dahil; iade her ayın 7'sinde vadesiz hesaba",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.enpara.com/kampanyalar/chatgpt-gemini-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "chatgpt",
+    "google play"
+   ]
   }
  ]
 }

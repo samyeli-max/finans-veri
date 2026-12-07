@@ -120,6 +120,27 @@
 "kaynak": "resmi"
 },
 {
+"kurum": "Türkiye Hayat Emeklilik",
+"kampanya": "Yıl sonu ek katkı: 2026 devlet katkısını tamamlamak için son ödeme 30 Aralık (kredi kartına 4 taksit)",
+"tur": "bes ek katkı",
+"fayda": "Yatırılan katkının %20'si devlet katkısı; 2026'da en fazla 79.272 TL (yıl içi toplam 396.360 TL katkıyla); Ziraat Bankkart ya da VakıfBank TROY kredi kartıyla faizsiz 4 taksit",
+"baslangic": "2026-12-02",
+"bitis": "2026-12-30",
+"kosul": "Türkiye Hayat Emeklilik BES sahiplerine; ödeme Türkiye Sigorta Mobil/web/çağrı merkezinden 30.12.2026 23:00'e kadar, havale/talimatla 31.12.2026 17:00'ye kadar; taksit yalnız kredi kartında (banka kartıyla peşin ödenir); şube ve banka mobilinden yapılan ödemeler taksitlenmez",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.turkiyesigorta.com.tr/aktif-kampanyalar/yil-sonu-ek-katki-payi-kampanyasi",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "39fb7c6357",
+"uygunlukMetni": "Kontrol et",
+"alan": "yatirim",
+"ka": [
+"turkiye hayat emeklilik"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "Akbank",
 "kampanya": "Bilet.com'da 10.000 TL+ otel alışverişine 2.500 TL indirim (Akbank Mobil kodu)",
 "tur": "indirim",
@@ -631,6 +652,27 @@
 "n11"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "Qumpara",
+"kampanya": "Bildirime Tıkla, Sürpriz Ödülü Kazan (Aralık)",
+"tur": "puan",
+"fayda": "Sürpriz ödül (QumPuan/hediye)",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Qumpara uygulamasından gelen kampanya bildirimine tıkla; ücretsiz",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://qumpara.com/en/explore-campaigns/bildirime-tikla-surpriz-odulu-kazan-04a62c0d",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "b58e47b0e2",
+"uygunlukMetni": "Uygun",
+"alan": "ekgelir",
+"ka": [
+"qumpara"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Spotify",
@@ -1394,7 +1436,7 @@
 "kampanya": "Kınık'a Popeyes indirim kodu",
 "tur": "indirim",
 "fayda": "İndirim kodu",
-"baslangic": null,
+"baslangic": "2026-11-16",
 "bitis": "2026-12-15",
 "kosul": "Fiş yükle",
 "teyitsiz": false,
@@ -1407,6 +1449,11 @@
 "alan": "baslangic",
 "ka": [
 "qumpara"
+],
+"kaynak": "resmi",
+"etiketler": [
+"market",
+"yeme"
 ]
 },
 {
@@ -2869,7 +2916,7 @@
 "kampanya": "ChatGPT ve Gemini üyeliklerinin 250 TL'si",
 "tur": "cashback",
 "fayda": "%50, aylık 250 TL",
-"baslangic": null,
+"baslangic": "2026-02-01",
 "bitis": "2026-12-31",
 "kosul": "Encard (banka kartı) dahil, sanal kart dahil",
 "teyitsiz": true,
@@ -2882,6 +2929,12 @@
 "alan": "baslangic",
 "ka": [
 "enpara"
+],
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"chatgpt",
+"google play"
 ]
 },
 {
@@ -5389,6 +5442,30 @@
 "ka": [
 "qumpara"
 ]
+},
+{
+"kurum": "Qumpara",
+"kampanya": "Atıştırmalık, dondurma ve içecek alışverişine QumPuan (Aralık)",
+"tur": "puan",
+"fayda": "Kampanyalı ürün alışverişinde QumPuan",
+"baslangic": "2026-12-03",
+"bitis": "2026-12-31",
+"kosul": "Marketten kampanyalı ürünü al, fişi Qumpara uygulamasına yükle; kart şartı yok",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://qumpara.com/en/explore-campaigns/atistirmalik-dondurma-ve-icecek-alisverisinize-qumpuan-4281af2a",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market"
+],
+"id": "e86118e6f5",
+"uygunlukMetni": "Uygun",
+"alan": "ekgelir",
+"ka": [
+"qumpara"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "Shell ClubSmart",
@@ -9785,6 +9862,81 @@
 },
 {
 "kurum": "Enuygun",
+"kampanya": "İlk uçak biletine özel %5, 400 TL'ye varan indirim",
+"tur": "yeni müşteri bonusu",
+"fayda": "İlk uçak biletinde %5, en fazla 400 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "Enuygun'da ilk kez uçak bileti alanlara; kod ve satış dönemi detay sayfasında (07.12.2026'da kampanya listesinde aktif görüldü, detay açılamadı)",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.enuygun.com/kampanyalar/ucak-bileti/ilk-ucak-biletine-ozel-5-400tlye-varan-indirim/",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"enuygun",
+"seyahat"
+],
+"id": "a07afb4bd6",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "alisveris",
+"ka": [
+"enuygun"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Enuygun",
+"kampanya": "İlk otobüs biletinde 150 TL'ye varan indirim",
+"tur": "yeni müşteri bonusu",
+"fayda": "İlk otobüs biletinde 150 TL'ye varan indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Enuygun'da ilk kez otobüs bileti alanlara; ayrıntı detay sayfasında (07.12.2026'da kampanya listesinde aktif görüldü)",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.enuygun.com/kampanyalar/",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"enuygun",
+"ulasim"
+],
+"id": "a6a1fb71f1",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "alisveris",
+"ka": [
+"enuygun"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Enuygun",
+"kampanya": "Masterpass'e kayıtlı Mastercard ile uçak biletinde 1.000 TL indirim",
+"tur": "indirim",
+"fayda": "Uçak biletinde 1.000 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Masterpass'e kayıtlı Mastercard (banka kartı da olabilir) ile ödeme; alt limit ve tarih detay sayfasında (07.12.2026'da kampanya listesinde aktif görüldü)",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.enuygun.com/kampanyalar/",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"enuygun",
+"seyahat"
+],
+"id": "30e7e683c9",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"enuygun"
+],
+"eklenme": "2026-12-07"
+},
+{
+"kurum": "Enuygun",
 "kampanya": "Masterpass'li Mastercard ile uçak/otobüs indirimi",
 "tur": "indirim",
 "fayda": "Uçakta 1.000 TL",
@@ -10488,13 +10640,13 @@
 "kurum": "Google Play",
 "kampanya": "Google Play Puan (Play Points): Play harcamalarına puan, Türkiye'de geçerli",
 "tur": "puan",
-"fayda": "Bronz seviyede her 1 USD karşılığı harcamaya 1 puan; seviye yükseldikçe oran artar, Gümüş ve üzerinde haftalık ödül",
+"fayda": "Bronz seviyede 1 TL = 1 puan, Gümüş'te 1 TL = 1,10 puan; Gümüş ve üstünde haftalık ödül; promosyon dönemlerinde 1 TL'ye 3 puana varan çarpan",
 "baslangic": null,
 "bitis": null,
-"kosul": "Ücretsiz katılım; Google Play ülkesi ve fatura adresi Türkiye olmalı, kişisel hesap. Puanlar Play kredisi/kuponlara çevrilir; 12 ay hareketsiz kalınca silinir. Özel puan çarpanı dönemleri Play Store'daki Puan sekmesinde duyurulur.",
+"kosul": "Play Store > profil > Play Puanları'ndan ücretsiz katıl; puanlar Google Play kredisine ya da uygulama içi öğelere çevrilir (nakde çevrilmez, devredilmez); son kazanım/kullanımdan 1 yıl sonra silinir; seviye her yıl başında yenilenir; haftalık ödül Cuma sıfırlanır. Türkiye'de Play Pass yok. 07.12.2026'da Google Play Yardım (TR) sayfasından okundu",
 "teyitsiz": false,
 "uygunluk": "uygun",
-"link": "https://support.google.com/googleplay/answer/9077312",
+"link": "https://support.google.com/googleplay/answer/9077192?hl=tr&co=GENIE.CountryCode%3DTR",
 "oneCikan": false,
 "kaynak": "resmi",
 "etiketler": [
