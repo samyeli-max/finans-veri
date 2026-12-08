@@ -1,0 +1,11 @@
+name: KAP deneme (geçici)
+on: { workflow_dispatch: {} }
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python3 scripts/kap_dene.py
