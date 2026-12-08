@@ -83,7 +83,9 @@ def refresh_members():
 def closes(code):
     t = json.loads(get(f'https://query1.finance.yahoo.com/v8/finance/chart/{code}.IS?range=2y&interval=1d'))
     r = t['chart']['result'][0]
-    ts, cl = r.get('timestamp') or [], r['indicators']['quote'][0].get('close') or []
+    ts = r.get('timestamp') or []
+    adj = (r['indicators'].get('adjclose') or [{}])[0].get('adjclose')
+    cl = adj or r['indicators']['quote'][0].get('close') or []  # bölünme/bedelsiz düzeltilmiş fiyat varsa onu kullan
     out = {}
     for a, c in zip(ts, cl):
         if c: out[datetime.fromtimestamp(a, TR).strftime('%Y-%m-%d')] = c
@@ -102,7 +104,7 @@ def build_index():
     for d in days:
         if prev:
             rets = [s[d] / s[prev] - 1 for s in series.values() if d in s and prev in s and s[prev] > 0]
-            rets = [x for x in rets if -0.5 < x < 1.0]  # bölünme/bedelsiz sıçramalarını at
+            rets = [x for x in rets if abs(x) <= 0.205]  # BIST günlük fiyat limiti ~%10 (bazı paylarda %20): üstü şirket işlemi (bedelsiz/bölünme), at
             if rets: val *= 1 + sum(rets) / len(rets)
         out.append([d, round(val, 4)]); prev = d
     doc = {'guncelleme': datetime.now(TR).strftime('%Y-%m-%dT%H:%M'), 'ad': 'Arındırmasız katılım (eşit ağırlıklı, FİSG hesabı)',
