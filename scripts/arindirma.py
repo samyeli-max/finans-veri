@@ -12,12 +12,15 @@ TR = timezone(timedelta(hours=3))
 OUT = 'arindirma'
 
 def get(u, timeout=40):
-    for a in range(3):
+    for a in range(4):
         try:
             return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=timeout).read().decode('utf-8', 'replace')
-        except Exception as e:
-            if a == 2: raise
-            time.sleep(3 + a * 3)
+        except urllib.error.HTTPError as e:
+            if a == 3: raise
+            time.sleep(75 if e.code == 429 else 5)  # KAP istek sınırı: bekle, tekrar dene
+        except Exception:
+            if a == 3: raise
+            time.sleep(5)
 
 def num(s):
     s = (s or '').strip().replace('%', '').replace(' ', '')
@@ -54,6 +57,7 @@ def refresh_members():
     kt = json.load(open('katilim/endeks.json', encoding='utf-8'))
     oids = kap_oids()
     print('KAP şirket sayısı', len(oids))
+    old = json.load(open(f'{OUT}/uyeler.json', encoding='utf-8')).get('sirketler', {}) if os.path.exists(f'{OUT}/uyeler.json') else {}
     rows, miss = {}, []
     for code in kt['tum']:
         oid = oids.get(code)
@@ -61,8 +65,10 @@ def refresh_members():
         try:
             rows[code] = {'ad': kt['adlar'].get(code, code), **kfif(oid)}
         except Exception as e:
-            miss.append(code); print('HATA', code, e)
-        time.sleep(0.6)
+            print('HATA', code, e)
+            if code not in old: miss.append(code)
+            if code in old: rows[code] = {**old[code], 'eski': True}  # okunamadıysa geçen haftanın bilgisi
+        time.sleep(2.0)
     clean = sorted(c for c, r in rows.items() if r.get('gelir') == 0)
     if len(rows) < len(kt['tum']) * 0.6:
         print('Çok az form okunabildi:', len(rows)); sys.exit(1)
@@ -71,7 +77,8 @@ def refresh_members():
            'sirketler': rows, 'okunamayan': miss}
     os.makedirs(OUT, exist_ok=True)
     json.dump(doc, open(f'{OUT}/uyeler.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    print('okunan', len(rows), 'arındırmasız', len(clean), 'okunamayan', len(miss))
+    g = [r.get('gelir') for r in rows.values() if r.get('gelir') is not None]
+    print('okunan', len(rows), 'arındırmasız', len(clean), 'okunamayan', len(miss), '| gelir oranı <1%:', sum(1 for x in g if x < 1), '<5%:', sum(1 for x in g if x < 5), 'boş:', len(rows) - len(g))
 
 def closes(code):
     t = json.loads(get(f'https://query1.finance.yahoo.com/v8/finance/chart/{code}.IS?range=2y&interval=1d'))
