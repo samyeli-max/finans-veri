@@ -4,7 +4,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 3,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://a1capital.com.tr/kampanyalar/"
 },
 "agesa-4f60ab": {
@@ -12,7 +12,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 44,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.agesa.com.tr/tum-kampanyalar"
 },
 "ahl-pay-722017": {
@@ -20,7 +20,7 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 13,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.ahlpay.com.tr"
 },
 "akbank-91f756": {
@@ -28,7 +28,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 233,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.akbank.com/kampanyalar"
 },
 "albaraka-dd9e3a": {
@@ -36,15 +36,16 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 49,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.albaraka.com.tr/tr/kampanyalar"
 },
 "allianz-e0acb1": {
 "ad": "Allianz",
 "alan": "yatirim",
-"durum": "ok",
-"satir": 11,
-"tarih": "2026-12-07",
+"durum": "hata",
+"hata": "HTTP Error 403: Forbidden",
+"satir": 0,
+"tarih": "2026-12-08",
 "url": "https://www.allianz.com.tr"
 },
 "alternatif-bank-6c297c": {
@@ -52,7 +53,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 28,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.alternatifbank.com.tr/kampanyalar"
 },
 "alternatif-menkul-286be8": {
@@ -60,7 +61,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 4,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.alternatifmenkul.com.tr/"
 },
 "anadolu-hayat-emeklilik-e9ac76": {
@@ -68,7 +69,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 16,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.anadoluhayat.com.tr/kampanyalar"
 },
 "anadolu-sigorta-1383a0": {
@@ -76,7 +77,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 40,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.anadolusigorta.com.tr/kampanyalar-firsatlar"
 },
 "anadolubank-0b22cc": {
@@ -84,7 +85,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 139,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.anadolubank.com.tr/kampanyalar"
 },
 "anket-uygulamalari-toluna-yougov-i-say-ankettime-vb-c4df1a": {
@@ -92,7 +93,7 @@
 "alan": "ekgelir",
 "durum": "ok",
 "satir": 20,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://teklifimgelsin.com/anketimgelsin"
 },
 "ata-yatirim-787369": {
@@ -100,15 +101,15 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 8,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://atayatirim.com.tr/yatirimci-olun/kampanyalar"
 },
 "avantaj-radar-0bc7b5": {
 "ad": "Avantaj Radar",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 138,
-"tarih": "2026-12-07",
+"satir": 137,
+"tarih": "2026-12-08",
 "url": "https://avantajradar.com"
 },
 "bi-kod-vardi-1da6ad": {
@@ -116,7 +117,7 @@
 "alan": "sosyal",
 "durum": "ok",
 "satir": 23,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://bikodvardi.com"
 },
 "bilira-b4ff98": {
@@ -124,7 +125,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 1,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.bilira.co/en"
 },
 "binance-tr-a7e5c0": {
@@ -133,7 +134,7 @@
 "durum": "hata",
 "hata": "HTTP Error 451: ",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.binance.tr/tr/blog"
 },
 "bionluk-armut-freelance-7922b5": {
@@ -141,7 +142,7 @@
 "alan": "ekgelir",
 "durum": "ok",
 "satir": 8,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://armut.com/profesyonel-uye-ol-29011"
 },
 "bitlo-b63e27": {
@@ -149,7 +150,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 1095,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.bitlo.com/duyurular"
 },
 "bnp-paribas-cardif-emeklilik-cc7c37": {
@@ -157,15 +158,15 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 2,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.bnpparibascardif.com.tr/cardif-dunyasi/kampanyalar"
 },
 "btcturk-1b3ccc": {
 "ad": "BtcTurk",
 "alan": "yatirim",
-"durum": "bos",
-"satir": 0,
-"tarih": "2026-12-07",
+"durum": "ok",
+"satir": 2,
+"tarih": "2026-12-08",
 "url": "https://ayricaliklar.btcturk.com"
 },
 "btcturk-hisse-3eddef": {
@@ -173,7 +174,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 2,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://hisse.btcturk.com/duyurular/"
 },
 "burgan-bank-c6de75": {
@@ -181,7 +182,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 7,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.burgan.com.tr/tr/Pages/benim-icin/size-ozel/kampanyalar.aspx"
 },
 "burgan-yatirim-1bf43b": {
@@ -189,7 +190,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 6,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.burganyatirim.com.tr/kampanya/kategori/aktif-kampanyalar"
 },
 "bybit-tr-72ab4c": {
@@ -197,23 +198,23 @@
 "alan": "yatirim",
 "durum": "bos",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.bybit.tr"
 },
 "cashback-verenler-3b01ca": {
 "ad": "Cashback Verenler",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 48,
-"tarih": "2026-12-07",
+"satir": 52,
+"tarih": "2026-12-08",
 "url": "https://www.cashbackverenler.com"
 },
 "cek-kazan-c658d8": {
 "ad": "Çek Kazan",
 "alan": "ekgelir",
 "durum": "ok",
-"satir": 6,
-"tarih": "2026-12-07",
+"satir": 7,
+"tarih": "2026-12-08",
 "url": "https://apps.apple.com/tr/app/%C3%A7ek-kazan/id1175448426"
 },
 "cointr-26da6d": {
@@ -221,7 +222,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 1,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.cointr.com/tr/events/newactivities/e4e975a041bd57c788b7de09053c7ab1?sectionId=kampanyalar"
 },
 "denizbank-013c43": {
@@ -230,7 +231,7 @@
 "durum": "hata",
 "hata": "<urlopen error [Errno 104] Connection reset by peer>",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.denizbank.com/kampanyalar"
 },
 "dolap-c82bc4": {
@@ -239,7 +240,7 @@
 "durum": "hata",
 "hata": "HTTP Error 403: Forbidden",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://dolap.com"
 },
 "donanimarsivi-forum-a2ecf9": {
@@ -248,31 +249,31 @@
 "durum": "hata",
 "hata": "HTTP Error 403: Forbidden",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://forum.donanimarsivi.com"
 },
 "donanimhaber-banka-kredi-karti-firsatlari-58acd7": {
 "ad": "DonanımHaber Banka-Kredi Kartı Fırsatları",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 34,
-"tarih": "2026-12-07",
+"satir": 31,
+"tarih": "2026-12-08",
 "url": "https://forum.donanimhaber.com/banka-kredi-karti-firsatlari--f2119"
 },
 "donanimhaber-forum-83738c": {
 "ad": "DonanımHaber Forum",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 50,
-"tarih": "2026-12-07",
+"satir": 54,
+"tarih": "2026-12-08",
 "url": "https://forum.donanimhaber.com"
 },
 "donanimhaber-sicak-firsatlar-33c658": {
 "ad": "DonanımHaber Sıcak Fırsatlar",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 47,
-"tarih": "2026-12-07",
+"satir": 45,
+"tarih": "2026-12-08",
 "url": "https://forum.donanimhaber.com/sicak-firsatlar--f2118"
 },
 "dunya-katilim-69613f": {
@@ -280,7 +281,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 13,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://dunyakatilim.com.tr/kampanyalar"
 },
 "easycep-810cd9": {
@@ -288,7 +289,7 @@
 "alan": "ekgelir",
 "durum": "ok",
 "satir": 8,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://easycep.com"
 },
 "ekonomi-politikasi-0d8d44": {
@@ -297,7 +298,7 @@
 "durum": "hata",
 "hata": "HTTP Error 403: Forbidden",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.ekonomipolitikasi.com.tr"
 },
 "eksi-sozluk-50e652": {
@@ -306,7 +307,7 @@
 "durum": "hata",
 "hata": "HTTP Error 403: Forbidden",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://eksisozluk.com"
 },
 "emlak-katilim-56440f": {
@@ -314,7 +315,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 19,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.emlakkatilim.com.tr/kampanyalar"
 },
 "enpara-0ddd97": {
@@ -322,7 +323,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 1,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.enpara.com/kampanyalar"
 },
 "enuygun-2b79cf": {
@@ -330,7 +331,7 @@
 "alan": "alisveris",
 "durum": "ok",
 "satir": 43,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.enuygun.com/kampanyalar/"
 },
 "enuygun-finans-3f3f8e": {
@@ -338,7 +339,7 @@
 "alan": "sosyal",
 "durum": "ok",
 "satir": 4,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.enuygunfinans.com"
 },
 "ets-tur-34226a": {
@@ -347,7 +348,7 @@
 "durum": "hata",
 "hata": "HTTP Error 403: Forbidden",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.etstur.com/kampanyalar"
 },
 "fibabanka-bb466e": {
@@ -355,7 +356,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 12,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.fibabanka.com.tr/kampanyalar"
 },
 "fibayatirim-ef6327": {
@@ -363,7 +364,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 11,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.fibayatirim.com.tr/kampanyalar"
 },
 "fiverr-ce38d2": {
@@ -371,7 +372,7 @@
 "alan": "ekgelir",
 "durum": "ok",
 "satir": 10,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.fiverr.com/partnerships/affiliates"
 },
 "garanti-bbva-a28f53": {
@@ -379,7 +380,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 92,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.garantibbva.com.tr/kampanyalar"
 },
 "garanti-bbva-emeklilik-b036d9": {
@@ -387,7 +388,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 237,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.garantibbvaemeklilik.com.tr/kampanyalarimiz"
 },
 "garanti-bbva-kripto-bc128e": {
@@ -395,7 +396,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 46,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.garantibbvakripto.com.tr/kampanyalar"
 },
 "garanti-bbva-yatirim-7f235c": {
@@ -403,7 +404,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 2,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.garantibbvayatirim.com.tr/duyurular"
 },
 "gate-tr-94427b": {
@@ -412,7 +413,7 @@
 "durum": "hata",
 "hata": "HTTP Error 403: Forbidden",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.gate.tr/announcements/activity"
 },
 "gedik-yatirim-ac0bf5": {
@@ -420,7 +421,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 10,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://gedik.com/duyurular-ve-kampanyalar/kampanyalar"
 },
 "getir-finans-252317": {
@@ -428,7 +429,7 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 27,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.getirfinans.com/kampanyalar"
 },
 "google-opinion-rewards-d876d0": {
@@ -436,7 +437,7 @@
 "alan": "ekgelir",
 "durum": "ok",
 "satir": 17,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://support.google.com/opinionrewards/answer/6322283"
 },
 "haber-dijital-c01022": {
@@ -445,7 +446,7 @@
 "durum": "hata",
 "hata": "HTTP Error 403: Forbidden",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://haberdijital.com.tr"
 },
 "halkbank-156f22": {
@@ -454,7 +455,7 @@
 "durum": "hata",
 "hata": "HTTP Error 404: Not Found",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.paraf.com.tr/kampanyalar"
 },
 "hangikredi-47a095": {
@@ -462,7 +463,7 @@
 "alan": "sosyal",
 "durum": "ok",
 "satir": 9,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.hangikredi.com"
 },
 "hayat-finans-831a4a": {
@@ -470,7 +471,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 2,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.hayatfinans.com.tr"
 },
 "hayat-pay-6c6c98": {
@@ -478,7 +479,7 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 20,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://hayatpay.com.tr/kampanya"
 },
 "hayhay-057e0c": {
@@ -486,7 +487,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 62,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.hayhay.com/Kampanyalar"
 },
 "hdi-fiba-emeklilik-18e293": {
@@ -494,7 +495,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 17,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.hdifibaemeklilik.com.tr/hakkimizda/kampanyalar"
 },
 "hepsipay-97b308": {
@@ -502,7 +503,7 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 22,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.hepsipay.com/bireysel/kampanyalar"
 },
 "hesap-com-f4ad37": {
@@ -510,7 +511,7 @@
 "alan": "sosyal",
 "durum": "ok",
 "satir": 33,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://hesap.com"
 },
 "hesapkurdu-afeabf": {
@@ -518,7 +519,7 @@
 "alan": "sosyal",
 "durum": "ok",
 "satir": 27,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.hesapkurdu.com"
 },
 "hopi-26967d": {
@@ -526,7 +527,7 @@
 "alan": "alisveris",
 "durum": "ok",
 "satir": 30,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.hopi.com.tr"
 },
 "hsbc-cbecdb": {
@@ -534,7 +535,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 36,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.hsbc.com.tr/kartlar-ve-krediler/kampanyalar/guncel-kampanyalar"
 },
 "icbc-turkey-517d02": {
@@ -542,7 +543,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 17,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.icbc.com.tr/tr/sizin-icin/kampanya-detay/Kampanyalar/713/3443/0"
 },
 "indigo-dergisi-c1a8f5": {
@@ -550,15 +551,15 @@
 "alan": "sosyal",
 "durum": "bos",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://indigodergisi.com"
 },
 "ing-335a21": {
 "ad": "ING",
 "alan": "bankalar",
 "durum": "ok",
-"satir": 24,
-"tarih": "2026-12-07",
+"satir": 23,
+"tarih": "2026-12-08",
 "url": "https://www.ing.com.tr/tr/sizin-icin/kampanyalar"
 },
 "ipsos-525342": {
@@ -566,15 +567,15 @@
 "alan": "ekgelir",
 "durum": "ok",
 "satir": 5,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.ipsos.com/tr-tr/topic/paneller"
 },
 "is-bankasi-21b5dc": {
 "ad": "İş Bankası",
 "alan": "bankalar",
-"durum": "bos",
-"satir": 0,
-"tarih": "2026-12-07",
+"durum": "ok",
+"satir": 45,
+"tarih": "2026-12-08",
 "url": "https://www.maximum.com.tr/kampanyalar"
 },
 "is-yatirim-b64f89": {
@@ -582,15 +583,15 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 49,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.isbank.com.tr/kampanyalar/iscepten-is-bankali-olanlara-avantajli-hisse-senedi-komisyon-ayricaligi"
 },
 "isin-olsa-b696b7": {
 "ad": "İşin Olsa",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 13,
-"tarih": "2026-12-07",
+"satir": 16,
+"tarih": "2026-12-08",
 "url": "https://www.isinolsa.com"
 },
 "ispay-44d08a": {
@@ -598,7 +599,7 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 74,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.isbank.com.tr/kampanyalar"
 },
 "iyzico-eb033f": {
@@ -606,7 +607,7 @@
 "alan": "fintech",
 "durum": "bos",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.iyzico.com/en/personal"
 },
 "kart-asistanim-4e80ae": {
@@ -614,15 +615,15 @@
 "alan": "sosyal",
 "durum": "ok",
 "satir": 162,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://kartasistanim.com"
 },
 "kart-avantaj-898999": {
 "ad": "Kart Avantaj",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 56,
-"tarih": "2026-12-07",
+"satir": 57,
+"tarih": "2026-12-08",
 "url": "https://kartavantaj.com"
 },
 "kartcini-2460fd": {
@@ -630,15 +631,15 @@
 "alan": "sosyal",
 "durum": "ok",
 "satir": 92,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://kartcini.com"
 },
 "kartsever-25cc3c": {
 "ad": "Kartsever",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 68,
-"tarih": "2026-12-07",
+"satir": 67,
+"tarih": "2026-12-08",
 "url": "https://kartsever.com"
 },
 "katilim-emeklilik-fcc0f4": {
@@ -646,7 +647,7 @@
 "alan": "yatirim",
 "durum": "bos",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.katilimemeklilik.com.tr/hakkimizda/haber-ve-duyurular"
 },
 "kuponmanya-00518c": {
@@ -654,7 +655,7 @@
 "alan": "sosyal",
 "durum": "ok",
 "satir": 271,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.kuponmanya.com/kupon-kategori/banka-kampanyalari/"
 },
 "kuveyt-turk-43b007": {
@@ -662,7 +663,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 47,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.kuveytturk.com.tr/kampanyalar"
 },
 "kuveyt-turk-yatirim-03bb32": {
@@ -671,7 +672,7 @@
 "durum": "hata",
 "hata": "HTTP Error 403: Forbidden",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://kuveytturkyatirim.com.tr/kampanyalar/"
 },
 "kuzey-menkul-degerler-b55c67": {
@@ -679,7 +680,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 3,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.colendimenkul.com/"
 },
 "lifepoints-298748": {
@@ -687,7 +688,7 @@
 "alan": "ekgelir",
 "durum": "bos",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.lifepointspanel.com"
 },
 "macellan-parasut-853aa8": {
@@ -695,7 +696,7 @@
 "alan": "alisveris",
 "durum": "ok",
 "satir": 28,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://macellan.app/en/for-you"
 },
 "mars-2ea77e": {
@@ -703,7 +704,7 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 38,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://marsneo.com"
 },
 "mediamarkt-85938f": {
@@ -712,7 +713,7 @@
 "durum": "hata",
 "hata": "HTTP Error 403: Forbidden",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.mediamarkt.com.tr"
 },
 "memur365-56079b": {
@@ -720,7 +721,7 @@
 "alan": "sosyal",
 "durum": "ok",
 "satir": 10,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://memur365.com"
 },
 "metlife-emeklilik-06db88": {
@@ -728,7 +729,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 1,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.metlife.com.tr/kampanya-kosullari/BES_A101/"
 },
 "midas-b79ece": {
@@ -736,7 +737,7 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 2,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.getmidas.com"
 },
 "midas-kripto-36f368": {
@@ -744,7 +745,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 10,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.getmidas.com/ayricaliklar/"
 },
 "moneypay-1e2f86": {
@@ -752,7 +753,7 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 1,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.migros.com.tr/moneypay"
 },
 "morpara-fd24e3": {
@@ -760,7 +761,7 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 7,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.morpara.com/en/campaigns/"
 },
 "n-kolay-64785b": {
@@ -768,15 +769,15 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 162,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.nkolay.com/kampanyalar"
 },
 "obilet-4ea150": {
 "ad": "Obilet",
 "alan": "alisveris",
 "durum": "ok",
-"satir": 108,
-"tarih": "2026-12-07",
+"satir": 110,
+"tarih": "2026-12-08",
 "url": "https://www.obilet.com/kampanyalar"
 },
 "odeabank-f524c5": {
@@ -784,7 +785,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 8,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.odeabank.com.tr/kampanyalar"
 },
 "okx-tr-e1a8da": {
@@ -792,7 +793,7 @@
 "alan": "yatirim",
 "durum": "bos",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://tr.okx.com/en/help/section/announcements-trading-updates"
 },
 "on-dijital-f86a5b": {
@@ -800,7 +801,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 115,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://on.com.tr/kampanyalar"
 },
 "osmanli-yatirim-6fc6f2": {
@@ -808,7 +809,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 37,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.osmanlimenkul.com.tr/finansal-planlama/hesap-acilis-islemleri/ucret-ve-komisyonlar"
 },
 "oyak-yatirim-e5634e": {
@@ -816,7 +817,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 18,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.oyakyatirim.com.tr/"
 },
 "papara-82b548": {
@@ -825,7 +826,7 @@
 "durum": "hata",
 "hata": "HTTP Error 403: Forbidden",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.papara.com/kampanyalar"
 },
 "papel-bec180": {
@@ -834,7 +835,7 @@
 "durum": "hata",
 "hata": "HTTP Error 402: Payment Required",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://papel.com.tr"
 },
 "param-59afa1": {
@@ -842,7 +843,7 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 12,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://param.com.tr/avantajlar"
 },
 "paribu-137f0d": {
@@ -850,15 +851,15 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 19,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.paribu.com/blog/haberler/"
 },
 "paribu-yatirim-menkul-degerler-2f49b8": {
 "ad": "Paribu Yatırım Menkul Değerler",
 "alan": "yatirim",
 "durum": "ok",
-"satir": 35,
-"tarih": "2026-12-07",
+"satir": 33,
+"tarih": "2026-12-08",
 "url": "https://www.paribu.com"
 },
 "paycell-c107bd": {
@@ -866,23 +867,23 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 20,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://paycell.com.tr/kampanyalar"
 },
 "payfour-2f34b4": {
 "ad": "Payfour",
 "alan": "fintech",
 "durum": "ok",
-"satir": 23,
-"tarih": "2026-12-07",
+"satir": 22,
+"tarih": "2026-12-08",
 "url": "https://apps.apple.com/tr/app/payfour/id6651841329"
 },
 "pegasus-1b44bb": {
 "ad": "Pegasus",
 "alan": "alisveris",
 "durum": "ok",
-"satir": 37,
-"tarih": "2026-12-07",
+"satir": 38,
+"tarih": "2026-12-08",
 "url": "https://www.flypgs.com/sana-ozel-kampanyalar"
 },
 "phillip-capital-c0d8a4": {
@@ -890,7 +891,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 9,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.phillipcapital.com.tr/bist-hisse-sifir-komisyon"
 },
 "picodi-03d1bd": {
@@ -898,7 +899,7 @@
 "alan": "sosyal",
 "durum": "ok",
 "satir": 33,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.picodi.com/tr"
 },
 "pokus-cbee0b": {
@@ -906,7 +907,7 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 4,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://apps.apple.com/tr/app/pokus/id1532737959"
 },
 "prime-opinion-615c9e": {
@@ -914,7 +915,7 @@
 "alan": "ekgelir",
 "durum": "ok",
 "satir": 1,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.primeopinion.com"
 },
 "pttavm-f2e68a": {
@@ -923,7 +924,7 @@
 "durum": "hata",
 "hata": "HTTP Error 403: Forbidden",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.pttavm.com"
 },
 "qnb-ece013": {
@@ -931,15 +932,15 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 18,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.qnbcard.com.tr/kampanyalar"
 },
 "qnb-yatirim-1bd304": {
 "ad": "QNB Yatırım",
 "alan": "yatirim",
 "durum": "ok",
-"satir": 10,
-"tarih": "2026-12-07",
+"satir": 8,
+"tarih": "2026-12-08",
 "url": "https://www.qnbinvest.com.tr/tr-TR"
 },
 "qumpara-f1ea9e": {
@@ -947,15 +948,15 @@
 "alan": "alisveris",
 "durum": "ok",
 "satir": 40,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.qumpara.com/kampanyalar"
 },
 "r10-net-123c4c": {
 "ad": "R10.net",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 54,
-"tarih": "2026-12-07",
+"satir": 51,
+"tarih": "2026-12-08",
 "url": "https://www.r10.net"
 },
 "reddit-turkce-finans-kampanya-1bf0fd": {
@@ -964,7 +965,7 @@
 "durum": "hata",
 "hata": "HTTP Error 403: Blocked",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.reddit.com"
 },
 "roamler-29651e": {
@@ -972,7 +973,7 @@
 "alan": "ekgelir",
 "durum": "ok",
 "satir": 3,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://apps.apple.com/tr/app/roamler-earn-money/id440588804?l=tr"
 },
 "samsung-2caf0a": {
@@ -980,15 +981,15 @@
 "alan": "ekgelir",
 "durum": "ok",
 "satir": 24,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.samsung.com/tr/"
 },
 "sekerbank-a6dcbe": {
 "ad": "Şekerbank",
 "alan": "bankalar",
 "durum": "ok",
-"satir": 179,
-"tarih": "2026-12-07",
+"satir": 180,
+"tarih": "2026-12-08",
 "url": "https://www.sekerbank.com.tr/bireysel/kampanyalar/kart-kampanyalari"
 },
 "shiftdelete-net-forum-28faaf": {
@@ -997,7 +998,7 @@
 "durum": "hata",
 "hata": "HTTP Error 403: Forbidden",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://shiftdelete.net/forum"
 },
 "stablex-ff346f": {
@@ -1005,7 +1006,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 6,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://stablex.com.tr/kampanyalar"
 },
 "surveyeah-1ed3f0": {
@@ -1013,7 +1014,7 @@
 "alan": "ekgelir",
 "durum": "bos",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.surveyeah.com"
 },
 "tami-d37965": {
@@ -1021,39 +1022,39 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 73,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.tami.com.tr/kampanyalar/tami-kart"
 },
 "tamindir-kasim-indirimleri-dfd096": {
 "ad": "Tamindir Kasım indirimleri",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 58,
-"tarih": "2026-12-07",
+"satir": 56,
+"tarih": "2026-12-08",
 "url": "https://www.tamindir.com/haber/kasim-indirimleri-2026_112712/"
 },
 "teb-42973c": {
 "ad": "TEB",
 "alan": "bankalar",
 "durum": "ok",
-"satir": 180,
-"tarih": "2026-12-07",
+"satir": 186,
+"tarih": "2026-12-08",
 "url": "https://www.teb.com.tr/sizin-icin/kampanyalar/"
 },
 "technopat-sosyal-1913c9": {
 "ad": "Technopat Sosyal",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 32,
-"tarih": "2026-12-07",
+"satir": 31,
+"tarih": "2026-12-08",
 "url": "https://www.technopat.net/sosyal"
 },
 "teklifimgelsin-1d25da": {
 "ad": "Teklifimgelsin",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 44,
-"tarih": "2026-12-07",
+"satir": 43,
+"tarih": "2026-12-08",
 "url": "https://www.teklifimgelsin.com"
 },
 "teknosa-ea99c5": {
@@ -1062,7 +1063,7 @@
 "durum": "hata",
 "hata": "HTTP Error 403: Forbidden",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.teknosa.com"
 },
 "thy-miles-smiles-df514f": {
@@ -1071,7 +1072,7 @@
 "durum": "hata",
 "hata": "The read operation timed out",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.turkishairlines.com/tr-tr/kampanyalar/"
 },
 "tkpay-thy-4f0fd2": {
@@ -1080,7 +1081,7 @@
 "durum": "hata",
 "hata": "The read operation timed out",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.turkishairlines.com/tr-int/tkpay-cuzdan/"
 },
 "toluna-bd056d": {
@@ -1088,7 +1089,7 @@
 "alan": "ekgelir",
 "durum": "ok",
 "satir": 2,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.toluna.com"
 },
 "tom-katilim-752fbf": {
@@ -1096,7 +1097,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 5,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://tombank.com.tr/kampanyalar.html"
 },
 "tosla-77bfd8": {
@@ -1105,7 +1106,7 @@
 "durum": "hata",
 "hata": "<urlopen error timed out>",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://tosla.com"
 },
 "troy-d31fdf": {
@@ -1113,15 +1114,15 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 91,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar"
 },
 "turkcell-pasaj-6fa9b6": {
 "ad": "Turkcell / Pasaj",
 "alan": "alisveris",
 "durum": "ok",
-"satir": 31,
-"tarih": "2026-12-07",
+"satir": 32,
+"tarih": "2026-12-08",
 "url": "https://www.turkcell.com.tr/pasaj/kampanyalar"
 },
 "turkiye-finans-83ed69": {
@@ -1129,7 +1130,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 33,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.turkiyefinans.com.tr/tr-tr/kampanyalar/Sayfalar/default.aspx"
 },
 "turkiye-hayat-emeklilik-0dd4eb": {
@@ -1137,7 +1138,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 23,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.turkiyesigorta.com.tr/aktif-kampanyalar"
 },
 "unlu-co-874812": {
@@ -1145,7 +1146,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 7,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.piapiri.com/kampanyalar/aktif-kampanyalar/"
 },
 "upt-b489fb": {
@@ -1153,7 +1154,7 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 66,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.uption.com.tr/en/campaigns"
 },
 "vakif-katilim-c7d222": {
@@ -1161,23 +1162,23 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 18,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar"
 },
 "vakifbank-77bc3e": {
 "ad": "VakıfBank",
 "alan": "bankalar",
 "durum": "ok",
-"satir": 31,
-"tarih": "2026-12-07",
+"satir": 29,
+"tarih": "2026-12-08",
 "url": "https://www.vakifkart.com.tr/kampanyalar"
 },
 "vodafone-a79b12": {
 "ad": "Vodafone",
 "alan": "alisveris",
 "durum": "ok",
-"satir": 372,
-"tarih": "2026-12-07",
+"satir": 371,
+"tarih": "2026-12-08",
 "url": "https://www.vodafone.com.tr"
 },
 "vodafone-pay-c596bf": {
@@ -1185,7 +1186,7 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 24,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.vodafonepay.com.tr/kampanyalar"
 },
 "yandex-tasks-0307a1": {
@@ -1193,7 +1194,7 @@
 "alan": "ekgelir",
 "durum": "bos",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://yandex.com/support/global-tasks/"
 },
 "yapi-kredi-4207cb": {
@@ -1201,7 +1202,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 31,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.worldcard.com.tr/kampanyalar"
 },
 "yatirim-finansman-dc303f": {
@@ -1209,7 +1210,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 32,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.yf.com.tr/kampanyalar"
 },
 "yougov-1d386e": {
@@ -1217,15 +1218,15 @@
 "alan": "ekgelir",
 "durum": "ok",
 "satir": 1,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://yougov.com"
 },
 "youthall-7bcc55": {
 "ad": "Youthall",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 35,
-"tarih": "2026-12-07",
+"satir": 36,
+"tarih": "2026-12-08",
 "url": "https://www.youthall.com"
 },
 "zip-finansman-acb747": {
@@ -1233,7 +1234,7 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 27,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://tr.zip.co"
 },
 "ziraat-bankasi-c32501": {
@@ -1241,7 +1242,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 28,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.bankkart.com.tr/kampanyalar"
 },
 "ziraat-dinamik-57bc3d": {
@@ -1249,7 +1250,7 @@
 "alan": "bankalar",
 "durum": "ok",
 "satir": 37,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.ziraatdinamik.com.tr"
 },
 "ziraat-katilim-f2f47c": {
@@ -1257,7 +1258,7 @@
 "alan": "bankalar",
 "durum": "bos",
 "satir": 0,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.ziraatkatilim.com.tr/kampanyalar"
 },
 "ziraat-yatirim-888658": {
@@ -1265,7 +1266,7 @@
 "alan": "yatirim",
 "durum": "ok",
 "satir": 73,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.ziraatbank.com.tr/tr/super-platform/ziraat-yatirim-kampanyasi"
 },
 "ziraatpay-acafd9": {
@@ -1273,7 +1274,7 @@
 "alan": "fintech",
 "durum": "ok",
 "satir": 4,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.ziraatpay.com.tr"
 },
 "zubizu-238270": {
@@ -1281,7 +1282,7 @@
 "alan": "alisveris",
 "durum": "ok",
 "satir": 27,
-"tarih": "2026-12-07",
+"tarih": "2026-12-08",
 "url": "https://www.zubizu.com/kampanyalar"
 }
 }
