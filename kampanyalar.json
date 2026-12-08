@@ -1,31 +1,7 @@
 {
-"kaynak": "Kampanya taraması – 07.12.2026",
-"tarih": "2026-12-07",
+"kaynak": "Kampanya taraması – 08.12.2026",
+"tarih": "2026-12-08",
 "kampanyalar": [
-{
-"kurum": "Ziraat Katılım",
-"kampanya": "TROY banka kartıyla market alışverişine 500 TL iade",
-"tur": "cashback",
-"fayda": "Tek seferde 2.500 TL ve üzeri market harcamasına 500 TL iade (kişi başı 1 kez)",
-"baslangic": "2026-11-17",
-"bitis": "2026-12-07",
-"kosul": "Ziraat Katılım banka kartı; alışverişten ÖNCE Ziraat Katılım Mobil/İnternet Şube'den katıl. Fiziki market üye işyerleri, e-ticaret hariç. Diğer kampanyalarla birleşmez. İade 21.12.2026'da.",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.ziraatkatilim.com.tr/kart-kampanyalari/troy-banka-kartiyla-market-alisverislerine-500-tl-iade",
-"oneCikan": true,
-"kaynak": "resmi",
-"etiketler": [
-"market"
-],
-"id": "1db727332f",
-"uygunlukMetni": "Uygun",
-"alan": "bankalar",
-"ka": [
-"ziraat katilim"
-],
-"eklenme": "2026-11-26"
-},
 {
 "kurum": "Binance TR",
 "kampanya": "Kendi Kripto Şehrini Yarat, Hediyeyi Kap! (X yarışması, 8 Aralık'a kadar)",
