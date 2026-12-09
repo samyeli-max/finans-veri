@@ -1,11 +1,15 @@
 {
  "surum": 2,
- "guncellendi": "2026-12-08",
+ "guncellendi": "2026-12-09",
  "kaynak": "karpayihesapla.com",
  "not": "Brüt yıllık kâr payı oranı (%), standart hesap; gösterge niteliğindedir, taahhüt değildir.",
  "oranlar": {
   "tl": {
    "1": [
+    {
+     "ad": "Hadi Katılım (TOM Bank)",
+     "oran": 38.51
+    },
     {
      "ad": "Hayat Finans",
      "oran": 36.82
@@ -41,6 +45,10 @@
    ],
    "3": [
     {
+     "ad": "Hadi Katılım (TOM Bank)",
+     "oran": 40.25
+    },
+    {
      "ad": "Hayat Finans",
      "oran": 37.96
     },
@@ -74,6 +82,10 @@
     }
    ],
    "6": [
+    {
+     "ad": "Hadi Katılım (TOM Bank)",
+     "oran": 40.48
+    },
     {
      "ad": "Hayat Finans",
      "oran": 40.2
@@ -145,6 +157,10 @@
   "usd": {
    "1": [
     {
+     "ad": "Hadi Katılım (TOM Bank)",
+     "oran": 3.0
+    },
+    {
      "ad": "Hayat Finans",
      "oran": 2.43
     },
@@ -179,6 +195,10 @@
    ],
    "3": [
     {
+     "ad": "Hadi Katılım (TOM Bank)",
+     "oran": 3.5
+    },
+    {
      "ad": "Hayat Finans",
      "oran": 2.43
     },
@@ -212,6 +232,10 @@
     }
    ],
    "6": [
+    {
+     "ad": "Hadi Katılım (TOM Bank)",
+     "oran": 3.73
+    },
     {
      "ad": "Hayat Finans",
      "oran": 2.39
@@ -287,6 +311,10 @@
      "oran": 1.75
     },
     {
+     "ad": "Hadi Katılım (TOM Bank)",
+     "oran": 1.75
+    },
+    {
      "ad": "Kuveyt Türk",
      "oran": 1.1
     },
@@ -315,6 +343,10 @@
     {
      "ad": "Hayat Finans",
      "oran": 2.15
+    },
+    {
+     "ad": "Hadi Katılım (TOM Bank)",
+     "oran": 2.01
     },
     {
      "ad": "Dünya Katılım",
@@ -346,6 +378,10 @@
     }
    ],
    "6": [
+    {
+     "ad": "Hadi Katılım (TOM Bank)",
+     "oran": 2.24
+    },
     {
      "ad": "Hayat Finans",
      "oran": 2.1
