@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "guncellendi": "2026-12-01",
- "not": "Tarama görevleri bu listeyi kullanır; çalışmayan URL bulunursa düzeltilir, yeni kurum bulunursa eklenir. Yakıt, araç kiralama, havayolu/otobüs, Turkcell ve Vodafone kurum sayfaları kullanıcı tercihiyle izlenmiyor.",
+ "not": "Tarama görevleri bu listeyi kullanır; çalışmayan URL bulunursa düzeltilir, yeni kurum bulunursa eklenir. Yakıt, araç kiralama, havayolu/otobüs (TKPAY hariç), Turkcell ve Vodafone kurum sayfaları kullanıcı tercihiyle izlenmiyor.",
  "alanlar": {
   "bankalar": [
    {
@@ -716,6 +716,17 @@
      "SBM Elektronik Para ve Ödeme Kuruluşu"
     ],
     "not": "TCMB faal e-para listesinde 'SBM Elektronik Para ve Ödeme Kuruluşu A.Ş.' (kod 927; 01.12.2026'da okundu, listede tarih yok). Tüketici markası/uygulaması ve kampanyası araştırılmadı; marka eşleşmesi teyitsiz. Tüketiciye dönük ürünü varsa kampanya aranır."
+   },
+   {
+    "kurum": "TKPAY (THY)",
+    "tip": "fintech",
+    "url": "https://www.turkishairlines.com/tr-int/tkpay-cuzdan/",
+    "diger_adlar": [
+     "TKPAY",
+     "TK Pay",
+     "Türk Hava Yolları Elektronik Para ve Ödeme Hizmetleri"
+    ],
+    "not": "YENİ LİSANS: Türk Hava Yolları Elektronik Para ve Ödeme Hizmetleri A.Ş. (haber 28.03.2025, Paratic; TCMB faal liste kodu 932). Miles&Smiles üyelerine cüzdan + ön ödemeli kart; yalnız THY ödemesi. Kampanya sayfası tkpay.com/tr/all-campaigns 01.12.2026'da açılamadı (onay zaman aşımı)."
    }
   ],
   "yatirim": [

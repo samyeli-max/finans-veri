@@ -5666,11 +5666,9 @@
 "alan": "baslangic",
 "ka": [
 "thy",
-"thy miles smiles",
 "tk pay",
 "tkpay",
 "tkpay thy",
-"turk hava yollari",
 "turk hava yollari elektronik para ve odeme hizmetleri"
 ]
 },
@@ -12832,6 +12830,35 @@
 "teklifimgelsin"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "TKPAY (THY)",
+"kampanya": "TKPAY Kart harcamalarında TK Para kazanımı",
+"tur": "puan",
+"fayda": "Yurt içi harcamada %3, yurt dışı harcamada %5 TK Para (TK Para yalnız THY bileti/ek hizmetinde kullanılır, nakde çevrilemez, 2 yıl geçerli)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Yalnız Miles&Smiles üyeleri (üye başına bir cüzdan); THY sayfasında tarih ve üst sınır yok, kampanya sayfası (tkpay.com/tr/all-campaigns) okunamadı; sayfada Türkiye için '300 Euro'ya varan nakit iade' ifadesi de geçiyor (tarih/koşul yok). Hizmeti TCMB izinli Türk Hava Yolları Elektronik Para ve Ödeme Hizmetleri A.Ş. sunuyor",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.turkishairlines.com/tr-int/tkpay-cuzdan/",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"seyahat",
+"thy"
+],
+"id": "238fce193e",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"thy",
+"tk pay",
+"tkpay",
+"tkpay thy",
+"turk hava yollari elektronik para ve odeme hizmetleri"
+],
+"eklenme": "2026-12-10"
 },
 {
 "kurum": "Toluna",
