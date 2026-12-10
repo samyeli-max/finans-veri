@@ -9,6 +9,7 @@ Puan (her biri 0–2):
   5. Büyüme       : satışların geçen yılın aynı dönemine göre enflasyondan arındırılmış değişimi  ≥%5 → 2, ≥−%5 → 1
 Çıktı: bilanco/puanlar.json. Eğitim amaçlıdır; yatırım tavsiyesi değildir."""
 import json, os, sys, time, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36', 'Accept-Language': 'tr-TR'}
@@ -48,19 +49,16 @@ def has(c):
 def prev_q(y, p):
     return (y, p - 3) if p > 3 else (y - 1, 12)
 
-def latest(code, now):
-    """Son açıklanan dönem: bugünden geriye 8 çeyrek tara"""
+def latest_table(code, now):
+    """Son açıklanan dönemi bul; aynı istekte geçen yıl sonu ve geçen yılın aynı dönemi de gelir (çoğu şirkette tek istek)"""
     y, p = now.year, (now.month - 1) // 3 * 3 or 12
     if p == 12 and now.month <= 3: y -= 1
-    cands = []
-    for _ in range(8):
-        cands.append((y, p)); y, p = prev_q(y, p)
-    for i in range(0, 8, 4):
-        t = table(code, cands[i:i + 4])
-        for j in range(4):
-            c = col(t, j)
-            if has(c): return cands[i + j]
-        time.sleep(0.4)
+    for _ in range(6):
+        t = table(code, [(y, p), (y - 1, 12), (y - 1, p), prev_q(y, p)])
+        if has(col(t, 0)): return (y, p), t
+        if not t: return None  # şirket bu tabloda yok
+        y, p = prev_q(y, p)
+        time.sleep(0.3)
     return None
 
 def g(c, k):
@@ -84,11 +82,9 @@ def score(v, two, one, higher=True):
     return (2 if v >= two else 1 if v >= one else 0) if higher else (2 if v <= two else 1 if v <= one else 0)
 
 def analyse(code, now, tufe):
-    lp = latest(code, now)
-    if not lp: return None
-    y, p = lp
-    # bu dönem, geçen yıl sonu, geçen yılın aynı dönemi
-    t1 = table(code, [(y, p), (y - 1, 12), (y - 1, p), (y - 2, 12)])
+    lt = latest_table(code, now)
+    if not lt: return None
+    (y, p), t1 = lt
     cur, fy, same = col(t1, 0), col(t1, 1), col(t1, 2)
     # Tanımlar uygulamadaki bilanço sekmesiyle aynı (src/invest/fin.ts computeFin + scoreFin)
     sales = g(cur, '3C')
@@ -140,17 +136,20 @@ def main():
     try: old = json.load(open(f'{OUT}/puanlar.json'))['sirketler']
     except Exception: pass
     res, fail = {}, []
-    for i, c in enumerate(codes):
+    def one(c):
         try:
-            r = analyse(c, now, tufe)
-            if r: res[c] = r
-            else: fail.append(c)
+            return c, analyse(c, now, tufe), None
         except Exception as e:
-            fail.append(c)
-            if c in old: res[c] = old[c]  # okunamazsa geçen haftanın verisi kalsın
-            print('hata', c, e, file=sys.stderr)
-        time.sleep(0.5)
-        if i % 25 == 0: print(i, c, res.get(c, {}).get('puan'), flush=True)
+            return c, None, e
+    with ThreadPoolExecutor(max_workers=4) as ex:  # 4 paralel istek; kaynak yavaş yanıt veriyor
+        for i, (c, r, err) in enumerate(ex.map(one, codes)):
+            if r: res[c] = r
+            else:
+                fail.append(c)
+                if err is not None:
+                    if c in old: res[c] = old[c]  # okunamazsa geçen haftanın verisi kalsın
+                    print('hata', c, err, file=sys.stderr)
+            if i % 25 == 0: print(i, c, res.get(c, {}).get('puan'), flush=True)
     if only:
         print(json.dumps({c: res.get(c) for c in codes}, ensure_ascii=False, indent=1)); return
     os.makedirs(OUT, exist_ok=True)
