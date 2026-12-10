@@ -3,27 +3,6 @@
 "tarih": "2026-12-10",
 "kampanyalar": [
 {
-"kurum": "Midas",
-"kampanya": "iPhone 18 Pro çekilişi (ilk bakiye aktarımı, 23.11–13.12)",
-"tur": "çekiliş",
-"fayda": "3 dönemde birer iPhone 18 Pro 256 GB (birim değeri 137.999 TL)",
-"baslangic": "2026-11-23",
-"bitis": "2026-12-13",
-"kosul": "Midas hesabına İLK KEZ bakiye aktarımı (banka, başka aracıdan virman ya da Midas Kripto) yapanlar; daha önce hesap açmış ama hiç bakiye aktarmamış mevcut müşteriler de katılabilir; Ayrıcalıklar sayfasından onay şart; 3 haftalık dönemde her dönem 1 iPhone 18 Pro 256 GB (07–13.12 dönemi çekilişi 06.01.2027); kişi başı 1 hak. 07.12.2026'da resmi sayfadan okundu",
-"teyitsiz": false,
-"uygunluk": "yeni-musteri",
-"link": "https://www.getmidas.com/ayricaliklar/iphone-18-pro-cekilis-kosullari-23-11-2026-13-12-2026",
-"oneCikan": true,
-"kaynak": "resmi",
-"id": "62575b4959",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "yatirim",
-"ka": [
-"midas"
-],
-"eklenme": "2026-11-25"
-},
-{
 "kurum": "Binance TR",
 "kampanya": "Altın Cuma: ilk kripto alımına 1.000 TL",
 "tur": "kripto bonus",
@@ -193,27 +172,6 @@
 "eklenme": "2026-11-24"
 },
 {
-"kurum": "Anadolu Sigorta",
-"kampanya": "Kaskoda 1.500 TL'ye varan Opet yakıt puanı",
-"tur": "puan",
-"fayda": "1.500 TL (Birleşik/Plaza/marka kaskolarda) veya 750 TL (Hesaplı/Pert kasko) Opet yakıt puanı",
-"baslangic": "2026-11-01",
-"bitis": "2026-12-31",
-"kosul": "18+ bireysel müşteri; 2016 ve sonrası model, elektrikli olmayan hususi otomobil; yeni poliçe, brüt prim en az 7.000 TL; yenilemeler ve Anadolu Sigorta referanslı poliçeler hariç; müşteri başına 1 poliçe; teklifte 'Kaskoda Yakıt Puan Kazandıran Fırsat' seçilmeli; kod poliçeden 30 gün sonra Sigortam Cepte > Kampanyalar'dan alınır, SMS ile 7276'ya 'OPET [telefon] [kod]' gönderilerek aktifleştirilir; puan yalnız benzin/dizel (LPG hariç), 28.02.2027'ye kadar; başka kampanyayla birleşmez",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.anadolusigorta.com.tr/kampanyalar-firsatlar/kaskoda-opet-yakit-kazandiran-firsat-anadolu-sigortada",
-"oneCikan": true,
-"kaynak": "resmi",
-"id": "c85de14dac",
-"uygunlukMetni": "Uygun",
-"alan": "yatirim",
-"ka": [
-"anadolu sigorta"
-],
-"eklenme": "2026-11-21"
-},
-{
 "kurum": "D&R",
 "kampanya": "Türk Telekom'lulara D&R Cafe'de 1 kahve hediye",
 "tur": "ücretsiz hizmet",
@@ -283,32 +241,6 @@
 "yeme"
 ],
 "id": "b89ab88caa",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "bankalar",
-"ka": [
-"bonus",
-"garanti",
-"garanti bbva"
-],
-"eklenme": "2026-12-07"
-},
-{
-"kurum": "Garanti BBVA",
-"kampanya": "Garanti BBVA Müşteri Ol x Enuygun: uçak/otobüs biletinde 1.500 TL (ENUYGUN1)",
-"tur": "yeni müşteri bonusu",
-"fayda": "1.500 TL uçak/otobüs/araç kiralama indirim kodu (+ Bonus kredi kartıyla 1.000 TL bonus)",
-"baslangic": "2026-12-01",
-"bitis": "2026-12-31",
-"kosul": "İlk kez Garanti BBVA müşterisi olan 18 yaş üstü; Mobil'de Promosyon Kodu Gir: ENUYGUN1 (katılım 31 Aralık'a kadar), indirim kodu 20 Ocak 2027'ye kadar Enuygun ödeme sayfasında; ödeme kartı türü sayfada net değil, bonus kısmı kredi kartıyla",
-"teyitsiz": false,
-"uygunluk": "yeni-musteri",
-"link": "https://www.garantibbva.com.tr/kampanyalar/musteri-ol-enuygun-kampanyasi",
-"oneCikan": true,
-"kaynak": "resmi",
-"etiketler": [
-"seyahat"
-],
-"id": "423c32a287",
 "uygunlukMetni": "Yeni müşteri şartı",
 "alan": "bankalar",
 "ka": [
@@ -410,48 +342,6 @@
 "getmobil"
 ],
 "eklenme": "2026-12-07"
-},
-{
-"kurum": "HDI Fiba Emeklilik",
-"kampanya": "Pegasus Avantajım BES Planı",
-"tur": "puan",
-"fayda": "15.000 BolPuan hoş geldin + yıllık 500.000 BolPuan'a kadar",
-"baslangic": "2026-07-01",
-"bitis": "2026-12-31",
-"kosul": "BolBol üyeliği; Pegasus Avantajım BES sözleşmesi",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"uygunlukMetni": "Uygun",
-"link": "https://www.hdifibaemeklilik.com.tr/hakkimizda/kampanyalar/hdi-fibaemeklilik-ve-pegasus-kampanyalari",
-"oneCikan": true,
-"id": "eae46b5bd4",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"hdi fiba emeklilik"
-],
-"kaynak": "resmi"
-},
-{
-"kurum": "HDI Fiba Emeklilik",
-"kampanya": "Miles&Smiles BES",
-"tur": "puan",
-"fayda": "Aylık 2.500 TL+ BES'e 5.000 Mil",
-"baslangic": "2026-09-01",
-"bitis": "2026-12-31",
-"kosul": "Miles&Smiles üyeliği; ilk 2 aylık katkı ödenmeli",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"uygunlukMetni": "Kontrol et",
-"link": "https://www.hdifibaemeklilik.com.tr/hakkimizda/kampanyalar/hdi-fibaemeklilikten-miles-smiles-uyelerinin-birikimlerini-mile-donusturen-firsat",
-"oneCikan": true,
-"id": "dd0550c9c5",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"hdi fiba emeklilik"
-],
-"kaynak": "resmi"
 },
 {
 "kurum": "HDI Fiba Emeklilik",
@@ -916,33 +806,6 @@
 "eklenme": "2026-12-07"
 },
 {
-"kurum": "Ziraat Bankası",
-"kampanya": "Shell'de 550 TL Jest Lira",
-"tur": "puan",
-"fayda": "Farklı günlerde tek seferde 1.650 TL ve üzeri 4. akaryakıt/otogaz alışverişinde 550 TL Jest Lira (müşteri başına bir kez)",
-"baslangic": "2026-11-16",
-"bitis": "2026-12-31",
-"kosul": "Bankkart Jest, Genç, Prestij: kredi kartı VEYA banka kartı özelliğiyle katılabilir; Bankkart Mobil, bankkart.com.tr veya 4757'ye SHELL yazarak SMS ile katılım; Jest Lira 7 Ocak 2027'de yüklenir",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.bankkart.com.tr/kampanyalar/akaryakit/shellde-550-tl-jest-lira",
-"oneCikan": true,
-"kaynak": "resmi",
-"etiketler": [
-"akaryakit",
-"shell"
-],
-"id": "d78c9fd5ee",
-"uygunlukMetni": "Uygun",
-"alan": "bankalar",
-"ka": [
-"bankkart",
-"ziraat bankasi",
-"ziraat bankasi bankkart"
-],
-"eklenme": "2026-12-03"
-},
-{
 "kurum": "BtcTurk Hisse",
 "kampanya": "Borsa İstanbul'da komisyonsuz hisse işlemi",
 "tur": "komisyon indirimi",
@@ -1240,27 +1103,6 @@
 "eklenme": "2026-11-21"
 },
 {
-"kurum": "Shell ClubSmart",
-"kampanya": "Shell mobil uygulamasından ClubSmart üyesi olana 200 TL değerinde Yakıt Puan",
-"tur": "yeni müşteri bonusu",
-"fayda": "20.000 Yakıt Puan = 200 TL yakıt (sayfadaki görselde 50 TL yazıyor; tutarı uygulamada teyit et)",
-"baslangic": null,
-"bitis": null,
-"kosul": "Shell uygulamasını indir, ClubSmart üyeliğini uygulamadan tamamla; puan Shell istasyonlarında yakıt alımında kullanılır. Resmi sayfada tarih, min. alım ve ödeme şartı yazmıyor; kampanyanın hâlâ sürdüğünü uygulamada kontrol et.",
-"teyitsiz": false,
-"uygunluk": "yeni-musteri",
-"link": "https://www.shell.com.tr/suruculer/shellden-avantajli-kampanyalar/shell-mobil-uygulamamiz-ile-200-tl-degerinde-yakit-puan-hediye.html",
-"oneCikan": true,
-"kaynak": "resmi",
-"id": "0e04471e51",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "ekgelir",
-"ka": [
-"shell clubsmart"
-],
-"eklenme": "2026-11-24"
-},
-{
 "kurum": "Türk Telekom",
 "kampanya": "Dijital Puan: uygulamada görev yap, puanı GB, Muud ve TivibuGO'ya çevir",
 "tur": "puan",
@@ -1278,56 +1120,6 @@
 "alan": "fintech",
 "ka": [
 "turk telekom"
-],
-"eklenme": "2026-12-07"
-},
-{
-"kurum": "BtcTurk Hisse",
-"kampanya": "İlk işleme iPhone Duo çekilişi",
-"tur": "çekiliş",
-"fayda": "1 adet iPhone Duo 256 GB",
-"baslangic": "2026-11-11",
-"bitis": "2026-12-10",
-"kosul": "Kampanya döneminde BIST veya ABD pay piyasasında İLK KEZ işlem; yeni müşteri ya da daha önce bu piyasalarda hiç işlem yapmamış hesap; kişi başı 1 hak; kaldıraçlı hariç; çekiliş 15.12.2026; haberlere göre 2. dönem 11 Aralık'ta başlıyor (tarih/koşul henüz yayımlanmadı); 1. dönem kazananı 17.12'de ilan; resmi duyuru sayfası 25.11'de açılamadı, haber sitelerinden (En Son Dakika/Canlı Gaste, 16.11.2026) teyit edildi",
-"teyitsiz": false,
-"uygunluk": "yeni-musteri",
-"link": "https://hisse.btcturk.com/duyurular/iphone-duo-cekilisi-1-donem-kampanya-detaylari/",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "e83acaf0c2",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "yatirim",
-"ka": [
-"btcturk hisse",
-"btcturk yatirim menkul degerler",
-"btcturk yatirim menkul degerler as"
-],
-"eklenme": "2026-11-21"
-},
-{
-"kurum": "THY",
-"kampanya": "Miles&Smiles: 1–10 Aralık'ta mil süresini uzatana uzattığı kadar ek mil",
-"tur": "puan",
-"fayda": "Uzatılan mil kadar ek mil (üst sınır yok); uzatma ücreti 1.000 mil için 20 USD",
-"baslangic": "2026-12-01",
-"bitis": "2026-12-10",
-"kosul": "Miles&Smiles üyesi; süresi dolacak millerini ücretli 'Mil Uzat' işlemiyle uzatanlara; uzatılan miller 3 yıl geçerli; ek miller kampanya bitiminden 7 gün içinde yüklenir, Statü Miline sayılmaz; yalnız süresi dolacak mili olana mantıklı",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://www.turkishairlines.com/ja-jp/miles-and-smiles/campaigns/extend-the-validity-of-your-miles-double-your-earnings/",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"seyahat"
-],
-"id": "8fc5a27003",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"thy",
-"thy miles smiles",
-"tkpay",
-"turk hava yollari"
 ],
 "eklenme": "2026-12-07"
 },
@@ -1352,58 +1144,6 @@
 "binance turkey kripto varlik alim satim platformu as"
 ],
 "eklenme": "2026-11-25"
-},
-{
-"kurum": "Akbank",
-"kampanya": "Wings Mil-Puan: 75.000 TL harcamaya 750.000 Mil Puan",
-"tur": "puan",
-"fayda": "İlk kez Wings asıl kart alıp 75.000 TL harcayana 750.000 Mil Puan (yurt dışı ~15.000 TL, yurt içi ~7.500 TL uçak bileti değeri); ilk yıl kart ücreti yok",
-"baslangic": "2026-11-01",
-"bitis": "2026-12-15",
-"kosul": "Akbank bireysel kredi kartı olmayanlar; başvuru onayı son günü 30.11.2026, harcama/katılım son günü 15.12.2026; harcamadan önce Juzdan'dan Hemen Katıl veya MILKAZAN yazıp 4566'ya SMS; nakit çekim, transfer, fatura/vergi ödemesi hariç.",
-"teyitsiz": false,
-"uygunluk": "yeni-musteri",
-"link": "https://www.akbank.com/kampanyalar/wings-mil-puan-kampanyasi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"seyahat"
-],
-"id": "e6c1969b85",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "bankalar",
-"ka": [
-"akbank",
-"akbank axess",
-"axess",
-"wings"
-],
-"eklenme": "2026-11-16"
-},
-{
-"kurum": "Getir",
-"kampanya": "Getir WhatsApp kanalı çekilişi: 10 kişiye 500 TL, 10 kişiye 1.250 TL GetirBüyük hediye çeki",
-"tur": "çekiliş",
-"fayda": "500 TL ve 1.250 TL GetirBüyük hediye çeki (10'ar kişiye)",
-"bitis": "2026-12-15",
-"teyitsiz": true,
-"kosul": "Getir WhatsApp kanalı üzerinden; katılım şartı ayrıntılı değil (Picodi derlemesi, 20 Kasım).",
-"uygunluk": "uygun",
-"link": "https://www.picodi.com/tr/getir",
-"kaynak": "derleme",
-"etiketler": [
-"getir",
-"market"
-],
-"oneCikan": false,
-"baslangic": null,
-"id": "c503465b29",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"getir"
-],
-"eklenme": "2026-11-26"
 },
 {
 "kurum": "Paycell",
@@ -1456,31 +1196,6 @@
 },
 {
 "kurum": "Qumpara",
-"kampanya": "250 TL+ Arko Nem'e altın",
-"tur": "çekiliş",
-"fayda": "Altın hediye",
-"baslangic": "2026-11-15",
-"bitis": "2026-12-15",
-"kosul": "Fiş yükle; mekanizma detayda",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"uygunlukMetni": "Uygun",
-"link": "https://www.qumpara.com/kampanyalar/250-tl-ve-uzeri-arko-nem-alisverisinize-altin-hediye-26882501",
-"oneCikan": false,
-"id": "d83f1b70b6",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"qumpara"
-],
-"kaynak": "resmi",
-"etiketler": [
-"arko",
-"market"
-]
-},
-{
-"kurum": "Qumpara",
 "kampanya": "Kınık'a Popeyes indirim kodu",
 "tur": "indirim",
 "fayda": "İndirim kodu",
@@ -1503,33 +1218,6 @@
 "market",
 "yeme"
 ]
-},
-{
-"kurum": "THY",
-"kampanya": "Fly Fest: Afrika ve diğer rotalarda avantajlı fiyatlar",
-"tur": "indirim",
-"fayda": "Kahire, Mauritius, Cape Town ve diğer rotalarda avantajlı fiyat (oran yazmıyor)",
-"baslangic": "2026-11-01",
-"bitis": "2026-12-15",
-"kosul": "Satış 1 Kasım – 15 Aralık; seyahat 31 Mayıs 2027'ye kadar. THY kampanya sayfasında oran belirtilmiyor, fiyat ('avantajlı fiyat') uçuşa göre değişir.",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.turkishairlines.com/tr/ucus-firsatlari-turkiye-den-afrika-ya",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"seyahat"
-],
-"id": "4de40495cf",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"thy",
-"thy miles smiles",
-"tkpay",
-"turk hava yollari"
-],
-"eklenme": "2026-11-23"
 },
 {
 "kurum": "Hepsiburada",
@@ -1557,30 +1245,6 @@
 "hepsiburada"
 ],
 "eklenme": "2026-12-03"
-},
-{
-"kurum": "Akbank",
-"kampanya": "Akbank Mobil'de Çekiliş Kampanyası",
-"tur": "çekiliş",
-"fayda": "Ödüller: 3 iPhone Duo 512 GB (298.800 TL), 10 iPhone 16 256 GB (82.999 TL), 10 PlayStation 5 (41.999 TL), 10 × 30.000 TL Migros dijital alışveriş kodu, 10 × 10.000 TL Boyner e-hediye kodu; liste toplamı 43 ödül (sayfa metni '35 kişi' diyor). Kişi başı en fazla 60 hak, 1 ödül.",
-"baslangic": "2026-10-24",
-"bitis": "2026-12-20",
-"kosul": "Akbank Mobil'de kampanyaya girip 'Katıl'a bas (basmadan hak yazılmaz). Kartsız/ücretsiz yollar: her yeni otomatik fatura talimatı 1 hak (en fazla 4), Akbanklı'nın Kumbarası'na katılım 3 hak, Akbank Mobil'den hisse işlemi 2 hak, davetinle Akbanklı olan her yakın 1 hak (en fazla 30). Kredi kartı harcaması işlem başına 1 hak (en fazla 5); banka kartı harcaması hak kazandırmıyor (yalnız kredi kartı sayılıyor). Ayrıca ilk kredi kartı 10 hak, kredi başvurusu 2, Artı Para kullanımı 3 hak. Çekiliş 28.12.2026, sonuç 30.12.2026 Takvim; asil talihli başvurusu 14.01.2027'ye kadar. MPİ izinli.",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.akbank.com/kampanyalar/akbank-mobilde-cekilis-kampanyasi",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "19834064ee",
-"uygunlukMetni": "Uygun",
-"alan": "ekgelir",
-"ka": [
-"akbank",
-"akbank axess",
-"axess",
-"wings"
-],
-"eklenme": "2026-11-24"
 },
 {
 "kurum": "N Kolay",
@@ -1657,52 +1321,6 @@
 "eklenme": "2026-12-07"
 },
 {
-"kurum": "Obilet",
-"kampanya": "Obilet'ten bilet alana S Sport Plus 1 ay ücretsiz",
-"tur": "ücretsiz hizmet",
-"fayda": "S Sport Plus 1 ay ücretsiz üyelik",
-"baslangic": "2026-09-03",
-"bitis": "2026-12-24",
-"kosul": "İlk kez S Sport Plus üyesi olanlar; Obilet otobüs/uçak bileti alana.",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.obilet.com/kampanyalar/ssportplus-kampanyasi",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"abonelik",
-"eglence"
-],
-"id": "76adb56c18",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"obilet"
-],
-"eklenme": "2026-11-23"
-},
-{
-"kurum": "Midas",
-"kampanya": "Pegasus BolBol puan çekilişi: 5 kişiye 500.000'er BolPuan (7–27 Aralık)",
-"tur": "çekiliş",
-"fayda": "5 kazanana kişi başı 500.000 Pegasus BolBol puanı (sayfada değeri 84.000 TL)",
-"baslangic": "2026-12-07",
-"bitis": "2026-12-27",
-"kosul": "Midas'ta Menü > Ayrıcalıklar'dan kampanyaya onay ver; dönemde BIST/ABD/Almanya/Hollanda pay piyasasında en az 3 alım-satım işlemi (VİOP, varant, TEFAS fonu, opsiyon ve kaldıraçlı işlem sayılmaz); mevcut müşteriler de katılabilir; kişi başı 1 hak; kazanmak için Midas'taki telefonla kayıtlı Pegasus BolBol üyeliği gerekir; çekiliş 15.01.2027",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.getmidas.com/ayricaliklar/pegasus-bolbol-puan-cekilis-kosullari-7-aralik-27-aralik-2026",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "79e214b1ab",
-"uygunlukMetni": "Uygun",
-"alan": "yatirim",
-"ka": [
-"midas"
-],
-"eklenme": "2026-12-07"
-},
-{
 "kurum": "Midas",
 "kampanya": "Yeni kullanıcılara kademeli ödül (26 Kasım – 30 Aralık)",
 "tur": "yeni müşteri bonusu",
@@ -1769,28 +1387,6 @@
 "a101 uygulama"
 ],
 "eklenme": "2026-11-26"
-},
-{
-"kurum": "AgeSA",
-"kampanya": "Yıl sonu BES çekilişi (30.000 TL ve katları)",
-"tur": "çekiliş",
-"fayda": "Teknoloji ve yaşam ürünleri çekilişi (ödül listesi görülemedi)",
-"baslangic": "2026-11-02",
-"bitis": "2026-12-31",
-"kosul": "BES sözleşmesine tek seferde veya taksitle toplam 30.000 TL ve katları ek ödeme (haber: 11.11.2026, SigortaGündem); önceki AgeSA toplu ödeme çekilişlerinde (2026 Mart-Nisan) yeni ve mevcut müşteri katılabiliyor, her 30.000 TL 1 hak, ödeme AgeSA Mobil'den, aktarım hariç. AgeSA 'Tüm Kampanyalar' sayfası bu tarihte aktif kampanya göstermiyor (son kayıt 8 Mayıs–8 Temmuz 2026), resmi koşul sayfası bulunamadı; ödül listesi ve çekiliş tarihi bilinmiyor",
-"teyitsiz": true,
-"uygunluk": "uygun",
-"link": "https://www.sigortagundem.com/agesa-dan-bes-musterilerine-yil-sonu-surprizi",
-"oneCikan": false,
-"kaynak": "haber",
-"id": "e324a25b56",
-"uygunlukMetni": "Uygun",
-"alan": "yatirim",
-"ka": [
-"agesa",
-"agesa hayat ve emeklilik"
-],
-"eklenme": "2026-11-21"
 },
 {
 "kurum": "Ak Yatırım (Akbank)",
@@ -2419,27 +2015,6 @@
 },
 {
 "kurum": "Anadolu Hayat Emeklilik",
-"kampanya": "Ek katkıya 50.000 TL Pazarama çeki çekilişi",
-"tur": "çekiliş",
-"fayda": "50.000 TL hediye çeki şansı",
-"baslangic": "2026-11-09",
-"bitis": "2026-12-31",
-"kosul": "Süre içinde BES'e ek katkı ödemesi",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"uygunlukMetni": "Uygun",
-"link": "https://www.anadoluhayat.com.tr/kampanyalar",
-"oneCikan": false,
-"id": "5047961189",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"anadolu hayat emeklilik"
-],
-"kaynak": "resmi"
-},
-{
-"kurum": "Anadolu Hayat Emeklilik",
 "kampanya": "İş Bankası kiralık kasa depozitosuz",
 "tur": "ücretsiz hizmet",
 "fayda": "İlk kasada depozito yok",
@@ -2658,30 +2233,6 @@
 "eklenme": "2026-12-07"
 },
 {
-"kurum": "Bilet.com",
-"kampanya": "Türk Telekom'lulara Bilet.com'da uçak biletinde 150 TL (yurt içi) / 300 TL (yurt dışı) indirim",
-"tur": "indirim",
-"fayda": "Tek yön yurt içi biletde 150 TL, yurt dışında 300 TL indirim",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Türk Telekom abonelerine (Prime gerekmez); kod Online İşlemler 'Bana Özel'den ya da BILET <TCKN> yazıp 6262'ye SMS (ücretli); yalnız Bilet.com mobil uygulamasında 'İndirim Kodum Var'; 10.000 katılımla sınırlı",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/biletcom",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"seyahat"
-],
-"id": "a37a184fc9",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"bilet com"
-],
-"eklenme": "2026-12-07"
-},
-{
 "kurum": "Biletix",
 "kampanya": "Türk Telekom Prime'lılara Biletix'te her çarşamba %50 indirim",
 "tur": "indirim",
@@ -2705,28 +2256,6 @@
 "biletix"
 ],
 "eklenme": "2026-12-07"
-},
-{
-"kurum": "Bitlo",
-"kampanya": "Garenta araç kiralamada Bitlo üyelerine indirim",
-"tur": "indirim",
-"fayda": "'Ofiste Öde' fiyatından indirim (sayfa adresinde %35)",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Bitlo uygulama üyelerine özel kişisel kod; depozito kiracı adına kredi kartından alınır; diğer kampanyalarla birleşmez; günlük 500 km sınırı [25.11.2026: resmi sayfa yeniden okunamadı; kayıt 21.11 verisinden taşındı.]",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"link": "https://www.garenta.com/tr/arac-kiralama-kampanyalari/detay/bitlo-uye-yuzde-35-indirim",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "19cca0b5fe",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "yatirim",
-"ka": [
-"bitlo",
-"bitlo kripto varlik alim satim platformu as"
-],
-"eklenme": "2026-11-21"
 },
 {
 "kurum": "BNP Paribas Cardif Emeklilik",
@@ -3250,31 +2779,6 @@
 },
 {
 "kurum": "Enterprise",
-"kampanya": "Türk Telekom Prime'lılara Enterprise'da yurt içi araç kiralamada %40 indirim",
-"tur": "indirim",
-"fayda": "Yurt içi %40, yurt dışı %10 (tek seferde en fazla 15 gün)",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Yalnız Prime Mobil ya da Prime Evde İnternet müşterilerine; şifre PRIME ENTERPRISE <TCKN> 6262 SMS; online kiralamada Promosyon Kodu alanına",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/enterprise-arac-kiralama",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"seyahat",
-"ulasim"
-],
-"id": "9b605a5413",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"enterprise"
-],
-"eklenme": "2026-12-07"
-},
-{
-"kurum": "Enterprise",
 "kampanya": "Garanti BBVA kartlarla %30 indirim",
 "tur": "indirim",
 "fayda": "Liste fiyatından %30",
@@ -3292,106 +2796,6 @@
 "ka": [
 "enterprise"
 ]
-},
-{
-"kurum": "Enuygun",
-"kampanya": "CarrefourSA'da 1.000 TL+ alışveriş yapan CSA Kartlılara uçak/otobüs biletinde %10 indirim",
-"tur": "indirim",
-"fayda": "%10 indirim, en fazla 500 TL (uçak) / 1.000 TL (otobüs)",
-"baslangic": "2026-07-01",
-"bitis": "2026-12-31",
-"kosul": "Bireysel CarrefourSA Kart ile tek seferde 1.000 TL+ alışveriş; kod fişte/SMS ile verilir, tek kullanımlık; yalnız yeni müşteri, yalnız Enuygun mobil uygulaması; alkol, tütün, cep telefonu, beyaz eşya vb. hariç.",
-"uygunluk": "yeni-musteri",
-"link": "https://www.enuygun.com/kampanyalar/carrefoursadan-1-000-tl-ve-uzeri-alisveris-yapan-csa-kartlilara-ozel-enuygundan-ucak-veya-otobus-biletinde-10-indirim/",
-"kaynak": "resmi",
-"etiketler": [
-"market",
-"seyahat"
-],
-"teyitsiz": false,
-"oneCikan": false,
-"id": "daf8c76f0a",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "alisveris",
-"ka": [
-"enuygun"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "Enuygun",
-"kampanya": "Money'lilere özel uçak, otobüs, otel ve araç kiralamada %10 indirim",
-"tur": "indirim",
-"fayda": "%10 indirim, en fazla 500 TL (uçak) / 1.000 TL (otobüs, otel, araç)",
-"baslangic": "2026-08-01",
-"bitis": "2026-12-31",
-"kosul": "İlk alışverişe özel, yalnız Enuygun mobil uygulaması; ödeme adımında indirim kodu girilir (kodun nereden alınacağı sayfada yok; 'Money'lilere özel'); Metro, Avis, Budget, Rent Go hariç.",
-"uygunluk": "yeni-musteri",
-"link": "https://www.enuygun.com/kampanyalar/moneylilere-ozel-ucak-otobus-otel-ve-arac-kiralamada-10-indirim/",
-"kaynak": "resmi",
-"etiketler": [
-"seyahat"
-],
-"teyitsiz": false,
-"oneCikan": false,
-"id": "eff6e4a9fe",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "alisveris",
-"ka": [
-"enuygun"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "Enuygun",
-"kampanya": "Vodafone abonelerine otobüs biletinde 200 TL'ye varan indirim",
-"tur": "indirim",
-"fayda": "750–1.000 TL bilete 100 TL, 1.000–1.500 TL'ye 150 TL, 1.500 TL üstüne 200 TL",
-"baslangic": "2026-01-01",
-"bitis": "2026-12-31",
-"kosul": "Kod Vodafone Yanımda > Fırsatlar Dünyası'ndan alınır; yalnız ENUYGUN uygulamasında, ilk alışverişte, kampanya boyunca 1 kez. Faturalı Vodafone, Red Premium/Elite üyeleri. Metro Turizm hariç. Sefer 31.03.2027'ye kadar.",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://www.enuygun.com/kampanyalar/otobus/otobus-biletlerinde-vodafone-abonelerine-ozel-200-tlye-varan-indirim/",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"enuygun",
-"seyahat",
-"ulasim",
-"vodafone"
-],
-"id": "48ee7aac1f",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"enuygun"
-],
-"eklenme": "2026-12-03"
-},
-{
-"kurum": "Enuygun",
-"kampanya": "KazandıRio kodu: Enuygun mobil uygulamada ilk otobüs alışverişinde kademeli indirim (1.500 TL üstü 200 TL)",
-"tur": "indirim",
-"fayda": "Bilet tutarına göre 25–200 TL (1.500 TL üstü 200 TL)",
-"baslangic": "2026-07-17",
-"bitis": "2026-12-31",
-"kosul": "Yalnız ENUYGUN mobil uygulamasında, KazandıRio üyeliğiyle alınan kodla ilk otobüs alışverişinde; tek kullanımlık, stokla sınırlı; Metro firması hariç",
-"teyitsiz": false,
-"uygunluk": "yeni-musteri",
-"link": "https://www.enuygun.com/kampanyalar/otobus/otobus-biletini-enuygun-comdan-alanlara-kazandirioda-200-tlye-varan-indirim/",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"seyahat"
-],
-"id": "014ba91d08",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "alisveris",
-"ka": [
-"enuygun"
-],
-"eklenme": "2026-12-07"
 },
 {
 "kurum": "ETS Tur",
@@ -3472,29 +2876,6 @@
 },
 {
 "kurum": "Garanti BBVA",
-"kampanya": "Müşteri Ol Yılbaşı Çekilişi: Mercedes, BMW motosiklet, iPhone, PS5",
-"tur": "çekiliş",
-"fayda": "42 ikramiye (Mercedes-Benz CLA, BMW CE 04, 10 iPhone Duo, 10 iPhone 18 Pro, 20 PS5); çekiliş 22.01.2027",
-"baslangic": "2026-11-01",
-"bitis": "2026-12-31",
-"kosul": "Yalnız Garanti BBVA Mobil'den ilk kez bireysel müşteri olanlar; Profil ve Ayarlar > Promosyon Kodu Gir: ODUL2027; müşteri başına 1 hak.",
-"teyitsiz": false,
-"uygunluk": "yeni-musteri",
-"link": "https://www.garantibbva.com.tr/kampanyalar/musteri-ol-cekilis-kampanyasi",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "cdf1ed0aa2",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "bankalar",
-"ka": [
-"bonus",
-"garanti",
-"garanti bbva"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "Garanti BBVA",
 "kampanya": "KING2026: müşteri olana 2 Whopper Menü hediye",
 "tur": "yeni müşteri bonusu",
 "fayda": "2 Whopper Menü kuponu (+ Bonus kredi kartıyla ilk 500 TL+ harcamaya 750 TL bonus)",
@@ -3519,55 +2900,6 @@
 "garanti bbva"
 ],
 "eklenme": "2026-12-03"
-},
-{
-"kurum": "Garanti BBVA",
-"kampanya": "Müşterimiz Olun – Türk Hava Yolları: Miles&Smiles kredi kartıyla ilk THY biletine 1.500 TL nakit iade (THYMIL26)",
-"tur": "yeni müşteri bonusu",
-"fayda": "3.000 TL+ ilk uçak bileti harcamasına 1.500 TL nakit iade; 18–25 yaş THY Gençlik Kulübü üyelerine +500 TL (toplam 2.000 TL)",
-"baslangic": "2026-10-01",
-"bitis": "2026-12-31",
-"kosul": "İlk kez Garanti BBVA Mobil'den müşteri ol, THYMIL26 promosyon kodunu gir, Miles&Smiles kredi kartına başvurup onay al, kartla THY web/mobilden tek seferde en az 3.000 TL uçak bileti al (ilk harcama son 10.01.2027). Kredi kartı şart.",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"link": "https://garantibbva.com.tr/kampanyalar/musteri-ol-turk-hava-yollari-kampanyasi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"seyahat"
-],
-"id": "09374138f0",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "sosyal",
-"ka": [
-"bonus",
-"garanti",
-"garanti bbva"
-],
-"eklenme": "2026-11-24"
-},
-{
-"kurum": "Garanti BBVA",
-"kampanya": "ODUL2027: Garanti BBVA'ya yeni müşterilere Mercedes CLA, BMW CE 04, iPhone ve PS5 çekilişi",
-"tur": "çekiliş",
-"fayda": "Çekilişle Mercedes CLA, BMW CE 04 motosiklet, iPhone'lar ve 20 PS5",
-"baslangic": "2026-11-01",
-"bitis": "2026-12-31",
-"kosul": "İlk kez Garanti BBVA Mobil'den müşteri olup Promosyon Kodu Gir alanına ODUL2027 yazmak; kişi başı tek 'Müşterimiz Olun' kodu (BINJOLLY, UBEREATS, 75YILDIZ vb. ile birleşmez). Resmi kampanya listesinde görüldü; çekiliş tarihi ve ek şartlar sayfadan kontrol edilmeli.",
-"teyitsiz": false,
-"uygunluk": "yeni-musteri",
-"link": "https://www.garantibbva.com.tr/kampanyalar",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "ba8a0df7f9",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "sosyal",
-"ka": [
-"bonus",
-"garanti",
-"garanti bbva"
-],
-"eklenme": "2026-11-25"
 },
 {
 "kurum": "Garanti BBVA Emeklilik",
@@ -4146,31 +3478,6 @@
 },
 {
 "kurum": "Hayat Pay",
-"kampanya": "Opet'le doldur Hayat Pay ile kazan",
-"tur": "puan",
-"fayda": "Hayatpara (Hediye Market'te Bingo, Papia, Familia, Molfix, Molped ürünleri; TL karşılığı yok)",
-"baslangic": "2026-06-01",
-"bitis": "2026-12-31",
-"kosul": "Opet uygulamasında en az 200 TL akaryakıt ödül puanı toplayınca 'Doldur Kazan' alanından kod alınır; Hayat Pay'de Kazan > 'Hediye Kodu Gir Kazan' alanına 31.12.2026'ya kadar girilir; hayatpara 1 yıl geçerli. 01.12.2026'da resmi sayfadan yeniden okundu",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://hayatpay.com.tr/kampanya/opetle-doldur-hayatpay-ile-kazan",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"akaryakit",
-"opet"
-],
-"id": "130b844324",
-"uygunlukMetni": "Kontrol et",
-"alan": "fintech",
-"ka": [
-"hayat pay"
-],
-"eklenme": "2026-11-27"
-},
-{
-"kurum": "Hayat Pay",
 "kampanya": "Çiçeksepeti rozetli ürünlerde %15 indirim kodu",
 "tur": "indirim",
 "fayda": "Çiçeksepeti alışverişinde %15 indirim",
@@ -4212,56 +3519,6 @@
 "giyim"
 ],
 "id": "270752542e",
-"uygunlukMetni": "Kontrol et",
-"alan": "fintech",
-"ka": [
-"hayat pay"
-],
-"eklenme": "2026-11-27"
-},
-{
-"kurum": "Hayat Pay",
-"kampanya": "EnUygun'da %10 indirim",
-"tur": "indirim",
-"fayda": "%10 indirim (uçakta en fazla 500 TL; otel, otobüs, araç kiralamada en fazla 1.000 TL)",
-"baslangic": "2026-10-01",
-"bitis": "2026-12-31",
-"kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli. Yalnız Enuygun mobil uygulaması; kişi başı 1 kez, uygulamadaki ilk geçerli alışverişte; Metro otobüs ve Avis/Budget/Rent Go araç kiralamaları hariç; kod Hayat Pay Kampanyalar alanından alınır; 01.12.2026'da resmi sayfadan yeniden okundu",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://hayatpay.com.tr/kampanya/enuygun-10-indirim",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"enuygun",
-"seyahat"
-],
-"id": "7a8bd7bf8e",
-"uygunlukMetni": "Kontrol et",
-"alan": "fintech",
-"ka": [
-"hayat pay"
-],
-"eklenme": "2026-11-27"
-},
-{
-"kurum": "Hayat Pay",
-"kampanya": "QCAR Mobilite'de araç kiralamada %40 indirim",
-"tur": "indirim",
-"fayda": "Araç kiralamada %40 indirim",
-"baslangic": "2026-06-08",
-"bitis": "2026-12-31",
-"kosul": "Hayat Pay resmi kampanya listesinde (27.11.2026) görünüyor; detay sayfası bu taramada açılmadı, koşullar uygulamadan kontrol edilmeli. Kişiye özel kupon; kiralama 1–29 gün, peşin ödemeli; güvence ve ek ürünler kapsam dışı; ilk 1.000 kişi; diğer kampanyalarla birleşmez; sayfada başlangıç 8 Haziran/1 Haziran çelişkisi var; 01.12.2026'da resmi sayfadan yeniden okundu",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://hayatpay.com.tr/kampanya/qcar-mobilitede-arac-kiralamada-40-indirim",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"qcar",
-"seyahat"
-],
-"id": "64802eb2a1",
 "uygunlukMetni": "Kontrol et",
 "alan": "fintech",
 "ka": [
@@ -4340,31 +3597,6 @@
 },
 {
 "kurum": "Hopi",
-"kampanya": "Rentone araç kiralamada online ödemeye %25 daha az öde + %5 Paracık",
-"tur": "indirim",
-"fayda": "%25 indirim + %5 Paracık (1 Paracık = 1 TL)",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Hopi üyesi; rentone.com.tr'de online ödemede Hopi QR kodunu tanıt; kullanım sayısı sınırsız",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://hopi.com.tr/kampanya/kiralamalarinda-25-daha-az-ode-5-paracik-kazan/1689482",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"seyahat",
-"ulasim"
-],
-"id": "39e2236a1e",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"hopi"
-],
-"eklenme": "2026-12-07"
-},
-{
-"kurum": "Hopi",
 "kampanya": "KazandıRio'da kodu gir, Paracık çarkını çevir (100 veya 500 Paracık)",
 "tur": "puan",
 "fayda": "Çarktan 100 veya 500 Paracık (1 Paracık = 1 TL); kazanmak garanti değil, kişi başı 1 kez.",
@@ -4411,48 +3643,6 @@
 "hsbc"
 ],
 "eklenme": "2026-11-26"
-},
-{
-"kurum": "HSBC",
-"kampanya": "HSBC Premier'e Davet Et Kazan",
-"tur": "arkadaşını getir",
-"fayda": "Davet eden ve davet edilene Premier Miles puan (miktar okunamadı)",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Resmi liste özeti; HSBC Premier müşteri kriterleri gerekir; yeni müşteri/kart ayrıntıları okunmadı.",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://www.hsbc.com.tr/kartlar-ve-krediler/kampanyalar/guncel-kampanyalar/hsbc-premiere-davet-et-kazan",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "d0a31509d1",
-"uygunlukMetni": "Kontrol et",
-"alan": "bankalar",
-"ka": [
-"hsbc"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "HSBC",
-"kampanya": "Premier referans kampanyası: davetle Premier müşterisi olana Premier Miles puan",
-"tur": "arkadaşını getir",
-"fayda": "Davet edilene Premier Miles kredi kartı onaylanırsa 2.500 puan (10 milyon TL+ varlıkta 5.000); davet edene kişi başı 2.500–10.000 puan, en fazla 50.000",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "HSBC Premier müşterisinin referans koduyla yeni Premier müşterisi ol (bankada en az 2 milyon TL varlık), ana HSBC Premier Miles kredi kartı onaylat. Puanlar kampanya bitimini izleyen ay karta yüklenir.",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"link": "https://www.hsbc.com.tr/medium/document-file-8304.vsf",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "8a630a11d5",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "ekgelir",
-"ka": [
-"hsbc"
-],
-"eklenme": "2026-11-24"
 },
 {
 "kurum": "idefix",
@@ -4749,31 +3939,6 @@
 },
 {
 "kurum": "Kuveyt Türk",
-"kampanya": "Miles&Smiles Kuveyt Türk kartıyla yurt dışı restoranda %15 indirim",
-"tur": "indirim",
-"fayda": "%15 indirim/iade; kart başına ayda en fazla 23 USD",
-"baslangic": "2026-01-01",
-"bitis": "2026-12-31",
-"kosul": "Miles&Smiles Kuveyt Türk KREDİ kartı; kartın sayfadaki bağlantıdan kaydedilmesi gerekir; tek işlemde en az 150 USD yurt dışı restoran/kafe harcaması; KKTC ve GKRY hariç.",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"link": "https://www.kuveytturk.com.tr/en/campaigns/campaign-individual/card-campaign/get-15-off-your-restaurant-expenses-abroad-with-kuveyt-turk",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"seyahat",
-"yeme"
-],
-"id": "ada941b1d4",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "bankalar",
-"ka": [
-"kuveyt turk"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "Kuveyt Türk",
 "kampanya": "Eğitim harcamalarında 5 taksit imkânı",
 "tur": "diğer",
 "fayda": "Eğitim harcamalarında 5 taksit (faizsiz olup olmadığı liste sayfasında belirtilmemiş)",
@@ -4839,26 +4004,6 @@
 },
 {
 "kurum": "Kuveyt Türk",
-"kampanya": "Akaryakıtta 900 TL'ye varan indirim",
-"tur": "indirim",
-"fayda": "Her 3. 2.000 TL+ alıma 300 TL",
-"baslangic": "2026-11-01",
-"bitis": "2026-12-31",
-"kosul": "Sağlam Nakit Kart; kart türü kontrol et. Şikayetvar'da geçmiş iade gecikmesi şikayeti var",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"uygunlukMetni": "Kontrol et",
-"link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/akaryakitta-900-tlye-varan-indirim",
-"oneCikan": false,
-"id": "e1c2a4895c",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"kuveyt turk"
-]
-},
-{
-"kurum": "Kuveyt Türk",
 "kampanya": "Espressolab online mağazada %15",
 "tur": "indirim",
 "fayda": "%15 indirim",
@@ -4916,27 +4061,6 @@
 "ka": [
 "kuveyt turk"
 ]
-},
-{
-"kurum": "Kuveyt Türk Yatırım",
-"kampanya": "Sadakat Programı (Miles&Smiles mil)",
-"tur": "puan",
-"fayda": "Her ay ilk 1.000 yatırımcıya 10.000 Miles&Smiles mili (kişi başı en fazla 40.000 mil)",
-"baslangic": "2026-09-01",
-"bitis": "2026-12-31",
-"kosul": "En az 12 aydır yatırımcı olmak: önceki 12 ayın her birinde en az 1 pay işlemi ve en az bir ayda 10 M TL pay hacmi; ilgili ayda BIST pay hacmi 200 M TL'ye ulaşmak (çok yüksek eşik); aktif Kuveyt Türk Miles&Smiles kredi kartı şart, mil ertesi ay karta yüklenir; ardışık 2 ay sıfır hacimde üyelik biter; yalnız bireysel, 18+; diğer pay hacmi kampanyalarıyla birleşmez",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"link": "https://kuveytturkyatirim.com.tr/sadakat-programi/",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "478449d6b2",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "yatirim",
-"ka": [
-"kuveyt turk yatirim"
-],
-"eklenme": "2026-11-25"
 },
 {
 "kurum": "LC Waikiki",
@@ -5066,28 +4190,6 @@
 "eklenme": "2026-12-07"
 },
 {
-"kurum": "MetLife Emeklilik",
-"kampanya": "BES çekilişi (25 x 50.000 TL)",
-"tur": "çekiliş",
-"fayda": "50.000 TL hediye çeki",
-"baslangic": "2026-10-06",
-"bitis": "2026-12-31",
-"kosul": "Tek seferde en az 5.000 TL ödeme",
-"teyitsiz": true,
-"uygunluk": "uygun",
-"uygunlukMetni": "Uygun",
-"link": "https://www.foreks.com/haber/detay/6ac4d0e495016b5817e65c76/FRKS/tr/metlife-turkiye-den-bes-musterilerine-avantajli-firsatlar-sunmayi-hedefliyor-06-10-26/",
-"oneCikan": false,
-"id": "59c3d4d09e",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"metlife emeklilik",
-"metlife emeklilik ve hayat"
-],
-"kaynak": "haber"
-},
-{
 "kurum": "Migros",
 "kampanya": "Türk Telekom Prime'lılara Migros'ta 1.000 TL'ye 200 Money hediye",
 "tur": "puan",
@@ -5161,150 +4263,6 @@
 "migros money"
 ],
 "eklenme": "2026-12-03"
-},
-{
-"kurum": "Obilet",
-"kampanya": "İlk uçak biletinde 350 TL'ye varan indirim (ILKUCAK)",
-"tur": "indirim",
-"fayda": "İlk uçak biletinde 350 TL'ye varan indirim",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Obilet mobil uygulamasından ilk kez uçak bileti alan üyeler; kod ILKUCAK.",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.obilet.com/kampanyalar/ilk-ucak-biletinde-firsat-kampanyasi",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"seyahat"
-],
-"id": "1153f4f411",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"obilet"
-],
-"eklenme": "2026-11-23"
-},
-{
-"kurum": "Obilet",
-"kampanya": "Araç kiralama kodları: GC20, DCL20, KAR20 %20; ERC30, MT30 %30",
-"tur": "indirim",
-"fayda": "Anlaşmalı firmalarda %20–%30 indirim (GC20 GOCAR, DCL20, OTOTUR20, KAR20, GM20 GreenMotion %20; ERC30 Ercar, MT30 Motiva %30); Motiva AYLIKMT: aylık kiralamada 20.000 TL",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Kodlar Obilet araç kiralamada girilir; banka şartı yok. Uygulamaya özel (appozel) %23/%33 kodlar da var (açılmadı).",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.obilet.com/kampanyalar/gocarrentacar-indirim-kodu",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"seyahat"
-],
-"id": "623923db91",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"obilet"
-],
-"eklenme": "2026-11-23"
-},
-{
-"kurum": "Obilet",
-"kampanya": "Araç kiralayana uçak biletinde 250 TL indirim",
-"tur": "indirim",
-"fayda": "Seçili firmalardan araç kiralayana uçak biletinde 250 TL indirim",
-"baslangic": "2026-08-28",
-"bitis": "2026-12-31",
-"kosul": "Obilet mobil uygulaması; seçili firmalar.",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.obilet.com/kampanyalar/arac-kiralamaya-ucak-bileti-indirimi",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"seyahat"
-],
-"id": "22a6d5be63",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"obilet"
-],
-"eklenme": "2026-11-23"
-},
-{
-"kurum": "Obilet",
-"kampanya": "Araçta en iyi fiyat garantisi: daha ucuzsa fark kadar nakit iade",
-"tur": "cashback",
-"fayda": "Daha ucuz fiyat belgelenirse fark kadar nakit iade (üst limit belirsiz)",
-"baslangic": "2026-10-05",
-"bitis": "2026-12-31",
-"kosul": "Araç kiralama rezervasyonlarında.",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.obilet.com/kampanyalar/arac-kiralamada-en-iyi-fiyat-kampanyasi",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"seyahat"
-],
-"id": "598d65783d",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"obilet"
-],
-"eklenme": "2026-11-23"
-},
-{
-"kurum": "Obilet",
-"kampanya": "15. yıl çekilişi: her 1.000 TL'ye 1 hak (Jeep Avenger, iPhone 17, PS5)",
-"tur": "çekiliş",
-"fayda": "Kartından tahsil edilen her 1.000 TL için 1 çekiliş hakkı",
-"baslangic": "2026-11-01",
-"bitis": "2026-12-31",
-"kosul": "1 Kasım 09.00 – 31 Aralık 23.59; belirli banka şartı görünmüyor (detay açılmadı).",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.obilet.com/kampanyalar/15inci-yila-ozel-cekilis",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"seyahat"
-],
-"id": "1c376cd80b",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"obilet"
-],
-"eklenme": "2026-11-21"
-},
-{
-"kurum": "Obilet",
-"kampanya": "Turkcell Platinum/Platinum Black: Obilet'te uçak (250/500 TL) ve otel (5.000 TL'ye varan) kodu",
-"tur": "indirim",
-"fayda": "Yurt içi uçuşta 250 TL, yurt dışında 500 TL indirim kodu; otel rezervasyonunda 5.000 TL'ye varan indirim",
-"baslangic": "2026-01-01",
-"bitis": "2026-12-31",
-"kosul": "Turkcell Platinum / Platinum Black müşterisi ve Obilet mobil üyeliği (detay sayfaları açılmadı; otel kampanyası 2025'ten beri sürüyor).",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://www.obilet.com/kampanyalar/turkcell-ucak-bileti-indirim-kampanyasi",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"seyahat"
-],
-"id": "1174c625a0",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"obilet"
-],
-"eklenme": "2026-11-23"
 },
 {
 "kurum": "Odeabank",
@@ -5395,84 +4353,6 @@
 ],
 "id": "304c899d4b",
 "uygunlukMetni": "Kredi kartı gerekir",
-"alan": "bankalar",
-"ka": [
-"on dijital",
-"on dijital bankacilik"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "ON Dijital",
-"kampanya": "ON Dijital trafik sigortası kampanyası: 500 TL yakıt hediye",
-"tur": "diğer",
-"fayda": "Petrol Ofisi'nden 500 TL değerinde depo yakıt",
-"baslangic": "2026-07-01",
-"bitis": "2026-12-31",
-"kosul": "ON Dijital (Burgan Bank) üzerinden trafik sigortası yaptıranlar; kart türü ve SMS şartı belirtilmemiş; detay okunmadı.",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://on.com.tr/kampanyalar/trafik-sigortasi-akaryakit-kampanyasi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"akaryakit",
-"po"
-],
-"id": "ceb232c1aa",
-"uygunlukMetni": "Kontrol et",
-"alan": "bankalar",
-"ka": [
-"on dijital",
-"on dijital bankacilik"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "ON Dijital",
-"kampanya": "ON Dijital kasko kampanyası: Petrol Ofisi'nden 2.500 TL değerinde depo yakıtı",
-"tur": "diğer",
-"fayda": "Petrol Ofisi'nden 2.500 TL değerinde depo yakıt",
-"baslangic": "2026-07-01",
-"bitis": "2026-12-31",
-"kosul": "ON Dijital (Burgan Bank) üzerinden kasko yaptıranlar; kart türü ve SMS şartı belirtilmemiş; detay okunmadı.",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://on.com.tr/kasko-akaryakit-kampanyasi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"akaryakit",
-"po"
-],
-"id": "52314e0d69",
-"uygunlukMetni": "Kontrol et",
-"alan": "bankalar",
-"ka": [
-"on dijital",
-"on dijital bankacilik"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "ON Dijital",
-"kampanya": "ON banka ve kredi kartıyla Pamukkale Seyahat'te 400 TL'ye varan indirim",
-"tur": "indirim",
-"fayda": "Bilet başına 150 TL, işlem başı en fazla 4 bilet (600 TL)",
-"baslangic": "2026-12-01",
-"bitis": "2026-12-31",
-"kosul": "Masterpass'e kayıtlı Mastercard (banka kartı da olur) ile ödeme; kupon Masterpass uygulamasından alınıp Pamukkale web/uygulamada 'İndirim/Kampanya Kodu' alanına girilir; kullanıcı başına 1 kez; ilk 2.000 biletle sınırlı. 07.12.2026'da resmi sayfadan okundu",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://on.com.tr/kampanyalar/on-kredi-karti-pamukkale-seyahat-indirim-kampanyasi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"pamukkale",
-"ulasim"
-],
-"id": "2d7a6281f4",
-"uygunlukMetni": "Uygun",
 "alan": "bankalar",
 "ka": [
 "on dijital",
@@ -5631,11 +4511,6 @@
 "alan": "baslangic",
 "ka": [
 "paycell"
-],
-"kaynak": "resmi",
-"etiketler": [
-"fatura",
-"tum-harcamalar"
 ]
 },
 {
@@ -5765,31 +4640,6 @@
 },
 {
 "kurum": "Paycell",
-"kampanya": "PUBG Mobile'da Yıldız Harekatçı Seti kodu (Turkcell Faturana Yansıt ile 200 TL+ UC alımı)",
-"tur": "diğer",
-"fayda": "Yıldız Harekatçı Seti kodu (TL değeri yok); kod son kullanım 13.02.2027",
-"baslangic": "2026-09-04",
-"bitis": "2026-12-31",
-"kosul": "Turkcell müşterileri; Google Play/App Store'dan hediye para kullanmadan Turkcell Faturana Yansıt ile tek seferde 200 TL ve üzeri PUBG UC alımı; 'HEMEN KATIL' gerekli; kod SMS ile gelir; kişi başı bir kod; stokla sınırlı; 01.12.2026'da resmi sayfadan yeniden okundu",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://paycell.com.tr/kampanyalar/pubg-mobile-da-yildiz-harekatci-seti",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"eglence",
-"pubg"
-],
-"id": "b6c1dc82d3",
-"uygunlukMetni": "Kontrol et",
-"alan": "fintech",
-"ka": [
-"paycell"
-],
-"eklenme": "2026-12-01"
-},
-{
-"kurum": "Paycell",
 "kampanya": "Paycell'de fatura talimatlarına 300 TL'ye varan nakit iade",
 "tur": "cashback",
 "fayda": "300 TL'ye varan nakit iade",
@@ -5862,122 +4712,6 @@
 "eklenme": "2026-11-25"
 },
 {
-"kurum": "Pegasus",
-"kampanya": "Opet puanlarını BolPuan'a çevir",
-"tur": "puan",
-"fayda": "Opet Doldur Kazan ödül puanı BolPuan'a çevrilir: 75 puan = 500, 150 = 1.000, 300 = 2.000 BolPuan (kişi başı en fazla 5 kez)",
-"baslangic": "2026-07-01",
-"bitis": "2026-12-31",
-"kosul": "Pegasus BolBol üyeliği ve Opet Mobil'de Doldur Kazan kaydı; iki hesapta telefon numarası aynı olmalı; dönüşüm yalnız bu tarihlerde. BolPuan 2 takvim yılı geçerli; başka kampanyayla birleşmez.",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.flypgs.com/sana-ozel-kampanyalar/pegasus-bolbol-opet-is-birligi-kampanyasi",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"akaryakit",
-"opet",
-"seyahat"
-],
-"id": "2b4dc95cfe",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"pegasus"
-],
-"eklenme": "2026-11-16"
-},
-{
-"kurum": "Pegasus",
-"kampanya": "Yeni Pronet aboneliğine 50.000–100.000 BolPuan",
-"tur": "puan",
-"fayda": "Pronet Plus'ta 100.000, diğer paketlerde 50.000 BolPuan",
-"baslangic": "2026-09-01",
-"bitis": "2026-12-31",
-"kosul": "BolBol üyesi olup yeni Pronet (alarm/kamera) aboneliği; 24–60 ay taahhüt, montaj ve ilk bedel tahsili şart; BolPuan 14 iş günü içinde yüklenir; kişi başı 1 kez. Sayfada başlangıç 01.09 / 03.09 çelişkili.",
-"uygunluk": "uygun",
-"link": "https://www.flypgs.com/kampanyali-ucak-biletleri/pegasus-bolbol-pronet-is-birligi-2026",
-"kaynak": "resmi",
-"teyitsiz": false,
-"oneCikan": false,
-"id": "1438af0ca3",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"pegasus"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "Pegasus",
-"kampanya": "BolBol Extra: %50 bagaj indirimi, ücretsiz iptal, 2 kat BolPuan",
-"tur": "puan",
-"fayda": "Ek bagajda %50 indirim, ücretsiz iptal hakkı, uçuşlardan 2 kat BolPuan",
-"baslangic": "2026-07-29",
-"bitis": "2026-12-31",
-"kosul": "BolBol Extra üyeliği (takvim yılında 15 Pin); bilet alırken üyelikteki telefon girilir; bagaj indirimi flypgs.com ve mobil uygulamada. Ödeme kısıtı yok.",
-"uygunluk": "kontrol",
-"link": "https://www.flypgs.com/kampanyali-ucak-biletleri/bolbol-extralilar-icin-50-indirimli-bagaj-ucretsiz-iptal-hakki-ve-2-kat-bolpuan-kazanma-imkani",
-"kaynak": "resmi",
-"etiketler": [
-"seyahat"
-],
-"teyitsiz": true,
-"oneCikan": false,
-"id": "1201fba4e9",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"pegasus"
-],
-"eklenme": "2026-11-16"
-},
-{
-"kurum": "Pegasus",
-"kampanya": "Genç BolBol: %30 bagaj, ücretsiz Flex",
-"tur": "indirim",
-"fayda": "%30 bagaj indirimi",
-"baslangic": "2023-10-23",
-"bitis": "2026-12-31",
-"kosul": "Genç BolBol üyeliği",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"uygunlukMetni": "Kontrol et",
-"link": "https://www.flypgs.com/kampanyali-ucak-biletleri/genc-bolbollulara-ozel-30-indirimli-bagaj-ucretsiz-pegasus-flex-urunu-ve-1000-bolpuan",
-"oneCikan": false,
-"id": "0394cea14b",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"pegasus"
-]
-},
-{
-"kurum": "Petrol Ofisi",
-"kampanya": "Türk Telekom Prime'lılara Petrol Ofisi'nde 250 TL akaryakıt",
-"tur": "indirim",
-"fayda": "250 TL akaryakıt",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Türk Telekom Prime abonelerine; kod Türk Telekom uygulamasından; alt limit detayda",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"akaryakit",
-"petrol ofisi"
-],
-"id": "4de92faecb",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"petrol ofisi"
-],
-"eklenme": "2026-12-07"
-},
-{
 "kurum": "Porty",
 "kampanya": "Türk Telekom Prime'lılara Porty'de ayda 3 kez 2 saat ücretsiz powerbank",
 "tur": "ücretsiz hizmet",
@@ -6041,30 +4775,6 @@
 "qnb",
 "qnb finansbank"
 ]
-},
-{
-"kurum": "Qumpara",
-"kampanya": "QumPuan'ı Pegasus BolPuan'a çevir",
-"tur": "puan",
-"fayda": "1 QumPuan = 10 BolPuan (en az 100 QumPuan)",
-"baslangic": "2025-01-08",
-"bitis": "2026-12-31",
-"kosul": "Pegasus BolBol üyeliği; Qumpara'ya kayıtlı numara BolBol hesabındaki numarayla aynı olmalı; yalnız Qumpara mobil uygulaması. Kod/ödeme kısıtı yok. Pegasus sayfası 31.12.2026 gösteriyor.",
-"uygunluk": "uygun",
-"link": "https://www.flypgs.com/kampanyali-ucak-biletleri/pegasus-bolbol-qumpara-is-birligi",
-"kaynak": "resmi",
-"etiketler": [
-"seyahat"
-],
-"teyitsiz": false,
-"oneCikan": false,
-"id": "831c866a4a",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"qumpara"
-],
-"eklenme": "2026-11-16"
 },
 {
 "kurum": "Qumpara",
@@ -6158,26 +4868,6 @@
 "setur"
 ],
 "eklenme": "2026-12-07"
-},
-{
-"kurum": "Shell ClubSmart",
-"kampanya": "Trendyol Plus'lılara 75 TL yakıt puanı",
-"tur": "puan",
-"fayda": "7.500 puan (75 TL)",
-"baslangic": "2026-04-13",
-"bitis": "2026-12-31",
-"kosul": "Trendyol Plus + ClubSmart",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"uygunlukMetni": "Uygun",
-"link": "https://www.shell.com.tr/suruculer/shellden-avantajli-kampanyalar/shell-clubsmart-trendyol-plus-is-birligi.html",
-"oneCikan": false,
-"id": "61dfca167c",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"shell clubsmart"
-]
 },
 {
 "kurum": "Stablex",
@@ -6938,61 +5628,6 @@
 "eklenme": "2026-11-24"
 },
 {
-"kurum": "THY",
-"kampanya": "TKPAY ile Uzak Doğu uçuşlarında TK Para",
-"tur": "cashback",
-"fayda": "Ekonomi/Business harcamasına göre 100, 150 veya 300 USD TK Para",
-"baslangic": "2026-09-21",
-"bitis": "2026-12-31",
-"kosul": "Economy veya Business bilet, TKPAY ile ödeme; harcama eşikleri sayfada yok. Dönemin satış mı seyahat mi olduğu belirsiz. Kart türü belirsiz.",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://www.turkishairlines.com/tr-tr/ucus-firsatlari-ucuslarinizi-tk-paraya-donusturun",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"seyahat"
-],
-"id": "b71957c426",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"thy",
-"thy miles smiles",
-"tkpay",
-"turk hava yollari"
-],
-"eklenme": "2026-11-16"
-},
-{
-"kurum": "THY",
-"kampanya": "Tayvan uçuşlarında SAKURA10 koduyla %10 indirim",
-"tur": "indirim",
-"fayda": "Bilet fiyatında %10 indirim",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "SAKURA10 promosyon kodu; satın alma 31.12.2026'ya kadar; uçuş dönemi ve sınıf koşulları kampanya sayfasında",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.turkishairlines.com/tr/ucus-firsatlari-tayvan-sakura10-sakura-mevsimi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"seyahat",
-"thy"
-],
-"id": "452fea0dfd",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"thy",
-"thy miles smiles",
-"tkpay",
-"turk hava yollari"
-],
-"eklenme": "2026-12-03"
-},
-{
 "kurum": "Ticaret Bakanlığı",
 "kampanya": "Hak: Tüketici Hakem Heyeti'ne e-Devlet/TÜBİS'ten başvuru (2026 sınırı 186.000 TL)",
 "tur": "diğer",
@@ -7324,93 +5959,6 @@
 "alan": "sosyal",
 "ka": [
 "turk telekom"
-],
-"eklenme": "2026-12-07"
-},
-{
-"kurum": "Turkcell",
-"kampanya": "Otomatik ödeme talimatı verene aylık 5 GB hediye",
-"tur": "diğer",
-"fayda": "Aylık 5 GB hediye internet",
-"bitis": "2026-12-31",
-"kosul": "Bireysel faturalı/rahat ses hattı ve faturalı data hattı; daha önce otomatik ödeme kampanyasına katılmamış olmak; otomatik ödeme talimatı verilir, hak Hediye Havuzu'ndan 30 gün içinde aktifleştirilir. Sayfada 'ilk kez Turkcell müşterisi' ifadesi de geçiyor (tutarsız).",
-"uygunluk": "kontrol",
-"link": "https://www.turkcell.com.tr/kampanyalar/mobil-hat-data-hatti-kampanyalari/mevcut-musteri/turkcell-otomatik-odeme-talimati-kampanyasi",
-"kaynak": "resmi",
-"etiketler": [
-"fatura"
-],
-"teyitsiz": false,
-"oneCikan": false,
-"baslangic": null,
-"id": "eebc2ff7c1",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"turkcell"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "Turkcell",
-"kampanya": "ETi Mutlu Kutu: Turkcell'lilere 300 hediye puan",
-"tur": "puan",
-"fayda": "300 hediye puan (ETi puanı; TL değeri sayfada yok)",
-"bitis": "2026-12-31",
-"kosul": "Turkcell'lilere özel, katılım ücretsiz; kod/ödeme/min. tutar sayfada belirtilmemiş.",
-"uygunluk": "kontrol",
-"link": "https://www.turkcell.com.tr/kampanyalar/marka-kampanyalari/marka-kampanyalari/eti-kampanyasi",
-"kaynak": "resmi",
-"teyitsiz": false,
-"oneCikan": false,
-"baslangic": null,
-"id": "0f36872936",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"turkcell"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "Turkcell",
-"kampanya": "Ödül Avcıları (Turkcell uygulamasında ücretsiz ödül)",
-"tur": "diğer",
-"fayda": "Turkcell uygulamasında ödül dağıtımı; ödül türü ve adedi sayfada belirtilmemiş.",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Turkcell uygulamasında Ödül Avcıları bölümüne gir; katılım ücretsiz. Mevcut müşteri kampanyası (Turkcell hattı gerekli görünüyor). Ayrıntılar yalnız uygulamada.",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://www.turkcell.com.tr/kampanyalar/mobil-hat-data-hatti-kampanyalari/mevcut-musteri/odul-avcilari",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "440c2e7577",
-"uygunlukMetni": "Kontrol et",
-"alan": "ekgelir",
-"ka": [
-"turkcell"
-],
-"eklenme": "2026-11-24"
-},
-{
-"kurum": "Turkcell",
-"kampanya": "Dijitalden Turkcell'e gelene 12 ay boyunca 10 GB hediye",
-"tur": "yeni müşteri bonusu",
-"fayda": "12 ay her ay 10 GB",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Yeni Turkcell müşterisi (dijital kanaldan hat/numara taşıma); Türk Telekom'dan geçiş gerektirir; koşul metni sayfada eksik",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://www.turkcell.com.tr/kampanyalar/mobil-hat-data-hatti-kampanyalari/yeni-turkcell-musterisi/dijitalden-gelene-12-ay-10-gb",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "34e74495ae",
-"uygunlukMetni": "Kontrol et",
-"alan": "fintech",
-"ka": [
-"turkcell"
 ],
 "eklenme": "2026-12-07"
 },
@@ -7945,31 +6493,6 @@
 "eklenme": "2026-11-24"
 },
 {
-"kurum": "VakıfBank",
-"kampanya": "Akaryakıtta 1.500 TL'lik 4 alışverişe 400 TL Bankomat Para (TROY Bankomat)",
-"tur": "cashback",
-"fayda": "1.500 TL+ 4 ayrı akaryakıt alışverişine toplam 400 TL Bankomat Para",
-"baslangic": "2026-12-01",
-"bitis": "2026-12-31",
-"kosul": "Yalnız bireysel TROY logolu Bankomat Kart; VakıfBank Mobil > Kartınla Kazan > Hemen Katıl; aynı gün 1 alışveriş sayılır; mobil temassız ve karekod hariç; para 10.01.2027'de yüklenir",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.vakifkart.com.tr/kampanyalar/troy-bankomat-kart-ile-akaryakit-alisverislerinize-400-tl-bankomat-41305",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"akaryakit"
-],
-"id": "7e12b514b7",
-"uygunlukMetni": "Uygun",
-"alan": "bankalar",
-"ka": [
-"vakifbank",
-"vakifkart"
-],
-"eklenme": "2026-12-07"
-},
-{
 "kurum": "Vestel",
 "kampanya": "Türk Telekom'lulara vestel.com.tr'de seçili küçük ev aleti ve elektronikte %25 indirim",
 "tur": "indirim",
@@ -7992,69 +6515,6 @@
 "vestel"
 ],
 "eklenme": "2026-12-07"
-},
-{
-"kurum": "Vodafone Pay",
-"kampanya": "Anında Bakiye'de ilk kullanıma %20 indirim (Aralık)",
-"tur": "indirim",
-"fayda": "İlk Anında Bakiye yüklemesinde alışveriş tutarının %20'si, en fazla 250 TL indirim",
-"baslangic": "2026-12-01",
-"bitis": "2026-12-31",
-"kosul": "Daha önce Anında Bakiye kullanmamış, 18 yaş üstü Vodafone hat sahibi; kişi başı bir kez; harcama sonraki Vodafone faturasına yansır; Faturana Yansıt hizmet bedeli aylık 31,90 TL (işlem yapılan ayda bir kez); katıl butonu/SMS ve minimum harcama yok; 01.12.2026'da resmi sayfadan yeniden okundu",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://www.vodafonepay.com.tr/kampanyalar/aninda-bakiyede-20-indirim",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "29a65c8b19",
-"uygunlukMetni": "Kontrol et",
-"alan": "fintech",
-"ka": [
-"vodafone pay"
-],
-"eklenme": "2026-12-01"
-},
-{
-"kurum": "Vodafone Pay",
-"kampanya": "5 GB Hediye (Faturana Yansıt harcamasına)",
-"tur": "ücretsiz hizmet",
-"fayda": "5 GB hediye internet (ayda 1 kez; meta açıklamada 1 hafta geçerli)",
-"baslangic": "2026-09-01",
-"bitis": "2026-12-31",
-"kosul": "Harcamadan önce 'KATIL 5 GB' yazıp 2020'ye SMS; Google Play, App Store, Spotify, Netflix, Starbucks gibi anlaşmalı markalarda Faturana Yansıt ile yapılan harcamalar geçerli; Faturana Yansıt hizmet bedeli ayda 31,90 TL; Tramer sorguları kapsam dışı; Vodafone hattı gerekir; 01.12.2026'da resmi sayfadan yeniden okundu",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://www.vodafonepay.com.tr/kampanyalar/5-gb-hediye",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "51cf5684ab",
-"uygunlukMetni": "Kontrol et",
-"alan": "fintech",
-"ka": [
-"vodafone pay"
-],
-"eklenme": "2026-12-01"
-},
-{
-"kurum": "Vodafone Pay",
-"kampanya": "Sigortam.net'ten ilk trafik, kasko ve TSS poliçesine toplam 2.500 TL nakit iade kuponu",
-"tur": "cashback",
-"fayda": "Trafik 500 TL, Kasko 800 TL, TSS 1.200 TL nakit iade kuponu (toplam en fazla 2.500 TL)",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Mevcut veya yeni Vodafone Pay kullanıcısı; yalnız kampanya bağlantısı ya da Sigortam.net web/uygulaması üzerinden ilk kez poliçe (yenileme ve tele-satış hariç); alımda kampanya seçilmezse sonradan katılınamaz; kupon kodu SMS ile gelir, Vodafone Pay'de Kampanya Kodu alanına girilir; 180 gün içinde iptalde geri alınır. Sayfa güncellemesi 22.04.2026, 27.11.2026'da yeniden okundu (bitiş 31.12.2026). Sayfada Vodafone hattı şartı yazmıyor; hat gerekip gerekmediğini kontrol et",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://www.sigortam.net/vodafone-pay-kullanicilarina-ozel-sigortam-net-ten-toplamda-2500-tl-nakit-iade",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "9b3bdbcedb",
-"uygunlukMetni": "Kontrol et",
-"alan": "fintech",
-"ka": [
-"vodafone pay"
-],
-"eklenme": "2026-11-24"
 },
 {
 "kurum": "Yapı Kredi",
@@ -8183,32 +6643,6 @@
 },
 {
 "kurum": "Ziraat Bankası",
-"kampanya": "Obilet uçak biletinde 150 TL indirim kodu (Ziraat Süper Platform)",
-"tur": "indirim",
-"fayda": "Yurt içi ve yurt dışı uçak biletinde 150 TL indirim kodu (kişi başı 1 kod, 5 kez kullanılabilir)",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Kod yalnız Ziraat Süper Platform'dan alınır; yalnız Obilet mobil uygulaması, üye girişi ve online ödeme; stoklarla sınırlı. Kodu almak için formda 'Kredi Kartınızın Son 6 Hanesi' alanı var — kredi kartı gerekebilir (doğrulanmadı).",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://www.ziraatbank.com.tr/tr/super-platform/obilet-ucak-bileti-indirim-kampanyasi",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"seyahat"
-],
-"id": "16e1908bf9",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"bankkart",
-"ziraat bankasi",
-"ziraat bankasi bankkart"
-],
-"eklenme": "2026-11-23"
-},
-{
-"kurum": "Ziraat Bankası",
 "kampanya": "Obilet otel rezervasyonunda 5.000 TL'ye varan kademeli indirim (Ziraat Süper Platform)",
 "tur": "indirim",
 "fayda": "Otel rezervasyonunda kademeli indirim: 5.000–15.000 TL'ye 1.000 TL, 15.000–30.000 TL'ye 2.500 TL, 30.000–50.000 TL'ye 3.500 TL, 50.000 TL+ 5.000 TL",
@@ -8285,33 +6719,6 @@
 },
 {
 "kurum": "Ziraat Bankası",
-"kampanya": "Pegasus'ta 1.000 TL Jest Lira",
-"tur": "puan",
-"fayda": "4.000 TL ve üzeri harcamada 400 TL, 10.000 TL ve üzeri harcamada 1.000 TL Jest Lira (müşteri başına bir kez)",
-"baslangic": "2026-12-01",
-"bitis": "2026-12-31",
-"kosul": "Katılım şart; yalnız bireysel Bankkart kredi kartı (Jest, Prestij, Genç); sadece Pegasus'ta Bankkart POS ile, bilet aracı firmalardan alınan biletler hariç",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"link": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/pegasusta-1000-tl-jest-lira",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"pegasus",
-"seyahat"
-],
-"id": "a2516ddb78",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "bankalar",
-"ka": [
-"bankkart",
-"ziraat bankasi",
-"ziraat bankasi bankkart"
-],
-"eklenme": "2026-12-03"
-},
-{
-"kurum": "Ziraat Bankası",
 "kampanya": "TKPAY Cüzdan Yüklemenize 1.250 TL Jest Lira ve 1.250 TL TK Para",
 "tur": "puan",
 "fayda": "Farklı günlerde tek seferde her 5.000 TL ve üzeri TKPAY cüzdan yüklemesinde 250 TL Jest Lira + 250 TL TK Para; toplam en fazla 1.250 TL Jest Lira + 1.250 TL TK Para",
@@ -8356,59 +6763,6 @@
 ],
 "id": "0fe97fef67",
 "uygunlukMetni": "Kredi kartı gerekir",
-"alan": "bankalar",
-"ka": [
-"bankkart",
-"ziraat bankasi",
-"ziraat bankasi bankkart"
-],
-"eklenme": "2026-12-03"
-},
-{
-"kurum": "Ziraat Bankası",
-"kampanya": "Hava Yolu Bilet Alımınızda 6.000 TL Jest Lira",
-"tur": "puan",
-"fayda": "6.000 TL'ye varan Jest Lira (harcama eşikleri okunamadı)",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Koşullar okunamadı (liste sayfasında yalnız ad ve bitiş tarihi var); Bankkart kampanyalarında genelde katılım gerekir, kart türünü linkten kontrol et",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/hava-yolu-bilet-aliminizda-6000-tl-jest-lira",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"seyahat"
-],
-"id": "76d84be5fe",
-"uygunlukMetni": "Kontrol et",
-"alan": "bankalar",
-"ka": [
-"bankkart",
-"ziraat bankasi",
-"ziraat bankasi bankkart"
-],
-"eklenme": "2026-12-03"
-},
-{
-"kurum": "Ziraat Bankası",
-"kampanya": "Türk Hava Yolları'nda 6 Taksit",
-"tur": "faizsiz taksit",
-"fayda": "THY biletlerinde 6 taksit",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Koşullar okunamadı (liste sayfasında yalnız ad ve bitiş tarihi var); Bankkart kredi kartı gerekir diye varsayma, linkten kontrol et",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/turk-hava-yollarinda-6-taksit",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"seyahat",
-"thy"
-],
-"id": "9ee3cbf48d",
-"uygunlukMetni": "Kontrol et",
 "alan": "bankalar",
 "ka": [
 "bankkart",
@@ -8606,58 +6960,6 @@
 "eklenme": "2026-11-24"
 },
 {
-"kurum": "ZiraatPay",
-"kampanya": "ZiraatPay Mastercard ile Harcayan Kazanır çekilişi (MacBook Pro, iPad Pro, PS5 Pro)",
-"tur": "çekiliş",
-"fayda": "Her 2.500 TL harcamaya 1 çekiliş hakkı; 10 MacBook Pro, 5 iPad Pro, 5 PS5 Pro, 10 Apple Watch, 30 Stanley termos. Çekiliş 25.01.2027.",
-"baslangic": "2026-10-01",
-"bitis": "2026-12-31",
-"kosul": "ZiraatPay uygulaması > Fırsatlar > Katıl (katılımdan önceki harcamalar sayılmaz). Yalnız Mastercard logolu ZiraatPay kartı (ön ödemeli, fiziksel/dijital). Fatura Öde ödemeleri sayılmaz. Harcama 15.01.2027'ye kadar iade edilmemeli.",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.ziraatpay.com.tr/kampanyalar/ziraatpay-mastercard-ile-harcayan-kazanir-kampanyasi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"tum-harcamalar"
-],
-"id": "ce88f1ab60",
-"uygunlukMetni": "Uygun",
-"alan": "fintech",
-"ka": [
-"ziraat finansal teknolojiler elektronik para ve odeme hizmetleri",
-"ziraatpay"
-],
-"eklenme": "2026-12-03"
-},
-{
-"kurum": "ZiraatPay",
-"kampanya": "Pamukkale Turizm otobüs biletinde bilet başı 50 TL indirim (ZiraatPay Mastercard)",
-"tur": "indirim",
-"fayda": "Bilet başı 50 TL, en fazla 400 TL (sepette 8 bilet)",
-"baslangic": "2026-08-10",
-"bitis": "2026-12-31",
-"kosul": "Masterpass'e kayıtlı ZiraatPay Mastercard ile; Masterpass'ten kupon kodu alınıp Pamukkale Turizm web/mobilde kullanılır. Kullanıcı başına 1 kez, ilk 5.000 biletle sınırlı.",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.ziraatpay.com.tr/kampanyalar/yola-indirimli-cikmanin-yolu-ziraatpay",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"pamukkale",
-"seyahat",
-"ulasim"
-],
-"id": "e412d6eb52",
-"uygunlukMetni": "Uygun",
-"alan": "fintech",
-"ka": [
-"ziraat finansal teknolojiler elektronik para ve odeme hizmetleri",
-"ziraatpay"
-],
-"eklenme": "2026-12-03"
-},
-{
 "kurum": "Zubizu",
 "kampanya": "Samsung'da seçili TV, soundbar ve monitörlerde %10 indirim (Zubizu kodu)",
 "tur": "indirim",
@@ -8679,31 +6981,6 @@
 "alan": "alisveris",
 "ka": [
 "zubizu"
-],
-"eklenme": "2026-11-23"
-},
-{
-"kurum": "Shell ClubSmart",
-"kampanya": "Sigortam.net'ten kasko/trafik alana 800 TL değerinde Yakıt Puan",
-"tur": "puan",
-"fayda": "İlk kez kasko alana 50.000 Yakıt Puan (500 TL değerinde), trafik sigortasına 30.000 Yakıt Puan (300 TL değerinde) — toplam 800 TL değerine kadar",
-"baslangic": "2026-01-01",
-"bitis": "2027-01-01",
-"kosul": "Shell ClubSmart üyesi olmak; Sigortam.net'ten web/mobilde ilk kez trafik veya kasko almak (yenileme/telefonla satış dahil değil); ödeme adımında 'Shell Yakıt Puan Kazan' seçilmeli, poliçe sonrası gelen SMS kodu 2313'e gönderilmeli. Kişi başı 1 trafik + 1 kasko. Puan 1 yıl geçerli, yalnız Shell'de en az 5 TL yakıt/otogaz alımında harcanır. Shell Ticari Kart / Extra Card sahipleri hariç.",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.sigortam.net/shell-clubsmart-uyelerine-sigortam-net-ten-800-tl-degerine-varan-yakit-puan-hediye",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"akaryakit",
-"shell"
-],
-"id": "a9dde115cb",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"shell clubsmart"
 ],
 "eklenme": "2026-11-23"
 },
@@ -8782,27 +7059,6 @@
 "steam"
 ],
 "eklenme": "2026-12-03"
-},
-{
-"kurum": "Turkcell",
-"kampanya": "Salla Kazan: her hafta ücretsiz hediye internet",
-"tur": "ücretsiz hizmet",
-"fayda": "Haftada 1 ücretsiz hediye internet (ör. 2 GB; bazen yalnız Instagram veya YouTube'da geçerli). Nakit değeri yok.",
-"baslangic": null,
-"bitis": "2027-01-04",
-"kosul": "Turkcell hattı gerekli (faturalı, hazır kart, Rahat Hat, data; Superbox hariç). Turkcell uygulaması > Salla Kazan > Şimdi Kazan > telefonu salla, çıkan 2 ödülden birini seç. Hak her çarşamba yenilenir, hediye salı 22.00'a kadar kullanılır; başka numaraya aktarılamaz. Ücretsiz.",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://www.turkcell.com.tr/kampanyalar/4-5g-hizinda-kampanyalar/4-5g-salla-kazan-kampanyasi",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "9ced02063e",
-"uygunlukMetni": "Kontrol et",
-"alan": "ekgelir",
-"ka": [
-"turkcell"
-],
-"eklenme": "2026-11-24"
 },
 {
 "kurum": "Samsung",
@@ -9031,33 +7287,6 @@
 "eklenme": "2026-12-03"
 },
 {
-"kurum": "THY",
-"kampanya": "KKTC (Ercan) ailece seyahatte %25 indirim",
-"tur": "indirim",
-"fayda": "KKTC gidiş-dönüş seyahatlerde %25; aynı soyadlı 3–9 yolcu için İstanbul–KKTC direkt uygun Economy ücretlerinde %25",
-"baslangic": "2026-11-01",
-"bitis": "2027-02-26",
-"kosul": "İstanbul–KKTC (Ercan) direkt uçuşlar, Economy, aynı soyadlı 3–9 yolcu; seyahat dönemi 01.11.2026–28.02.2027. THY resmi sayfasından okundu.",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.turkishairlines.com/tr-tr/ucus-firsatlari-ercan-ucuslarinda-aile-indirimi",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"seyahat"
-],
-"id": "59d6739c07",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"thy",
-"thy miles smiles",
-"tkpay",
-"turk hava yollari"
-],
-"eklenme": "2026-11-23"
-},
-{
 "kurum": "AgeSA",
 "kampanya": "Akbanklı Kadınlar Platformu: BES'te 3.000 TL'ye varan iade",
 "tur": "cashback",
@@ -9103,33 +7332,6 @@
 "getir finans"
 ],
 "eklenme": "2026-12-01"
-},
-{
-"kurum": "THY",
-"kampanya": "Yurt içi aile indirimi: aynı soyadlı 3+ yolcuya %15",
-"tur": "indirim",
-"fayda": "Yurt içi ekonomi biletlerde net ücretten %15",
-"baslangic": "2026-04-23",
-"bitis": "2027-03-29",
-"kosul": "Aynı rezervasyonda aynı soyadlı en az 3 (bebekle 4), en fazla 9 yolcu; seyahat 1 Ekim 2026–31 Mart 2027; U/W/P/V/L sınıfları, codeshare, AJet ve Kıbrıs hariç; uçuştan 2 gün öncesine kadar",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.turkishairlines.com/tr-tr/ucus-firsatlari-aile-indirimi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"seyahat"
-],
-"id": "0a11f3735c",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"thy",
-"thy miles smiles",
-"tkpay",
-"turk hava yollari"
-],
-"eklenme": "2026-12-07"
 },
 {
 "kurum": "Enpara",
@@ -9953,32 +8155,6 @@
 },
 {
 "kurum": "Anadolubank",
-"kampanya": "Masterpass'li Mastercard ile Pamukkale otobüs biletinde 400 TL'ye varan indirim",
-"tur": "indirim",
-"fayda": "Otobüs biletinde 400 TL'ye varan indirim",
-"baslangic": null,
-"bitis": null,
-"kosul": "Resmi liste sayfası başlığı; tarih/koşul okunmadı.",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://www.anadolubank.com.tr/kampanyalar",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"pamukkale",
-"seyahat",
-"ulasim"
-],
-"id": "0e77b74f19",
-"uygunlukMetni": "Kontrol et",
-"alan": "bankalar",
-"ka": [
-"anadolubank"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "Anadolubank",
 "kampanya": "obilet'te Yunan Adaları feribot biletlerinde 250 TL indirim",
 "tur": "indirim",
 "fayda": "Yunan Adaları feribot biletlerinde 250 TL indirim",
@@ -10154,10 +8330,10 @@
 "kurum": "Binance TR",
 "kampanya": "Gençlik Programı (18–25 yaş)",
 "tur": "kripto bonus",
-"fayda": "KYC tamamlayana ödül kuponu (tutar sayfada 'X TL' yer tutucusu; açıklanmamış)",
+"fayda": "KYC tamamlayana ödül kuponu (tutar sayfada belirtilmemiş)",
 "baslangic": null,
 "bitis": null,
-"kosul": "18–25 yaş yeni kullanıcı ol, Gençlik Programı'na katıl, tüm KYC adımlarını tamamla. Ödül tutarı ve geçerlilik süresi resmi sayfada henüz yayımlanmamış.",
+"kosul": "18–25 yaş yeni kullanıcı; programa katılıp tüm KYC adımlarını tamamla; resmi sayfada tutar, tarih ve şartlar boş [25.11.2026: program sayfası yeniden okunamadı (kaynak yüzeye çıkarılamadı); kayıt 21.11 verisinden taşındı.]",
 "teyitsiz": true,
 "uygunluk": "kontrol",
 "link": "https://www.binance.tr/tr/game-tutorial/youth-program",
@@ -10165,7 +8341,7 @@
 "kaynak": "resmi",
 "id": "af734ff583",
 "uygunlukMetni": "Kontrol et",
-"alan": "ekgelir",
+"alan": "yatirim",
 "ka": [
 "binance tr",
 "binance turkey kripto varlik alim satim platformu as"
@@ -10558,27 +8734,6 @@
 "eklenme": "2026-11-26"
 },
 {
-"kurum": "Easycep",
-"kampanya": "Easycep'e telefonunu sat, satış tutarının her 1 TL'si için 1,5 Miles&Smiles mili kazan",
-"tur": "satış platformu",
-"fayda": "Satış bedelini nakit yerine mil olarak al: 1 TL = 1,5 mil (ör. 10.000 TL'lik satış = 15.000 mil)",
-"baslangic": null,
-"bitis": null,
-"kosul": "Ücretsiz Miles&Smiles üyesi ol; easycep'te telefonunu satarken TK üyelik numaranı doğru gir ve ödeme yöntemi olarak 'Miles&Smiles Miles Payment' seç; miller program şartlarına göre yüklenir (30 gün geriye dönük işlem). Nakit yerine mil aldığın için yalnız mili ödül bilette kullanacaksan mantıklı.",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://turkishairlines.com/ar-bh/miles-and-smiles/program-partners/shopping-and-living/easycep",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "b647a2f453",
-"uygunlukMetni": "Uygun",
-"alan": "ekgelir",
-"ka": [
-"easycep"
-],
-"eklenme": "2026-11-24"
-},
-{
 "kurum": "Elle",
 "kampanya": "Türk Telekom'lulara Elle'de tüm indirimlere ek %10",
 "tur": "indirim",
@@ -10752,26 +8907,6 @@
 },
 {
 "kurum": "Enpara",
-"kampanya": "Uçak biletinizin 250 TL'si",
-"tur": "cashback",
-"fayda": "250 TL",
-"baslangic": null,
-"bitis": null,
-"kosul": "Koşul açılmadı (kredi kartı şartı olabilir)",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"uygunlukMetni": "Kontrol et",
-"link": "https://www.enpara.com/kampanyalar",
-"oneCikan": false,
-"id": "b52cb1725f",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"enpara"
-]
-},
-{
-"kurum": "Enpara",
 "kampanya": "Oyun keyfinizin 150 TL'si",
 "tur": "cashback",
 "fayda": "150 TL",
@@ -10872,30 +9007,6 @@
 },
 {
 "kurum": "Enuygun",
-"kampanya": "Hayat Pay, DahaDaha ve MoneyPay üyelerine seyahatte %10 indirim",
-"tur": "indirim",
-"fayda": "Uçak, otobüs, otel ve araç kiralamada %10 indirim (Hayat Pay üyelerine; DahaDaha ve Money üyelerine de ayrı %10 kampanyalar)",
-"baslangic": null,
-"bitis": null,
-"kosul": "İlgili uygulamanın üyesi olmak gerekir; tarih ve koşul detayı liste sayfasında yok (detay açılmadı).",
-"teyitsiz": true,
-"uygunluk": "uygun",
-"link": "https://www.enuygun.com/kampanyalar/hayat-pay-uyelerine-ozel-ucak-bileti-otobus-bileti-otel-rezervasyonu-ve-arac-kiralamada-gecerli-10-indirim/",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"seyahat"
-],
-"id": "d68fa433e5",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"enuygun"
-],
-"eklenme": "2026-11-23"
-},
-{
-"kurum": "Enuygun",
 "kampanya": "Tami ile ödemede seyahat harcamalarında 250 TL'ye varan nakit iade",
 "tur": "cashback",
 "fayda": "Seyahat harcamalarında Tami ile ödemede 250 TL'ye varan nakit iade",
@@ -10917,175 +9028,6 @@
 "enuygun"
 ],
 "eklenme": "2026-11-23"
-},
-{
-"kurum": "Enuygun",
-"kampanya": "Vodafone Pay ile otobüs biletinde 400 TL indirim",
-"tur": "indirim",
-"fayda": "Otobüs biletinde 400 TL indirim",
-"baslangic": null,
-"bitis": null,
-"kosul": "Vodafone Pay ile ödeme; Vodafone aboneliği şartı olup olmadığı doğrulanmadı (kullanıcı Vodafone abonesi değil). Tarih ve koşul detayı yok.",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://www.enuygun.com/kampanyalar/otobus/vodafone-pay-ile-otobus-biletini-al-400-tl-indirim-firsati-yakala/",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"seyahat"
-],
-"id": "ca756c5c3d",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"enuygun"
-],
-"eklenme": "2026-11-23"
-},
-{
-"kurum": "Enuygun",
-"kampanya": "Enuygun'dan otobüs bileti alana Yemeksepeti'nde 350 TL indirim",
-"tur": "indirim",
-"fayda": "Yemeksepeti'nde 350 TL indirim",
-"baslangic": null,
-"bitis": null,
-"kosul": "Enuygun'dan otobüs bileti alana; tarih ve koşul detayı yok (detay açılmadı).",
-"teyitsiz": true,
-"uygunluk": "uygun",
-"link": "https://www.enuygun.com/kampanyalar/otobus/enuygundan-otobus-bileti-alanlara-yemeksepetinde-350-tl-indirim-firsati/",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"seyahat",
-"yeme",
-"yemeksepeti"
-],
-"id": "f67cee3300",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"enuygun"
-],
-"eklenme": "2026-11-23"
-},
-{
-"kurum": "Enuygun",
-"kampanya": "İlk uçak biletine özel %5, 400 TL'ye varan indirim",
-"tur": "yeni müşteri bonusu",
-"fayda": "İlk uçak biletinde %5, en fazla 400 TL",
-"baslangic": null,
-"bitis": null,
-"kosul": "Enuygun'da ilk kez uçak bileti alanlara; kod ve satış dönemi detay sayfasında (07.12.2026'da kampanya listesinde aktif görüldü, detay açılamadı)",
-"teyitsiz": false,
-"uygunluk": "yeni-musteri",
-"link": "https://www.enuygun.com/kampanyalar/ucak-bileti/ilk-ucak-biletine-ozel-5-400tlye-varan-indirim/",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"enuygun",
-"seyahat"
-],
-"id": "a07afb4bd6",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "alisveris",
-"ka": [
-"enuygun"
-],
-"eklenme": "2026-12-07"
-},
-{
-"kurum": "Enuygun",
-"kampanya": "İlk otobüs biletinde 150 TL'ye varan indirim",
-"tur": "yeni müşteri bonusu",
-"fayda": "İlk otobüs biletinde 150 TL'ye varan indirim",
-"baslangic": null,
-"bitis": null,
-"kosul": "Enuygun'da ilk kez otobüs bileti alanlara; ayrıntı detay sayfasında (07.12.2026'da kampanya listesinde aktif görüldü)",
-"teyitsiz": false,
-"uygunluk": "yeni-musteri",
-"link": "https://www.enuygun.com/kampanyalar/",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"enuygun",
-"ulasim"
-],
-"id": "a6a1fb71f1",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "alisveris",
-"ka": [
-"enuygun"
-],
-"eklenme": "2026-12-07"
-},
-{
-"kurum": "Enuygun",
-"kampanya": "Masterpass'e kayıtlı Mastercard ile uçak biletinde 1.000 TL indirim",
-"tur": "indirim",
-"fayda": "Uçak biletinde 1.000 TL indirim",
-"baslangic": null,
-"bitis": null,
-"kosul": "Masterpass'e kayıtlı Mastercard (banka kartı da olabilir) ile ödeme; alt limit ve tarih detay sayfasında (07.12.2026'da kampanya listesinde aktif görüldü)",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://www.enuygun.com/kampanyalar/",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"enuygun",
-"seyahat"
-],
-"id": "30e7e683c9",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"enuygun"
-],
-"eklenme": "2026-12-07"
-},
-{
-"kurum": "Enuygun",
-"kampanya": "Öğrencilere her otobüs biletinde net %10 indirim",
-"tur": "indirim",
-"fayda": "%10 indirim",
-"baslangic": null,
-"bitis": null,
-"kosul": "Öğrenci doğrulaması gerekir; ayrıntı ve süre kampanya sayfasında (liste sayfasında görüldü, detay açılmadı)",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://www.enuygun.com/kampanyalar/otobus/ogrencilere-ozel-her-otobus-biletinde-net-10-indirim/",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"seyahat"
-],
-"id": "e5491ff3bf",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"enuygun"
-],
-"eklenme": "2026-12-07"
-},
-{
-"kurum": "Enuygun",
-"kampanya": "Masterpass'li Mastercard ile uçak/otobüs indirimi",
-"tur": "indirim",
-"fayda": "Uçakta 1.000 TL",
-"baslangic": null,
-"bitis": null,
-"kosul": "Kart türü belirsiz",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"uygunlukMetni": "Kontrol et",
-"link": "https://www.enuygun.com/kampanyalar/",
-"oneCikan": false,
-"id": "ec12bef607",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"enuygun"
-]
 },
 {
 "kurum": "ETS Tur",
@@ -11177,30 +9119,6 @@
 "bitis": null,
 "id": "432560486b",
 "uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"ets tur"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "ETS Tur",
-"kampanya": "Otel rezervasyonu yapana Ucuzabilet'te 500 TL'ye varan uçak indirimi kuponu",
-"tur": "indirim",
-"fayda": "500 TL'ye varan uçak bileti indirimi",
-"teyitsiz": true,
-"kosul": "Listede başlık olarak görünüyor; tarih/koşul okunamadı.",
-"uygunluk": "uygun",
-"link": "https://www.etstur.com/kampanyalar",
-"kaynak": "resmi",
-"etiketler": [
-"seyahat"
-],
-"oneCikan": false,
-"baslangic": null,
-"bitis": null,
-"id": "4492913583",
-"uygunlukMetni": "Uygun",
 "alan": "alisveris",
 "ka": [
 "ets tur"
@@ -11840,33 +9758,6 @@
 },
 {
 "kurum": "Hayhay",
-"kampanya": "Petrol Ofisi'nde akaryakıt harcamasına %4 nakit iade",
-"tur": "cashback",
-"fayda": "Benzin, motorin, dizel alımlarında %4 anında nakit iade (Hayhay cüzdanına); üst sınır belirtilmemiş",
-"baslangic": null,
-"bitis": null,
-"kosul": "Hayhay üyeliği; Akaryakıt menüsünden başvuru, Hayhay akaryakıt kartı; ödeme kayıtlı KREDİ kartıyla (banka kartı belirtilmemiş); LPG'li araçlar hariç; bitiş tarihi sayfada yok.",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"link": "https://www.hayhay.com/kampanyalar/akaryakit-harcamana-4-nakit-iade",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"akaryakit",
-"po"
-],
-"id": "4736c838c3",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "bankalar",
-"ka": [
-"hahay",
-"hayhay",
-"hayhay aktif bank"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "Hayhay",
 "kampanya": "Anlaşmalı giyim ve ayakkabı markalarında anında %5–%10 cüzdana iade",
 "tur": "cashback",
 "fayda": "Koton, Kiğılı, FLO, Ayakkabı Dünyası, U.S. Polo Assn., Network, Pierre Cardin, Hotiç ve diğer markalarda %4–%10 anında cüzdana iade",
@@ -12008,31 +9899,6 @@
 "hayhay aktif bank"
 ],
 "eklenme": "2026-12-03"
-},
-{
-"kurum": "Hayhay (Aktif Bank)",
-"kampanya": "Petrol Ofisi'nde %4 nakit iade",
-"tur": "cashback",
-"fayda": "%4 nakit iade",
-"baslangic": null,
-"bitis": null,
-"kosul": "Ödeme kayıtlı kredi kartından çekilir",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"uygunlukMetni": "Kredi kartı gerekir",
-"link": "https://www.hayhay.com/kampanyalar/akaryakit-harcamana-4-nakit-iade",
-"oneCikan": false,
-"id": "4a33ea3b1b",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"aktif bank",
-"hahay",
-"hayhay",
-"hayhay aktif bank",
-"n kolay",
-"n kolay aktif bank"
-]
 },
 {
 "kurum": "Hayhay (Aktif Bank)",
@@ -12291,26 +10157,6 @@
 },
 {
 "kurum": "Hopi",
-"kampanya": "TotalEnergies'te %3 Paracık",
-"tur": "puan",
-"fayda": "%3 Paracık",
-"baslangic": null,
-"bitis": null,
-"kosul": "Aylık limit detay sayfasında",
-"teyitsiz": true,
-"uygunluk": "uygun",
-"uygunlukMetni": "Uygun",
-"link": "https://hopi.com.tr/kampanya/akaryakit-alisverisinde-3-paracik-kazan/1683689",
-"oneCikan": false,
-"id": "e4bd7f8c83",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"hopi"
-]
-},
-{
-"kurum": "Hopi",
 "kampanya": "Lumberjack'te 500 TL indirim",
 "tur": "indirim",
 "fayda": "500 TL",
@@ -12383,26 +10229,6 @@
 "link": "https://hopi.com.tr/kampanya/3-000-tl-alisverisinde-15-daha-az-ode/1679081",
 "oneCikan": false,
 "id": "874b70c663",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"hopi"
-]
-},
-{
-"kurum": "Hopi",
-"kampanya": "Milangaz otogazda %2 Paracık",
-"tur": "puan",
-"fayda": "700 TL+ otogazda %2",
-"baslangic": null,
-"bitis": null,
-"kosul": "Aylık 4 hak",
-"teyitsiz": true,
-"uygunluk": "uygun",
-"uygunlukMetni": "Uygun",
-"link": "https://hopi.com.tr/kampanya/milangaz-otogaz-alisverisinde-2-paracik-kazan/1685728",
-"oneCikan": false,
-"id": "851dcfc023",
 "eklenme": "2026-11-16",
 "alan": "baslangic",
 "ka": [
@@ -13418,26 +11244,6 @@
 "eklenme": "2026-11-26"
 },
 {
-"kurum": "MARS",
-"kampanya": "Koloniler: anlaşmalı markalarda MARS Miles iadesi",
-"tur": "cashback",
-"fayda": "Moda, ev, ulaşım, teknoloji kategorilerinde iade",
-"baslangic": null,
-"bitis": null,
-"kosul": "Uygulamada koloniye katıl",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"uygunlukMetni": "Kontrol et",
-"link": "https://marsneo.com/tr/bireysel/finansal-zeka/koloniler",
-"oneCikan": false,
-"id": "c4f6cb439f",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"mars"
-]
-},
-{
 "kurum": "Mavi",
 "kampanya": "Mavi giyim ürünlerinde 900 TL'ye 200 TL kupon kodu",
 "tur": "indirim",
@@ -13626,54 +11432,6 @@
 "eklenme": "2026-11-24"
 },
 {
-"kurum": "Obilet",
-"kampanya": "Otel rezervasyonu yapana uçak biletinde 175 TL indirim",
-"tur": "indirim",
-"fayda": "Otel rezervasyonu yapana uçak biletinde 175 TL indirim",
-"baslangic": null,
-"bitis": null,
-"kosul": "Tarih belirsiz (liste sayfasında yok).",
-"teyitsiz": true,
-"uygunluk": "uygun",
-"link": "https://www.obilet.com/kampanyalar/otel-rezervasyonu-yapana-ucak-biletinde-indirim",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"seyahat"
-],
-"id": "c0bd9da7a2",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"obilet"
-],
-"eklenme": "2026-11-23"
-},
-{
-"kurum": "Obilet",
-"kampanya": "Obilet'ten bilet alana Uber'de 400 TL'ye varan indirim",
-"tur": "indirim",
-"fayda": "İlk Uber yolculuğunda 400 TL'ye varan indirim",
-"baslangic": null,
-"bitis": null,
-"kosul": "İlk kez Uber kullananlara; tarih belirsiz.",
-"teyitsiz": true,
-"uygunluk": "uygun",
-"link": "https://www.obilet.com/kampanyalar/uber-kampanyasi",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"ulasim"
-],
-"id": "0d941b1d22",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"obilet"
-],
-"eklenme": "2026-11-23"
-},
-{
 "kurum": "Odeabank",
 "kampanya": "Netflix ve dijital platform üyeliklerine %50 ekstre iadesi",
 "tur": "cashback",
@@ -13759,32 +11517,6 @@
 ],
 "id": "98fd6b5a7f",
 "uygunlukMetni": "Kredi kartı gerekir",
-"alan": "bankalar",
-"ka": [
-"on dijital",
-"on dijital bankacilik"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "ON Dijital",
-"kampanya": "ON Banka Kartı: market ve akaryakıt harcamalarının 4.'sünde 400 TL nakit iade",
-"tur": "cashback",
-"fayda": "Tek seferde 1.500 TL ve üzeri market ya da akaryakıt harcamalarında 4. harcamaya 400 TL nakit iade",
-"baslangic": null,
-"bitis": null,
-"kosul": "ON liste sayfası özeti; ON BANKA kartı; tarih ve katılım şartı okunmadı.",
-"teyitsiz": true,
-"uygunluk": "uygun",
-"link": "https://on.com.tr/on-banka-karti-market-kampanyasi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"akaryakit",
-"market"
-],
-"id": "507125e1e4",
-"uygunlukMetni": "Uygun",
 "alan": "bankalar",
 "ka": [
 "on dijital",
@@ -14087,32 +11819,6 @@
 "on dijital bankacilik"
 ],
 "eklenme": "2026-11-26"
-},
-{
-"kurum": "ON Dijital",
-"kampanya": "ON'lulara Europcar araç kiralamada %35 indirim",
-"tur": "indirim",
-"fayda": "%35 indirim",
-"baslangic": null,
-"bitis": null,
-"kosul": "ON müşterilerine; ON kampanya listesinde görüldü, detay sayfası açılmadı (kart türü ve süre için ON uygulamasına bak)",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://on.com.tr/kampanyalar",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"seyahat",
-"ulasim"
-],
-"id": "ff8c84ac84",
-"uygunlukMetni": "Kontrol et",
-"alan": "bankalar",
-"ka": [
-"on dijital",
-"on dijital bankacilik"
-],
-"eklenme": "2026-12-07"
 },
 {
 "kurum": "ON Dijital",
@@ -14544,29 +12250,6 @@
 },
 {
 "kurum": "QNB",
-"kampanya": "QNB First: Arkadaşını Getir Kazan (5.000 Mil / QNB First Puan)",
-"tur": "arkadaşını getir",
-"fayda": "5.000 Mil veya 5.000 QNB First Puan hediye (başlıktan)",
-"baslangic": null,
-"bitis": null,
-"kosul": "QNB resmi sayfa başlığı (arama sonucu); QNB First (öncelikli bankacılık) müşterilerine yönelik; tarih ve şartlar okunmadı.",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://www.qnb.com.tr/qnbfirst/bankacilik/qnb-first/bankacilik-kampanyalari/5000-qnb-first-puan-hediyeli-arkadasini-getir-kazan-kampanyasi",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "d2c9bb1ab2",
-"uygunlukMetni": "Kontrol et",
-"alan": "bankalar",
-"ka": [
-"cardfinans",
-"qnb",
-"qnb finansbank"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "QNB",
 "kampanya": "Emekli promosyonu",
 "tur": "emekli promosyonu",
 "fayda": "8.500 / 13.500 / 16.500 / 20.000 TL",
@@ -14869,30 +12552,6 @@
 "eklenme": "2026-12-07"
 },
 {
-"kurum": "Sivil Havacılık Genel Müdürlüğü",
-"kampanya": "Hak: Uçuş iptali ya da fazla rezervasyonda 250–600 EUR tazminat (SHY-YOLCU)",
-"tur": "diğer",
-"fayda": "Mesafeye göre 1.500 km'ye kadar 250 EUR, 1.500–3.500 km 400 EUR, 3.500 km üstü 600 EUR + bilet iadesi/alternatif uçuş ve ikram/konaklama hakkı",
-"baslangic": null,
-"bitis": null,
-"kosul": "Kategori: hak | Uçağa kabul edilmeme ve iptalde geçerli; uzun gecikmede nakit tazminat yerine ikram/konaklama/iade hakkı. En az 2 hafta önce bildirilen iptal, uygun alternatif uçuş ve olağanüstü haller (hava, grev, güvenlik) tazminat dışı. Önce havayoluna yazılı başvur, sonuç alamazsan SHGM'ye şikâyet et. Kaynak: corendonairlines.com (havayolu özeti), resmi SHGM sayfasından teyit edilemedi.",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://www.corendonairlines.com/docs/yolcu-haklari-ozeti.pdf",
-"oneCikan": false,
-"kaynak": "derleme",
-"etiketler": [
-"seyahat"
-],
-"id": "b9d9d19c94",
-"uygunlukMetni": "Kontrol et",
-"alan": "ekgelir",
-"ka": [
-"sivil havacilik genel mudurlugu"
-],
-"eklenme": "2026-12-03"
-},
-{
 "kurum": "Storytel",
 "kampanya": "Storytel öğrenci üyeliği %50 indirimli",
 "tur": "indirim",
@@ -15022,28 +12681,6 @@
 "teb"
 ],
 "eklenme": "2026-11-26"
-},
-{
-"kurum": "TEB / CEPTETEB",
-"kampanya": "Banka kartıyla akaryakıta 500 TL iade",
-"tur": "cashback",
-"fayda": "4 x 1.500 TL'ye 500 TL",
-"baslangic": null,
-"bitis": null,
-"kosul": "Kaynak: derleme (kartcini), resmi site erişime kapalı",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"uygunlukMetni": "Kontrol et",
-"link": "https://www.teb.com.tr/sizin-icin/akaryakit-iade/",
-"oneCikan": false,
-"id": "294e98612c",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"cepteteb",
-"teb",
-"teb cepteteb"
-]
 },
 {
 "kurum": "TEB / CEPTETEB",
@@ -15195,91 +12832,6 @@
 "teklifimgelsin"
 ],
 "eklenme": "2026-11-24"
-},
-{
-"kurum": "THY",
-"kampanya": "Turkish Airlines Holidays: her 10.000 TL harcamaya +500 Mil ve +500 Statü Mili",
-"tur": "puan",
-"fayda": "Uçuş + konaklama paketlerinde her 10.000 TL harcamaya +500 Mil ve +500 Statü Mili; 30 güne kadar ücretsiz iptal",
-"baslangic": null,
-"bitis": null,
-"kosul": "Miles&Smiles üyeliği gerekebilir; tarih belirsiz.",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://www.turkishairlinesholidays.com/tr-tr",
-"kaynak": "resmi",
-"oneCikan": false,
-"etiketler": [
-"seyahat"
-],
-"id": "757983dddd",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"thy",
-"thy miles smiles",
-"tkpay",
-"turk hava yollari"
-],
-"eklenme": "2026-11-23"
-},
-{
-"kurum": "THY",
-"kampanya": "Avis / Budget online kiralamada %35 indirim + 4.000 Mile'a kadar mil",
-"tur": "indirim",
-"fayda": "%35 indirim ve 4.000'e kadar mil",
-"teyitsiz": true,
-"kosul": "Online araç kiralama; Miles&Smiles üyeliği; THY kampanya sayfasında tarih yok.",
-"uygunluk": "kontrol",
-"link": "https://www.turkishairlines.com/tr-int/kampanyalar/",
-"kaynak": "resmi",
-"etiketler": [
-"seyahat"
-],
-"oneCikan": false,
-"baslangic": null,
-"bitis": null,
-"id": "dfe04a91d6",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"thy",
-"thy miles smiles",
-"tkpay",
-"turk hava yollari"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "TKPAY (THY)",
-"kampanya": "TKPAY Kart harcamalarında TK Para kazanımı",
-"tur": "puan",
-"fayda": "Yurt içi harcamada %3, yurt dışı harcamada %5 TK Para (TK Para yalnız THY bileti/ek hizmetinde kullanılır, nakde çevrilemez, 2 yıl geçerli)",
-"baslangic": null,
-"bitis": null,
-"kosul": "Yalnız Miles&Smiles üyeleri (üye başına bir cüzdan); THY sayfasında tarih ve üst sınır yok, kampanya sayfası (tkpay.com/tr/all-campaigns) okunamadı; sayfada Türkiye için '300 Euro'ya varan nakit iade' ifadesi de geçiyor (tarih/koşul yok). Hizmeti TCMB izinli Türk Hava Yolları Elektronik Para ve Ödeme Hizmetleri A.Ş. sunuyor",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://www.turkishairlines.com/tr-int/tkpay-cuzdan/",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"seyahat",
-"thy"
-],
-"id": "238fce193e",
-"uygunlukMetni": "Kontrol et",
-"alan": "fintech",
-"ka": [
-"thy",
-"thy miles smiles",
-"tk pay",
-"tkpay",
-"tkpay thy",
-"turk hava yollari",
-"turk hava yollari elektronik para ve odeme hizmetleri"
-],
-"eklenme": "2026-11-27"
 },
 {
 "kurum": "Toluna",
@@ -15555,56 +13107,6 @@
 "turk telekom"
 ],
 "eklenme": "2026-11-21"
-},
-{
-"kurum": "Turkcell",
-"kampanya": "Arkadaşını Turkcell'e Getir: Pasaj hediye çeki",
-"tur": "arkadaşını getir",
-"fayda": "300 TL Pasaj hediye çeki (Turkcell faturalı hat sayfasındaki kart özetine göre)",
-"baslangic": null,
-"bitis": null,
-"kosul": "Mevcut Turkcell müşterisi, arkadaşının numarasını eDevlet ile dijitalden Turkcell'e taşıtırsa hem sen hem arkadaşın kazanır. Tutar ve tarih sayfada tutarsız/yok.",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://www.turkcell.com.tr/kampanyalar/mobil-hat-data-hatti-kampanyalari/faturali-hat",
-"kaynak": "resmi",
-"oneCikan": false,
-"id": "f5067de618",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"turkcell"
-],
-"etiketler": [
-"eticaret",
-"yeme"
-],
-"eklenme": "2026-11-23"
-},
-{
-"kurum": "Turkcell",
-"kampanya": "Rahat Migros Çeki: Rahat paketini yükseltene 400 TL Migros hediye çeki",
-"tur": "diğer",
-"fayda": "400 TL Migros hediye çeki",
-"teyitsiz": true,
-"kosul": "Turkcell Rahat paket yükseltme şartı; cepten-internet sayfasında kart olarak listeleniyor, tarih ve ayrıntı detay sayfası açılamadığı için doğrulanamadı.",
-"uygunluk": "kontrol",
-"link": "https://www.turkcell.com.tr/kampanyalar/mobil-hat-data-hatti-kampanyalari/cepten-internet/rahat-migros-ceki-kampanyasi",
-"kaynak": "resmi",
-"etiketler": [
-"market",
-"migros"
-],
-"oneCikan": false,
-"baslangic": null,
-"bitis": null,
-"id": "4ad0c5a836",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"turkcell"
-],
-"eklenme": "2026-11-26"
 },
 {
 "kurum": "Türkiye Finans",
@@ -16207,54 +13709,6 @@
 "alan": "sosyal",
 "ka": [
 "ziraat dinamik"
-],
-"eklenme": "2026-11-21"
-},
-{
-"kurum": "Ziraat Katılım",
-"kampanya": "Yolcu360 yurt içi araç kiralama: BK360 koduyla %10",
-"tur": "indirim",
-"fayda": "%10 indirim",
-"baslangic": null,
-"bitis": null,
-"kosul": "Bankkart kredi kartı; BK360 kodu. Kaynak: ekonomipolitikasi.com.tr",
-"teyitsiz": true,
-"uygunluk": "kredi-karti",
-"link": "https://ekonomipolitikasi.com.tr/ziraat-katilim-yolcu360ta-yurt-ici-aracta-yuzde-10-indirim/",
-"oneCikan": false,
-"kaynak": "haber",
-"etiketler": [
-"seyahat"
-],
-"id": "dc54340f9f",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "sosyal",
-"ka": [
-"ziraat katilim"
-],
-"eklenme": "2026-11-21"
-},
-{
-"kurum": "Ziraat Katılım",
-"kampanya": "Yolcu360 ile yurt dışında araç kiralamaya %15 indirim",
-"tur": "indirim",
-"fayda": "%15 indirim",
-"baslangic": null,
-"bitis": null,
-"kosul": "Bankkart müşterileri (kart türü teyit edilmedi). Kaynak: ekonomipolitikasi.com.tr",
-"teyitsiz": true,
-"uygunluk": "kredi-karti",
-"link": "https://ekonomipolitikasi.com.tr/ziraat-katilim-yolcu360-yurt-disi-arac-kiralama/",
-"oneCikan": false,
-"kaynak": "haber",
-"etiketler": [
-"seyahat"
-],
-"id": "13630f3a88",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "sosyal",
-"ka": [
-"ziraat katilim"
 ],
 "eklenme": "2026-11-21"
 },
