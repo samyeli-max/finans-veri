@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "guncellendi": "2026-12-01",
- "not": "Tarama görevleri bu listeyi kullanır; çalışmayan URL bulunursa düzeltilir, yeni kurum bulunursa eklenir.",
+ "not": "Tarama görevleri bu listeyi kullanır; çalışmayan URL bulunursa düzeltilir, yeni kurum bulunursa eklenir. Yakıt, araç kiralama, havayolu/otobüs, Turkcell ve Vodafone kurum sayfaları kullanıcı tercihiyle izlenmiyor.",
  "alanlar": {
   "bankalar": [
    {
@@ -499,17 +499,6 @@
      "Junomoney Elektronik Para ve Ödeme Hizmetleri"
     ],
     "not": "LİSANS İPTAL: TCMB 21.08.2026 kararı, RG 26.08.2026. Kampanya aranmaz."
-   },
-   {
-    "kurum": "TKPAY (THY)",
-    "tip": "fintech",
-    "url": "https://www.turkishairlines.com/tr-int/tkpay-cuzdan/",
-    "diger_adlar": [
-     "TKPAY",
-     "TK Pay",
-     "Türk Hava Yolları Elektronik Para ve Ödeme Hizmetleri"
-    ],
-    "not": "YENİ LİSANS: Türk Hava Yolları Elektronik Para ve Ödeme Hizmetleri A.Ş. (haber 28.03.2025, Paratic; TCMB faal liste kodu 932). Miles&Smiles üyelerine cüzdan + ön ödemeli kart; yalnız THY ödemesi. Kampanya sayfası tkpay.com/tr/all-campaigns 01.12.2026'da açılamadı (onay zaman aşımı)."
    },
    {
     "kurum": "İşPay",
@@ -1373,16 +1362,6 @@
     "url": "https://macellan.app/en/for-you"
    },
    {
-    "kurum": "Shell ClubSmart",
-    "tip": "sadakat",
-    "url": null
-   },
-   {
-    "kurum": "Opet / Opet Puan",
-    "tip": "sadakat",
-    "url": null
-   },
-   {
     "kurum": "Migros Money",
     "tip": "sadakat",
     "url": null
@@ -1433,44 +1412,14 @@
     "url": null
    },
    {
-    "kurum": "Turkcell / Pasaj",
-    "tip": "telco",
-    "url": "https://www.turkcell.com.tr/pasaj/kampanyalar"
-   },
-   {
     "kurum": "Türk Telekom",
     "tip": "telco",
     "url": null
    },
    {
-    "kurum": "Vodafone",
-    "tip": "telco",
-    "url": "https://www.vodafone.com.tr"
-   },
-   {
-    "kurum": "Pegasus",
-    "tip": "seyahat",
-    "url": "https://www.flypgs.com/sana-ozel-kampanyalar"
-   },
-   {
-    "kurum": "THY / Miles&Smiles",
-    "tip": "seyahat",
-    "url": "https://www.turkishairlines.com/tr-tr/kampanyalar/",
-    "diger_adlar": [
-     "THY",
-     "Türk Hava Yolları",
-     "TKPAY"
-    ]
-   },
-   {
     "kurum": "Enuygun",
     "tip": "seyahat",
     "url": "https://www.enuygun.com/kampanyalar/"
-   },
-   {
-    "kurum": "Obilet",
-    "tip": "seyahat",
-    "url": "https://www.obilet.com/kampanyalar"
    },
    {
     "kurum": "ETS Tur",
