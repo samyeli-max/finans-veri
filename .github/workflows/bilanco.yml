@@ -1,0 +1,27 @@
+name: Bilanço puanları
+on:
+  schedule:
+    - cron: '37 4 * * 0'   # Pazar 07:37 TR: yeni açıklanan bilançolar
+    - cron: '37 4 * * 3'   # Çarşamba 07:37 TR: bilanço dönemlerinde ara güncelleme
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: veri-yaz, cancel-in-progress: false }
+jobs:
+  bilanco:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Hesapla
+        run: python3 scripts/bilanco.py
+      - name: Gönder
+        run: |
+          git config user.name "izleme-bot"
+          git config user.email "izleme-bot@users.noreply.github.com"
+          git add bilanco
+          git diff --cached --quiet && exit 0
+          git commit -m "Bilanço puanları: $(date +%d.%m.%Y)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
