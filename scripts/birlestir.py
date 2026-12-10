@@ -112,9 +112,10 @@ def istenmeyen(c: dict):
         return "çekiliş"
     if RX_KIRALAMA.search(t):
         return "araç kiralama"
-    if RX_MIL.search(t):
+    tkpay = k.startswith("tkpay") or "tkpay" in t  # TKPAY (THY'nin cüzdanı) kullanıcı istediği için kalır
+    if RX_MIL.search(t) and not tkpay:
         return "mil"
-    if RX_BILET.search(t) or re.match(r"(obilet|pegasus|thy|türk hava|ajet|sunexpress|biletall|flypgs|kamil koç|metro turizm|pamukkale)", k):
+    if not tkpay and RX_BILET.search(t) or re.match(r"(obilet|pegasus|thy|türk hava|ajet|sunexpress|biletall|flypgs|kamil koç|metro turizm|pamukkale)", k):
         return "bilet"
     hepsi = _low(f"{c.get('kampanya', '')} {c.get('fayda', '')} {c.get('kosul', '')} {c.get('uygunlukMetni', '')}")
     if re.match(r"(turkcell|vodafone)\b", k) and not re.search(r"\bpay\b", k):
