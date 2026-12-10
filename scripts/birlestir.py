@@ -6,6 +6,8 @@ Kurallar
 - Bitiş tarihi belirsiz kampanya, parçası 21 günden eskiyse çıkar (kimse yeniden görmemiş demek).
 - Geleneksel (mevduat) bankalarının faizli fırsatları çıkar: hoş geldin faizi, yüksek mevduat faizi, faizli kredi.
   Katılım bankaları ve faizsiz fırsatlar kalır. Banka türü kaynaklar.json'dan okunur.
+- Kullanıcının istemediği türler çıkar: yakıt, çekiliş, araç kiralama, mil, otobüs/uçak bileti,
+  Turkcell/Vodafone aboneliği şartı olanlar (fonksiyon: istenmeyen).
 - Aynı kampanya birden fazla parçada varsa birleşir (id → aynı kurum+link → aynı kurum+bitiş+benzer başlık).
   En yeni parçadaki kayıt esas alınır, boş alanları diğerinden tamamlanır.
 - "eklenme": kampanyanın ilk görüldüğü gün; önceki kampanyalar.json'dan korunur.
@@ -86,6 +88,40 @@ def geleneksel_banka(kurum: str, tipler: dict) -> bool:
     if tip is None:  # "Ziraat Bankası / Bankkart" gibi
         tip = next((t for ad, t in tipler.items() if ad and (f.startswith(ad) or ad.startswith(f))), "")
     return tip == "mevduat"
+
+
+# Kullanıcının istemediği kampanyalar (uygulamadaki src/firsat/data.ts excludedReason ile aynı kurallar):
+# yakıt, çekiliş, araç kiralama, mil, otobüs/uçak bileti, Turkcell/Vodafone aboneliği şartı olanlar.
+def _low(s):
+    return (s or "").replace("İ", "i").replace("I", "ı").lower()
+
+
+RX_YAKIT = re.compile(r"yak[ıi]t|akaryak[ıi]t|benzin|motorin|otogaz|\blpg\b|\bopet\b|\bshell\b|petrol ofisi|aytemiz|totalenergies")
+RX_KIRALAMA = re.compile(r"araç kirala|arac kirala|rent ?a ?car|oto kirala|kiralık araç")
+RX_MIL = re.compile(r"\bmil\b|mil[- ]?puan|miles ?(&|and) ?smiles|\bmiles\b|\bmil(ler|leri|lerini|ini|i)\b")
+RX_BILET = re.compile(r"otobüs|otobus|uçak|ucak|havayolu|hava yolu|uçuş|ucus|pegasus|bolpuan|bolbol|\bthy\b|türk hava|turkish airlines|\bajet\b|sunexpress|pamukkale (seyahat|turizm)|kamil koç")
+RX_OPERATOR = re.compile(r"(vodafone|turkcell)\s*['’]?\s*(l[ıi]|abone|müşteri|musteri|platinum|faturan|hatt|kullanıc)")
+
+
+def istenmeyen(c: dict):
+    t = _low(f"{c.get('kampanya', '')} {c.get('fayda', '')}")
+    k = _low(c.get("kurum", ""))
+    if RX_YAKIT.search(t) or re.match(r"(opet|shell|petrol ofisi|aytemiz|totalenergies)", k):
+        return "yakıt"
+    if c.get("tur") == "çekiliş" or re.search(r"çekiliş|cekilis", _low(c.get("kampanya", ""))):
+        return "çekiliş"
+    if RX_KIRALAMA.search(t):
+        return "araç kiralama"
+    if RX_MIL.search(t):
+        return "mil"
+    if RX_BILET.search(t) or re.match(r"(obilet|pegasus|thy|türk hava|ajet|sunexpress|biletall|flypgs|kamil koç|metro turizm|pamukkale)", k):
+        return "bilet"
+    hepsi = _low(f"{c.get('kampanya', '')} {c.get('fayda', '')} {c.get('kosul', '')} {c.get('uygunlukMetni', '')}")
+    if re.match(r"(turkcell|vodafone)\b", k) and not re.search(r"\bpay\b", k):
+        return "operatör"
+    if RX_OPERATOR.search(hepsi) or (re.match(r"(paycell|vodafone pay)", k) and re.search(r"faturana yans[ıi]t", hepsi)):
+        return "operatör"
+    return None
 
 
 def faizli(c: dict, tipler: dict) -> bool:
@@ -204,6 +240,9 @@ def main(argv):
             if faizli(c, tipler):
                 cikan["faizli"] += 1
                 continue
+            if istenmeyen(c):
+                cikan["istenmeyen"] = cikan.get("istenmeyen", 0) + 1
+                continue
             c.pop("musteri", None)
             c.pop("yeniMusteri", None)
             c["ka"] = kurum_anahtarlari(c["kurum"], gruplar)
@@ -233,7 +272,7 @@ def main(argv):
     out = {"kaynak": f"Kampanya taraması – {g}.{a}.{y}", "tarih": bugun, "kampanyalar": sonuc}
     hedef.write_text(json.dumps(out, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
     yeni = sum(1 for c in sonuc if c["eklenme"] == bugun)
-    print(f"OK: {len(sonuc)} kampanya ({yeni} yeni) · çıkarılan: {cikan['biten']} biten, {cikan['eski']} eskimiş, {cikan['faizli']} faizli (geleneksel banka)")
+    print(f"OK: {len(sonuc)} kampanya ({yeni} yeni) · çıkarılan: {cikan['biten']} biten, {cikan['eski']} eskimiş, {cikan['faizli']} faizli (geleneksel banka), {cikan.get('istenmeyen', 0)} istenmeyen tür")
     return 0
 
 
