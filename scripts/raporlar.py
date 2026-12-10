@@ -24,15 +24,19 @@ def parse_list(page):
                     'tarih': trdate(tarih.group(1)) if tarih else None, 'href': href.group(1)})
     return out
 
+def buyuk(s):
+    """Türkçe uyumlu büyük harf: "Mavi Giyim" ile "MAVİ GİYİM" eşleşsin diye İ/ı → I."""
+    return s.replace('İ', 'I').replace('ı', 'i').upper()
+
 def tickers_for(title, stocks):
     """Başlıkta BÜYÜK harfle geçen kod (ASELS, TAVHL) ya da şirket adının ilk iki kelimesi birlikte geçiyorsa eşleşir.
     "Beyaz Eşya", "Ekim 2026" gibi küçük harfli sıradan kelimeler kodla eşleşmez."""
     caps = set(re.findall(r'\b[A-ZÇĞİÖŞÜ0-9]{4,6}\b', title))
-    up = title.upper()
+    up = buyuk(title)
     out = []
     for code, (_, name) in stocks.items():
         if code in caps: out.append(code); continue
-        w = name.split()
+        w = buyuk(name).split()
         if len(w) >= 2 and len(w[0]) >= 3 and re.search(r'\b' + re.escape(w[0] + ' ' + w[1]) + r'\b', up): out.append(code)
     return out[:4]
 
@@ -44,8 +48,9 @@ def main():
         try: old = {r['id']: r for r in json.load(open(OUT, encoding='utf8'))['raporlar']}
         except Exception: old = {}
     for r in fresh:
-        r['hisseler'] = tickers_for(r['baslik'], stocks)
         old[r['id']] = r
+    for r in old.values():  # eşleştirme kuralı iyileşince eski kayıtlar da düzelsin
+        r['hisseler'] = tickers_for(r['baslik'], stocks)
     cut = (datetime.now(timezone.utc) - timedelta(days=90)).strftime('%Y-%m-%d')
     rows = sorted([r for r in old.values() if (r.get('tarih') or '9999') >= cut], key=lambda r: (r.get('tarih') or '', r['id']), reverse=True)
     if len(fresh) < 10:

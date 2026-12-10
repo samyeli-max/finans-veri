@@ -9,3 +9,9 @@ Finans uygulamasının internetten okuduğu veri dosyaları. Kişisel veri içer
 - `docs/tarama-talimati.md` — zamanlanmış tarama görevlerinin ortak talimatı ve takvimi.
 
 Birleştirme kuralları (scripts/birlestir.py): biten kampanyalar ve 21 günden eski belirsiz tarihliler çıkar, geleneksel bankaların faizli fırsatları süzülür, aynı kampanya birleştirilir, ilk görülme günü (`eklenme`) korunur.
+
+## Hedef fiyat ve rapor uyarıları
+- `scripts/degisim.py` — hedef fiyat ve rapor iş akışlarında, yeni veri bir önceki commit'le karşılaştırılır: yeni hedef fiyat, hedef artırma/indirme, öneri yükseltme/düşürme, yeni rapor. Sonuç `degisim/olaylar.json`'a (son 14 gün) yazılır, Telegram'a uyarı gider.
+- Ayarlar (Settings → Secrets and variables → Actions): Secret `TELEGRAM_TOKEN`, `TELEGRAM_CHAT_ID`, `TAKIP` (ör. `THYAO, PGSUS, ASELS`); isteğe bağlı Variable `DIGER=0` takip listesi dışındaki öneri değişimlerini kapatır.
+- Takip listesi ve mesaj metni loglara ve depoya yazılmaz (depo herkese açık). Rapor özetleri depoya yazılmaz.
+- Deneme: Actions → "Telegram deneme mesajı" → Run workflow.
