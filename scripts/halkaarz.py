@@ -184,7 +184,7 @@ def ayrinti2(html):
     yazi = ' | '.join(x for x, _ in p.parca)
     def alan(ad):
         m = re.search(ad + r'\s*:?\s*\|?\s*:?\s*([^|]{1,60})', yazi, re.I)
-        return m.group(1).strip(' :') if m else ''
+        return m.group(1).strip(' :*') if m else ''
     k = re.search(r'katılım endeksine (uygun değil|uygun)', kucuk(yazi))
     return {'fiyat': sayi(alan('Halka Arz Fiyatı(?:/Aralığı)?')), 'lot': tamsayi(alan(r'Pay')),
             'dagitim': alan('Dağıtım Yöntemi'), 'katilimUygun': (k.group(1) == 'uygun') if k else None}
