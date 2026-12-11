@@ -1,1 +1,23 @@
-{"guncelleme":null,"aciklama":"Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).","olaylar":[]}
+{
+"guncelleme": "2026-12-11T09:13",
+"aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
+"olaylar": [
+{
+"tip": "hedef",
+"kod": "MAVI",
+"kurum": "Ak Yatırım",
+"hedef": 63.0,
+"tavsiye": "Endeks Üstü Get.",
+"tarih": "2026-12-11",
+"oncekiHedef": 68.0,
+"oncekiTavsiye": "Endeks Üstü Get.",
+"hedefDegisim": -7.4,
+"oneriDegisim": null,
+"fiyat": 30.2,
+"potansiyel": 108.6,
+"ortalama": 58.35,
+"link": "https://hedeffiyat.com.tr/hedef-fiyat/mavi-mavi-giyim-sanayi-ve-ticaret-a.s.-hedef-fiyat-12270",
+"zaman": "2026-12-11T09:13"
+}
+]
+}
