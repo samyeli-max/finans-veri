@@ -10,6 +10,7 @@ Ortam değişkenleri (GitHub → Settings → Secrets and variables → Actions)
   TELEGRAM_TOKEN   (Secret)   BotFather'ın verdiği bot şifresi
   TELEGRAM_CHAT_ID (Secret)   mesajın gideceği sohbet numarası
   TAKIP            (Secret)   takip ettiğin hisse kodları, virgül ya da boşlukla: "THYAO, PGSUS, ASELS"
+                              ya da grup: KATILIM (Katılım Tüm), KATILIM100, KATILIM50, KATILIM30, ARINDIRMASIZ; karışık da olur
   DIGER            (Variable, isteğe bağlı) "0" yazarsan takip listesi dışındaki öneri değişimleri gelmez
 
 Depo herkese açık olduğu için: takip listesi ve mesaj metni loglara YAZILMAZ, dosyaya YAZILMAZ.
@@ -29,8 +30,23 @@ PUAN = {'al': 2, 'güçlü al': 2, 'endeks üstü get.': 2, 'endeksin üzerinde 
 def puan(t):
     return PUAN.get((t or '').strip().lower())
 
+GRUP = {'KATILIM': ('katilim/endeks.json', 'tum'), 'KATILIM100': ('katilim/endeks.json', 'k100'),
+        'KATILIM50': ('katilim/endeks.json', 'k50'), 'KATILIM30': ('katilim/endeks.json', 'k30'),
+        'ARINDIRMASIZ': ('arindirma/uyeler.json', 'arindirmasiz')}
+
 def takip():
-    return {k for k in re.split(r'[\s,;]+', os.environ.get('TAKIP', '').upper()) if k}
+    """Hisse kodları ve grup adları: KATILIM (BIST Katılım Tüm), KATILIM100/50/30, ARINDIRMASIZ.
+    Gruplar her çalışmada depodaki güncel üye listesinden açılır; endeks değişince liste kendiliğinden güncellenir."""
+    out = set()
+    for k in re.split(r'[\s,;]+', os.environ.get('TAKIP', '').upper().replace('İ', 'I')):
+        if not k: continue
+        if k in GRUP:
+            f, alan = GRUP[k]
+            try: out |= set(json.load(open(f, encoding='utf8')).get(alan) or [])
+            except Exception: pass
+        else:
+            out.add(k)
+    return out
 
 def eski(path):
     try:
