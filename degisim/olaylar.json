@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-11T13:59",
+"guncelleme": "2026-12-11T18:02",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -1161,6 +1161,259 @@
 "tarih": "2026-12-11",
 "link": "https://hedeffiyat.com.tr/rapor/bist-is-anlasmalari-44197",
 "zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Yurt Dışı Akşam Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-aksam-bulteni-44240",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Akbank",
+"baslik": "Haftalık Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/haftalik-bulten-44239",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Akbank",
+"baslik": "Ekim 2026 Sanayi Üretimi Verileri Değerlendirmesi",
+"tur": "Araştırma",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/ekim-2026-sanayi-uretimi-verileri-degerlendirmesi-44238",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Günlük Altın Analizi",
+"tur": "Günlük bülten",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-altin-analizi-44237",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Türkiye İş Bankası",
+"baslik": "Haftalık Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/haftalik-bulten-44236",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Global Menkul Değerler",
+"baslik": "Yurt Dışı Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-44235",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Meksa Yatırım",
+"baslik": "Günlük Yurt Dışı Hisse Haberleri",
+"tur": "Günlük bülten",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-yurt-disi-hisse-haberleri-44234",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Yapı Kredi Yatırım",
+"baslik": "Yabancı İşlemleri",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/yabanci-islemleri-44233",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Albaraka Türk",
+"baslik": "Haftalık Ekonomi Bülteni",
+"tur": "Günlük bülten",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/haftalik-ekonomi-bulteni-44232",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Akbank",
+"baslik": "ABD Tüketici Enflasyonu Verileri Değerlendirmesi",
+"tur": "Araştırma",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/abd-tuketici-enflasyonu-verileri-degerlendirmesi-44231",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Phillip Capital",
+"baslik": "Yurt Dışı Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-44230",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Tacirler Yatırım",
+"baslik": "Ödemeler Dengesi",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/odemeler-dengesi-44229",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İnfo Yatırım",
+"baslik": "Açılış Öncesi Küresel Piyasalar Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/acilis-oncesi-kuresel-piyasalar-bulteni-44228",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Gün İçi Endeks Değerlendirme ve Teknik Analiz Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/gun-ici-endeks-degerlendirme-ve-teknik-analiz-raporu-44227",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Şeker Yatırım",
+"baslik": "Ödemeler Dengesi",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/odemeler-dengesi-44226",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Kuzey Menkul Değerler",
+"baslik": "Pegasus Kasım 2026 Trafik Verileri Değerlendirmesi",
+"tur": "Araştırma",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/pegasus-kasim-2026-trafik-verileri-degerlendirmesi-44225",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Akbank",
+"baslik": "Cari işlemler dengesi Ekim ayı verileri değerlendirmesi",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/cari-islemler-dengesi-ekim-ayi-verileri-degerlendirmesi-44224",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Destek Yatırım",
+"baslik": "Sigorta Sektörü | Kasım 2026 Prim Üretimi Verileri",
+"tur": "Araştırma",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/sigorta-sektoru-kasim-2026-prim-uretimi-verileri-44223",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Destek Yatırım",
+"baslik": "Pegasus Kasım 2026 Trafik Verileri",
+"tur": "Araştırma",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/pegasus-kasim-2026-trafik-verileri-44222",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ziraat Yatırım",
+"baslik": "2026 Yılı Ekim Ayı Ödemeler Dengesi",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/2026-yili-ekim-ayi-odemeler-dengesi-44221",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ziraat Yatırım",
+"baslik": "Ekim Ayı Ödemeler Dengesi - Detaylar",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/ekim-ayi-odemeler-dengesi-detaylar-44220",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Tacirler Yatırım",
+"baslik": "Global Piyasalar Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/global-piyasalar-bulteni-44219",
+"zaman": "2026-12-11T18:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Tacirler Yatırım",
+"baslik": "Ekonomik Veri Takvimi",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/ekonomik-veri-takvimi-44218",
+"zaman": "2026-12-11T18:02"
 }
 ]
 }
