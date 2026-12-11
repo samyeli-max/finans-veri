@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-11T20:21",
+"guncelleme": "2026-12-11T21:41",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -1465,6 +1465,50 @@
 "ortalama": 246.33,
 "link": "https://hedeffiyat.com.tr/hedef-fiyat/pgsus-pegasus-hava-tasimaciligi-a.s.-hedef-fiyat-12272",
 "zaman": "2026-12-11T20:21"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Açığa Satış Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/aciga-satis-raporu-44244",
+"zaman": "2026-12-11T21:41"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Gedik Yatırım",
+"baslik": "Ödemeler Dengesi Verileri Değerlendirmesi",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/odemeler-dengesi-verileri-degerlendirmesi-44243",
+"zaman": "2026-12-11T21:41"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İş Yatırım Menkul Değerler",
+"baslik": "İş Varant Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/is-varant-raporu-44242",
+"zaman": "2026-12-11T21:41"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Akşam Teknik Analiz Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/aksam-teknik-analiz-bulteni-44241",
+"zaman": "2026-12-11T21:41"
 }
 ]
 }
