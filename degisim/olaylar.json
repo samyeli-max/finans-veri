@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-11T10:00",
+"guncelleme": "2026-12-11T13:59",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -928,6 +928,239 @@
 "tarih": "2026-12-11",
 "link": "https://hedeffiyat.com.tr/rapor/yurt-ici-piyasalarda-bugun-44115",
 "zaman": "2026-12-11T10:00"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Türkiye İş Bankası",
+"baslik": "Ödemeler Dengesi",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/odemeler-dengesi-44217",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İş Yatırım Menkul Değerler",
+"baslik": "Odak Noktası: Para Nereye Gidiyor?",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/odak-noktasi-para-nereye-gidiyor-44216",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "TSKB",
+"baslik": "Ödemeler Dengesi",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/odemeler-dengesi-44215",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İntegral Yatırım",
+"baslik": "Piyasa Katılımcıları Anketi Değerlendirmesi",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/piyasa-katilimcilari-anketi-degerlendirmesi-44214",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Tacirler Yatırım",
+"baslik": "Piyasa Katılımcıları Anketi",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/piyasa-katilimcilari-anketi-44213",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Anadolu Yatırım",
+"baslik": "Ödemeler Dengesi Verileri Değerlendirmesi",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/odemeler-dengesi-verileri-degerlendirmesi-44212",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "QNB Finansinvest",
+"baslik": "Dünya Borsaları",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/dunya-borsalari-44211",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "QNB Finansinvest",
+"baslik": "Uluslararası Piyasalar Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/uluslararasi-piyasalar-bulteni-44210",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Aylık Havacılık Trafik Sonuçları",
+"tur": "Araştırma",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/aylik-havacilik-trafik-sonuclari-44209",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "KuveytTürk Yatırım",
+"baslik": "Ödemeler Dengesi Ekim 2026 Verileri Değerlendirmesi",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/odemeler-dengesi-ekim-2026-verileri-degerlendirmesi-44208",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ziraat Yatırım",
+"baslik": "Aralık Ayı TCMB Piyasa Katılımcıları Anketi - Detaylar",
+"tur": "Araştırma",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/aralik-ayi-tcmb-piyasa-katilimcilari-anketi-detaylar-44207",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ziraat Yatırım",
+"baslik": "2026 Yılı Aralık Ayı TCMB Piyasa Katılımcıları Anketi",
+"tur": "Araştırma",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/2026-yili-aralik-ayi-tcmb-piyasa-katilimcilari-anketi-44206",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "QNB Finansinvest",
+"baslik": "Forex Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/forex-bulteni-44205",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ata Yatırım",
+"baslik": "Günlük Bülten ve Şirket Haberleri",
+"tur": "Günlük bülten",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-bulten-ve-sirket-haberleri-44204",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Vakıf Yatırım",
+"baslik": "Güne Başlarken",
+"tur": "Günlük bülten",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/gune-baslarken-44203",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İnfo Yatırım",
+"baslik": "Uluslararası Piyasalar Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/uluslararasi-piyasalar-bulteni-44202",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Türkiye İş Bankası",
+"baslik": "Piyasa Günlüğü",
+"tur": "Günlük bülten",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/piyasa-gunlugu-44201",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "PGSUS",
+"hisseler": [
+"PGSUS"
+],
+"kurum": "Deniz Yatırım",
+"baslik": "Pegasus Hava Yolları Kasım ayı trafik bilgileri / nötr",
+"tur": "Araştırma",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/pegasus-hava-yollari-kasim-ayi-trafik-bilgileri-notr-44200",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ziraat Yatırım",
+"baslik": "FX Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/fx-bulteni-44199",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ziraat Yatırım",
+"baslik": "Ekonomik Araştırmalar Bülten",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/ekonomik-arastirmalar-bulten-44198",
+"zaman": "2026-12-11T13:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "BIST İş Anlaşmaları",
+"tur": "Teknik",
+"tarih": "2026-12-11",
+"link": "https://hedeffiyat.com.tr/rapor/bist-is-anlasmalari-44197",
+"zaman": "2026-12-11T13:59"
 }
 ]
 }
