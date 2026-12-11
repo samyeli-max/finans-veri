@@ -18,6 +18,6 @@ Birleştirme kuralları (scripts/birlestir.py): biten kampanyalar ve 21 günden 
 
 ## Halka arz takvimi
 - `scripts/halkaarz.py` (her gün 07:05 TR, `halkaarz.yml`): infoyatirim.com halka arz tablosundan `halkaarz/liste.json` üretir (talep günleri, fiyat, dağıtım yöntemi, katılım endeksine uygunluk). Katılıma uygun yeni arz ya da yarın başlayan talep toplama varsa Telegram'a yazar. Tablo okunamazsa eski dosya korunur ve iş akışı hata verir.
-## Altın makası
 
+## Altın makası
 `piyasa/altin_makas.json`: kurumlara göre gram altın alış/satış fiyatı ve makas (satış − alış, satışa oranı %). `scripts/altin_makas.py` doviz.com'daki banka kurları tablosundan okur; piyasa işinde 2 saatte bir çalışır. Tablo okunamazsa eski dosya kalır. Liste en dar makastan geniş olana sıralıdır; `katilim` alanı katılım bankalarını işaretler.
