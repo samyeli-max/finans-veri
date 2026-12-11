@@ -18,6 +18,8 @@ jobs:
       - name: Çek
         run: |
           if [ "${{ github.event.schedule }}" = "37 6-18/2 * * *" ]; then python3 scripts/piyasa.py --fonsuz; else python3 scripts/piyasa.py; fi
+      - name: Altın makası (kurumlara göre gram altın)
+        run: python3 scripts/altin_makas.py || echo "altın makası okunamadı, eski dosya kaldı"
       - name: Gönder
         run: |
           git config user.name "izleme-bot"
