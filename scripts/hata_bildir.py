@@ -11,4 +11,8 @@ from degisim import gonder
 ad = os.environ.get('GITHUB_WORKFLOW', 'Bir iş')
 url = '{}/{}/actions/runs/{}'.format(os.environ.get('GITHUB_SERVER_URL', 'https://github.com'),
                                        os.environ.get('GITHUB_REPOSITORY', ''), os.environ.get('GITHUB_RUN_ID', ''))
-gonder(f'⚠️ FİSG veri işi başarısız oldu: {ad}\nUygulamadaki ilgili veri eski kalabilir. Ayrıntı: {url}')
+adim = os.environ.get('HATA_ADIM')
+if adim:
+    gonder(f'⚠️ FİSG uyarı sistemi hata verdi ({ad}: {adim}). Bu çalışmadaki değişim uyarıları gelmemiş olabilir. Ayrıntı: {url}')
+else:
+    gonder(f'⚠️ FİSG veri işi başarısız oldu: {ad}\nUygulamadaki ilgili veri eski kalabilir. Ayrıntı: {url}')
