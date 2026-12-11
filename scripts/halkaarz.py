@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Halka arz takvimi: infoyatirim.com/halka-arz-takvimi tablosunu okur, halkaarz/liste.json'a yazar.
+İkinci kaynak halkarz.com ana sayfası: birinci kaynakta olmayan arzlar oradan eklenir (yeni/yaklaşan
+olanların ayrıntı sayfası da okunur: fiyat, lot, dağıtım, katılım endeksine uygunluk). robots.txt izin veriyor.
 
 Her arz için: şirket, kod, durum, talep toplama günleri, fiyat, lot, işleme başlama günü,
 katılım endeksine uygunluk, dağıtım yöntemi, katılım yöntemi.
@@ -134,6 +136,92 @@ def ayikla(html):
         return out
     return []
 
+SITE2 = 'https://halkarz.com'
+
+
+class Metin(HTMLParser):
+    """Sayfayı metin parçalarına böler; <h3> içindeki linkleri (arz başlığı) işaretler."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parca, self.h3, self.href = [], 0, None
+    def handle_starttag(self, tag, attrs):
+        if tag in ('h2', 'h3'): self.h3 += 1
+        elif tag == 'a' and self.h3: self.href = dict(attrs).get('href')
+    def handle_endtag(self, tag):
+        if tag in ('h2', 'h3') and self.h3: self.h3 -= 1
+        elif tag == 'a': self.href = None
+    def handle_data(self, d):
+        d = re.sub(r'\s+', ' ', d).strip()
+        if d: self.parca.append((d, self.href if self.h3 else None))
+
+
+KOD = re.compile(r'^[A-ZÇĞİÖŞÜ]{3,6}$')
+TARIH = re.compile(r'\b20\d\d\b')
+
+
+def ayikla2(html):
+    """halkarz.com ana sayfa listesi -> [{kod, ad, talepMetin, link}] (sırayla, en yeni önce)."""
+    p = Metin(); p.feed(html)
+    out, gorulen = [], set()
+    t = p.parca
+    for i, (metin, href) in enumerate(t):
+        if not href or not href.startswith(SITE2 + '/') or href in gorulen: continue
+        if href.rstrip('/').count('/') != 3: continue  # yalnız tek düzey sayfa: /sirket-adi/
+        kod = next((x for x, _ in reversed(t[max(0, i - 4):i]) if KOD.match(x)), None)
+        if not kod: continue
+        talep = ''
+        for x, h in t[i + 1:i + 6]:
+            if h: break
+            if TARIH.search(x) and talep_gunleri(x): talep = x; break
+        gorulen.add(href)
+        out.append({'kod': kod, 'ad': metin, 'talepMetin': talep, 'link': href})
+    return out
+
+
+def ayrinti2(html):
+    """Ayrıntı sayfasından fiyat, lot, dağıtım ve katılım endeksi uygunluğu."""
+    p = Metin(); p.feed(html)
+    yazi = ' | '.join(x for x, _ in p.parca)
+    def alan(ad):
+        m = re.search(ad + r'\s*:?\s*\|?\s*:?\s*([^|]{1,60})', yazi, re.I)
+        return m.group(1).strip(' :') if m else ''
+    k = re.search(r'katılım endeksine (uygun değil|uygun)', kucuk(yazi))
+    return {'fiyat': sayi(alan('Halka Arz Fiyatı(?:/Aralığı)?')), 'lot': tamsayi(alan(r'Pay')),
+            'dagitim': alan('Dağıtım Yöntemi'), 'katilimUygun': (k.group(1) == 'uygun') if k else None}
+
+
+def durum_tahmin(gunler, bugun):
+    if not gunler: return 'Taslak'
+    if gunler[-1] < bugun: return 'Tamamlandı'
+    if gunler[0] <= bugun: return 'Talep topluyor'
+    return 'Talep toplanacak'
+
+
+def ikinci_kaynak(arzlar, bugun, indir_f=None):
+    """Birinci kaynakta olmayan arzları halkarz.com'dan ekler. Hata olursa sessizce geçer."""
+    indir_f = indir_f or indir
+    try: liste = ayikla2(indir_f(SITE2 + '/'))
+    except Exception as e:
+        print('ikinci kaynak okunamadı:', type(e).__name__); return arzlar
+    var = {a['kod'] for a in arzlar}
+    sinir = (date.fromisoformat(bugun) - timedelta(days=7)).isoformat()
+    eklenen, okunan = [], 0
+    for b in liste:
+        if b['kod'] in var: continue
+        gunler = talep_gunleri(b['talepMetin'])
+        a = {'kod': b['kod'], 'ad': b['ad'], 'durum': durum_tahmin(gunler, bugun), 'talepMetin': b['talepMetin'],
+             'talepGunleri': gunler, 'talepBas': gunler[0] if gunler else None, 'talepBit': gunler[-1] if gunler else None,
+             'fiyat': None, 'lot': None, 'katilimci': None, 'islemBas': None, 'katilimUygun': None,
+             'dagitim': '', 'yontem': '', 'link': b['link'], 'kaynak': 'halkarz.com'}
+        if (not gunler or gunler[-1] >= sinir) and okunan < 6:  # yeni/yaklaşan arz: ayrıntıyı oku
+            okunan += 1
+            try: a.update({k: v for k, v in ayrinti2(indir_f(b['link'])).items() if v not in (None, '')})
+            except Exception as e: print('ayrıntı okunamadı:', b['kod'], type(e).__name__)
+        eklenen.append(a); var.add(b['kod'])
+    print('ikinci kaynaktan eklenen', len(eklenen), [a['kod'] for a in eklenen][:10])
+    return arzlar + eklenen
+
+
 def indir(url):
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (finans-veri halka arz takvimi; gunde bir)'})
     return urllib.request.urlopen(req, timeout=40).read().decode('utf8', 'replace')
@@ -186,13 +274,14 @@ def main():
         for a in rows:
             if a['kod'] not in gorulen: gorulen.add(a['kod']); arzlar.append(a)
         if url == URL and not rows: break
+    arzlar = ikinci_kaynak(arzlar, datetime.now(TR).date().isoformat())
     if not arzlar:
         print('tablo okunamadı; eski dosya korunuyor'); sys.exit(1)
     arzlar.sort(key=lambda a: a.get('talepBas') or '', reverse=True)
     simdi = datetime.now(TR)
     onceki = eski()
     os.makedirs('halkaarz', exist_ok=True)
-    json.dump({'guncelleme': simdi.strftime('%Y-%m-%dT%H:%M'), 'kaynak': 'infoyatirim.com/halka-arz-takvimi',
+    json.dump({'guncelleme': simdi.strftime('%Y-%m-%dT%H:%M'), 'kaynak': 'infoyatirim.com/halka-arz-takvimi, halkarz.com',
                'aciklama': 'Halka arz takvimi: talep günleri, fiyat, dağıtım yöntemi, katılım endeksine uygunluk. Bilgi amaçlıdır.',
                'arzlar': arzlar}, open(CIKTI, 'w', encoding='utf8'), ensure_ascii=False, indent=0)
     print('arz sayısı', len(arzlar))
