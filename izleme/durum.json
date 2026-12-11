@@ -27,7 +27,7 @@
 "ad": "Akbank",
 "alan": "bankalar",
 "durum": "ok",
-"satir": 241,
+"satir": 237,
 "tarih": "2026-12-11",
 "url": "https://www.akbank.com/kampanyalar"
 },
@@ -92,7 +92,7 @@
 "ad": "Anket uygulamaları (Toluna, YouGov, i-Say, Ankettime vb.)",
 "alan": "ekgelir",
 "durum": "ok",
-"satir": 20,
+"satir": 23,
 "tarih": "2026-12-11",
 "url": "https://teklifimgelsin.com/anketimgelsin"
 },
@@ -149,7 +149,7 @@
 "ad": "Bitlo",
 "alan": "yatirim",
 "durum": "ok",
-"satir": 1100,
+"satir": 1102,
 "tarih": "2026-12-11",
 "url": "https://www.bitlo.com/duyurular"
 },
@@ -164,8 +164,8 @@
 "btcturk-1b3ccc": {
 "ad": "BtcTurk",
 "alan": "yatirim",
-"durum": "bos",
-"satir": 0,
+"durum": "ok",
+"satir": 2,
 "tarih": "2026-12-11",
 "url": "https://ayricaliklar.btcturk.com"
 },
@@ -255,7 +255,7 @@
 "ad": "DonanımHaber Banka-Kredi Kartı Fırsatları",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 32,
+"satir": 30,
 "tarih": "2026-12-11",
 "url": "https://forum.donanimhaber.com/banka-kredi-karti-firsatlari--f2119"
 },
@@ -263,7 +263,7 @@
 "ad": "DonanımHaber Forum",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 37,
+"satir": 75,
 "tarih": "2026-12-11",
 "url": "https://forum.donanimhaber.com"
 },
@@ -329,7 +329,7 @@
 "ad": "Enuygun",
 "alan": "alisveris",
 "durum": "ok",
-"satir": 44,
+"satir": 45,
 "tarih": "2026-12-11",
 "url": "https://www.enuygun.com/kampanyalar/"
 },
@@ -452,7 +452,7 @@
 "ad": "Halkbank",
 "alan": "bankalar",
 "durum": "hata",
-"hata": "HTTP Error 404: Not Found",
+"hata": "<urlopen error timed out>",
 "satir": 0,
 "tarih": "2026-12-11",
 "url": "https://www.paraf.com.tr/kampanyalar"
@@ -460,9 +460,8 @@
 "hangikredi-47a095": {
 "ad": "HangiKredi",
 "alan": "sosyal",
-"durum": "hata",
-"hata": "HTTP Error 403: Forbidden",
-"satir": 0,
+"durum": "ok",
+"satir": 9,
 "tarih": "2026-12-11",
 "url": "https://www.hangikredi.com"
 },
@@ -470,7 +469,7 @@
 "ad": "Hayat Finans",
 "alan": "bankalar",
 "durum": "ok",
-"satir": 2,
+"satir": 3,
 "tarih": "2026-12-11",
 "url": "https://www.hayatfinans.com.tr"
 },
@@ -558,7 +557,7 @@
 "ad": "ING",
 "alan": "bankalar",
 "durum": "ok",
-"satir": 27,
+"satir": 28,
 "tarih": "2026-12-11",
 "url": "https://www.ing.com.tr/tr/sizin-icin/kampanyalar"
 },
@@ -590,7 +589,7 @@
 "ad": "İşin Olsa",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 15,
+"satir": 11,
 "tarih": "2026-12-11",
 "url": "https://www.isinolsa.com"
 },
@@ -622,7 +621,7 @@
 "ad": "Kart Avantaj",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 56,
+"satir": 59,
 "tarih": "2026-12-11",
 "url": "https://kartavantaj.com"
 },
@@ -809,7 +808,7 @@
 "ad": "OYAK Yatırım",
 "alan": "yatirim",
 "durum": "ok",
-"satir": 19,
+"satir": 18,
 "tarih": "2026-12-11",
 "url": "https://www.oyakyatirim.com.tr/"
 },
@@ -851,7 +850,7 @@
 "ad": "Paribu Yatırım Menkul Değerler",
 "alan": "yatirim",
 "durum": "ok",
-"satir": 42,
+"satir": 32,
 "tarih": "2026-12-11",
 "url": "https://www.paribu.com"
 },
@@ -883,7 +882,7 @@
 "ad": "Picodi",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 34,
+"satir": 33,
 "tarih": "2026-12-11",
 "url": "https://www.picodi.com/tr"
 },
@@ -924,7 +923,7 @@
 "ad": "QNB Yatırım",
 "alan": "yatirim",
 "durum": "ok",
-"satir": 10,
+"satir": 9,
 "tarih": "2026-12-11",
 "url": "https://www.qnbinvest.com.tr/tr-TR"
 },
@@ -932,7 +931,7 @@
 "ad": "Qumpara",
 "alan": "alisveris",
 "durum": "ok",
-"satir": 41,
+"satir": 43,
 "tarih": "2026-12-11",
 "url": "https://www.qumpara.com/kampanyalar"
 },
@@ -940,7 +939,7 @@
 "ad": "R10.net",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 48,
+"satir": 49,
 "tarih": "2026-12-11",
 "url": "https://www.r10.net"
 },
@@ -1022,16 +1021,15 @@
 "ad": "TEB",
 "alan": "bankalar",
 "durum": "ok",
-"satir": 177,
+"satir": 180,
 "tarih": "2026-12-11",
 "url": "https://www.teb.com.tr/sizin-icin/kampanyalar/"
 },
 "technopat-sosyal-1913c9": {
 "ad": "Technopat Sosyal",
 "alan": "sosyal",
-"durum": "hata",
-"hata": "HTTP Error 403: Forbidden",
-"satir": 0,
+"durum": "ok",
+"satir": 110,
 "tarih": "2026-12-11",
 "url": "https://www.technopat.net/sosyal"
 },
@@ -1039,16 +1037,15 @@
 "ad": "Teklifimgelsin",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 44,
+"satir": 47,
 "tarih": "2026-12-11",
 "url": "https://www.teklifimgelsin.com"
 },
 "teknosa-ea99c5": {
 "ad": "Teknosa",
 "alan": "alisveris",
-"durum": "hata",
-"hata": "HTTP Error 403: Forbidden",
-"satir": 0,
+"durum": "ok",
+"satir": 22,
 "tarih": "2026-12-11",
 "url": "https://www.teknosa.com"
 },
