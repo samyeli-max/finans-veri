@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-11T18:02",
+"guncelleme": "2026-12-11T20:21",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -1414,6 +1414,57 @@
 "tarih": "2026-12-11",
 "link": "https://hedeffiyat.com.tr/rapor/ekonomik-veri-takvimi-44218",
 "zaman": "2026-12-11T18:02"
+},
+{
+"tip": "hedef",
+"kod": "ASELS",
+"kurum": "Bank Of America",
+"hedef": 625.0,
+"tavsiye": "Al",
+"tarih": "2026-12-11",
+"oncekiHedef": null,
+"oncekiTavsiye": null,
+"hedefDegisim": null,
+"oneriDegisim": null,
+"fiyat": 349.0,
+"potansiyel": 79.1,
+"ortalama": 509.89,
+"link": "https://hedeffiyat.com.tr/hedef-fiyat/asels-aselsan-elektronik-sanayi-ve-ticaret-a.s.-hedef-fiyat-12271",
+"zaman": "2026-12-11T20:21"
+},
+{
+"tip": "hedef",
+"kod": "MAVI",
+"kurum": "Oyak Yatırım",
+"hedef": 51.0,
+"tavsiye": "Endeks Üstü Get.",
+"tarih": "2026-12-11",
+"oncekiHedef": null,
+"oncekiTavsiye": null,
+"hedefDegisim": null,
+"oneriDegisim": null,
+"fiyat": 27.02,
+"potansiyel": 88.7,
+"ortalama": 57.78,
+"link": "https://hedeffiyat.com.tr/hedef-fiyat/mavi-mavi-giyim-sanayi-ve-ticaret-a.s.-hedef-fiyat-12273",
+"zaman": "2026-12-11T20:21"
+},
+{
+"tip": "hedef",
+"kod": "PGSUS",
+"kurum": "Deniz Yatırım",
+"hedef": 260.0,
+"tavsiye": "Al",
+"tarih": "2026-12-11",
+"oncekiHedef": 260.0,
+"oncekiTavsiye": "Al",
+"hedefDegisim": 0.0,
+"oneriDegisim": null,
+"fiyat": 158.9,
+"potansiyel": 63.6,
+"ortalama": 246.33,
+"link": "https://hedeffiyat.com.tr/hedef-fiyat/pgsus-pegasus-hava-tasimaciligi-a.s.-hedef-fiyat-12272",
+"zaman": "2026-12-11T20:21"
 }
 ]
 }
