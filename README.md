@@ -12,6 +12,6 @@ Birleştirme kuralları (scripts/birlestir.py): biten kampanyalar ve 21 günden 
 
 ## Hedef fiyat ve rapor uyarıları
 - `scripts/degisim.py` — hedef fiyat ve rapor iş akışlarında, yeni veri bir önceki commit'le karşılaştırılır: yeni hedef fiyat, hedef artırma/indirme, öneri yükseltme/düşürme, yeni rapor. Sonuç `degisim/olaylar.json`'a (son 14 gün) yazılır, Telegram'a uyarı gider.
-- Ayarlar (Settings → Secrets and variables → Actions): Secret `TELEGRAM_TOKEN`, `TELEGRAM_CHAT_ID`, `TAKIP` (ör. `THYAO, PGSUS, ASELS`); isteğe bağlı Variable `DIGER=0` takip listesi dışındaki öneri değişimlerini kapatır.
+- Ayarlar (Settings → Secrets and variables → Actions): Secret `TELEGRAM_TOKEN`, `TELEGRAM_CHAT_ID`, `TAKIP` (ör. `THYAO, PGSUS, ASELS` ya da `KATILIM`, `KATILIM30`, `ARINDIRMASIZ` gibi grup adları); isteğe bağlı Variable `DIGER=0` takip listesi dışındaki öneri değişimlerini kapatır.
 - Takip listesi ve mesaj metni loglara ve depoya yazılmaz (depo herkese açık). Rapor özetleri depoya yazılmaz.
 - Deneme: Actions → "Telegram deneme mesajı" → Run workflow.
