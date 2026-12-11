@@ -1,5 +1,5 @@
 {
-"guncel": "2026-12-10",
+"guncel": "2026-12-11",
 "islendi": "2026-12-07",
 "kaynaklar": {
 "akbank-91f756": {
@@ -15,9 +15,41 @@
 "ilk": "2026-12-09",
 "link": "https://www.akbank.com/kampanyalar/nuspa-indirimi-akbank-mobilde",
 "t": "NUSPA indirimi Akbank Mobil’de"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-ile-getirde-indirim",
+"t": "Mobilin Akbanklısı ile Getir’de İndirim"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.akbank.com/kampanyalar/sok-marketlerde-indirim-firsati",
+"t": "Şok Marketlerde İndirim Fırsatı"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-ile-getir-indirimi",
+"t": "Mobilin Akbanklısı ile Getir İndirimi"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-ispark-kampanyasi",
+"t": "Son Gün 24 Aralık 2026"
 }
 ],
 "url": "https://www.akbank.com/kampanyalar"
+},
+"albaraka-dd9e3a": {
+"ad": "Albaraka",
+"alan": "bankalar",
+"satirlar": [
+{
+"ilk": "2026-12-11",
+"link": "https://www.albaraka.com.tr/tr/kampanyalar?slug=gecmis-kampanyalar",
+"t": "Geçmiş Kampanyalar (646)"
+}
+],
+"url": "https://www.albaraka.com.tr/tr/kampanyalar"
 },
 "alternatif-bank-6c297c": {
 "ad": "Alternatif Bank",
@@ -47,6 +79,10 @@
 {
 "ilk": "2026-12-10",
 "t": "Anadolu Sigorta müşterileri, Sigortam Cepte’den alacakları indirim kodu ile havhav.com.tr, miyav.com.tr ve havhavmiyav.com’dan yapacakları alışverişlerde %30 indirimden yararlanıyor!"
+},
+{
+"ilk": "2026-12-11",
+"t": "Anadolu Sigorta'da kasko, konut veya mesleki sorumluluk sigortanız varsa sağlık sigortalarında %10 indirim fırsatı sizi bekliyor."
 }
 ],
 "url": "https://www.anadolusigorta.com.tr/kampanyalar-firsatlar"
@@ -140,6 +176,23 @@
 {
 "ilk": "2026-12-10",
 "t": "Daha fazla göster ( 3132 kampanya daha)"
+},
+{
+"ilk": "2026-12-11",
+"t": "60 program · 3247 kampanya"
+},
+{
+"ilk": "2026-12-11",
+"t": "3247 kampanya · tutara göre sıralı"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://avantajradar.com/kampanya/vakifkart-mng-turizmden-alisverisinize-8500-tl-worldpuan-41265",
+"t": "Son gün: 10 Ocak 2027"
+},
+{
+"ilk": "2026-12-11",
+"t": "Daha fazla göster ( 3187 kampanya daha)"
 }
 ],
 "url": "https://avantajradar.com"
@@ -190,6 +243,14 @@
 {
 "ilk": "2026-12-10",
 "t": "Bitcoin (BTC) %8'den fazla değer kazanarak 50 bin doları aştı. BTC fiyatını incele!"
+},
+{
+"ilk": "2026-12-11",
+"t": "ABD'de kasım ayı enflasyonu aylık -%0,1, yıllık %3,7 olarak gerçekleşti. Piyasalara göz at!"
+},
+{
+"ilk": "2026-12-11",
+"t": "TCMB faiz oranını beklentilere paralel olarak %36'da sabit bıraktı. Piyasaya göz at!"
 }
 ],
 "url": "https://www.bitlo.com/duyurular"
@@ -272,6 +333,10 @@
 {
 "ilk": "2026-12-10",
 "t": "52.179.88.112"
+},
+{
+"ilk": "2026-12-11",
+"t": "40.84.171.230"
 }
 ],
 "url": "https://forum.donanimarsivi.com"
@@ -299,6 +364,10 @@
 "ilk": "2026-12-10",
 "link": "https://forum.donanimhaber.com/miles-smiles-kampanyalari--98067555",
 "t": "Miles&Smiles Kampanyaları"
+},
+{
+"ilk": "2026-12-11",
+"t": "Darbelere dayanıklı %100 ABS kabuk"
 }
 ],
 "url": "https://forum.donanimhaber.com/banka-kredi-karti-firsatlari--f2119"
@@ -451,6 +520,45 @@
 "ilk": "2026-12-10",
 "link": "https://forum.donanimhaber.com/vodafone-faturali-hat-numara-tasima-davet-kodu-red39779560-ilk-3-ay-30-gb-hediye--164462537",
 "t": "Vodafone Faturalı Hat / Numara Taşıma Davet Kodu: RED39779560 (İlk 3 Ay 30 GB Hediye) (0 cevap)"
+},
+{
+"ilk": "2026-12-11",
+"t": "Darbelere dayanıklı %100 ABS kabuk"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://forum.donanimhaber.com/amazon-turkiye-ve-firsatlari-ana-konu--135048063",
+"t": "Amazon Türkiye İndirimleri, Fırsatları ve Kampanyaları [ANA KONU] (424554 cevap)"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://forum.donanimhaber.com/dijital-pc-oyun-firsatlari-ana-konu--25478058",
+"t": "[sizer]Dijital PC Oyun Fırsatları [ANA KONU] (374121 cevap)"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://forum.donanimhaber.com/migros-guncel-kampanya-ve-firsatlari-ana-konu--132645733",
+"t": "Migros İndirim, Kampanya ve Fırsatları [Ana Konu] (201242 cevap)"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://forum.donanimhaber.com/7-ekim-2023-hamas-in-israil-saldirisi--157037084",
+"t": "Hamasın İsrail saldırısı - (İsrail savaş ilan etti) - (28.10.2025 sava (10 cevap)"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://forum.donanimhaber.com/bitten-adiklarim-1950tl--164467498",
+"t": "Bitten adiklarim (1950tl) (0 cevap)"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://forum.donanimhaber.com/on-dijital-500-tl-referans-kodu--164467353",
+"t": "On Dijital 500 TL Referans Kodu (0 cevap)"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://forum.donanimhaber.com/bim-5-litre-sularda-50-ind--164467066",
+"t": "Bim 5 litre sularda %50 ind (0 cevap)"
 }
 ],
 "url": "https://forum.donanimhaber.com"
@@ -512,6 +620,11 @@
 "ilk": "2026-12-10",
 "link": "https://www.enuygun.com/kampanyalar/arac-kiralama/fly-rent-a-car-araclarinda-10-indirim/",
 "t": "Fly Rent a Car araçlarında %10 indirim"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.enuygun.com/kampanyalar/moneylilere-ozel-ucak-otobus-otel-ve-arac-kiralamada-10-indirim/",
+"t": "Money'lilere özel uçak, otobüs, otel ve araç kiralamada %10 indirim!"
 }
 ],
 "url": "https://www.enuygun.com/kampanyalar/"
@@ -562,6 +675,30 @@
 {
 "ilk": "2026-12-10",
 "t": "KOBİ'lere özel 100.000 TL'ye varan yeni müşteri kampanyası!"
+},
+{
+"ilk": "2026-12-11",
+"t": "11.12.2026 itibarıyla TCMB politika faizi %36 olarak duyuruldu. Bu dönemde banka kredi faizleri ortalama %4,03 seviyesinde seyretti. Son 12 ayın en yüksek faiz oranı %4,29, en düşük faiz oranı ise %3,23 oldu. Aylık enflasyon oranı %1,11 olarak duyuruldu. Böylece 2026 yılı enflasyon oranı %30,08 olarak güncellendi."
+},
+{
+"ilk": "2026-12-11",
+"t": "İhtiyaç Kredisi: Son 1 yılın en düşük oranı %3,23, en yüksek oranı ise %4,29 oldu. Bugün ihtiyaç kredisi çekmek istersen ortalama faiz oranı: %4,03."
+},
+{
+"ilk": "2026-12-11",
+"t": "Taşıt Kredisi: Son 1 yılın en düşük oranı %2,31, en yüksek oranı ise %3,54 oldu. Bugün taşıt kredisi çekmek istersen ortalama faiz oranı: %3,31."
+},
+{
+"ilk": "2026-12-11",
+"t": "Ticari Krediler: Son 1 yılın en düşük oranı %3,20, en yüksek oranı ise %3,80 oldu. Bugün ticari kredi kullanmak istersen ortalama faiz oranı: %3,60."
+},
+{
+"ilk": "2026-12-11",
+"t": "04.12.2026 itibarıyla piyasalarda güncel tablo netleşti. Bu dönemde banka 1 aya kadar vadeli mevduat faizleri ortalama %43,16 seviyesinde seyretti. Son 12 ayın en yüksek faiz oranı %46,67, en düşük faiz oranı ise %41,45 oldu."
+},
+{
+"ilk": "2026-12-11",
+"t": "11.12.2026 itibarıyla TCMB politika faizi %36 olarak duyuruldu. Aylık enflasyon oranı %1,11 olarak duyuruldu. Böylece 2026 yılı enflasyon oranı %30,08 olarak güncellendi."
 }
 ],
 "url": "https://hesap.com"
@@ -665,6 +802,17 @@
 ],
 "url": "https://www.maximum.com.tr/kampanyalar"
 },
+"is-yatirim-b64f89": {
+"ad": "İş Yatırım",
+"alan": "yatirim",
+"satirlar": [
+{
+"ilk": "2026-12-11",
+"t": "Türkiye İş Bankası A.Ş. önceden haber vermeksizin kampanya koşullarında değişiklik yapma ve/veya kampanyayı iptal etme hakkını saklı tutar.​"
+}
+],
+"url": "https://www.isbank.com.tr/kampanyalar/iscepten-is-bankali-olanlara-avantajli-hisse-senedi-komisyon-ayricaligi"
+},
 "isin-olsa-b696b7": {
 "ad": "İşin Olsa",
 "alan": "sosyal",
@@ -733,6 +881,26 @@
 "ilk": "2026-12-10",
 "link": "https://www.isinolsa.com/saglik-bakanligi-38-bin-personel-aliminda-kpss-puan-sarti-ne-olacak/",
 "t": "Sağlık Bakanlığı 38 Bin Personel Alımında KPSS Puan Şartı Ne Olacak?"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.isinolsa.com/saglik-bakanligi-agiz-dis-sagligi-teknikeri-alimi/",
+"t": "Sağlık Bakanlığı Ağız ve Diş Sağlığı Teknikeri Alımı 2026: Şartlar ve Geçmiş Puanlar"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.isinolsa.com/saglik-bakanligi-buro-personeli-alimlari/",
+"t": "Sağlık Bakanlığı Büro Personeli Alımı 2026: Mezuniyet Şartı, KPSS ve Geçmiş Taban Puan"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.isinolsa.com/saglik-bakanligi-teknisyen-tekniker-alimlari/",
+"t": "Sağlık Bakanlığı Tekniker ve Teknisyen Alımı: 30 Branşta Geçmiş Kontenjanlar ve KPSS Taban Puanları"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.isinolsa.com/saglik-bakanligi-ebe-alimi-ilanlari/",
+"t": "Sağlık Bakanlığı Ebe Alımı 2026: Mezuniyet Şartı, KPSS ve Geçmiş Taban Puan"
 }
 ],
 "url": "https://www.isinolsa.com"
@@ -790,6 +958,31 @@
 "ilk": "2026-12-09",
 "link": "https://www.isbank.com.tr/kampanyalar/dekorasyon-mobilya-kampanyalari",
 "t": "Dekorasyon-Mobilya Kampanyaları (8)"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.isbank.com.tr/kampanyalar",
+"t": "Tüm Kampanyalar (197)"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.isbank.com.tr/kampanyalar/giyim-aksesuar-kampanyalari",
+"t": "Giyim-Aksesuar Kampanyaları (48)"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.isbank.com.tr/kampanyalar/egitim-kirtasiye-kampanyalari",
+"t": "Eğitim-Kırtasiye Kampanyaları (11)"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.isbank.com.tr/kampanyalar/dekorasyon-mobilya-kampanyalari",
+"t": "Dekorasyon-Mobilya Kampanyaları (9)"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.isbank.com.tr/kampanyalar/iscep-kampanyalari",
+"t": "İşCep Kampanyaları (10)"
 }
 ],
 "url": "https://www.isbank.com.tr/kampanyalar"
@@ -798,115 +991,6 @@
 "ad": "Kart Asistanım",
 "alan": "sosyal",
 "satirlar": [
-{
-"ilk": "2026-12-08",
-"link": "https://kartasistanim.com/kampanyalar/marka/amazon",
-"t": "Amazon 26 kampanya"
-},
-{
-"ilk": "2026-12-08",
-"link": "https://kartasistanim.com/kampanyalar/marka/hepsiburada",
-"t": "Hepsiburada 19 kampanya"
-},
-{
-"ilk": "2026-12-08",
-"link": "https://kartasistanim.com/kampanyalar/marka/n11",
-"t": "n11 17 kampanya"
-},
-{
-"ilk": "2026-12-08",
-"link": "https://kartasistanim.com/kampanyalar/marka/carrefoursa",
-"t": "CarrefourSA 15 kampanya"
-},
-{
-"ilk": "2026-12-08",
-"link": "https://kartasistanim.com/kampanyalar/marka/ikea",
-"t": "IKEA 14 kampanya"
-},
-{
-"ilk": "2026-12-08",
-"link": "https://kartasistanim.com/kampanyalar/marka/in-street",
-"t": "IN Street 14 kampanya"
-},
-{
-"ilk": "2026-12-08",
-"link": "https://kartasistanim.com/kampanyalar/marka/flo",
-"t": "FLO 13 kampanya"
-},
-{
-"ilk": "2026-12-08",
-"link": "https://kartasistanim.com/kampanyalar/marka/samsonite",
-"t": "Samsonite 13 kampanya"
-},
-{
-"ilk": "2026-12-09",
-"t": "14 banka ve cüzdan · 1.855 aktif kampanya"
-},
-{
-"ilk": "2026-12-09",
-"link": "https://kartasistanim.com/veri/aylik/aralik-2026",
-"t": "2.093 kampanya izlendi · 535 tanesi ilk kez bu ay görüldü · banka ve kategori kırılımı"
-},
-{
-"ilk": "2026-12-09",
-"link": "https://kartasistanim.com/haftanin-firsatlari",
-"t": "5 kampanya seçtik: TEB, Vakıfkart, Paraf ve diğerleri . Kazanç, asgari harcama ve son gün tek sayfada."
-},
-{
-"ilk": "2026-12-09",
-"link": "https://kartasistanim.com/kampanyalar/kategori/giyim",
-"t": "Giyim 469 aktif kampanya"
-},
-{
-"ilk": "2026-12-09",
-"link": "https://kartasistanim.com/kampanyalar/kategori/mobilya",
-"t": "Mobilya 147 aktif kampanya"
-},
-{
-"ilk": "2026-12-09",
-"link": "https://kartasistanim.com/kampanyalar/kategori/turizm",
-"t": "Turizm 110 aktif kampanya"
-},
-{
-"ilk": "2026-12-09",
-"link": "https://kartasistanim.com/kampanyalar/kategori/e-ticaret",
-"t": "E-ticaret 106 aktif kampanya"
-},
-{
-"ilk": "2026-12-09",
-"link": "https://kartasistanim.com/kampanyalar/kategori/restoran",
-"t": "Restoran 100 aktif kampanya"
-},
-{
-"ilk": "2026-12-09",
-"link": "https://kartasistanim.com/kampanyalar/kategori/market",
-"t": "Market 72 aktif kampanya"
-},
-{
-"ilk": "2026-12-09",
-"link": "https://kartasistanim.com/kampanyalar/kategori/elektronik",
-"t": "Elektronik 65 aktif kampanya"
-},
-{
-"ilk": "2026-12-09",
-"link": "https://kartasistanim.com/kampanyalar/kategori/egitim",
-"t": "Eğitim 61 aktif kampanya"
-},
-{
-"ilk": "2026-12-09",
-"link": "https://kartasistanim.com/kampanyalar/kategori/otomotiv",
-"t": "Otomotiv 40 aktif kampanya"
-},
-{
-"ilk": "2026-12-09",
-"link": "https://kartasistanim.com/kampanyalar/kategori/dijital",
-"t": "Dijital 36 aktif kampanya"
-},
-{
-"ilk": "2026-12-09",
-"link": "https://kartasistanim.com/kampanyalar/kategori/beyaz-esya",
-"t": "Beyaz Eşya 36 aktif kampanya"
-},
 {
 "ilk": "2026-12-09",
 "link": "https://kartasistanim.com/kampanyalar/kategori/fatura",
@@ -1095,6 +1179,115 @@
 "ilk": "2026-12-10",
 "link": "https://kartasistanim.com/kampanyalar/kategori/beyaz-esya",
 "t": "Beyaz Eşya kampanyaları"
+},
+{
+"ilk": "2026-12-11",
+"t": "14 banka ve cüzdan · 1.905 aktif kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/veri/aylik/aralik-2026",
+"t": "2.168 kampanya izlendi · 596 tanesi ilk kez bu ay görüldü · banka ve kategori kırılımı"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/haftanin-firsatlari",
+"t": "5 kampanya seçtik: Maximum, Vakıfkart, Kuveyt Türk ve diğerleri . Kazanç, asgari harcama ve son gün tek sayfada."
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/kategori/giyim",
+"t": "Giyim 473 aktif kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/kategori/mobilya",
+"t": "Mobilya 153 aktif kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/kategori/turizm",
+"t": "Turizm 117 aktif kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/kategori/e-ticaret",
+"t": "E-ticaret 110 aktif kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/kategori/market",
+"t": "Market 75 aktif kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/kategori/elektronik",
+"t": "Elektronik 71 aktif kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/kategori/egitim",
+"t": "Eğitim 65 aktif kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/kategori/otomotiv",
+"t": "Otomotiv 41 aktif kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/kategori/beyaz-esya",
+"t": "Beyaz Eşya 40 aktif kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/kategori/fatura",
+"t": "Fatura/Vergi 36 aktif kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/kategori/akaryakit",
+"t": "Akaryakıt 29 aktif kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/bonus/giyim",
+"t": "Bonus Giyim · 118 kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/bonus/e-ticaret",
+"t": "Bonus E-ticaret · 24 kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/marka/pazarama",
+"t": "Pazarama 37 kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/marka/hepsiburada",
+"t": "Hepsiburada 26 kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/marka/istanbul-havalimani",
+"t": "İstanbul Havalimanı 25 kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/marka/carrefoursa",
+"t": "CarrefourSA 17 kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/marka/sabiha-gokcen-havalimani",
+"t": "Sabiha Gökçen Havalimanı 16 kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartasistanim.com/kampanyalar/marka/beymen",
+"t": "Beymen 14 kampanya"
 }
 ],
 "url": "https://kartasistanim.com"
@@ -1164,6 +1357,24 @@
 {
 "ilk": "2026-12-10",
 "t": "1683 kampanya"
+},
+{
+"ilk": "2026-12-11",
+"t": "Son güncelleme: 10 Aralık 2026, 17:10"
+},
+{
+"ilk": "2026-12-11",
+"t": "1691 kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartsever.com/kampanya/qnb-masterpass-ile-carrefoursada-150-tl-carrefoursa-puan-43805/",
+"t": "Masterpass ile CarrefourSA'da 150 TL Carrefour'sa Puan!"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://kartsever.com/kampanya/axess-axess-ile-gree-klimada-pesin-fiyatina-10-aya-varan-taksit/",
+"t": "Axess ile Gree Klima'da peşin fiyatına 10 aya varan taksit!"
 }
 ],
 "url": "https://kartsever.com"
@@ -1237,6 +1448,16 @@
 "ilk": "2026-12-10",
 "link": "https://memur365.com/kamu-personel-alimi/gib-138-sozlesmeli-personel-aliminda-son-gun-basvurular-saat-17-00de-32077h",
 "t": "GİB 138 Sözleşmeli Personel Alımında Son Gün: Başvurular Saat 17.00'de Kapanıyor"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://memur365.com/konut/toki-2-ilde-10-bin-387-tl-taksitle-konut-satacak-basvurular-14-aralikta-basliyor-32113h",
+"t": "TOKİ 2 İlde 10 Bin 387 TL Taksitle Konut Satacak: Başvurular 14 Aralık'ta Başlıyor"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://memur365.com/ekonomi/jpmorgandan-2027-asgari-ucret-tahmini-8-bin-422-tl-zam-bekleniyor-32110h",
+"t": "JPMorgan'dan 2027 Asgari Ücret Tahmini: 8 Bin 422 TL Zam Bekleniyor"
 }
 ],
 "url": "https://memur365.com"
@@ -1462,6 +1683,14 @@
 {
 "ilk": "2026-12-10",
 "t": "ABD borsaları, teknoloji ve yazılım hisselerindeki toparlanmayla günü yükselişle tamamladı. Çin'de TÜFE yıllık %0,6 artışla beklentiye paralel gerçekleşirken, ÜFE %5,3 ile tahminleri aştı ancak önceki aya göre yavaşladı. Veriler iç talepte güçlü bir ..."
+},
+{
+"ilk": "2026-12-11",
+"t": "Son güncelleme: 20261210"
+},
+{
+"ilk": "2026-12-11",
+"t": "Fed beklentilere paralel şekilde politika faiz oranını 25 baz puan artışla %4,25’e yükseltti. Büyüme ve enflasyon tahminlerini yukarı yönde revize eden Fed 2027 yılı için faiz değişikliği öngörmeyen önceki tahminini, 50bp faiz artışına işaret edecek ..."
 }
 ],
 "url": "https://www.oyakyatirim.com.tr/"
@@ -1481,6 +1710,14 @@
 {
 "ilk": "2026-12-10",
 "t": "Son Güncelleme: 09.12.2026 17:02"
+},
+{
+"ilk": "2026-12-11",
+"t": "Yayın Tarihi: 10.12.2026 18:09"
+},
+{
+"ilk": "2026-12-11",
+"t": "Yayın Tarihi: 10.12.2026 15:19"
 }
 ],
 "url": "https://www.paribu.com/blog/haberler/"
@@ -1489,98 +1726,6 @@
 "ad": "Paribu Yatırım Menkul Değerler",
 "alan": "yatirim",
 "satirlar": [
-{
-"ilk": "2026-12-08",
-"t": "$81,09 +%2,75"
-},
-{
-"ilk": "2026-12-08",
-"t": "₺310,50 -%2,13"
-},
-{
-"ilk": "2026-12-08",
-"t": "₺35,79 +%4,46"
-},
-{
-"ilk": "2026-12-08",
-"t": "₺30,00 +%8,97"
-},
-{
-"ilk": "2026-12-08",
-"t": "₺4,16 -%1,18"
-},
-{
-"ilk": "2026-12-08",
-"t": "₺46,48 %0,00"
-},
-{
-"ilk": "2026-12-08",
-"t": "₺1,63 -%2,27"
-},
-{
-"ilk": "2026-12-08",
-"t": "₺3,15 +%103,89"
-},
-{
-"ilk": "2026-12-08",
-"t": "₺2,76 +%91,78"
-},
-{
-"ilk": "2026-12-08",
-"t": "₺5,61 +%35,04"
-},
-{
-"ilk": "2026-12-08",
-"t": "₺0,3573 +%17,61"
-},
-{
-"ilk": "2026-12-08",
-"t": "₺2,08 +%12,43"
-},
-{
-"ilk": "2026-12-08",
-"t": "₺67,15 +%11,78"
-},
-{
-"ilk": "2026-12-09",
-"t": "₺3,50 +%17,05"
-},
-{
-"ilk": "2026-12-09",
-"t": "₺2,34 -%23,02"
-},
-{
-"ilk": "2026-12-09",
-"t": "$444,61 -%0,92"
-},
-{
-"ilk": "2026-12-09",
-"t": "₺12,16 +%9,95"
-},
-{
-"ilk": "2026-12-09",
-"t": "$77,84 +%0,71"
-},
-{
-"ilk": "2026-12-09",
-"t": "$4,17 +%0,85"
-},
-{
-"ilk": "2026-12-09",
-"t": "$1,09 +%0,01"
-},
-{
-"ilk": "2026-12-09",
-"t": "$1,32 -%0,42"
-},
-{
-"ilk": "2026-12-09",
-"t": "$0,3002 -%7,45"
-},
-{
-"ilk": "2026-12-09",
-"t": "₺331,75 -%0,60"
-},
 {
 "ilk": "2026-12-09",
 "t": "$99,94 +%5,75"
@@ -1729,6 +1874,100 @@
 {
 "ilk": "2026-12-10",
 "t": "₺5,716 +%13,12"
+},
+{
+"ilk": "2026-12-11",
+"t": "₺3,61 +%10,73"
+},
+{
+"ilk": "2026-12-11",
+"t": "₺12,20 +%22,00"
+},
+{
+"ilk": "2026-12-11",
+"t": "$442,65 -%1,95"
+},
+{
+"ilk": "2026-12-11",
+"t": "₺12,04 -%9,95"
+},
+{
+"ilk": "2026-12-11",
+"t": "$127,41 +%24,11"
+},
+{
+"ilk": "2026-12-11",
+"t": "$4,51 +%6,55"
+},
+{
+"ilk": "2026-12-11",
+"t": "$1,08 -%0,99"
+},
+{
+"ilk": "2026-12-11",
+"t": "$1,35 -%0,47"
+},
+{
+"ilk": "2026-12-11",
+"t": "$0,2943 -%2,86"
+},
+{
+"ilk": "2026-12-11",
+"t": "₺350,00 %0,00"
+},
+{
+"ilk": "2026-12-11",
+"t": "$108,56 +%18,63"
+},
+{
+"ilk": "2026-12-11",
+"t": "₺56,25 %0,00"
+},
+{
+"ilk": "2026-12-11",
+"t": "₺3,10 +%3,33"
+},
+{
+"ilk": "2026-12-11",
+"t": "₺35,00 -%2,64"
+},
+{
+"ilk": "2026-12-11",
+"t": "₺1,602 +%3,35"
+},
+{
+"ilk": "2026-12-11",
+"t": "₺4,13 -%3,72"
+},
+{
+"ilk": "2026-12-11",
+"t": "₺48,05 +%2,08"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.paribu.com/gm?overlay=news-detail&newsId=059d6ceb-a2c8-4a10-a376-e58da83de2f5",
+"t": "ABD'de enflasyon benzin fiyatlarındaki düşüşün etkisiyle %3,7'ye geriledi"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.paribu.com/gm?overlay=news-detail&newsId=d252f467-a381-4990-a53c-bf8cadfc6e95",
+"t": "TCMB, aralık ayında politika faizini %36 seviyesinde sabit tuttu"
+},
+{
+"ilk": "2026-12-11",
+"t": "₺2,18 +%31,65"
+},
+{
+"ilk": "2026-12-11",
+"t": "₺0,0000176 +%18,25"
+},
+{
+"ilk": "2026-12-11",
+"t": "₺3,729 +%12,53"
+},
+{
+"ilk": "2026-12-11",
+"t": "₺2,62 +%11,96"
 }
 ],
 "url": "https://www.paribu.com"
@@ -1756,9 +1995,24 @@
 {
 "ilk": "2026-12-10",
 "t": "Faturana Yansıtarak tek seferde yapacağınız 500 TL ve üzeri TR Karekod harcamasına anında 300 TL nakit iade!"
+},
+{
+"ilk": "2026-12-11",
+"t": "TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!"
 }
 ],
 "url": "https://paycell.com.tr/kampanyalar"
+},
+"payfour-2f34b4": {
+"ad": "Payfour",
+"alan": "fintech",
+"satirlar": [
+{
+"ilk": "2026-12-11",
+"t": "Yaptıkları kampanyaların arkasında durmuyorlar. Payfour üzerinden yapılan alışverişim görünmüyormuş kampanyaya dahil olmamış. Anca uğraştırsınlar yok fiş atacakmışım, yok sipariş numarası atacakmışım. Zaten Carrefour el değiştirdikten sonra bir şans vereyim dedim yanılmışım. Hem Carrefour hem Payfour uygulamasını siliyorum telefonumdan şimdi. Mağazalarının da önünden bile geçmem."
+}
+],
+"url": "https://apps.apple.com/tr/app/payfour/id6651841329"
 },
 "pegasus-1b44bb": {
 "ad": "Pegasus",
@@ -1770,6 +2024,18 @@
 }
 ],
 "url": "https://www.flypgs.com/sana-ozel-kampanyalar"
+},
+"picodi-03d1bd": {
+"ad": "Picodi",
+"alan": "sosyal",
+"satirlar": [
+{
+"ilk": "2026-12-11",
+"link": "https://www.picodi.com/tr/temu",
+"t": "Temu: CASHBACK %30 kadar! beklemeyin, hemen alışveriş yapın!"
+}
+],
+"url": "https://www.picodi.com/tr"
 },
 "qnb-ece013": {
 "ad": "QNB",
@@ -1784,6 +2050,21 @@
 "ilk": "2026-12-09",
 "link": "https://www.qnbcard.com.tr/kampanyalar/qnb-dijital-odeme-cozumleriyle-750-tl-indirim-firsati-43781",
 "t": "QNB Dijital Ödeme Çözümleriyle 750 TL İndirim Fırsatı!"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.qnbcard.com.tr/kampanyalar/amazonda-pesin-fiyatina-9-aya-varan-taksit-43799",
+"t": "Amazon'da peşin fiyatına 9 aya varan taksit!"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.qnbcard.com.tr/kampanyalar/kotonda-300-tl-parapuan-ve-6-taksit-43793",
+"t": "Koton'da 300 TL ParaPuan ve 6 taksit!"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.qnbcard.com.tr/kampanyalar/jackandjones-magazalarinda-pesin-fiyatina-6-taksit-43523",
+"t": "JACK&JONES Mağazalarında Peşin Fiyatına 6 Taksit!"
 }
 ],
 "url": "https://www.qnbcard.com.tr/kampanyalar"
@@ -1825,6 +2106,24 @@
 {
 "ilk": "2026-12-10",
 "t": "* 15 dakika gecikmelidir. 10.12.2026 00:00:00"
+},
+{
+"ilk": "2026-12-11",
+"t": "* 15 dakika gecikmelidir. 10.12.2026 18:10:11"
+},
+{
+"ilk": "2026-12-11",
+"t": "* 15 dakika gecikmelidir. 11.12.2026 00:00:00"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.qnbinvest.com.tr/investodak/qnbarastirma/tcmb-aralik-ayi-faiz-kararini-acikladi-politika-faizi-36da-sabit-tutuldu",
+"t": "TCMB Aralık Ayı Faiz Kararını Açıkladı: Politika Faizi %36'da Sabit Tutuldu"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.qnbinvest.com.tr/investodak/qnbarastirma/tcmb-aralik-ayi-faiz-kararini-acikladi-politika-faizi-36da-sabit-tutuldu",
+"t": "TCMB, Aralık 2026 toplantısında politika faizini %36 seviyesinde sabit tuttu. Faiz kararı ve PPK karar metninde öne çıkan değişiklikler."
 }
 ],
 "url": "https://www.qnbinvest.com.tr/tr-TR"
@@ -1909,6 +2208,36 @@
 "ilk": "2026-12-10",
 "link": "https://www.r10.net/acik-artirma-ile-satilan-domainler/4948770-yazilim-site-1-tl-den-acik-artirma-24-saat.html",
 "t": "Yazilim.site | 1 TL'den..."
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.r10.net/facebook/4634691-10000-tl-limitli-facebook-meta-reklam-hesaplari.html",
+"t": "10000 tl limitli..."
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.r10.net/acik-artirma-ilanlari/4949679-500tl-den-gidiyor-versace-eros-edt-100-ml-erkek-parfum.html",
+"t": "500TL'den GİDİYOR! ✅..."
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.r10.net/makale-alimi-satisi-icerik-yazarlari/2521638-60-1-sayfa-garantili-100-seo-uyumlu-makale-hizmeti-20-ekstra-makale-hediye.html",
+"t": "🎯%60 1. Sayfa Garantili..."
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.r10.net/com-net/4949625-hediyegelsin-com-online-hediye-alisveris-platformu-icin-guclu-marka-domain.html",
+"t": "hediyegelsin.com |..."
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.r10.net/domain-portfoy/4949586-uygunhediye-com-e-ticaret-ve-hediye-sektorune-uygun-jenerik-com-domain.html",
+"t": "uygunhediye.com —..."
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.r10.net/wordpress-eklentileri/4949604-sadece-1500tl-wordpress-icerik-cekme-botu-metin-resim-video-kazima.html",
+"t": "sadece 1500TL wordpress..."
 }
 ],
 "url": "https://www.r10.net"
@@ -1993,6 +2322,26 @@
 "ilk": "2026-12-10",
 "link": "https://www.tamindir.com/firsatlar/#deal-162",
 "t": "Google AI Gemini Pro — %98 indirim, 13 saat kaldı, ₺372"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.tamindir.com/firsatlar/#deal-83",
+"t": "Windows 11 Pro — %97 indirim, 11 gün kaldı, ₺319"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.tamindir.com/firsatlar/#deal-4",
+"t": "Adobe Creative Cloud Pro — %45 indirim, 12 gün kaldı, ₺901"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.tamindir.com/firsatlar/#deal-5",
+"t": "Duolingo Super (12 Ay) — %85 indirim, 1 gün kaldı, ₺417"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.tamindir.com/haber/a101-beyaz-esyalar-satiliyor_113330/",
+"t": "A101'de Beyaz Eşyalar Satılıyor! 15.499 TL'lik Buzdolabı ve Dahası"
 }
 ],
 "url": "https://www.tamindir.com/haber/kasim-indirimleri-2026_112712/"
@@ -2337,6 +2686,17 @@
 ],
 "url": "https://www.technopat.net/sosyal"
 },
+"teklifimgelsin-1d25da": {
+"ad": "Teklifimgelsin",
+"alan": "sosyal",
+"satirlar": [
+{
+"ilk": "2026-12-11",
+"t": "Avantajlı Mevduat Faiz Oranları Odealı ol, %43'e varan mevduat faiz oranları ve sana özel avantajlardan doyasıya faydalan!"
+}
+],
+"url": "https://www.teklifimgelsin.com"
+},
 "turkcell-pasaj-6fa9b6": {
 "ad": "Turkcell / Pasaj",
 "alan": "alisveris",
@@ -2424,6 +2784,41 @@
 "ilk": "2026-12-08",
 "link": "https://www.vakifkart.com.tr/kampanyalar/troy-ile-pttavmcomdan-alisverislerinize-1000-tl-indirim-41353",
 "t": "TROY ile PTTAVM.com’dan alışverişlerinize 1.000 TL indirim!"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.vakifkart.com.tr/kampanyalar/viraviracoda-10-indirim-ayricaligi-41357",
+"t": "viravira.co'da %10 indirim ayrıcalığı!"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.vakifkart.com.tr/kampanyalar/kanyon-avmden-10000-tl-ve-uzeri-alisverisinize-1300-tl-worldpuan-41354",
+"t": "Kanyon AVM'den 10.000 TL ve üzeri alışverişinize 1.300 TL Worldpuan!"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.vakifkart.com.tr/kampanyalar/restoran-harcamalarinizda-20ye-varan-indirim-41269",
+"t": "Restoran harcamalarınızda %20'ye varan indirim!"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.vakifkart.com.tr/kampanyalar/troy-ile-getirden-alisverisinde-500-tlye-varan-indirim-41228",
+"t": "TROY ile Getir'den alışverişinde 500 TL'ye varan indirim!"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.vakifkart.com.tr/kampanyalar/secili-e-ticaret-alisverislerinize-600-tl-worldpuan-41296",
+"t": "Seçili e-ticaret alışverişlerinize 600 TL Worldpuan!"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.vakifkart.com.tr/kampanyalar/elektrikli-sarj-istasyonlarindan-harcamalariniza-20-indirim-41255",
+"t": "Elektrikli şarj istasyonlarından harcamalarınıza %20 indirim!"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.vakifkart.com.tr/kampanyalar/otomotiv-lastik-yedek-parca-ve-arac-bakim-harcamaniza-750-tl-worldpuan-41298",
+"t": "Otomotiv lastik, yedek parça ve araç bakım harcamanıza 750 TL Worldpuan!"
 }
 ],
 "url": "https://www.vakifkart.com.tr/kampanyalar"
@@ -2491,6 +2886,10 @@
 "ilk": "2026-12-08",
 "link": "https://www.youthall.com/tr/normholding/digiconnect-online-gelisim-programi-2027-kis-donemi_67/",
 "t": "Yarım asrı aşan köklü geçmişimizden aldığımız güçle, 3.800 çalışma arkadaşımız, 25 şirketimiz, 24…"
+},
+{
+"ilk": "2026-12-11",
+"t": "Youthall'dan 1 ay Premium'un hediye! App'i indir, görevleri tamamla, premium ayrıcalıklarını yakala! Artık her anında seninle. Hemen yükle."
 }
 ],
 "url": "https://www.youthall.com"
@@ -2527,6 +2926,15 @@
 "ilk": "2026-12-10",
 "link": "https://www.zubizu.com/kampanyalar/royal-canin-de-30-hediye",
 "t": "Royal Canin kedi ve köpek mamalarında geçerli %30 hediye kodunu al, online siparişinizi hemen ver!"
+},
+{
+"ilk": "2026-12-11",
+"t": "Toplam 147 kampanya"
+},
+{
+"ilk": "2026-12-11",
+"link": "https://www.zubizu.com/kampanyalar/zsa-zsa-zsu-da-ekstra-10-daha-az-ode",
+"t": "ZSA ZSA ZSU'DA EKSTRA %10 DAHA AZ ÖDE"
 }
 ],
 "url": "https://www.zubizu.com/kampanyalar"
