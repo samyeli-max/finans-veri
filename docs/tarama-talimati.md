@@ -13,7 +13,7 @@ Aşağıdaki eski talimat, alan/etiket/biçim kuralları için başvuru olarak d
 
 # Kampanya tarama talimatı (zamanlanmış görevler için)
 
-Bu dosya, kullanıcının (İbrahim Samet Gündüz) Finans uygulamasını besleyen zamanlanmış tarama görevlerinin ortak talimatıdır. Her görev kendine verilen **ALAN** için bu adımları uygular. Görev sırasında kimse soru cevaplamaz; belirsizlikte makul varsayım yap ve kayda not düş. Tüm metinler Türkçe.
+Bu dosya, kullanıcının Finans uygulamasını besleyen zamanlanmış tarama görevlerinin ortak talimatıdır. Her görev kendine verilen **ALAN** için bu adımları uygular. Görev sırasında kimse soru cevaplamaz; belirsizlikte makul varsayım yap ve kayda not düş. Tüm metinler Türkçe.
 
 Amaç: Türkiye'de geçerli, kullanıcının yararlanabileceği **tüm** kampanya ve ek gelir fırsatlarını kaçırmadan yakalamak. Az ama emin olmak yerine **kapsamlı + doğru etiketli** olmak esastır: teyit edilemeyen ama makul fırsat da eklenir, `teyitsiz: true` işaretlenir.
 
