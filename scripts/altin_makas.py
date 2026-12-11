@@ -13,6 +13,8 @@ URL = 'https://altin.doviz.com/gram-altin'
 TR = timezone(timedelta(hours=3))
 OUT = 'piyasa/altin_makas.json'
 # Katılım bankaları (faizsiz). Bilinmeyen kurum katılım sayılmaz.
+# Banka hesabındaki altın buralarda bozulamaz: fiziki altın piyasası / kuyumcu fiyatı
+FIZIKI = ('kapalıçarşı', 'kapalicarsi', 'harem', 'altınkaynak', 'altinkaynak', 'serbest piyasa', 'kuyumcu')
 KATILIM = ('katılım', 'katilim', 'kuveyt türk', 'kuveyt turk', 'albaraka', 'türkiye finans', 'turkiye finans', 'hayat finans')
 
 
@@ -70,7 +72,8 @@ def ayikla(html):
             if not ad or not al or not sa or sa < al or al < 100: continue  # gram fiyatı değil ya da bozuk satır
             m = round(sa - al, 2)
             out.append({'kurum': ad, 'alis': al, 'satis': sa, 'makas': m, 'makasYuzde': round(m / sa * 100, 2),
-                        'katilim': any(k in ad.lower() for k in KATILIM)})
+                        'katilim': any(k in ad.lower() for k in KATILIM),
+                        'fiziki': any(k in ad.lower() for k in FIZIKI)})
         if len(out) >= 5:
             out.sort(key=lambda x: (x['makasYuzde'], -x['alis']))
             return out
