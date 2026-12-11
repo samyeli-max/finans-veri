@@ -15,3 +15,7 @@ Birleştirme kuralları (scripts/birlestir.py): biten kampanyalar ve 21 günden 
 - Ayarlar (Settings → Secrets and variables → Actions): Secret `TELEGRAM_TOKEN`, `TELEGRAM_CHAT_ID`, `TAKIP` (ör. `THYAO, PGSUS, ASELS` ya da `KATILIM`, `KATILIM30`, `ARINDIRMASIZ` gibi grup adları); isteğe bağlı Variable `DIGER=0` takip listesi dışındaki öneri değişimlerini kapatır.
 - Takip listesi ve mesaj metni loglara ve depoya yazılmaz (depo herkese açık). Rapor özetleri depoya yazılmaz.
 - Deneme: Actions → "Telegram deneme mesajı" → Run workflow.
+
+## Altın makası
+
+`piyasa/altin_makas.json`: kurumlara göre gram altın alış/satış fiyatı ve makas (satış − alış, satışa oranı %). `scripts/altin_makas.py` doviz.com'daki banka kurları tablosundan okur; piyasa işinde 2 saatte bir çalışır. Tablo okunamazsa eski dosya kalır. Liste en dar makastan geniş olana sıralıdır; `katilim` alanı katılım bankalarını işaretler.
