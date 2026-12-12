@@ -18,7 +18,7 @@ BEKLENEN = {
     'piyasa/fonlar.json': ('guncelleme', 6, 'TEFAS fon fiyatları'),
     'piyasa/altin_makas.json': ('guncelleme', 2, 'kurumlara göre altın'),
     'halkaarz/liste.json': ('guncelleme', 2, 'halka arz listesi'),
-    'hedef/tum.json': ('guncelleme', 6, 'hedef fiyatlar'),
+    'hedef/tum.enc.json': ('guncelleme', 6, 'hedef fiyatlar (şifreli)'),
     'rapor/liste.json': ('guncelleme', 2, 'aracı kurum raporları'),
     'degisim/olaylar.json': ('guncelleme', 6, 'hedef/rapor değişimleri'),
     'katilim/endeks.json': ('guncelleme', 6, 'katılım endeksi üyeleri'),

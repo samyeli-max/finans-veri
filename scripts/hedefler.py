@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """hedeffiyat.com.tr'deki TÜM hisselerin aracı kurum hedef fiyatları + Yahoo'dan gecikmeli kapanış.
-Çıktı: hedef/tum.json. Yalnız sayılar, kurum adları, tarihler ve bağlantılar yazılır (rapor metni/PDF yok).
+Çıktı: hedef/tum.enc.json (şifreli; bkz. hedef_sifre.py). Yalnız sayılar, kurum adları, tarihler ve bağlantılar yazılır (rapor metni/PDF yok).
 Siteye nazik: tek bağlantı, istekler arası bekleme, gzip."""
 import gzip, json, os, re, sys, time, urllib.request, html as H
 from datetime import datetime, timezone, timedelta
@@ -87,8 +87,8 @@ def main():
         print('çok az sonuç, dosya yazılmadı', file=sys.stderr); sys.exit(1)
     tr = datetime.now(timezone(timedelta(hours=3)))
     doc = {'guncelleme': tr.strftime('%Y-%m-%dT%H:%M'), 'kaynak': 'hedeffiyat.com.tr (hedefler), Yahoo Finance (gecikmeli kapanış)', 'hisseSayisi': len(out), 'hata': fail, 'hisseler': out}
-    os.makedirs('hedef', exist_ok=True)
-    open('hedef/tum.json', 'w', encoding='utf8').write(json.dumps(doc, ensure_ascii=False, separators=(',', ':')))
+    from hedef_sifre import yaz
+    yaz(doc)
     print('yazıldı', len(out), 'hata', fail, f'{time.time()-t0:.0f}s')
 
 if __name__ == '__main__':
