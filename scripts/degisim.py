@@ -2,13 +2,14 @@
 """Hedef fiyat ve rapor listesindeki DEĞİŞİMLERİ bulur, degisim/olaylar.json'a yazar, Telegram'a uyarı yollar.
 
 Kullanım (iş akışında, veri betiğinden sonra, commit'ten önce):
-  python3 scripts/degisim.py hedef   -> hedef/tum.json'u bir önceki commit'teki haliyle karşılaştırır
+  python3 scripts/degisim.py hedef   -> hedef listesini (şifreli hedef/tum.enc.json) bir önceki commit'teki haliyle karşılaştırır
   python3 scripts/degisim.py rapor   -> rapor/liste.json'u bir önceki commit'teki haliyle karşılaştırır
   python3 scripts/degisim.py test    -> Telegram'a deneme mesajı yollar
 
 Ortam değişkenleri (GitHub → Settings → Secrets and variables → Actions):
   TELEGRAM_TOKEN   (Secret)   BotFather'ın verdiği bot şifresi
   TELEGRAM_CHAT_ID (Secret)   mesajın gideceği sohbet numarası
+  HEDEF_ANAHTAR    (Secret)   hedef listesini şifreleyen anahtar (bkz. hedef_sifre.py)
   TAKIP            (Secret)   takip ettiğin hisse kodları, virgül ya da boşlukla: "THYAO, PGSUS, ASELS"
                               ya da grup: KATILIM (Katılım Tüm), KATILIM100, KATILIM50, KATILIM30, ARINDIRMASIZ; karışık da olur
   DIGER            (Variable, isteğe bağlı) "0" yazarsan takip listesi dışındaki öneri değişimleri gelmez
@@ -173,7 +174,9 @@ def main():
         ok = gonder(f'✅ finans-veri uyarı botu çalışıyor.\nTakip listende {n} hisse var.' + ('' if n else '\nTAKIP ayarı boş: GitHub Secrets\'a TAKIP ekle.'))
         sys.exit(0 if ok else 1)
     if mod == 'hedef':
-        olaylar = hedef_olaylari(eski('hedef/tum.json'), json.load(open('hedef/tum.json', encoding='utf8')))
+        from hedef_sifre import DOSYA, YEREL, coz
+        onceki = coz(eski(DOSYA)) or eski('hedef/tum.json')  # şifreye geçişteki ilk çalışmada eski açık dosya
+        olaylar = hedef_olaylari(onceki, json.load(open(YEREL, encoding='utf8')))
     elif mod == 'rapor':
         olaylar = rapor_olaylari(eski('rapor/liste.json'), json.load(open('rapor/liste.json', encoding='utf8')))
     else:
