@@ -53,7 +53,10 @@ def coz(enc, key=None):
 
 def yaz(doc):
     """Açık hali yalnız iş akışı içinde (.yerel/), şifreli hali depoya."""
-    enc = sifrele(doc)
+    key = anahtar()
+    # İki deponun parolası aynı mı diye karşılaştırmak için kısa iz (anahtarı vermez)
+    print('hedef anahtarı izi:', hashlib.sha256(b'finans-hedef-iz|' + key).hexdigest()[:8])
+    enc = sifrele(doc, key)
     os.makedirs('.yerel', exist_ok=True)
     os.makedirs('hedef', exist_ok=True)
     open(YEREL, 'w', encoding='utf8').write(json.dumps(doc, ensure_ascii=False, separators=(',', ':')))
