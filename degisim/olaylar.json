@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-11T21:41",
+"guncelleme": "2026-12-13T13:48",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -1509,6 +1509,17 @@
 "tarih": "2026-12-11",
 "link": "https://hedeffiyat.com.tr/rapor/aksam-teknik-analiz-bulteni-44241",
 "zaman": "2026-12-11T21:41"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Wells Fargo",
+"baslik": "Ekonomide Önümüzdeki Hafta",
+"tur": "Strateji",
+"tarih": "2026-12-12",
+"link": "https://hedeffiyat.com.tr/rapor/ekonomide-onumuzdeki-hafta-44245",
+"zaman": "2026-12-13T13:48"
 }
 ]
 }
