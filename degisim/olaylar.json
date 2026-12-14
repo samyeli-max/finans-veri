@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-14T20:35",
+"guncelleme": "2026-12-14T21:46",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -2973,6 +2973,28 @@
 "ortalama": 47.9,
 "link": "https://hedeffiyat.com.tr/hedef-fiyat/ykbnk-yapi-ve-kredi-bankasi-a.s.-hedef-fiyat-12274",
 "zaman": "2026-12-14T20:35"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Açığa Satış Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/aciga-satis-raporu-44372",
+"zaman": "2026-12-14T21:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İş Yatırım Menkul Değerler",
+"baslik": "İş Varant Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/is-varant-raporu-44371",
+"zaman": "2026-12-14T21:46"
 }
 ]
 }
