@@ -3215,6 +3215,24 @@
    "etiketler": [
     "eglence"
    ]
+  },
+  {
+   "kurum": "YouTube",
+   "kampanya": "YouTube Premium Öğrenci planı: indirimli aylık ücret, yeni üyeye 1 ay ücretsiz",
+   "tur": "indirim",
+   "fayda": "Öğrenci fiyatı + 1 ay ücretsiz deneme",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Akredite yükseköğretim kurumunda aktif öğrenci; SheerID doğrulaması, her 12 ayda yenilenir, en fazla 4 yıl. Kaynak: youthall.com, resmi sayfadan teyit edilemedi",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.youthall.com/tr/ayricaliklar/youtube-youtube-premium-ogrenci-plani-1/",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "abonelik",
+    "youtube"
+   ]
   }
  ]
 }

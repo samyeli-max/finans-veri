@@ -1195,31 +1195,6 @@
 },
 {
 "kurum": "Paycell",
-"kampanya": "Paycell Kart'la uygulama mağazası (store) harcamasına 100 TL nakit iade",
-"tur": "cashback",
-"fayda": "100 TL nakit iade",
-"baslangic": null,
-"bitis": "2026-12-15",
-"kosul": "Paycell Kart (ön ödemeli) ile App Store/Google Play gibi store harcaması; alt limit liste sayfasında yok.",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.paycell.com.tr/kampanyalar/paycell-kartla-store-harcamana-100-tl-nakit-iade",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"abonelik",
-"eglence"
-],
-"id": "e94e3b5218",
-"uygunlukMetni": "Uygun",
-"alan": "fintech",
-"ka": [
-"paycell"
-],
-"eklenme": "2026-12-03"
-},
-{
-"kurum": "Paycell",
 "kampanya": "Paycell Sticker Kart harcamalarına %20, 300 TL'ye kadar nakit iade",
 "tur": "cashback",
 "fayda": "%20 nakit iade, en fazla 300 TL",
@@ -1666,6 +1641,34 @@
 ],
 "id": "9b5df0dc33",
 "uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"akbank",
+"akbank axess",
+"axess",
+"wings"
+],
+"eklenme": "2026-12-14"
+},
+{
+"kurum": "Akbank",
+"kampanya": "Mobilin Akbanklısı'na Migros'ta 75 TL dijital alışveriş kodu",
+"tur": "indirim",
+"fayda": "75 TL indirim kodu",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Akbank Mobil'den Mobilin Akbanklısı'na katıl, kodu al (seviye şartı olabilir); online alışverişte tutarın %75'ine kadar kodla, kalanı banka/kredi kartıyla; tekel, altın, GSM hariç; kontenjanlı",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-ile-migros-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market",
+"migros"
+],
+"id": "8bdb543634",
+"uygunlukMetni": "Uygun",
 "alan": "bankalar",
 "ka": [
 "akbank",
@@ -3671,27 +3674,6 @@
 },
 {
 "kurum": "Hayat Pay",
-"kampanya": "Yeni kullanıcıya 500 TL IBAN yüklemesine 500 hayatpara",
-"tur": "puan",
-"fayda": "IBAN ile tek seferde ilk 500 TL+ yüklemeye 500 hayatpara (TL karşılığı sayfada yok)",
-"baslangic": "2026-12-01",
-"bitis": "2026-12-31",
-"kosul": "IBAN ile Hayat Pay cüzdanına tek seferde 500 TL ve üzeri yükleme (30.11.2026 23:59'a kadar); ilk 10.000 kişi; sayfada '01.09.2026'dan itibaren kaydolan kullanıcılar' ifadesi var (yeni üye şartı mı kayıt tarihi tavanı mı belirsiz); 'TL yükle hayatpara kazan' ve doğum günü kampanyasından yararlananlar katılamaz; Standart/Gold hesapta aylık cüzdan limiti 5.500 TL (dolunca hediye aktarılamaz). Aralık dönemi: 1 Ekim 2026 ve sonrası Hayat Pay'e kayıt olanlar; IBAN ile tek seferde ilk 500 TL+ yükleme; kişi başı en fazla 500 hayatpara; ilk 10.000 kişi; Doğum günü ve 'TL yükle' kampanyası kullanıcıları hariç; Standart/Gold aylık cüzdan limiti 5.500 TL; 01.12.2026'da resmi sayfadan yeniden okundu",
-"teyitsiz": false,
-"uygunluk": "yeni-musteri",
-"link": "https://hayatpay.com.tr/kampanya/500-tl-yukle-500-hayatpara-kazan",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "ebdd2d4117",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "fintech",
-"ka": [
-"hayat pay"
-],
-"eklenme": "2026-12-01"
-},
-{
-"kurum": "Hayat Pay",
 "kampanya": "Harcamanın yarısı kadar hayatpara kazan",
 "tur": "puan",
 "fayda": "Harcamanın yarısı kadar hayatpara; toplam Standart/Gold 250, Premium 2.500 hayatpara (TL karşılığı sayfada yok)",
@@ -4036,6 +4018,60 @@
 "maximum mobil"
 ],
 "eklenme": "2026-12-03"
+},
+{
+"kurum": "İş Bankası",
+"kampanya": "Yeni Yıl Coşkusu: kitap, oyuncak, sinema-tiyatro-konser harcamalarında 1.500 TL'ye 100 TL, toplam 250 TL MaxiPuan (Bankamatik dahil)",
+"tur": "puan",
+"fayda": "Her 1.500 TL+ harcamaya 100 TL (+25 TL temassız/Karekod), toplam 250 TL MaxiPuan",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Maximum Mobil/İşCep > Kampanyalar > KATIL; kitap-kırtasiye, oyuncak, oyun/eğlence merkezi, tiyatro, konser, sinema bileti sektöründeki Maximum işyerleri; Bankamatik (banka kartı), Maximum, Maximiles, Privia geçerli; ticari ve aidatsız kartlar hariç; puan Ocak 2027'de yüklenir, 28.02.2027'ye kadar kullanılır",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.isbank.com.tr/kampanyalar/yeni-yil-coskusu-maximumda",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"egitim",
+"eglence"
+],
+"id": "b161cb5461",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"is bankasi",
+"is bankasi maximum",
+"iscep",
+"maximum",
+"maximum mobil"
+],
+"eklenme": "2026-12-14"
+},
+{
+"kurum": "İş Bankası",
+"kampanya": "İşCep'ten ilk kez müşteri olana 55.000 TL'ye varan faizsiz taksitli nakit avans ve ek hesap (Aralık)",
+"tur": "faizsiz kredi",
+"fayda": "3 ay vadeli 25.000 TL'ye varan %0 taksitli nakit avans + 1 ay vadeli 30.000 TL'ye varan faizsiz ek hesap",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "1–31 Aralık 2026'da İşCep'ten ilk kez müşteri olmak; taksitli nakit avans için kredi kartı onayı gerekir; BSMV/KKDF gibi masraflar olabilir. Kaynak: gazetebirlik.com derlemesi, resmi sayfadan teyit edilemedi",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.gazetebirlik.com/ekonomi/faizsiz-kredi-veren-bankalar-aralik-2026-sifir-faizli-nakit-avans-firsatlari/1127595",
+"oneCikan": false,
+"kaynak": "derleme",
+"id": "0f960c2534",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"is bankasi",
+"is bankasi maximum",
+"iscep",
+"maximum",
+"maximum mobil"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "İş Bankası",
@@ -6036,6 +6072,31 @@
 "eklenme": "2026-12-14"
 },
 {
+"kurum": "TEB",
+"kampanya": "Restoran ve fast food: TEB banka kartıyla 1.500 TL'lik harcamaya 125 TL iade, Aralık'ta toplam 625 TL",
+"tur": "cashback",
+"fayda": "Her 1.500 TL+ restoran/fast food harcamasına 125 TL, toplam 625 TL",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "TEB/CEPTETEB bireysel banka kartı; CEPTETEB Mobil'de Hemen Katıl ya da RESTORANINDIRIM yazıp 4616'ya SMS; katılımdan önceki harcamalar sayılmaz; ödül 8 Ocak 2027. Kaynak: haberdijital.com.tr, resmi sayfadan (teb.com.tr/sizin-icin/debit-restoran-iade) teyit edilemedi",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://haberdijital.com.tr/teb-restoran-kampanyasiyla-625-tl-nakit-iade-firsati/",
+"oneCikan": false,
+"kaynak": "haber",
+"etiketler": [
+"yeme"
+],
+"id": "061a260041",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"cepteteb",
+"teb"
+],
+"eklenme": "2026-12-14"
+},
+{
 "kurum": "TEB / CEPTETEB",
 "kampanya": "%0 faizli kredi",
 "tur": "faizsiz kredi",
@@ -7176,6 +7237,33 @@
 "eklenme": "2026-12-14"
 },
 {
+"kurum": "Yapı Kredi",
+"kampanya": "World ile D&R'da 1.500 TL ve üzeri alışverişe 335 TL D&R Puan (banka kartı da geçerli)",
+"tur": "puan",
+"fayda": "1.500 TL+ tek alışverişe 335 TL D&R Puan (1 kez)",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "World Mobil > Kampanyalar > Katıl; Yapı Kredi banka kartı ya da bireysel kredi kartı; ödeme Yapı Kredi World POS'tan geçmeli; puan 7 Ocak 2027'ye kadar yüklenir",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.dr.com.tr/ykb-aralikkampanylari",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"egitim",
+"eticaret"
+],
+"id": "2e2566473d",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"world",
+"worldcard",
+"yapi kredi"
+],
+"eklenme": "2026-12-14"
+},
+{
 "kurum": "Yapı Kredi / Worldcard",
 "kampanya": "Silver Mastercard yurt dışı otelde %10",
 "tur": "indirim",
@@ -7642,6 +7730,31 @@
 "maximum mobil"
 ],
 "eklenme": "2026-12-14"
+},
+{
+"kurum": "Paycell",
+"kampanya": "Paycell Kart'la uygulama mağazası (store) harcamasına 100 TL nakit iade",
+"tur": "cashback",
+"fayda": "100 TL nakit iade",
+"baslangic": null,
+"bitis": "2027-01-03",
+"kosul": "Paycell resmi kampanya listesinde son katılım 3 Ocak 2027 (14.12.2026 kontrolü); Paycell Kart ile App Store/Google Play harcaması",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.paycell.com.tr/kampanyalar/paycell-kartla-store-harcamana-100-tl-nakit-iade",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"eglence"
+],
+"id": "e94e3b5218",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"paycell"
+],
+"eklenme": "2026-12-03"
 },
 {
 "kurum": "ETS Tur",
@@ -14464,6 +14577,31 @@
 "yougov"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "YouTube",
+"kampanya": "YouTube Premium Öğrenci planı: indirimli aylık ücret, yeni üyeye 1 ay ücretsiz",
+"tur": "indirim",
+"fayda": "Öğrenci fiyatı + 1 ay ücretsiz deneme",
+"baslangic": null,
+"bitis": null,
+"kosul": "Akredite yükseköğretim kurumunda aktif öğrenci; SheerID doğrulaması, her 12 ayda yenilenir, en fazla 4 yıl. Kaynak: youthall.com, resmi sayfadan teyit edilemedi",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.youthall.com/tr/ayricaliklar/youtube-youtube-premium-ogrenci-plani-1/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik",
+"youtube"
+],
+"id": "39c0817b4b",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"youtube"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "YouTube",

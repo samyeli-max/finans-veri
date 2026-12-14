@@ -3310,7 +3310,7 @@
   },
   {
    "kurum": "TEB",
-   "kampanya": "TEB banka kartıyla restoran harcamalarında her 1.500 TL'ye 125 TL, toplam 625 TL iade (Aralık)",
+   "kampanya": "Restoran ve fast food: TEB banka kartıyla 1.500 TL'lik harcamaya 125 TL iade, Aralık'ta toplam 625 TL",
    "tur": "cashback",
    "fayda": "Her 1.500 TL+ restoran/fast food harcamasına 125 TL, toplam 625 TL",
    "baslangic": "2026-12-01",
@@ -3341,6 +3341,74 @@
    "etiketler": [
     "market"
    ]
+  },
+  {
+   "kurum": "İş Bankası",
+   "kampanya": "Yeni Yıl Coşkusu: kitap, oyuncak, sinema-tiyatro-konser harcamalarında 1.500 TL'ye 100 TL, toplam 250 TL MaxiPuan (Bankamatik dahil)",
+   "tur": "puan",
+   "fayda": "Her 1.500 TL+ harcamaya 100 TL (+25 TL temassız/Karekod), toplam 250 TL MaxiPuan",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Maximum Mobil/İşCep > Kampanyalar > KATIL; kitap-kırtasiye, oyuncak, oyun/eğlence merkezi, tiyatro, konser, sinema bileti sektöründeki Maximum işyerleri; Bankamatik (banka kartı), Maximum, Maximiles, Privia geçerli; ticari ve aidatsız kartlar hariç; puan Ocak 2027'de yüklenir, 28.02.2027'ye kadar kullanılır",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.isbank.com.tr/kampanyalar/yeni-yil-coskusu-maximumda",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "egitim",
+    "eglence"
+   ]
+  },
+  {
+   "kurum": "Yapı Kredi",
+   "kampanya": "World ile D&R'da 1.500 TL ve üzeri alışverişe 335 TL D&R Puan (banka kartı da geçerli)",
+   "tur": "puan",
+   "fayda": "1.500 TL+ tek alışverişe 335 TL D&R Puan (1 kez)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "World Mobil > Kampanyalar > Katıl; Yapı Kredi banka kartı ya da bireysel kredi kartı; ödeme Yapı Kredi World POS'tan geçmeli; puan 7 Ocak 2027'ye kadar yüklenir",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.dr.com.tr/ykb-aralikkampanylari",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "egitim"
+   ]
+  },
+  {
+   "kurum": "Akbank",
+   "kampanya": "Mobilin Akbanklısı'na Migros'ta 75 TL dijital alışveriş kodu",
+   "tur": "indirim",
+   "fayda": "75 TL indirim kodu",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Akbank Mobil'den Mobilin Akbanklısı'na katıl, kodu al (seviye şartı olabilir); online alışverişte tutarın %75'ine kadar kodla, kalanı banka/kredi kartıyla; tekel, altın, GSM hariç; kontenjanlı",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-ile-migros-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "migros"
+   ]
+  },
+  {
+   "kurum": "İş Bankası",
+   "kampanya": "İşCep'ten ilk kez müşteri olana 55.000 TL'ye varan faizsiz taksitli nakit avans ve ek hesap (Aralık)",
+   "tur": "faizsiz kredi",
+   "fayda": "3 ay vadeli 25.000 TL'ye varan %0 taksitli nakit avans + 1 ay vadeli 30.000 TL'ye varan faizsiz ek hesap",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "1–31 Aralık 2026'da İşCep'ten ilk kez müşteri olmak; taksitli nakit avans için kredi kartı onayı gerekir; BSMV/KKDF gibi masraflar olabilir. Kaynak: gazetebirlik.com derlemesi, resmi sayfadan teyit edilemedi",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.gazetebirlik.com/ekonomi/faizsiz-kredi-veren-bankalar-aralik-2026-sifir-faizli-nakit-avans-firsatlari/1127595",
+   "oneCikan": false,
+   "kaynak": "derleme"
   }
  ]
 }
