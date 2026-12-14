@@ -1,6 +1,6 @@
 {
  "alan": "alisveris",
- "tarih": "2026-12-07",
+ "tarih": "2026-12-14",
  "kampanyalar": [
   {
    "kurum": "Turkcell Pasaj",
@@ -2818,6 +2818,129 @@
    "link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/porty",
    "oneCikan": false,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "Pazarama",
+   "kampanya": "SELAM200: ilk Pazarama alışverişinde 500 TL ve üzerine 200 TL indirim",
+   "tur": "yeni müşteri bonusu",
+   "fayda": "500 TL+ sepete 200 TL indirim",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Yalnız ilk Pazarama alışverişinde; kupon kodu SELAM200 sepette girilir; kişi başı 1 kez; sepet kampanyalarıyla birleşmez; dijital servis, altın ve bazı kategoriler hariç",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.pazarama.com/kampanya/ilk-alisverise-kupon",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "pazarama"
+   ]
+  },
+  {
+   "kurum": "Teknosa",
+   "kampanya": "Yorum yap 200 TL kazan: 1.000 TL ve üzeri alışverişte 200 TL indirim",
+   "tur": "indirim",
+   "fayda": "200 TL indirim (1.000 TL+ alışveriş)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Teknosa'da ürün yorumu yapan müşterilere; 1.000 TL ve üzeri alışverişte geçerli; kart şartı belirtilmemiş",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.teknosa.com/kampanyalar/Yorum-Yap-200TL-Kazan/Yorum-Yap-200TL-Kazan",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "teknosa"
+   ]
+  },
+  {
+   "kurum": "Teknosa",
+   "kampanya": "TeknoClub'a üye olana 100 TL hediye çeki",
+   "tur": "yeni müşteri bonusu",
+   "fayda": "100 TL hediye çeki",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "TeknoClub sadakat programına ücretsiz üyelik; çek kullanım koşulları Teknosa sayfasında",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.teknosa.com/kampanyalar/TeknoClub-Uye-Kampanyasi/TeknoClub-Uye-Kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "teknosa"
+   ]
+  },
+  {
+   "kurum": "Zubizu",
+   "kampanya": "Royal Canin online siparişte %30 hediye kodu (Zubizu)",
+   "tur": "indirim",
+   "fayda": "%30 hediye",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ücretsiz Zubizu uygulamasından kod al; royalcanin.com kedi-köpek mamasında online siparişte; tarih ve alt limit sayfada yok",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.zubizu.com/kampanyalar/royal-canin-de-30-hediye",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret"
+   ]
+  },
+  {
+   "kurum": "Zubizu",
+   "kampanya": "Tatilsepeti'nde yurt içi otel ve yurt dışı turda 50.000 TL'ye 2.000 TL Zubizu fırsatı",
+   "tur": "indirim",
+   "fayda": "50.000 TL+ rezervasyona 2.000 TL",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Zubizu uygulamasından kod al; tüm yurt içi otel ve yurt dışı turlarda; tarih sayfada yok",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.zubizu.com/kampanyalar/tatilsepeti-nde-2-000-tl-zubizu-firsati",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat"
+   ]
+  },
+  {
+   "kurum": "Zubizu",
+   "kampanya": "Coral Travel'da seçili Mısır otellerinde oda başı ekstra 2.500 TL (Zubizu)",
+   "tur": "indirim",
+   "fayda": "Oda başı 2.500 TL",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Zubizu uygulamasından kod al; Coral Travel seçili Mısır otelleri; tarih ve alt limit sayfada yok",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.zubizu.com/kampanyalar/coral-travel-da-misir-otelleri-ekstra-2-500-tl-avantajli",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat"
+   ]
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "kampanya": "Emlak Katılım kartlarıyla Biletinial'da %20 indirim",
+   "tur": "indirim",
+   "fayda": "%20 indirim",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Emlak Katılım kartı gerekir (banka/kredi kartı ayrımı liste sayfasında yok)",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.emlakkatilim.com.tr/bireysel/kampanyalar/biletinialda-20-indirim",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence",
+    "biletinial"
+   ]
   }
  ]
 }

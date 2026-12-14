@@ -1,6 +1,6 @@
 {
  "alan": "bankalar",
- "tarih": "2026-12-07",
+ "tarih": "2026-12-14",
  "kampanyalar": [
   {
    "kurum": "Kuveyt Türk",
@@ -3196,6 +3196,66 @@
    "etiketler": [
     "market"
    ]
+  },
+  {
+   "kurum": "Akbank",
+   "kampanya": "Kazanan Akbanklı: vadesiz hesaba her ay para getirene toplam 15.000 TL'ye varan chip-para",
+   "tur": "yeni müşteri bonusu",
+   "fayda": "Aylık 25.000–75.000 TL girişe toplam 6.000 TL, 75.000–150.000 TL'ye 9.000 TL, 150.000 TL+ için 15.000 TL chip-para (ayda 1.000–2.500 TL)",
+   "baslangic": "2025-10-01",
+   "bitis": "2026-12-31",
+   "kosul": "Akbanklı olduktan sonra 35 gün içinde Akbank Mobil'den katılım; her ay tutarı tek transferle yatır, Artı Para tut, Akbank Kart (banka kartı) ile tek seferde en az 1.000 TL harca ve otomatik fatura talimatı ver; maaş müşterileri için sayfada çelişkili ifade var, katılmadan önce Akbank Mobil'de kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.akbank.com/kampanyalar/kazanan-akbankli",
+   "oneCikan": true,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Yapı Kredi",
+   "kampanya": "Yakınlarını Yapı Kredili olmaya davet et: her yeni müşteri için 100 TL + işlem yapan her yakın için 500 TL puan",
+   "tur": "arkadaşını getir",
+   "fayda": "Davet başına 600 TL'ye varan puan",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Davet eden Yapı Kredi müşterisi olmalı; davet edilen Yapı Kredi Mobil'den müşteri olmalı; ek 500 TL puan davet edilenin işlem yapmasına bağlı; puan kart şartı için sayfaya bak",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.yapikredi.com.tr/kampanyalar/bireysel/yakinlarinizi-yapi-kredili-olmaya-davet-edin-puan-kazanin",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "İş Bankası",
+   "kampanya": "2026'daki ilk yapay zekâ ödemesine 250 TL'ye varan MaxiPuan (Bankamatik dahil)",
+   "tur": "puan",
+   "fayda": "500–1.499 TL ilk ödemeye 100 TL, 1.500 TL+ ödemeye 250 TL MaxiPuan",
+   "baslangic": "2026-12-01",
+   "bitis": "2027-01-03",
+   "kosul": "Maximum Mobil/İşCep'ten KATIL; Bankamatik (banka kartı), Maximum, Maximiles, MaxiPara geçerli; seçili yapay zekâ firmasına 2026'da yapılan ilk ödeme olmalı; müşteri başına en fazla 250 TL; puan 28.02.2027'ye kadar kullanılır",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.maximum.com.tr/kampanyalar/yapay-zeka-odemenize-maxipuan",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "chatgpt"
+   ]
+  },
+  {
+   "kurum": "Akbank",
+   "kampanya": "Kazandıran Harçlık Hesap: üniversitelilere 12 ayda 9.000 TL'ye varan chip-para",
+   "tur": "puan",
+   "fayda": "Ayda en fazla 750 TL, 12 ayda toplam 9.000 TL chip-para",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Üniversiteli Akbanklı Programı'na katılmış olmak; başka bankadan açıklamasında 'harçlık' yazan EFT ile ayda en az 10.000 TL gelmeli; ek ödüller banka kartıyla 500 TL harcama (100 TL), otomatik fatura talimatı (150 TL) vb.; Akbank Mobil Kampanyalar'dan katıl",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.akbank.com/kampanyalar/kazandiran-harclik-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "alan": "yatirim",
- "tarih": "2026-12-07",
+ "tarih": "2026-12-14",
  "kampanyalar": [
   {
    "kurum": "Stablex",
@@ -1652,6 +1652,34 @@
    "link": "https://wise.com/tr/help/articles/15pQs9ywU6OkL4plmbk908/indirim-kredisi-davetiye-program%C4%B1-nas%C4%B1l-cal%C4%B1s%C4%B1r",
    "oneCikan": false,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "Midas",
+   "kampanya": "Mevcut kullanıcılara baremli ödül (27 Kasım – 27 Aralık): 1 milyon TL+ net yatırıma hediye cihaz/çek",
+   "tur": "diğer",
+   "fayda": "1–4,99 milyon TL net yatırıma AirPods Pro 3/Galaxy Buds 4 Pro vb. (ilk 1.500 kişi); 20 milyon TL+ için 150.000 TL Beymen çeki ya da iPhone Duo",
+   "baslangic": "2026-11-27",
+   "bitis": "2026-12-27",
+   "kosul": "Hesabı 21.07.2026'dan önce açılmış ve o tarihten önce varlık aktarmış, 15.09–15.10.2026 arasında en az 1 gün 1 USD bakiye tutmuş, daha önce Midas ödülü almamış kullanıcılar; tutar 90 gün korunmalı; kaldıraçlı işlemler hariç",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.getmidas.com/ayricaliklar/mevcut-kullanicilar-icin-baremli-odul-kampanyasi-27-11-2026-27-12-2026",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Yapı Kredi",
+   "kampanya": "KATKIBIZDEN: Yapı Kredi Mobil müşterisi olup BES açana 6 ayda 12.000 TL'ye varan nakit iade",
+   "tur": "BES ek katkı",
+   "fayda": "Aylık katkı payına göre 6 ayda 12.000 TL'ye varan nakit iade",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "KATKIBIZDEN koduyla ilk kez Yapı Kredi Mobil müşterisi olup BES hesabı açanlara. Kaynak: avantajradar.com ve yapikredi.com.tr arama sonucu başlığı, kampanya detay sayfası açılamadı (liste sayfasına düştü); tarih ve koşullar resmi sayfadan teyit edilemedi",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.yapikredi.com.tr/kampanyalar/detay/256413",
+   "oneCikan": false,
+   "kaynak": "derleme"
   }
  ]
 }
