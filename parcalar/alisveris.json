@@ -1619,10 +1619,10 @@
    "kurum": "Google Play",
    "kampanya": "Google Play Puan (Play Points): Play harcamalarına puan, Türkiye'de geçerli",
    "tur": "puan",
-   "fayda": "Bronz 1 puan/TL, Gümüş (500+) 1,1, Altın (2.000+) 1,2, Platin (10.000+) 1,4 puan/TL; Gümüş ve üstüne haftalık ödüller; puanlar 1 yıl geçerli",
+   "fayda": "Bronz 1 puan/TL, Gümüş 1,1, Altın 1,2, Platin 1,4 puan/TL; Gümüş ve üstüne haftalık ödüller",
    "baslangic": null,
    "bitis": null,
-   "kosul": "Play Store > Play Puan'a ücretsiz katıl; seviye yıl sonu puanına göre belirlenir ve bir sonraki yılın sonuna kadar korunur; oyunlara özel çarpanlı teklifler Play Puan 'Kazan' sekmesinde, kişiye göre değişir; Play Pass Türkiye'de yok",
+   "kosul": "Ücretsiz katılım (Play Store > Profil > Play Points); seviye: Bronz 0–499, Gümüş 500–1.999, Altın 2.000–9.999, Platin 10.000+ puan; haftalık ödüller Türkiye'de Cuma yenilenir; puan 1 yıl işlem yapılmazsa silinir, nakde çevrilmez; Türkiye'ye özel ilan edilmiş çarpan günü bulunamadı (kişiye özel promosyonlar uygulamada görünür)",
    "teyitsiz": false,
    "uygunluk": "uygun",
    "link": "https://support.google.com/googleplay/answer/9080348?hl=tr&co=GENIE.CountryCode%3DTR",
@@ -1630,8 +1630,7 @@
    "kaynak": "resmi",
    "etiketler": [
     "abonelik",
-    "eglence",
-    "google play"
+    "google"
    ]
   },
   {
@@ -3163,6 +3162,23 @@
    "kaynak": "resmi",
    "etiketler": [
     "koctas"
+   ]
+  },
+  {
+   "kurum": "HBO Max",
+   "kampanya": "HBO Max reklamlı Temel Paket: ilk 3 ay aylık 159,90 TL (7 Aralık – 7 Ocak arası abone olanlara)",
+   "tur": "indirim",
+   "fayda": "İlk 3 ay 159,90 TL/ay (normal 199,90 TL)",
+   "baslangic": "2026-12-07",
+   "bitis": "2027-01-07",
+   "kosul": "Yeni aboneler. Kaynak: webrazzi.com, resmi sayfadan teyit edilemedi",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://webrazzi.com/2026/12/07/hbo-max-turkiyede-reklam-destekli-abonelik-paketini-kullanima-sundu/",
+   "oneCikan": false,
+   "kaynak": "haber",
+   "etiketler": [
+    "abonelik"
    ]
   }
  ]

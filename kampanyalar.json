@@ -7669,6 +7669,30 @@
 "eklenme": "2026-12-07"
 },
 {
+"kurum": "HBO Max",
+"kampanya": "HBO Max reklamlı Temel Paket: ilk 3 ay aylık 159,90 TL (7 Aralık – 7 Ocak arası abone olanlara)",
+"tur": "indirim",
+"fayda": "İlk 3 ay 159,90 TL/ay (normal 199,90 TL)",
+"baslangic": "2026-12-07",
+"bitis": "2027-01-07",
+"kosul": "Yeni aboneler. Kaynak: webrazzi.com, resmi sayfadan teyit edilemedi",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://webrazzi.com/2026/12/07/hbo-max-turkiyede-reklam-destekli-abonelik-paketini-kullanima-sundu/",
+"oneCikan": false,
+"kaynak": "haber",
+"etiketler": [
+"abonelik"
+],
+"id": "a05d0aa45f",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"hbo max"
+],
+"eklenme": "2026-12-14"
+},
+{
 "kurum": "Akbank",
 "kampanya": "Üniversiteli Akbanklılara Yemeksepeti Pro 3 ay 1 TL",
 "tur": "indirim",
@@ -10274,10 +10298,10 @@
 "kurum": "Google Play",
 "kampanya": "Google Play Puan (Play Points): Play harcamalarına puan, Türkiye'de geçerli",
 "tur": "puan",
-"fayda": "Bronz 1 puan/TL, Gümüş (500+) 1,1, Altın (2.000+) 1,2, Platin (10.000+) 1,4 puan/TL; Gümüş ve üstüne haftalık ödüller; puanlar 1 yıl geçerli",
+"fayda": "Bronz 1 puan/TL, Gümüş 1,1, Altın 1,2, Platin 1,4 puan/TL; Gümüş ve üstüne haftalık ödüller",
 "baslangic": null,
 "bitis": null,
-"kosul": "Play Store > Play Puan'a ücretsiz katıl; seviye yıl sonu puanına göre belirlenir ve bir sonraki yılın sonuna kadar korunur; oyunlara özel çarpanlı teklifler Play Puan 'Kazan' sekmesinde, kişiye göre değişir; Play Pass Türkiye'de yok",
+"kosul": "Ücretsiz katılım (Play Store > Profil > Play Points); seviye: Bronz 0–499, Gümüş 500–1.999, Altın 2.000–9.999, Platin 10.000+ puan; haftalık ödüller Türkiye'de Cuma yenilenir; puan 1 yıl işlem yapılmazsa silinir, nakde çevrilmez; Türkiye'ye özel ilan edilmiş çarpan günü bulunamadı (kişiye özel promosyonlar uygulamada görünür)",
 "teyitsiz": false,
 "uygunluk": "uygun",
 "link": "https://support.google.com/googleplay/answer/9080348?hl=tr&co=GENIE.CountryCode%3DTR",
@@ -10285,8 +10309,7 @@
 "kaynak": "resmi",
 "etiketler": [
 "abonelik",
-"eglence",
-"google play"
+"google"
 ],
 "id": "1800b4db94",
 "uygunlukMetni": "Uygun",
@@ -12563,7 +12586,12 @@
 "ka": [
 "papara"
 ],
-"kaynak": "resmi"
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"apple",
+"google"
+]
 },
 {
 "kurum": "Papara",
@@ -13445,6 +13473,52 @@
 "turk hava yollari elektronik para ve odeme hizmetleri"
 ],
 "eklenme": "2026-12-10"
+},
+{
+"kurum": "TKPAY (THY)",
+"kampanya": "Youth Club üyelerine TKPAY Cüzdan harcamalarında %20 TK Money",
+"tur": "cashback",
+"fayda": "%20 TK Money",
+"baslangic": null,
+"bitis": null,
+"kosul": "THY Youth Club üyeliği gerekir (genç üyelik programı); üst sınır ve tarih sayfada görünmüyor, uygulamada kontrol et",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.turkishairlines.com/en-int/youth-club/tkpay-campaign/",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "8a3f71d0dc",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"thy",
+"tk pay",
+"tkpay",
+"tkpay thy",
+"turk hava yollari elektronik para ve odeme hizmetleri"
+],
+"eklenme": "2026-12-14"
+},
+{
+"kurum": "Toloka",
+"kampanya": "Toloka: kısa çevrimiçi görevler yap, dolar kazan, Papara ya da Payoneer ile çek",
+"tur": "anket/görev",
+"fayda": "Görev başına küçük tutarlar (USD)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ücretsiz uygulama, 17+; ödeme Payoneer, Türkiye için Papara ile çekim; ücret istemez; görev sayısı ve kazanç değişken",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://apps.apple.com/tr/app/toloka/id1282350367",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "b3547b9139",
+"uygunlukMetni": "Kontrol et",
+"alan": "ekgelir",
+"ka": [
+"toloka"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "Toluna",
