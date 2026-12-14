@@ -3256,6 +3256,23 @@
    "link": "https://www.akbank.com/kampanyalar/kazandiran-harclik-kampanyasi",
    "oneCikan": false,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "Akbank",
+   "kampanya": "Türk Telekom'lulara Akbank'ta otomatik ödeme talimatına 750 TL chip-para",
+   "tur": "puan",
+   "fayda": "750 TL chip-para",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom Bi' Dünya Fırsat listesinde; Akbank müşterisi olup otomatik fatura ödeme talimatı vermek gerekir; ayrıntı ve kod için Bi' Dünya Fırsat sayfası",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/bi-dunya-firsat-ogretmenler-gunu-kampanyalari",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "fatura"
+   ]
   }
  ]
 }

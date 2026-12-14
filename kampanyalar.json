@@ -1148,6 +1148,30 @@
 "eklenme": "2026-12-07"
 },
 {
+"kurum": "Türk Telekom",
+"kampanya": "Evde internete yeni gelene online başvuruda ilk 6 ay yarı fiyat, geçişte 1.500 TL indirim ve 500 TL hediye çeki",
+"tur": "yeni müşteri bonusu",
+"fayda": "Efsane İndirim: ilk 6 ay yarı fiyat (ör. 1000 Mbps 870 TL); başka operatörden geçene 1.500 TL indirim; 12 Ay Avantaj paketlerinde 500 TL hediye çeki",
+"baslangic": null,
+"bitis": null,
+"kosul": "Türk Telekom evde internetine yeni abone olanlara; online başvuruya özel; 12-18 ay taahhüt; modem ücreti ayrı; sayfada tarih yok",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://bireysel.turktelekom.com.tr/evde-internet/yeni-musteri-kampanyalari",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"fatura"
+],
+"id": "8407e248ca",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "fintech",
+"ka": [
+"turk telekom"
+],
+"eklenme": "2026-12-14"
+},
+{
 "kurum": "Binance TR",
 "kampanya": "Altın Cuma: Altın Endeksli menüden ilk alıma 300 TL",
 "tur": "kripto bonus",
@@ -1434,6 +1458,30 @@
 "eklenme": "2026-11-26"
 },
 {
+"kurum": "Adile Sultan",
+"kampanya": "Türk Telekom'lulara Adile Sultan'da 450 TL ve üzeri siparişe 100 TL hediye",
+"tur": "indirim",
+"fayda": "450 TL+ siparişe 100 TL",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine (bireysel mobil, evde internet, ev telefonu, Tivibu); şifre Türk Telekom uygulaması/Online İşlemler 'Bi' Dünya Fırsat' menüsünden ya da 6262'ye SMS ile alınır; katılım adedi sınırlı olabilir",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/bi-dunya-firsat-ogretmenler-gunu-kampanyalari",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"yeme"
+],
+"id": "58e8165672",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"adile sultan"
+],
+"eklenme": "2026-12-14"
+},
+{
 "kurum": "Ak Yatırım (Akbank)",
 "kampanya": "Mobilden Akbanklı olup ilk Ak Yatırım hesabını açana 3 ay %0 hisse komisyonu",
 "tur": "komisyon indirimi",
@@ -1590,6 +1638,33 @@
 "oneCikan": false,
 "kaynak": "resmi",
 "id": "933a280830",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"akbank",
+"akbank axess",
+"axess",
+"wings"
+],
+"eklenme": "2026-12-14"
+},
+{
+"kurum": "Akbank",
+"kampanya": "Türk Telekom'lulara Akbank'ta otomatik ödeme talimatına 750 TL chip-para",
+"tur": "puan",
+"fayda": "750 TL chip-para",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom Bi' Dünya Fırsat listesinde; Akbank müşterisi olup otomatik fatura ödeme talimatı vermek gerekir; ayrıntı ve kod için Bi' Dünya Fırsat sayfası",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/bi-dunya-firsat-ogretmenler-gunu-kampanyalari",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"fatura"
+],
+"id": "9b5df0dc33",
 "uygunlukMetni": "Kontrol et",
 "alan": "bankalar",
 "ka": [
@@ -2374,6 +2449,31 @@
 "eklenme": "2026-12-07"
 },
 {
+"kurum": "CarrefourSA",
+"kampanya": "Türk Telekom'lulara CarrefourSA'da 200 puan hediye",
+"tur": "puan",
+"fayda": "200 CarrefourSA puan",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine (bireysel mobil, evde internet, ev telefonu, Tivibu); şifre Türk Telekom uygulaması/Online İşlemler 'Bi' Dünya Fırsat' menüsünden ya da 6262'ye SMS ile alınır; katılım adedi sınırlı olabilir",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/bi-dunya-firsat-ogretmenler-gunu-kampanyalari",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"carrefoursa",
+"market"
+],
+"id": "e5f8c61e60",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"carrefoursa"
+],
+"eklenme": "2026-12-14"
+},
+{
 "kurum": "Chakra",
 "kampanya": "Türk Telekom Prime'lılara Chakra online'da ek %10",
 "tur": "indirim",
@@ -2445,6 +2545,30 @@
 "d r"
 ],
 "eklenme": "2026-12-07"
+},
+{
+"kurum": "D'S Damat",
+"kampanya": "Türk Telekom'lulara D'S Damat'ta ek %10 indirim",
+"tur": "indirim",
+"fayda": "Ek %10",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine (bireysel mobil, evde internet, ev telefonu, Tivibu); şifre Türk Telekom uygulaması/Online İşlemler 'Bi' Dünya Fırsat' menüsünden ya da 6262'ye SMS ile alınır; katılım adedi sınırlı olabilir",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/bi-dunya-firsat-ogretmenler-gunu-kampanyalari",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim"
+],
+"id": "57280b9e22",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"d s damat"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "Dagi",
@@ -2603,6 +2727,30 @@
 "durumle"
 ],
 "eklenme": "2026-12-07"
+},
+{
+"kurum": "E-cerez",
+"kampanya": "Türk Telekom'lulara E-cerez'de %25 indirim",
+"tur": "indirim",
+"fayda": "%25",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine (bireysel mobil, evde internet, ev telefonu, Tivibu); şifre Türk Telekom uygulaması/Online İşlemler 'Bi' Dünya Fırsat' menüsünden ya da 6262'ye SMS ile alınır; katılım adedi sınırlı olabilir",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/bi-dunya-firsat-ogretmenler-gunu-kampanyalari",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret"
+],
+"id": "4629c580e8",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"e cerez"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "Emlak Katılım",
@@ -2967,6 +3115,30 @@
 "fibabanka"
 ],
 "eklenme": "2026-11-25"
+},
+{
+"kurum": "Flyzone",
+"kampanya": "Türk Telekom'lulara Flyzone trambolin parklarında %35 indirim",
+"tur": "indirim",
+"fayda": "%35",
+"baslangic": "2025-04-21",
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine (bireysel mobil, evde internet, ev telefonu, Tivibu); şifre Türk Telekom uygulaması/Online İşlemler 'Bi' Dünya Fırsat' menüsünden ya da 6262'ye SMS ile alınır; katılım adedi sınırlı olabilir; geçerli şubeler: Mall of İstanbul, Torium, Demirören İstiklal, Lens Kurtköy; şifre gişede gösterilir; 'FLYZONE TCKN' 6262'ye SMS",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/flyzone-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eglence"
+],
+"id": "879b5a3805",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"flyzone"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "Garanti BBVA",
@@ -3764,6 +3936,30 @@
 "eklenme": "2026-12-07"
 },
 {
+"kurum": "illy",
+"kampanya": "Türk Telekom'lulara illy'de %15 indirim",
+"tur": "indirim",
+"fayda": "%15",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine (bireysel mobil, evde internet, ev telefonu, Tivibu); şifre Türk Telekom uygulaması/Online İşlemler 'Bi' Dünya Fırsat' menüsünden ya da 6262'ye SMS ile alınır; katılım adedi sınırlı olabilir",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/bi-dunya-firsat-ogretmenler-gunu-kampanyalari",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"yeme"
+],
+"id": "981b8ec282",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"illy"
+],
+"eklenme": "2026-12-14"
+},
+{
 "kurum": "In Street",
 "kampanya": "Türk Telekom'lulara In Street mağazalarında %10 indirim (Lumberjack, Lotto, Reebok, U.S. Polo Assn.)",
 "tur": "indirim",
@@ -4009,6 +4205,30 @@
 "kocak baklava"
 ],
 "eklenme": "2026-12-07"
+},
+{
+"kurum": "Koçtaş",
+"kampanya": "Türk Telekom'lulara Koçtaş mağazalarında %10 indirim",
+"tur": "indirim",
+"fayda": "%10 (sayfada 100.000 TL'ye kadar ibaresi)",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine (bireysel mobil, evde internet, ev telefonu, Tivibu); şifre Türk Telekom uygulaması/Online İşlemler 'Bi' Dünya Fırsat' menüsünden ya da 6262'ye SMS ile alınır; katılım adedi sınırlı olabilir",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/bi-dunya-firsat-ogretmenler-gunu-kampanyalari",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"koctas"
+],
+"id": "43e6afb5e6",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"koctas"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "Kuveyt Türk",
@@ -4357,6 +4577,30 @@
 "migros money"
 ],
 "eklenme": "2026-12-03"
+},
+{
+"kurum": "NovaBike",
+"kampanya": "Türk Telekom'lulara NovaBike'ta ilk 30 dakika ücretsiz",
+"tur": "ücretsiz hizmet",
+"fayda": "İlk 30 dk ücretsiz",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine (bireysel mobil, evde internet, ev telefonu, Tivibu); şifre Türk Telekom uygulaması/Online İşlemler 'Bi' Dünya Fırsat' menüsünden ya da 6262'ye SMS ile alınır; katılım adedi sınırlı olabilir",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/bi-dunya-firsat-ogretmenler-gunu-kampanyalari",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eglence"
+],
+"id": "5073ff8ba0",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"novabike"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "Odeabank",
@@ -4831,6 +5075,55 @@
 "eklenme": "2026-12-14"
 },
 {
+"kurum": "Petlebi",
+"kampanya": "Türk Telekom'lulara Petlebi'de 1.500 TL ve üzeri alışverişe 225 TL indirim",
+"tur": "indirim",
+"fayda": "1.500 TL+ 225 TL",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine (bireysel mobil, evde internet, ev telefonu, Tivibu); şifre Türk Telekom uygulaması/Online İşlemler 'Bi' Dünya Fırsat' menüsünden ya da 6262'ye SMS ile alınır; katılım adedi sınırlı olabilir",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/bi-dunya-firsat-ogretmenler-gunu-kampanyalari",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret",
+"petlebi"
+],
+"id": "dbd10c1b92",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"petlebi"
+],
+"eklenme": "2026-12-14"
+},
+{
+"kurum": "Playland",
+"kampanya": "Türk Telekom'lulara Playland'de 500 TL yüklemeye 100 TL hediye",
+"tur": "indirim",
+"fayda": "500 TL yüklemeye 100 TL",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine (bireysel mobil, evde internet, ev telefonu, Tivibu); şifre Türk Telekom uygulaması/Online İşlemler 'Bi' Dünya Fırsat' menüsünden ya da 6262'ye SMS ile alınır; katılım adedi sınırlı olabilir",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/bi-dunya-firsat-ogretmenler-gunu-kampanyalari",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eglence"
+],
+"id": "7b2d0ca7d4",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"playland"
+],
+"eklenme": "2026-12-14"
+},
+{
 "kurum": "Porty",
 "kampanya": "Türk Telekom Prime'lılara Porty'de ayda 3 kez 2 saat ücretsiz powerbank",
 "tur": "ücretsiz hizmet",
@@ -4850,6 +5143,30 @@
 "porty"
 ],
 "eklenme": "2026-12-07"
+},
+{
+"kurum": "Proteinocean",
+"kampanya": "Türk Telekom'lulara Proteinocean'da %10 indirim",
+"tur": "indirim",
+"fayda": "%10",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine (bireysel mobil, evde internet, ev telefonu, Tivibu); şifre Türk Telekom uygulaması/Online İşlemler 'Bi' Dünya Fırsat' menüsünden ya da 6262'ye SMS ile alınır; katılım adedi sınırlı olabilir",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/bi-dunya-firsat-ogretmenler-gunu-kampanyalari",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret"
+],
+"id": "af62a7aa69",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"proteinocean"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "QNB",
@@ -5842,6 +6159,30 @@
 ]
 },
 {
+"kurum": "Tömer",
+"kampanya": "Türk Telekom'lulara Tömer dil kurslarında %40'a varan indirim",
+"tur": "indirim",
+"fayda": "%40'a varan",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine (bireysel mobil, evde internet, ev telefonu, Tivibu); şifre Türk Telekom uygulaması/Online İşlemler 'Bi' Dünya Fırsat' menüsünden ya da 6262'ye SMS ile alınır; katılım adedi sınırlı olabilir",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/bi-dunya-firsat-ogretmenler-gunu-kampanyalari",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"egitim"
+],
+"id": "a96178bc77",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"tomer"
+],
+"eklenme": "2026-12-14"
+},
+{
 "kurum": "TROY",
 "kampanya": "MATİK otomatlarda %20",
 "tur": "indirim",
@@ -6682,6 +7023,30 @@
 "vestel"
 ],
 "eklenme": "2026-12-07"
+},
+{
+"kurum": "Vialand",
+"kampanya": "Türk Telekom'lulara Vialand'de %25 indirim",
+"tur": "indirim",
+"fayda": "%25",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine (bireysel mobil, evde internet, ev telefonu, Tivibu); şifre Türk Telekom uygulaması/Online İşlemler 'Bi' Dünya Fırsat' menüsünden ya da 6262'ye SMS ile alınır; katılım adedi sınırlı olabilir",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/bi-dunya-firsat-ogretmenler-gunu-kampanyalari",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eglence"
+],
+"id": "f1f82db392",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"vialand"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "Yapı Kredi",
@@ -13303,6 +13668,27 @@
 "turk telekom"
 ],
 "eklenme": "2026-12-07"
+},
+{
+"kurum": "Türk Telekom",
+"kampanya": "Sil Süpür (evde internet müşterilerine): ayda 1 oyna, hız yükseltme, Muud, Tivibu GO ve marka indirimleri kazan",
+"tur": "ücretsiz hizmet",
+"fayda": "Ücretsiz; hız yükseltme, 1 ay McAfee, Muud Premium, Tivibu GO Süper, Koçtaş/FLO/DeFacto/Migros indirim kodları",
+"baslangic": null,
+"bitis": null,
+"kosul": "Türk Telekom bireysel evde internet müşterileri; Türk Telekom uygulamasına evde internet hesabıyla girip ayda 1 kez oynanır; hediyelerin tarih ve tutarları değişken",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://bireysel.turktelekom.com.tr/tt-evde-internet/Sayfalar/diger-teklifler/sil-supur-kampanyasi.aspx",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "30b1fdba06",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"turk telekom"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "Türk Telekom",

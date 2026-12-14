@@ -1785,6 +1785,37 @@
    "etiketler": [
     "abonelik"
    ]
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "Evde internete yeni gelene online başvuruda ilk 6 ay yarı fiyat, geçişte 1.500 TL indirim ve 500 TL hediye çeki",
+   "tur": "yeni müşteri bonusu",
+   "fayda": "Efsane İndirim: ilk 6 ay yarı fiyat (ör. 1000 Mbps 870 TL); başka operatörden geçene 1.500 TL indirim; 12 Ay Avantaj paketlerinde 500 TL hediye çeki",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Türk Telekom evde internetine yeni abone olanlara; online başvuruya özel; 12-18 ay taahhüt; modem ücreti ayrı; sayfada tarih yok",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://bireysel.turktelekom.com.tr/evde-internet/yeni-musteri-kampanyalari",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "fatura"
+   ]
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "Sil Süpür (evde internet müşterilerine): ayda 1 oyna, hız yükseltme, Muud, Tivibu GO ve marka indirimleri kazan",
+   "tur": "ücretsiz hizmet",
+   "fayda": "Ücretsiz; hız yükseltme, 1 ay McAfee, Muud Premium, Tivibu GO Süper, Koçtaş/FLO/DeFacto/Migros indirim kodları",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Türk Telekom bireysel evde internet müşterileri; Türk Telekom uygulamasına evde internet hesabıyla girip ayda 1 kez oynanır; hediyelerin tarih ve tutarları değişken",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://bireysel.turktelekom.com.tr/tt-evde-internet/Sayfalar/diger-teklifler/sil-supur-kampanyasi.aspx",
+   "oneCikan": false,
+   "kaynak": "resmi"
   }
  ]
 }
