@@ -3180,6 +3180,41 @@
    "etiketler": [
     "abonelik"
    ]
+  },
+  {
+   "kurum": "Amazon Prime",
+   "kampanya": "Bedava: Amazon Prime üyelerine Aralık oyunları (The Coma 2B 17 Aralık, Unrailed! 22 Aralık, Construction Simulator 3 29 Aralık)",
+   "tur": "ücretsiz hizmet",
+   "fayda": "Oyunlar ücretsiz, kütüphanede kalır",
+   "baslangic": "2026-12-03",
+   "bitis": null,
+   "kosul": "Kategori: bedava | Amazon Prime üyeliği gerekir; oyunlar Epic Games Store kodu ya da GOG kodu olarak verilir; her oyunun alma süresi sınırlı. Kaynak: log.com.tr, resmi sayfadan teyit edilemedi",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.log.com.tr/amazon-prime-abonelerine-hediye-edilecek-yeni-oyunlar-duyuruldu-4-aralik/",
+   "oneCikan": false,
+   "kaynak": "haber",
+   "etiketler": [
+    "eglence",
+    "amazon"
+   ]
+  },
+  {
+   "kurum": "Epic Games",
+   "kampanya": "Bedava: Epic Games Store tatil dönemi gizemli ücretsiz oyunları (10 Aralık'tan itibaren)",
+   "tur": "ücretsiz hizmet",
+   "fayda": "Her yeni gizemli oyun sınırlı süre ücretsiz, alınca kalıcı",
+   "baslangic": "2026-12-10",
+   "bitis": null,
+   "kosul": "Kategori: bedava | Ücretsiz Epic Games hesabı yeterli; oyunlar belirli günlerde değişir, alma süresi kısa. Kaynak: notebookcheck.net, resmi sayfadan teyit edilemedi",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.notebookcheck.net/Epic-Games-Store-starts-countdown-to-first-mystery-free-game-of-2026-holiday-season.1467179.0.html",
+   "oneCikan": false,
+   "kaynak": "haber",
+   "etiketler": [
+    "eglence"
+   ]
   }
  ]
 }

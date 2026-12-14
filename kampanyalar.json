@@ -5986,6 +5986,56 @@
 "eklenme": "2026-11-26"
 },
 {
+"kurum": "TEB",
+"kampanya": "TROY logolu TEB banka kartıyla harcamalara %50, toplam 1.000 TL nakit iade (Aralık)",
+"tur": "cashback",
+"fayda": "%50 iade, müşteri başına en fazla 1.000 TL",
+"baslangic": "2026-12-03",
+"bitis": "2026-12-31",
+"kosul": "Yalnız TROY logolu bireysel TEB banka kartı; ilk harcamadan önce CEPTETEB Mobil'de Hemen Katıl ya da TROYAKT2 yazıp 4616'ya SMS; yurt içi peşin, internet ve temassız işlemler dahil; fatura/otomatik ödeme, yurt dışı, dijital cüzdan yükleme hariç; iade 8 Ocak 2027. Kaynak: haberdijital.com.tr, resmi sayfadan (teb.com.tr/sizin-icin/troy-ozel-1000) teyit edilemedi",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://haberdijital.com.tr/troy-logolu-teb-banka-kartina-1000-tl-nakit-iade/",
+"oneCikan": false,
+"kaynak": "haber",
+"etiketler": [
+"tum-harcamalar"
+],
+"id": "cfe1c460c6",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"cepteteb",
+"teb"
+],
+"eklenme": "2026-12-14"
+},
+{
+"kurum": "TEB",
+"kampanya": "TEB banka kartıyla CEPTETEB Karekod ödemelerinde her 1.500 TL'ye 50 TL, toplam 500 TL iade (Aralık)",
+"tur": "cashback",
+"fayda": "Her 1.500 TL+ Karekod ödemesine 50 TL, toplam 500 TL",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Yalnız TEB bireysel banka kartı ile CEPTETEB Mobil Karekod ödemesi; ilk harcamadan önce Hemen Katıl; temassız hariç; ödül 8 Ocak 2027. Kaynak: haberdijital.com.tr, resmi sayfadan (teb.com.tr/sizin-icin/debit-karekod-iade) teyit edilemedi",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://haberdijital.com.tr/teb-karekod-harcamalariyla-500-tl-nakit-iade-firsati/",
+"oneCikan": false,
+"kaynak": "haber",
+"etiketler": [
+"tum-harcamalar"
+],
+"id": "ed40d5f7f9",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"cepteteb",
+"teb"
+],
+"eklenme": "2026-12-14"
+},
+{
 "kurum": "TEB / CEPTETEB",
 "kampanya": "%0 faizli kredi",
 "tur": "faizsiz kredi",
@@ -7693,6 +7743,30 @@
 "eklenme": "2026-12-14"
 },
 {
+"kurum": "Ziraat Katılım",
+"kampanya": "Ziraat Katılım TROY banka kartıyla 2.500 TL ve üzeri market alışverişine 500 TL iade",
+"tur": "cashback",
+"fayda": "2.500 TL+ tek market alışverişine 500 TL (1 kez)",
+"baslangic": "2026-12-08",
+"bitis": "2027-01-07",
+"kosul": "Ziraat Katılım TROY banka kartı; alışverişten önce Ziraat Katılım Mobil/İnternet Şube'den katılım; e-ticaret hariç; iade 18 Ocak 2027. Kaynak: haberdijital.com.tr, resmi sayfadan (ziraatkatilim.com.tr) teyit edilemedi",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://haberdijital.com.tr/ziraat-katilim-troy-banka-kartiyla-500-tl-iade-firsati/",
+"oneCikan": false,
+"kaynak": "haber",
+"etiketler": [
+"market"
+],
+"id": "15f5f42683",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"ziraat katilim"
+],
+"eklenme": "2026-12-14"
+},
+{
 "kurum": "Akbank",
 "kampanya": "Üniversiteli Akbanklılara Yemeksepeti Pro 3 ay 1 TL",
 "tur": "indirim",
@@ -8615,6 +8689,31 @@
 "allianz"
 ],
 "eklenme": "2026-11-21"
+},
+{
+"kurum": "Amazon Prime",
+"kampanya": "Bedava: Amazon Prime üyelerine Aralık oyunları (The Coma 2B 17 Aralık, Unrailed! 22 Aralık, Construction Simulator 3 29 Aralık)",
+"tur": "ücretsiz hizmet",
+"fayda": "Oyunlar ücretsiz, kütüphanede kalır",
+"baslangic": "2026-12-03",
+"bitis": null,
+"kosul": "Kategori: bedava | Amazon Prime üyeliği gerekir; oyunlar Epic Games Store kodu ya da GOG kodu olarak verilir; her oyunun alma süresi sınırlı. Kaynak: log.com.tr, resmi sayfadan teyit edilemedi",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.log.com.tr/amazon-prime-abonelerine-hediye-edilecek-yeni-oyunlar-duyuruldu-4-aralik/",
+"oneCikan": false,
+"kaynak": "haber",
+"etiketler": [
+"amazon",
+"eglence"
+],
+"id": "3a3e5bd24b",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"amazon prime"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "Amazon TR",
@@ -9636,6 +9735,30 @@
 "enuygun"
 ],
 "eklenme": "2026-11-23"
+},
+{
+"kurum": "Epic Games",
+"kampanya": "Bedava: Epic Games Store tatil dönemi gizemli ücretsiz oyunları (10 Aralık'tan itibaren)",
+"tur": "ücretsiz hizmet",
+"fayda": "Her yeni gizemli oyun sınırlı süre ücretsiz, alınca kalıcı",
+"baslangic": "2026-12-10",
+"bitis": null,
+"kosul": "Kategori: bedava | Ücretsiz Epic Games hesabı yeterli; oyunlar belirli günlerde değişir, alma süresi kısa. Kaynak: notebookcheck.net, resmi sayfadan teyit edilemedi",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.notebookcheck.net/Epic-Games-Store-starts-countdown-to-first-mystery-free-game-of-2026-holiday-season.1467179.0.html",
+"oneCikan": false,
+"kaynak": "haber",
+"etiketler": [
+"eglence"
+],
+"id": "76d27a8bd3",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"epic games"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "ETS Tur",
@@ -12586,12 +12709,7 @@
 "ka": [
 "papara"
 ],
-"kaynak": "resmi",
-"etiketler": [
-"abonelik",
-"apple",
-"google"
-]
+"kaynak": "resmi"
 },
 {
 "kurum": "Papara",
@@ -12633,6 +12751,58 @@
 "papara"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "Papara",
+"kampanya": "Papara Card ile App Store ve Google Play harcamalarına %25 iade (aylık 50 TL'ye kadar)",
+"tur": "cashback",
+"fayda": "%25, her mağaza için aylık en fazla 50 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "Onaylı Papara hesabı ve Papara Card (ön ödemeli) gerekir; SSS'ye göre son iki ayda toplam en az 750 TL harcama şartı; iade otomatik",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.papara.com/en/cashback-lp#play-store",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"apple",
+"google"
+],
+"id": "018759474b",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"papara"
+],
+"eklenme": "2026-12-14"
+},
+{
+"kurum": "Papara",
+"kampanya": "Papara Card ile yapay zekâ aboneliklerine (ChatGPT, Claude, Google One) %25 iade",
+"tur": "cashback",
+"fayda": "%25, aylık en fazla 250 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "Onaylı Papara hesabı ve Papara Card; ödeme platformun kendi sitesinden; son iki ayda en az 750 TL harcama şartı (SSS)",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.papara.com/en/cashback-lp#yapay-zeka",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"chatgpt",
+"google"
+],
+"id": "4a05d907ae",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"papara"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "Papara",
