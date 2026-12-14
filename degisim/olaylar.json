@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-14T18:19",
+"guncelleme": "2026-12-14T20:35",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -2905,6 +2905,74 @@
 "tarih": "2026-12-14",
 "link": "https://hedeffiyat.com.tr/rapor/haftalik-strateji-bulten-44354",
 "zaman": "2026-12-14T18:19"
+},
+{
+"tip": "hedef",
+"kod": "AKBNK",
+"kurum": "Morgan Stanley",
+"hedef": 71.5,
+"tavsiye": "End. Paralel Get.",
+"tarih": "2026-12-14",
+"oncekiHedef": null,
+"oncekiTavsiye": null,
+"hedefDegisim": null,
+"oneriDegisim": null,
+"fiyat": 56.05,
+"potansiyel": 27.6,
+"ortalama": 94.69,
+"link": "https://hedeffiyat.com.tr/hedef-fiyat/akbnk-akbank-t.a.s.-hedef-fiyat-12275",
+"zaman": "2026-12-14T20:35"
+},
+{
+"tip": "hedef",
+"kod": "GARAN",
+"kurum": "Morgan Stanley",
+"hedef": 184.5,
+"tavsiye": "Endeks Üstü Get.",
+"tarih": "2026-12-14",
+"oncekiHedef": null,
+"oncekiTavsiye": null,
+"hedefDegisim": null,
+"oneriDegisim": null,
+"fiyat": 137.8,
+"potansiyel": 33.9,
+"ortalama": 185.42,
+"link": "https://hedeffiyat.com.tr/hedef-fiyat/garan-turkiye-garanti-bankasi-a.s.-hedef-fiyat-12277",
+"zaman": "2026-12-14T20:35"
+},
+{
+"tip": "hedef",
+"kod": "ISCTR",
+"kurum": "Morgan Stanley",
+"hedef": 13.7,
+"tavsiye": "End. Paralel Get.",
+"tarih": "2026-12-14",
+"oncekiHedef": null,
+"oncekiTavsiye": null,
+"hedefDegisim": null,
+"oneriDegisim": null,
+"fiyat": 11.28,
+"potansiyel": 21.5,
+"ortalama": 18.39,
+"link": "https://hedeffiyat.com.tr/hedef-fiyat/isctr-turkiye-is-bankasi-a.s.-hedef-fiyat-12276",
+"zaman": "2026-12-14T20:35"
+},
+{
+"tip": "hedef",
+"kod": "YKBNK",
+"kurum": "Morgan Stanley",
+"hedef": 37.5,
+"tavsiye": "End. Paralel Get.",
+"tarih": "2026-12-14",
+"oncekiHedef": null,
+"oncekiTavsiye": null,
+"hedefDegisim": null,
+"oneriDegisim": null,
+"fiyat": 31.22,
+"potansiyel": 20.1,
+"ortalama": 47.9,
+"link": "https://hedeffiyat.com.tr/hedef-fiyat/ykbnk-yapi-ve-kredi-bankasi-a.s.-hedef-fiyat-12274",
+"zaman": "2026-12-14T20:35"
 }
 ]
 }
