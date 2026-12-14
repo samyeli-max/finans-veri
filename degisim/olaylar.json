@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-14T10:23",
+"guncelleme": "2026-12-14T14:21",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -2527,6 +2527,197 @@
 "tarih": "2026-12-14",
 "link": "https://hedeffiyat.com.tr/rapor/yurt-ici-piyasalarda-bugun-44247",
 "zaman": "2026-12-14T10:23"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "QNB Finansinvest",
+"baslik": "Forex Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/forex-bulteni-44353",
+"zaman": "2026-12-14T14:21"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Türkiye İş Bankası",
+"baslik": "Sektörel Güncel Gelişmeler",
+"tur": "Teknik",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/sektorel-guncel-gelismeler-44352",
+"zaman": "2026-12-14T14:21"
+},
+{
+"tip": "rapor",
+"kod": "ALARK",
+"hisseler": [
+"ALARK"
+],
+"kurum": "Destek Yatırım",
+"baslik": "Alarko Holding Şirket Görüşme Notu",
+"tur": "Araştırma",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/alarko-holding-sirket-gorusme-notu-44351",
+"zaman": "2026-12-14T14:21"
+},
+{
+"tip": "rapor",
+"kod": "AGESA",
+"hisseler": [
+"AGESA"
+],
+"kurum": "Destek Yatırım",
+"baslik": "AGESA - Şirket Görüşme Notu",
+"tur": "Araştırma",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/agesa-sirket-gorusme-notu-44350",
+"zaman": "2026-12-14T14:21"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ziraat Yatırım",
+"baslik": "Dünya ve Türkiye Ekonomisi Gelişmeler Özeti",
+"tur": "Teknik",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/dunya-ve-turkiye-ekonomisi-gelismeler-ozeti-44349",
+"zaman": "2026-12-14T14:21"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ziraat Yatırım",
+"baslik": "Ekonomik Araştırmalar Bülten",
+"tur": "Teknik",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/ekonomik-arastirmalar-bulten-44348",
+"zaman": "2026-12-14T14:21"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Deniz Yatırım",
+"baslik": "Günlük Küresel Piyasalar Raporu",
+"tur": "Günlük bülten",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-kuresel-piyasalar-raporu-44347",
+"zaman": "2026-12-14T14:21"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "TSKB",
+"baslik": "Haftalık Görünüm: Dünya ve Türkiye",
+"tur": "Teknik",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/haftalik-gorunum-dunya-ve-turkiye-44346",
+"zaman": "2026-12-14T14:21"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İş Yatırım Menkul Değerler",
+"baslik": "Günlük FX Teknik Analiz Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-fx-teknik-analiz-raporu-44345",
+"zaman": "2026-12-14T14:21"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "QNB Finansinvest",
+"baslik": "Dünya Borsaları",
+"tur": "Teknik",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/dunya-borsalari-44344",
+"zaman": "2026-12-14T14:21"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "QNB Finansinvest",
+"baslik": "Uluslararası Piyasalar Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/uluslararasi-piyasalar-bulteni-44343",
+"zaman": "2026-12-14T14:21"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Gedik Yatırım",
+"baslik": "Forward Fiyatlar Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/forward-fiyatlar-bulteni-44342",
+"zaman": "2026-12-14T14:21"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Gedik Yatırım",
+"baslik": "Hazine Bülteni",
+"tur": "Günlük bülten",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/hazine-bulteni-44341",
+"zaman": "2026-12-14T14:21"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İnfo Yatırım",
+"baslik": "Uluslararası Piyasalar Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/uluslararasi-piyasalar-bulteni-44340",
+"zaman": "2026-12-14T14:21"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İnfo Yatırım",
+"baslik": "Holdinglerin NAD İskonto Hesaplamaları",
+"tur": "Araştırma",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/holdinglerin-nad-iskonto-hesaplamalari-44339",
+"zaman": "2026-12-14T14:21"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Deniz Yatırım",
+"baslik": "Uluslararası Piyasalar Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/uluslararasi-piyasalar-bulteni-44338",
+"zaman": "2026-12-14T14:21"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ziraat Yatırım",
+"baslik": "FX Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-14",
+"link": "https://hedeffiyat.com.tr/rapor/fx-bulteni-44337",
+"zaman": "2026-12-14T14:21"
 }
 ]
 }
