@@ -3273,6 +3273,74 @@
    "etiketler": [
     "fatura"
    ]
+  },
+  {
+   "kurum": "TEB",
+   "kampanya": "TROY logolu TEB banka kartıyla harcamalara %50, toplam 1.000 TL nakit iade (Aralık)",
+   "tur": "cashback",
+   "fayda": "%50 iade, müşteri başına en fazla 1.000 TL",
+   "baslangic": "2026-12-03",
+   "bitis": "2026-12-31",
+   "kosul": "Yalnız TROY logolu bireysel TEB banka kartı; ilk harcamadan önce CEPTETEB Mobil'de Hemen Katıl ya da TROYAKT2 yazıp 4616'ya SMS; yurt içi peşin, internet ve temassız işlemler dahil; fatura/otomatik ödeme, yurt dışı, dijital cüzdan yükleme hariç; iade 8 Ocak 2027. Kaynak: haberdijital.com.tr, resmi sayfadan (teb.com.tr/sizin-icin/troy-ozel-1000) teyit edilemedi",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://haberdijital.com.tr/troy-logolu-teb-banka-kartina-1000-tl-nakit-iade/",
+   "oneCikan": false,
+   "kaynak": "haber",
+   "etiketler": [
+    "tum-harcamalar"
+   ]
+  },
+  {
+   "kurum": "TEB",
+   "kampanya": "TEB banka kartıyla CEPTETEB Karekod ödemelerinde her 1.500 TL'ye 50 TL, toplam 500 TL iade (Aralık)",
+   "tur": "cashback",
+   "fayda": "Her 1.500 TL+ Karekod ödemesine 50 TL, toplam 500 TL",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Yalnız TEB bireysel banka kartı ile CEPTETEB Mobil Karekod ödemesi; ilk harcamadan önce Hemen Katıl; temassız hariç; ödül 8 Ocak 2027. Kaynak: haberdijital.com.tr, resmi sayfadan (teb.com.tr/sizin-icin/debit-karekod-iade) teyit edilemedi",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://haberdijital.com.tr/teb-karekod-harcamalariyla-500-tl-nakit-iade-firsati/",
+   "oneCikan": false,
+   "kaynak": "haber",
+   "etiketler": [
+    "tum-harcamalar"
+   ]
+  },
+  {
+   "kurum": "TEB",
+   "kampanya": "TEB banka kartıyla restoran harcamalarında her 1.500 TL'ye 125 TL, toplam 625 TL iade (Aralık)",
+   "tur": "cashback",
+   "fayda": "Her 1.500 TL+ restoran/fast food harcamasına 125 TL, toplam 625 TL",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "TEB/CEPTETEB bireysel banka kartı; CEPTETEB Mobil'de Hemen Katıl ya da RESTORANINDIRIM yazıp 4616'ya SMS; katılımdan önceki harcamalar sayılmaz; ödül 8 Ocak 2027. Kaynak: haberdijital.com.tr, resmi sayfadan (teb.com.tr/sizin-icin/debit-restoran-iade) teyit edilemedi",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://haberdijital.com.tr/teb-restoran-kampanyasiyla-625-tl-nakit-iade-firsati/",
+   "oneCikan": false,
+   "kaynak": "haber",
+   "etiketler": [
+    "yeme"
+   ]
+  },
+  {
+   "kurum": "Ziraat Katılım",
+   "kampanya": "Ziraat Katılım TROY banka kartıyla 2.500 TL ve üzeri market alışverişine 500 TL iade",
+   "tur": "cashback",
+   "fayda": "2.500 TL+ tek market alışverişine 500 TL (1 kez)",
+   "baslangic": "2026-12-08",
+   "bitis": "2027-01-07",
+   "kosul": "Ziraat Katılım TROY banka kartı; alışverişten önce Ziraat Katılım Mobil/İnternet Şube'den katılım; e-ticaret hariç; iade 18 Ocak 2027. Kaynak: haberdijital.com.tr, resmi sayfadan (ziraatkatilim.com.tr) teyit edilemedi",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://haberdijital.com.tr/ziraat-katilim-troy-banka-kartiyla-500-tl-iade-firsati/",
+   "oneCikan": false,
+   "kaynak": "haber",
+   "etiketler": [
+    "market"
+   ]
   }
  ]
 }
