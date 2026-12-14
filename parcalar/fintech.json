@@ -1816,6 +1816,58 @@
    "link": "https://bireysel.turktelekom.com.tr/tt-evde-internet/Sayfalar/diger-teklifler/sil-supur-kampanyasi.aspx",
    "oneCikan": false,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "Papara",
+   "kampanya": "Papara Card ile App Store ve Google Play harcamalarına %25 iade (aylık 50 TL'ye kadar)",
+   "tur": "cashback",
+   "fayda": "%25, her mağaza için aylık en fazla 50 TL",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Onaylı Papara hesabı ve Papara Card (ön ödemeli) gerekir; SSS'ye göre son iki ayda toplam en az 750 TL harcama şartı; iade otomatik",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.papara.com/en/cashback-lp",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "google",
+    "apple"
+   ]
+  },
+  {
+   "kurum": "Papara",
+   "kampanya": "Papara Card ile yapay zekâ aboneliklerine (ChatGPT, Claude, Google One) %25 iade",
+   "tur": "cashback",
+   "fayda": "%25, aylık en fazla 250 TL",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Onaylı Papara hesabı ve Papara Card; ödeme platformun kendi sitesinden; son iki ayda en az 750 TL harcama şartı (SSS)",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.papara.com/en/cashback-lp",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "chatgpt",
+    "google"
+   ]
+  },
+  {
+   "kurum": "TKPAY (THY)",
+   "kampanya": "Youth Club üyelerine TKPAY Cüzdan harcamalarında %20 TK Money",
+   "tur": "cashback",
+   "fayda": "%20 TK Money",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "THY Youth Club üyeliği gerekir (genç üyelik programı); üst sınır ve tarih sayfada görünmüyor, uygulamada kontrol et",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.turkishairlines.com/en-int/youth-club/tkpay-campaign/",
+   "oneCikan": false,
+   "kaynak": "resmi"
   }
  ]
 }

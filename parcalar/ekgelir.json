@@ -1924,6 +1924,20 @@
    "link": "https://www.cnbce.com/haberler/yeniden-degerleme-orani-resmilesti-pasaport-ehliyet-mtv-ve-imei-ucretleri-ne-kadar-olacak-g42474",
    "oneCikan": false,
    "kaynak": "haber"
+  },
+  {
+   "kurum": "Toloka",
+   "kampanya": "Toloka: kısa çevrimiçi görevler yap, dolar kazan, Papara ya da Payoneer ile çek",
+   "tur": "anket/görev",
+   "fayda": "Görev başına küçük tutarlar (USD)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ücretsiz uygulama, 17+; ödeme Payoneer, Türkiye için Papara ile çekim; ücret istemez; görev sayısı ve kazanç değişken",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://apps.apple.com/tr/app/toloka/id1282350367",
+   "oneCikan": false,
+   "kaynak": "resmi"
   }
  ]
 }
