@@ -1,6 +1,6 @@
 {
-"kaynak": "Kampanya taraması – 13.12.2026",
-"tarih": "2026-12-13",
+"kaynak": "Kampanya taraması – 14.12.2026",
+"tarih": "2026-12-14",
 "kampanyalar": [
 {
 "kurum": "Binance TR",
@@ -149,6 +149,30 @@
 "wings"
 ],
 "eklenme": "2026-12-03"
+},
+{
+"kurum": "Akbank",
+"kampanya": "Kazanan Akbanklı: vadesiz hesaba her ay para getirene toplam 15.000 TL'ye varan chip-para",
+"tur": "yeni müşteri bonusu",
+"fayda": "Aylık 25.000–75.000 TL girişe toplam 6.000 TL, 75.000–150.000 TL'ye 9.000 TL, 150.000 TL+ için 15.000 TL chip-para (ayda 1.000–2.500 TL)",
+"baslangic": "2025-10-01",
+"bitis": "2026-12-31",
+"kosul": "Akbanklı olduktan sonra 35 gün içinde Akbank Mobil'den katılım; her ay tutarı tek transferle yatır, Artı Para tut, Akbank Kart (banka kartı) ile tek seferde en az 1.000 TL harca ve otomatik fatura talimatı ver; maaş müşterileri için sayfada çelişkili ifade var, katılmadan önce Akbank Mobil'de kontrol et",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.akbank.com/kampanyalar/kazanan-akbankli",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "fb74f4d29d",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "bankalar",
+"ka": [
+"akbank",
+"akbank axess",
+"axess",
+"wings"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "Amazon TR",
@@ -1322,6 +1346,27 @@
 },
 {
 "kurum": "Midas",
+"kampanya": "Mevcut kullanıcılara baremli ödül (27 Kasım – 27 Aralık): 1 milyon TL+ net yatırıma hediye cihaz/çek",
+"tur": "diğer",
+"fayda": "1–4,99 milyon TL net yatırıma AirPods Pro 3/Galaxy Buds 4 Pro vb. (ilk 1.500 kişi); 20 milyon TL+ için 150.000 TL Beymen çeki ya da iPhone Duo",
+"baslangic": "2026-11-27",
+"bitis": "2026-12-27",
+"kosul": "Hesabı 21.07.2026'dan önce açılmış ve o tarihten önce varlık aktarmış, 15.09–15.10.2026 arasında en az 1 gün 1 USD bakiye tutmuş, daha önce Midas ödülü almamış kullanıcılar; tutar 90 gün korunmalı; kaldıraçlı işlemler hariç",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.getmidas.com/ayricaliklar/mevcut-kullanicilar-icin-baremli-odul-kampanyasi-27-11-2026-27-12-2026",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "6aa98fac35",
+"uygunlukMetni": "Kontrol et",
+"alan": "yatirim",
+"ka": [
+"midas"
+],
+"eklenme": "2026-12-14"
+},
+{
+"kurum": "Midas",
 "kampanya": "Yeni kullanıcılara kademeli ödül (26 Kasım – 30 Aralık)",
 "tur": "yeni müşteri bonusu",
 "fayda": "Net yatırıma göre ürün ödülü: 500.000 TL → Galaxy Buds 4 Pro / Whoop Peak 5.0 / Fintables eğitim paketi (ilk 1.200 kişi); 1 milyon TL → Nespresso Pixie / AirPods Pro 3 / Apple TV 4K (ilk 500); 5 milyon TL → PS5 Slim / FOREO (ilk 300); 10 milyon TL → iPhone 18 Pro / Galaxy Z Fold 8 (ilk 150); 20 milyon TL → 150.000 TL Beymen çeki / iPhone Duo (ilk 50)",
@@ -1530,6 +1575,30 @@
 "wings"
 ],
 "eklenme": "2026-12-03"
+},
+{
+"kurum": "Akbank",
+"kampanya": "Kazandıran Harçlık Hesap: üniversitelilere 12 ayda 9.000 TL'ye varan chip-para",
+"tur": "puan",
+"fayda": "Ayda en fazla 750 TL, 12 ayda toplam 9.000 TL chip-para",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Üniversiteli Akbanklı Programı'na katılmış olmak; başka bankadan açıklamasında 'harçlık' yazan EFT ile ayda en az 10.000 TL gelmeli; ek ödüller banka kartıyla 500 TL harcama (100 TL), otomatik fatura talimatı (150 TL) vb.; Akbank Mobil Kampanyalar'dan katıl",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.akbank.com/kampanyalar/kazandiran-harclik-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "933a280830",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"akbank",
+"akbank axess",
+"axess",
+"wings"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "Akbank",
@@ -2534,6 +2603,31 @@
 "durumle"
 ],
 "eklenme": "2026-12-07"
+},
+{
+"kurum": "Emlak Katılım",
+"kampanya": "Emlak Katılım kartlarıyla Biletinial'da %20 indirim",
+"tur": "indirim",
+"fayda": "%20 indirim",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Emlak Katılım kartı gerekir (banka/kredi kartı ayrımı liste sayfasında yok)",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.emlakkatilim.com.tr/bireysel/kampanyalar/biletinialda-20-indirim",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"biletinial",
+"eglence"
+],
+"id": "38d414d9e8",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"emlak katilim"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "Enpara",
@@ -4712,6 +4806,31 @@
 "eklenme": "2026-11-25"
 },
 {
+"kurum": "Pazarama",
+"kampanya": "SELAM200: ilk Pazarama alışverişinde 500 TL ve üzerine 200 TL indirim",
+"tur": "yeni müşteri bonusu",
+"fayda": "500 TL+ sepete 200 TL indirim",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Yalnız ilk Pazarama alışverişinde; kupon kodu SELAM200 sepette girilir; kişi başı 1 kez; sepet kampanyalarıyla birleşmez; dijital servis, altın ve bazı kategoriler hariç",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.pazarama.com/kampanya/ilk-alisverise-kupon",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret",
+"pazarama"
+],
+"id": "f45fa93f56",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "alisveris",
+"ka": [
+"pazarama"
+],
+"eklenme": "2026-12-14"
+},
+{
 "kurum": "Porty",
 "kampanya": "Türk Telekom Prime'lılara Porty'de ayda 3 kez 2 saat ücretsiz powerbank",
 "tur": "ücretsiz hizmet",
@@ -5626,6 +5745,56 @@
 "teb cepteteb"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "Teknosa",
+"kampanya": "Yorum yap 200 TL kazan: 1.000 TL ve üzeri alışverişte 200 TL indirim",
+"tur": "indirim",
+"fayda": "200 TL indirim (1.000 TL+ alışveriş)",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Teknosa'da ürün yorumu yapan müşterilere; 1.000 TL ve üzeri alışverişte geçerli; kart şartı belirtilmemiş",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.teknosa.com/kampanyalar/Yorum-Yap-200TL-Kazan/Yorum-Yap-200TL-Kazan",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik",
+"teknosa"
+],
+"id": "5af492c71b",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"teknosa"
+],
+"eklenme": "2026-12-14"
+},
+{
+"kurum": "Teknosa",
+"kampanya": "TeknoClub'a üye olana 100 TL hediye çeki",
+"tur": "yeni müşteri bonusu",
+"fayda": "100 TL hediye çeki",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "TeknoClub sadakat programına ücretsiz üyelik; çek kullanım koşulları Teknosa sayfasında",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.teknosa.com/kampanyalar/TeknoClub-Uye-Kampanyasi/TeknoClub-Uye-Kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik",
+"teknosa"
+],
+"id": "37f719c368",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "alisveris",
+"ka": [
+"teknosa"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "Ticaret Bakanlığı",
@@ -6569,6 +6738,29 @@
 "eklenme": "2026-12-07"
 },
 {
+"kurum": "Yapı Kredi",
+"kampanya": "Yakınlarını Yapı Kredili olmaya davet et: her yeni müşteri için 100 TL + işlem yapan her yakın için 500 TL puan",
+"tur": "arkadaşını getir",
+"fayda": "Davet başına 600 TL'ye varan puan",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Davet eden Yapı Kredi müşterisi olmalı; davet edilen Yapı Kredi Mobil'den müşteri olmalı; ek 500 TL puan davet edilenin işlem yapmasına bağlı; puan kart şartı için sayfaya bak",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.yapikredi.com.tr/kampanyalar/bireysel/yakinlarinizi-yapi-kredili-olmaya-davet-edin-puan-kazanin",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "e43be179ed",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"world",
+"worldcard",
+"yapi kredi"
+],
+"eklenme": "2026-12-14"
+},
+{
 "kurum": "Yapı Kredi / Worldcard",
 "kampanya": "Silver Mastercard yurt dışı otelde %10",
 "tur": "indirim",
@@ -7006,6 +7198,35 @@
 "yemeksepeti"
 ],
 "eklenme": "2026-11-26"
+},
+{
+"kurum": "İş Bankası",
+"kampanya": "2026'daki ilk yapay zekâ ödemesine 250 TL'ye varan MaxiPuan (Bankamatik dahil)",
+"tur": "puan",
+"fayda": "500–1.499 TL ilk ödemeye 100 TL, 1.500 TL+ ödemeye 250 TL MaxiPuan",
+"baslangic": "2026-12-01",
+"bitis": "2027-01-03",
+"kosul": "Maximum Mobil/İşCep'ten KATIL; Bankamatik (banka kartı), Maximum, Maximiles, MaxiPara geçerli; seçili yapay zekâ firmasına 2026'da yapılan ilk ödeme olmalı; müşteri başına en fazla 250 TL; puan 28.02.2027'ye kadar kullanılır",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.maximum.com.tr/kampanyalar/yapay-zeka-odemenize-maxipuan",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"chatgpt"
+],
+"id": "345eb4b398",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"is bankasi",
+"is bankasi maximum",
+"iscep",
+"maximum",
+"maximum mobil"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "ETS Tur",
@@ -13544,6 +13765,29 @@
 "eklenme": "2026-12-03"
 },
 {
+"kurum": "Yapı Kredi",
+"kampanya": "KATKIBIZDEN: Yapı Kredi Mobil müşterisi olup BES açana 6 ayda 12.000 TL'ye varan nakit iade",
+"tur": "bes ek katkı",
+"fayda": "Aylık katkı payına göre 6 ayda 12.000 TL'ye varan nakit iade",
+"baslangic": null,
+"bitis": null,
+"kosul": "KATKIBIZDEN koduyla ilk kez Yapı Kredi Mobil müşterisi olup BES hesabı açanlara. Kaynak: avantajradar.com ve yapikredi.com.tr arama sonucu başlığı, kampanya detay sayfası açılamadı (liste sayfasına düştü); tarih ve koşullar resmi sayfadan teyit edilemedi",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.yapikredi.com.tr/kampanyalar/detay/256413",
+"oneCikan": false,
+"kaynak": "derleme",
+"id": "b38eb1faae",
+"uygunlukMetni": "Kontrol et",
+"alan": "yatirim",
+"ka": [
+"world",
+"worldcard",
+"yapi kredi"
+],
+"eklenme": "2026-12-14"
+},
+{
 "kurum": "Yapı Kredi / Worldcard",
 "kampanya": "Adios ile market alışverişine 1.200 TL + World Pay ile ek 300 TL Worldpuan",
 "tur": "puan",
@@ -13831,6 +14075,78 @@
 "zubizu"
 ],
 "eklenme": "2026-12-07"
+},
+{
+"kurum": "Zubizu",
+"kampanya": "Royal Canin online siparişte %30 hediye kodu (Zubizu)",
+"tur": "indirim",
+"fayda": "%30 hediye",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ücretsiz Zubizu uygulamasından kod al; royalcanin.com kedi-köpek mamasında online siparişte; tarih ve alt limit sayfada yok",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.zubizu.com/kampanyalar/royal-canin-de-30-hediye",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret"
+],
+"id": "5f8c741e53",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"zubizu"
+],
+"eklenme": "2026-12-14"
+},
+{
+"kurum": "Zubizu",
+"kampanya": "Tatilsepeti'nde yurt içi otel ve yurt dışı turda 50.000 TL'ye 2.000 TL Zubizu fırsatı",
+"tur": "indirim",
+"fayda": "50.000 TL+ rezervasyona 2.000 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "Zubizu uygulamasından kod al; tüm yurt içi otel ve yurt dışı turlarda; tarih sayfada yok",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.zubizu.com/kampanyalar/tatilsepeti-nde-2-000-tl-zubizu-firsati",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"seyahat"
+],
+"id": "5a06af8767",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"zubizu"
+],
+"eklenme": "2026-12-14"
+},
+{
+"kurum": "Zubizu",
+"kampanya": "Coral Travel'da seçili Mısır otellerinde oda başı ekstra 2.500 TL (Zubizu)",
+"tur": "indirim",
+"fayda": "Oda başı 2.500 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "Zubizu uygulamasından kod al; Coral Travel seçili Mısır otelleri; tarih ve alt limit sayfada yok",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.zubizu.com/kampanyalar/coral-travel-da-misir-otelleri-ekstra-2-500-tl-avantajli",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"seyahat"
+],
+"id": "9265778bcc",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"zubizu"
+],
+"eklenme": "2026-12-14"
 },
 {
 "kurum": "Zubizu",
