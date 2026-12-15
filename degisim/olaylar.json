@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-15T14:02",
+"guncelleme": "2026-12-15T18:07",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -4152,6 +4152,237 @@
 "tarih": "2026-12-15",
 "link": "https://hedeffiyat.com.tr/rapor/analitik-bulten-44373",
 "zaman": "2026-12-15T14:02"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İntegral Yatırım",
+"baslik": "Forex Endeks Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/forex-endeks-bulteni-44497",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Akşam Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/aksam-bulteni-44496",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Akşam Teknik Analiz Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/aksam-teknik-analiz-bulteni-44495",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Günlük Altın Analizi",
+"tur": "Günlük bülten",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-altin-analizi-44494",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Global Menkul Değerler",
+"baslik": "Yurt Dışı Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-44493",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İnfo Yatırım",
+"baslik": "Açılış Öncesi Küresel Piyasalar Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/acilis-oncesi-kuresel-piyasalar-bulteni-44492",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Meksa Yatırım",
+"baslik": "Günlük Yurt Dışı Hisse Haberleri",
+"tur": "Günlük bülten",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-yurt-disi-hisse-haberleri-44491",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Made in EU Tasarısı Bilgi Notu",
+"tur": "Araştırma",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/made-in-eu-tasarisi-bilgi-notu-44490",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Vakıf Yatırım",
+"baslik": "Kasım 2027 Merkezi Yönetim Bütçe Dengesi Verileri Değerlendirmesi",
+"tur": "Günlük bülten",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/kasim-2027-merkezi-yonetim-butce-dengesi-verileri-degerlendirmesi-44489",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Burgan Yatırım",
+"baslik": "Oracle 2. Çeyrek 2027 Bilanço Analizi",
+"tur": "Araştırma",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/oracle-2-ceyrek-2027-bilanco-analizi-44488",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Phillip Capital",
+"baslik": "Yurt Dışı Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-44487",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "TSKB",
+"baslik": "Merkezi Yönetim Bütçesi",
+"tur": "Günlük bülten",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/merkezi-yonetim-butcesi-44486",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Gedik Yatırım",
+"baslik": "Kasım Merkezi Bütçe Verileri Değerlendirmesi",
+"tur": "Günlük bülten",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/kasim-merkezi-butce-verileri-degerlendirmesi-44485",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Şeker Yatırım",
+"baslik": "Bütçe Dengesi Kasım 2026",
+"tur": "Günlük bülten",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/butce-dengesi-kasim-2026-44484",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Gün İçi Endeks Değerlendirme ve Teknik Analiz Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/gun-ici-endeks-degerlendirme-ve-teknik-analiz-raporu-44483",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Gedik Yatırım",
+"baslik": "Uluslararası Piyasalar Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/uluslararasi-piyasalar-gunluk-bulten-44482",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Gedik Yatırım",
+"baslik": "S&P 500 Teknik Göstergeleri",
+"tur": "Teknik",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/sp-500-teknik-gostergeleri-44481",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Albaraka Türk",
+"baslik": "Kasım 2026 Bütçe Görünümü Değerlendirmesi",
+"tur": "Günlük bülten",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/kasim-2026-butce-gorunumu-degerlendirmesi-44480",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ziraat Yatırım",
+"baslik": "2026 Yılı Kasım Ayı Bütçe Dengesi",
+"tur": "Günlük bülten",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/2026-yili-kasim-ayi-butce-dengesi-44479",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ziraat Yatırım",
+"baslik": "Kasım Ayı Bütçe Dengesi - Detaylar",
+"tur": "Günlük bülten",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/kasim-ayi-butce-dengesi-detaylar-44478",
+"zaman": "2026-12-15T18:07"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Tacirler Yatırım",
+"baslik": "Merkezi Yönetim Bütçe Dengesi Değerlendirmesi",
+"tur": "Günlük bülten",
+"tarih": "2026-12-15",
+"link": "https://hedeffiyat.com.tr/rapor/merkezi-yonetim-butce-dengesi-degerlendirmesi-44477",
+"zaman": "2026-12-15T18:07"
 }
 ]
 }
