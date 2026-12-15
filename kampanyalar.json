@@ -1,29 +1,7 @@
 {
-"kaynak": "Kampanya taraması – 14.12.2026",
-"tarih": "2026-12-14",
+"kaynak": "Kampanya taraması – 15.12.2026",
+"tarih": "2026-12-15",
 "kampanyalar": [
-{
-"kurum": "Binance TR",
-"kampanya": "Altın Cuma: ilk kripto alımına 1.000 TL",
-"tur": "kripto bonus",
-"fayda": "1.000 TL dijital hediye çeki",
-"baslangic": "2026-11-23",
-"bitis": "2026-12-14",
-"kosul": "Kampanya 23.11.2026 14:00 – 14.12.2026 13:59; önce etkinlik sayfasında 'Etkinliğe katıl'a bas, sonra ilk kripto alımını yap; 1.000 TL dijital hediye çeki (yeni alım yapanlar) ya da 300 TL (Altın Endeksli menüden ilk alım) – ikisi birlikte alınmaz; 18 yaş üstü bireysel hesap",
-"teyitsiz": false,
-"uygunluk": "yeni-musteri",
-"link": "https://www.binance.tr/tr/blog/geli%C5%9Fmeler/binance-tr-alt%C4%B1n-cuma-kampanyas%C4%B1-1744",
-"oneCikan": true,
-"kaynak": "resmi",
-"id": "4d18081ee2",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "yatirim",
-"ka": [
-"binance tr",
-"binance turkey kripto varlik alim satim platformu as"
-],
-"eklenme": "2026-11-25"
-},
 {
 "kurum": "Akbank",
 "kampanya": "SUPERLIG koduyla mobilden Akbanklı olup QR ödeme yapana 1 ay TOD Süper Lig paketi hediye",
@@ -1170,28 +1148,6 @@
 "turk telekom"
 ],
 "eklenme": "2026-12-14"
-},
-{
-"kurum": "Binance TR",
-"kampanya": "Altın Cuma: Altın Endeksli menüden ilk alıma 300 TL",
-"tur": "kripto bonus",
-"fayda": "300 TL dijital hediye çeki",
-"baslangic": "2026-11-23",
-"bitis": "2026-12-14",
-"kosul": "Kampanyadan önce Binance TR'de kripto işlemi yapmış ama 'Altın Endeksli Kripto Varlıklar' menüsünden hiç alım yapmamış mevcut kullanıcılar; ilk alım bu menüden olmalı; 'Etkinliğe katıl' butonu; 23.11.2026 14:00 - 14.12.2026 13:59; 1.000 TL ile birleşmez; 18+, bireysel hesap; çek 12.01.2027'ye kadar Ödül Merkezi'ne gelir, 12.02.2027'ye kadar kullanılır",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://www.binance.tr/tr/blog/gelişmeler/binance-tr-altın-cuma-kampanyası-1744#altin-endeksli",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "d171cfe4d6",
-"uygunlukMetni": "Kontrol et",
-"alan": "yatirim",
-"ka": [
-"binance tr",
-"binance turkey kripto varlik alim satim platformu as"
-],
-"eklenme": "2026-11-25"
 },
 {
 "kurum": "Paycell",
