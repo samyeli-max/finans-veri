@@ -1,6 +1,6 @@
 {
-"kaynak": "Kampanya taraması – 15.12.2026",
-"tarih": "2026-12-15",
+"kaynak": "Kampanya taraması – 16.12.2026",
+"tarih": "2026-12-16",
 "kampanyalar": [
 {
 "kurum": "Akbank",
@@ -1148,55 +1148,6 @@
 "turk telekom"
 ],
 "eklenme": "2026-12-14"
-},
-{
-"kurum": "Paycell",
-"kampanya": "Paycell Sticker Kart harcamalarına %20, 300 TL'ye kadar nakit iade",
-"tur": "cashback",
-"fayda": "%20 nakit iade, en fazla 300 TL",
-"baslangic": null,
-"bitis": "2026-12-15",
-"kosul": "Paycell Sticker Kart ile temassız harcama (Sticker Kart'ın uygulamada aktive edilmesi gerekir; kart ücreti iadesi ayrı kampanya).",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.paycell.com.tr/kampanyalar/sticker-kart-ile300-tl-nakit-iade",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"tum-harcamalar"
-],
-"id": "468f96db34",
-"uygunlukMetni": "Uygun",
-"alan": "fintech",
-"ka": [
-"paycell"
-],
-"eklenme": "2026-12-03"
-},
-{
-"kurum": "Qumpara",
-"kampanya": "Kınık'a Popeyes indirim kodu",
-"tur": "indirim",
-"fayda": "İndirim kodu",
-"baslangic": "2026-11-16",
-"bitis": "2026-12-15",
-"kosul": "Fiş yükle",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"uygunlukMetni": "Uygun",
-"link": "https://www.qumpara.com/kampanyalar/kinik-maden-suyu-popeyes-indirim-kodu-d00cbc14",
-"oneCikan": false,
-"id": "76997f9890",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"qumpara"
-],
-"kaynak": "resmi",
-"etiketler": [
-"market",
-"yeme"
-]
 },
 {
 "kurum": "Hepsiburada",
