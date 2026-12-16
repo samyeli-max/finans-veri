@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-16T13:11",
+"guncelleme": "2026-12-16T17:13",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -5804,6 +5804,160 @@
 "tarih": "2026-12-16",
 "link": "https://hedeffiyat.com.tr/rapor/thyao-hedef-fiyat-44529",
 "zaman": "2026-12-16T13:11"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İnfo Yatırım",
+"baslik": "Açılış Öncesi Küresel Piyasalar Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/acilis-oncesi-kuresel-piyasalar-bulteni-44618",
+"zaman": "2026-12-16T17:13"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Akşam Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/aksam-bulteni-44617",
+"zaman": "2026-12-16T17:13"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Meksa Yatırım",
+"baslik": "Günlük Yurt Dışı Hisse Haberleri",
+"tur": "Günlük bülten",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-yurt-disi-hisse-haberleri-44616",
+"zaman": "2026-12-16T17:13"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Burgan Yatırım",
+"baslik": "ABD Piyasaları Seans Öncesi Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/abd-piyasalari-seans-oncesi-bulteni-44615",
+"zaman": "2026-12-16T17:13"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Phillip Capital",
+"baslik": "Yurt Dışı Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-44614",
+"zaman": "2026-12-16T17:13"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "NCM Investment",
+"baslik": "Forex Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/forex-bulteni-44613",
+"zaman": "2026-12-16T17:13"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "NCM Investment",
+"baslik": "Global Piyasalar Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/global-piyasalar-bulteni-44612",
+"zaman": "2026-12-16T17:13"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Tarım-ÜFE Değerlendirmesi",
+"tur": "Teknik",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/tarim-ufe-degerlendirmesi-44611",
+"zaman": "2026-12-16T17:13"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Gün İçi Endeks Değerlendirme ve Teknik Analiz Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/gun-ici-endeks-degerlendirme-ve-teknik-analiz-raporu-44610",
+"zaman": "2026-12-16T17:13"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Gedik Yatırım",
+"baslik": "Uluslararası Piyasalar Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/uluslararasi-piyasalar-gunluk-bulten-44609",
+"zaman": "2026-12-16T17:13"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Gedik Yatırım",
+"baslik": "S&P 500 Teknik Göstergeleri",
+"tur": "Teknik",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/sp-500-teknik-gostergeleri-44608",
+"zaman": "2026-12-16T17:13"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ziraat Yatırım",
+"baslik": "Yeni Sanayi Stratejisi Bağlamında AB Made in Europe Yasa Tasarısı ve Türkiye",
+"tur": "Teknik",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/yeni-sanayi-stratejisi-baglaminda-ab-made-in-europe-yasa-tasarisi-ve-turkiye-44607",
+"zaman": "2026-12-16T17:13"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ziraat Yatırım",
+"baslik": "Avrupa Öncü PMI Verileri",
+"tur": "Teknik",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/avrupa-oncu-pmi-verileri-44606",
+"zaman": "2026-12-16T17:13"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Burgan Yatırım",
+"baslik": "Avrupa Borsaları Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/avrupa-borsalari-gunluk-bulten-44605",
+"zaman": "2026-12-16T17:13"
 }
 ]
 }
