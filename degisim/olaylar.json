@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-16T19:35",
+"guncelleme": "2026-12-16T20:52",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -5992,6 +5992,72 @@
 "ortalama": 444.09,
 "link": "https://hedeffiyat.com.tr/hedef-fiyat/toaso-tofas-turk-otomobil-fabrikasi-a.s.-hedef-fiyat-12293",
 "zaman": "2026-12-16T19:35"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İş Yatırım Menkul Değerler",
+"baslik": "İş Varant Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/is-varant-raporu-44624",
+"zaman": "2026-12-16T20:52"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Açığa Satış Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/aciga-satis-raporu-44623",
+"zaman": "2026-12-16T20:52"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İntegral Yatırım",
+"baslik": "Model Portföy Güncellemesi",
+"tur": "Araştırma",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/model-portfoy-guncellemesi-44622",
+"zaman": "2026-12-16T20:52"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Akşam Teknik Analiz Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/aksam-teknik-analiz-bulteni-44621",
+"zaman": "2026-12-16T20:52"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Günlük Altın Analizi",
+"tur": "Günlük bülten",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-altin-analizi-44620",
+"zaman": "2026-12-16T20:52"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Global Menkul Değerler",
+"baslik": "Yurt Dışı Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-16",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-44619",
+"zaman": "2026-12-16T20:52"
 }
 ]
 }
