@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-16T17:13",
+"guncelleme": "2026-12-16T19:35",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -5958,6 +5958,40 @@
 "tarih": "2026-12-16",
 "link": "https://hedeffiyat.com.tr/rapor/avrupa-borsalari-gunluk-bulten-44605",
 "zaman": "2026-12-16T17:13"
+},
+{
+"tip": "hedef",
+"kod": "THYAO",
+"kurum": "Gedik Yatırım",
+"hedef": 483.0,
+"tavsiye": "Endeks Üstü Get.",
+"tarih": "2026-12-16",
+"oncekiHedef": 483.0,
+"oncekiTavsiye": "Endeks Üstü Get.",
+"hedefDegisim": 0.0,
+"oneriDegisim": null,
+"fiyat": 327.75,
+"potansiyel": 47.4,
+"ortalama": 448.74,
+"link": "https://hedeffiyat.com.tr/hedef-fiyat/thyao-turk-hava-yollari-a.o.-hedef-fiyat-12292",
+"zaman": "2026-12-16T19:35"
+},
+{
+"tip": "hedef",
+"kod": "TOASO",
+"kurum": "HSBC Yatırım",
+"hedef": 450.0,
+"tavsiye": "Al",
+"tarih": "2026-12-16",
+"oncekiHedef": null,
+"oncekiTavsiye": null,
+"hedefDegisim": null,
+"oneriDegisim": null,
+"fiyat": 278.75,
+"potansiyel": 61.4,
+"ortalama": 444.09,
+"link": "https://hedeffiyat.com.tr/hedef-fiyat/toaso-tofas-turk-otomobil-fabrikasi-a.s.-hedef-fiyat-12293",
+"zaman": "2026-12-16T19:35"
 }
 ]
 }
