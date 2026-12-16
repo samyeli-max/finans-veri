@@ -9,7 +9,7 @@ BASE = 'https://hedeffiyat.com.tr'
 UA = {'User-Agent': 'Mozilla/5.0 (finans-veri egitim uygulamasi; gunde bir)', 'Accept-Encoding': 'gzip'}
 MONTHS = {'ocak':'01','şubat':'02','subat':'02','mart':'03','nisan':'04','mayıs':'05','mayis':'05','haziran':'06','temmuz':'07','ağustos':'08','agustos':'08','eylül':'09','eylul':'09','ekim':'10','kasım':'11','kasim':'11','aralık':'12','aralik':'12'}
 
-def get(url, tries=3):
+def get(url, tries=3, bekle=3):
     for i in range(tries):
         try:
             r = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40)
@@ -18,7 +18,19 @@ def get(url, tries=3):
             return b.decode('utf-8', 'ignore')
         except Exception as e:
             if i == tries - 1: raise
-            time.sleep(3 * (i + 1))
+            time.sleep(bekle * (i + 1))
+
+def ana_sayfa(yol='/'):
+    """Sitenin ilk sayfası. Site bir süre yanıt vermezse (7 ve 15 Aralık'taki gibi) çalışma hata vermeden atlanır:
+    veri bir önceki haliyle kalır, sonraki zamanlanmış çalışma tamamlar. Uzun süren kesintiyi saglik.py yakalar."""
+    try:
+        return get(BASE + yol, tries=4, bekle=20)
+    except Exception as e:
+        print(f'kaynak site yanıt vermedi ({type(e).__name__}), bu çalışma atlandı; veri değişmedi', flush=True)
+        cikti = os.environ.get('GITHUB_OUTPUT')
+        if cikti:
+            with open(cikti, 'a') as f: f.write('atla=true\n')
+        sys.exit(0)
 
 def trnum(s):
     t = re.sub(r'[^\d.,]', '', s or '')
@@ -66,7 +78,7 @@ def yahoo_close(code):
 
 def main():
     limit = int(sys.argv[1]) if len(sys.argv) > 1 else 0
-    stocks = stock_list(get(BASE + '/'))
+    stocks = stock_list(ana_sayfa())
     codes = sorted(stocks)[:limit] if limit else sorted(stocks)
     print('hisse sayısı', len(stocks), 'işlenecek', len(codes), flush=True)
     out, fail, t0 = {}, 0, time.time()
