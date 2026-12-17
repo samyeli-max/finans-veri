@@ -4,7 +4,7 @@ Rapor metni/PDF depoya yazılmaz; uygulama istenince kaynaktan açar. Son 90 gü
 import json, os, re, sys, html as H
 from datetime import datetime, timezone, timedelta
 sys.path.insert(0, os.path.dirname(__file__))
-from hedefler import BASE, get, trdate, stock_list
+from hedefler import BASE, get, trdate, stock_list, ana_sayfa
 
 KATEGORI = {'1': 'Günlük bülten', '2': 'Teknik', '3': 'Araştırma', '4': 'Strateji'}
 OUT = 'rapor/liste.json'
@@ -41,8 +41,8 @@ def tickers_for(title, stocks):
     return out[:4]
 
 def main():
-    stocks = stock_list(get(BASE + '/'))
-    fresh = parse_list(get(BASE + '/raporlar'))
+    stocks = stock_list(ana_sayfa())
+    fresh = parse_list(ana_sayfa('/raporlar'))
     old = {}
     if os.path.exists(OUT):
         try: old = {r['id']: r for r in json.load(open(OUT, encoding='utf8'))['raporlar']}

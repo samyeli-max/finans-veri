@@ -9,14 +9,16 @@ concurrency: { group: veri-yaz, cancel-in-progress: false }
 jobs:
   raporlar:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15   # site yanıt vermezse birkaç uzun bekleme sığsın
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with: { python-version: '3.12' }
-      - run: python3 scripts/raporlar.py
+      - id: cek
+        run: python3 scripts/raporlar.py
       - name: Değişimleri bul, Telegram'a uyar
         id: degisim
+        if: steps.cek.outputs.atla != 'true'
         continue-on-error: true
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
@@ -25,6 +27,7 @@ jobs:
           DIGER: ${{ vars.DIGER }}
         run: python3 scripts/degisim.py rapor
       - name: Gönder
+        if: steps.cek.outputs.atla != 'true'
         run: |
           git config user.name "izleme-bot"
           git config user.email "izleme-bot@users.noreply.github.com"
