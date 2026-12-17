@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-16T20:52",
+"guncelleme": "2026-12-17T08:59",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -6058,6 +6058,228 @@
 "tarih": "2026-12-16",
 "link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-44619",
 "zaman": "2026-12-16T20:52"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Vakıf Yatırım",
+"baslik": "Teknik Bülten ve Hisse Önerileri",
+"tur": "Teknik",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/teknik-bulten-ve-hisse-onerileri-44644",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "ENJSA",
+"hisseler": [
+"ENJSA"
+],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "ENJSA - Hedef Fiyat",
+"tur": "Araştırma",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/enjsa-hedef-fiyat-44643",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Günlük Piyasa Panoraması",
+"tur": "Günlük bülten",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-piyasa-panoramasi-44642",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Piyasalarda Bugün",
+"tur": "Günlük bülten",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/piyasalarda-bugun-44641",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Allbatross Portföy",
+"baslik": "Teknik Bülten",
+"tur": "Teknik",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/teknik-bulten-44640",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Allbatross Portföy",
+"baslik": "Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-bulten-44639",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Burgan Yatırım",
+"baslik": "Teknik Bülten ve Hisse Önerileri",
+"tur": "Teknik",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/teknik-bulten-ve-hisse-onerileri-44638",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "VİOP Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/viop-bulteni-44637",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Forex Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/forex-bulteni-44636",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İş Yatırım Menkul Değerler",
+"baslik": "Günlük Açığa Satış Bilgileri",
+"tur": "Günlük bülten",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-aciga-satis-bilgileri-44635",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İnfo Yatırım",
+"baslik": "Açığa Satış İşlemleri",
+"tur": "Teknik",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/aciga-satis-islemleri-44634",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "BIST Pay Geri Alımları",
+"tur": "Teknik",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/bist-pay-geri-alimlari-44633",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Yurt Dışı Sabah Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-sabah-bulteni-44632",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Destek/Direnç Tablosu",
+"tur": "Teknik",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/destekdirenc-tablosu-44631",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "A1 Capital",
+"baslik": "Analitik Bülten",
+"tur": "Teknik",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/analitik-bulten-44630",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Yurt Dışı Sabah Teknik Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-sabah-teknik-bulteni-44629",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ünlü Menkul",
+"baslik": "Yurt İçi Piyasalarda Bugün",
+"tur": "Teknik",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-ici-piyasalarda-bugun-44628",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "A1 Capital",
+"baslik": "BIST100 Teknik Bülten",
+"tur": "Teknik",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/bist100-teknik-bulten-44627",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Yapı Kredi Yatırım",
+"baslik": "VİOP - BİST 30 Teknik Analiz Bülten",
+"tur": "Teknik",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/viop-bist-30-teknik-analiz-bulten-44626",
+"zaman": "2026-12-17T08:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Yapı Kredi Yatırım",
+"baslik": "BIST Günlük Teknik Analiz Bülten",
+"tur": "Teknik",
+"tarih": "2026-12-17",
+"link": "https://hedeffiyat.com.tr/rapor/bist-gunluk-teknik-analiz-bulten-44625",
+"zaman": "2026-12-17T08:59"
 }
 ]
 }
