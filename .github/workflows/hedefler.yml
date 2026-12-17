@@ -16,11 +16,13 @@ jobs:
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with: { python-version: '3.12' }
       - run: pip install -q cryptography==51.0.1
-      - run: python3 scripts/hedefler.py
+      - id: cek
+        run: python3 scripts/hedefler.py
         env:
           HEDEF_ANAHTAR: ${{ secrets.HEDEF_ANAHTAR }}
       - name: Değişimleri bul, Telegram'a uyar
         id: degisim
+        if: steps.cek.outputs.atla != 'true'
         continue-on-error: true
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
@@ -30,6 +32,7 @@ jobs:
           DIGER: ${{ vars.DIGER }}
         run: python3 scripts/degisim.py hedef
       - name: Gönder
+        if: steps.cek.outputs.atla != 'true'
         run: |
           git config user.name "izleme-bot"
           git config user.email "izleme-bot@users.noreply.github.com"
