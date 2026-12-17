@@ -1,6 +1,6 @@
 {
-"kaynak": "Kampanya taraması – 16.12.2026",
-"tarih": "2026-12-16",
+"kaynak": "Kampanya taraması – 17.12.2026",
+"tarih": "2026-12-17",
 "kampanyalar": [
 {
 "kurum": "Akbank",
@@ -1148,33 +1148,6 @@
 "turk telekom"
 ],
 "eklenme": "2026-12-14"
-},
-{
-"kurum": "Hepsiburada",
-"kampanya": "Hepsiburada Premium'daki HBO Max Temel (reklamlı) hediyesi 16 Aralık'ta bitiyor",
-"tur": "ücretsiz hizmet",
-"fayda": "HBO Max reklamlı temel paket (Premium üyeliğe dahil) – son gün 16.12.2026",
-"baslangic": null,
-"bitis": "2026-12-16",
-"kosul": "Hepsiburada Premium üyeleri; 16 Aralık 2026'dan sonra avantaj sona eriyor, o tarihe kadar etkinleştirilmemişse kullanılmaz. Kaynak: teknoblog.com (HBO Max yardım sayfasına dayanıyor), resmi sayfadan teyit edilemedi.",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://www.teknoblog.com/hepsiburada-premium-hbo-max-hediyesini-bitiriyor",
-"oneCikan": false,
-"kaynak": "haber",
-"etiketler": [
-"abonelik",
-"eglence",
-"hbo max",
-"hepsiburada"
-],
-"id": "74ca75a22e",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"hepsiburada"
-],
-"eklenme": "2026-12-03"
 },
 {
 "kurum": "N Kolay",
