@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-18T19:34",
+"guncelleme": "2026-12-18T20:51",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -9307,6 +9307,226 @@
 "ortalama": 81.48,
 "link": "https://hedeffiyat.com.tr/hedef-fiyat/ttkom-turk-telekomunikasyon-a.s.-hedef-fiyat-12346",
 "zaman": "2026-12-18T19:34"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Açığa Satış Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/aciga-satis-raporu-44855",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Yurt Dışı Akşam Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-aksam-bulteni-44854",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İş Yatırım Menkul Değerler",
+"baslik": "İş Varant Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/is-varant-raporu-44853",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Akşam Teknik Analiz Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/aksam-teknik-analiz-bulteni-44852",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Günlük Altın Analizi",
+"tur": "Günlük bülten",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-altin-analizi-44851",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Akbank",
+"baslik": "Haftalık Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/haftalik-bulten-44850",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İş Yatırım Menkul Değerler",
+"baslik": "Kasım Sigorta Aylık Prim Üretimi",
+"tur": "Araştırma",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/kasim-sigorta-aylik-prim-uretimi-44849",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Global Menkul Değerler",
+"baslik": "Yurt Dışı Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-44848",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Meksa Yatırım",
+"baslik": "Günlük Yurt Dışı Hisse Haberleri",
+"tur": "Günlük bülten",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-yurt-disi-hisse-haberleri-44847",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Konut Piyasası Aylık Bülteni",
+"tur": "Araştırma",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/konut-piyasasi-aylik-bulteni-44846",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Phillip Capital",
+"baslik": "Yurt Dışı Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-44845",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İntegral Yatırım",
+"baslik": "MAKRO ANALİZ - BoE, ECB ve BoJ Faiz Kararı",
+"tur": "Araştırma",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/makro-analiz-boe-ecb-ve-boj-faiz-karari-44844",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İş Yatırım Menkul Değerler",
+"baslik": "Eurotahvil Piyasasında Neler Oluyor?",
+"tur": "Teknik",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/eurotahvil-piyasasinda-neler-oluyor-44843",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Destek Yatırım",
+"baslik": "Kron Teknoloji Şirket Görüşme Notu",
+"tur": "Teknik",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/kron-teknoloji-sirket-gorusme-notu-44842",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "NCM Investment",
+"baslik": "Forex Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/forex-bulteni-44841",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "NCM Investment",
+"baslik": "Global Piyasalar Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/global-piyasalar-bulteni-44840",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Gün İçi Endeks Değerlendirme ve Teknik Analiz Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/gun-ici-endeks-degerlendirme-ve-teknik-analiz-raporu-44839",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Gedik Yatırım",
+"baslik": "S&P 500 Teknik Göstergeleri",
+"tur": "Teknik",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/sp-500-teknik-gostergeleri-44838",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Gedik Yatırım",
+"baslik": "Uluslararası Piyasalar Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/uluslararasi-piyasalar-gunluk-bulten-44837",
+"zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Albaraka Türk",
+"baslik": "Haftalık Ekonomi Bülteni",
+"tur": "Günlük bülten",
+"tarih": "2026-12-18",
+"link": "https://hedeffiyat.com.tr/rapor/haftalik-ekonomi-bulteni-44836",
+"zaman": "2026-12-18T20:51"
 }
 ]
 }
