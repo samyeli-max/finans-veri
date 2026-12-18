@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-18T13:05",
+"guncelleme": "2026-12-18T19:34",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -9273,6 +9273,40 @@
 "tarih": "2026-12-18",
 "link": "https://hedeffiyat.com.tr/rapor/yurt-ici-piyasalarda-bugun-44738",
 "zaman": "2026-12-18T13:05"
+},
+{
+"tip": "hedef",
+"kod": "TCELL",
+"kurum": "Gedik Yatırım",
+"hedef": 155.4,
+"tavsiye": "Endeks Üstü Get.",
+"tarih": "2026-12-18",
+"oncekiHedef": 164.95,
+"oncekiTavsiye": "Endeks Üstü Get.",
+"hedefDegisim": -5.8,
+"oneriDegisim": null,
+"fiyat": 82.55,
+"potansiyel": 88.2,
+"ortalama": 154.51,
+"link": "https://hedeffiyat.com.tr/hedef-fiyat/tcell-turkcell-iletisim-hizmetleri-a.s.-hedef-fiyat-12347",
+"zaman": "2026-12-18T19:34"
+},
+{
+"tip": "hedef",
+"kod": "TTKOM",
+"kurum": "Gedik Yatırım",
+"hedef": 71.3,
+"tavsiye": "Endeks Üstü Get.",
+"tarih": "2026-12-18",
+"oncekiHedef": 91.3,
+"oncekiTavsiye": "Endeks Üstü Get.",
+"hedefDegisim": -21.9,
+"oneriDegisim": null,
+"fiyat": 41.98,
+"potansiyel": 69.8,
+"ortalama": 81.48,
+"link": "https://hedeffiyat.com.tr/hedef-fiyat/ttkom-turk-telekomunikasyon-a.s.-hedef-fiyat-12346",
+"zaman": "2026-12-18T19:34"
 }
 ]
 }
