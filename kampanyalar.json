@@ -2236,55 +2236,6 @@
 "eklenme": "2026-12-07"
 },
 {
-"kurum": "Atatürk Kültür Merkezi",
-"kampanya": "Türk Telekom Prime'lılara AKM'de seçili etkinliklerde %50 indirimli bilet",
-"tur": "indirim",
-"fayda": "%50 indirimli bilet",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Türk Telekom Prime abonelerine; seçili etkinlikler",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"eglence"
-],
-"id": "aaa1a50ece",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"ataturk kultur merkezi"
-],
-"eklenme": "2026-12-07"
-},
-{
-"kurum": "Biletix",
-"kampanya": "Türk Telekom Prime'lılara Biletix'te her çarşamba %50 indirim",
-"tur": "indirim",
-"fayda": "Biletix.com'da çarşamba günleri %50",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Türk Telekom Prime abonelerine; kod Türk Telekom uygulamasından; seçili etkinlikler",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/biletix-ayricaligi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"biletix",
-"eglence"
-],
-"id": "322daccc04",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"biletix"
-],
-"eklenme": "2026-12-07"
-},
-{
 "kurum": "BNP Paribas Cardif Emeklilik",
 "kampanya": "Birikimlerinize Bir Katkı da Bizden (3.000 TL'ye varan)",
 "tur": "bes ek katkı",
@@ -2355,30 +2306,6 @@
 "carrefoursa"
 ],
 "eklenme": "2026-12-14"
-},
-{
-"kurum": "Chakra",
-"kampanya": "Türk Telekom Prime'lılara Chakra online'da ek %10",
-"tur": "indirim",
-"fayda": "Tüm ürün ve indirimlere ek %10, ayda 1 kez",
-"baslangic": "2026-03-11",
-"bitis": "2026-12-31",
-"kosul": "Yalnız Prime Mobil ya da Prime Evde İnternet müşterilerine; kod uygulamadan ya da PRIME CHAKRA 6262 SMS; yalnız chakra.com.tr",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/chakra",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"eticaret"
-],
-"id": "01e54e294d",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"chakra"
-],
-"eklenme": "2026-12-07"
 },
 {
 "kurum": "Civil",
@@ -4099,30 +4026,6 @@
 "eklenme": "2026-12-07"
 },
 {
-"kurum": "Koçak Baklava",
-"kampanya": "Türk Telekom Prime'lılara Koçak Baklava online'da %10",
-"tur": "indirim",
-"fayda": "%10 (fıstık ve kargo hariç), ayda 1 kez",
-"baslangic": "2026-03-10",
-"bitis": "2026-12-31",
-"kosul": "Yalnız Prime Mobil ya da Prime Evde İnternet müşterilerine; kod uygulamadan ya da PRIME KOCAK 6262 SMS; yalnız kocakbaklava.com.tr",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/kocak-baklava",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"yeme"
-],
-"id": "43ef38cbd2",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"kocak baklava"
-],
-"eklenme": "2026-12-07"
-},
-{
 "kurum": "Koçtaş",
 "kampanya": "Türk Telekom'lulara Koçtaş mağazalarında %10 indirim",
 "tur": "indirim",
@@ -4393,58 +4296,6 @@
 "eklenme": "2026-12-03"
 },
 {
-"kurum": "MediaMarkt",
-"kampanya": "Türk Telekom Prime'lılara MediaMarkt'ta 1.000 TL'ye varan kupon",
-"tur": "indirim",
-"fayda": "1.000 TL'ye varan indirim kuponu",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Türk Telekom Prime abonelerine; kupon Türk Telekom uygulamasından; alt limit kupona göre değişir",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"elektronik",
-"mediamarkt"
-],
-"id": "ccc8c889dc",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"media markt",
-"mediamarkt",
-"mediamarkt club"
-],
-"eklenme": "2026-12-07"
-},
-{
-"kurum": "Migros",
-"kampanya": "Türk Telekom Prime'lılara Migros'ta 1.000 TL'ye 200 Money hediye",
-"tur": "puan",
-"fayda": "1.000 TL+ alışverişte 200 Money",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Türk Telekom Prime abonelerine (Prime etiketli tarife ya da 100 Mbps+ fiber); kod Türk Telekom uygulamasından",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"market",
-"migros"
-],
-"id": "facbf38a91",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"migros"
-],
-"eklenme": "2026-12-07"
-},
-{
 "kurum": "Migros",
 "kampanya": "Migros Hemen 'Arkadaşına Öner, Kazan': her davete sen ve arkadaşın 100 TL indirim",
 "tur": "arkadaşını getir",
@@ -4613,27 +4464,6 @@
 "on dijital bankacilik"
 ],
 "eklenme": "2026-11-26"
-},
-{
-"kurum": "Online Lostra",
-"kampanya": "Türk Telekom Prime'lılara Online Lostra'da %40 indirim",
-"tur": "indirim",
-"fayda": "%40 (kargo hariç), ayda 1 kez",
-"baslangic": "2026-04-28",
-"bitis": "2026-12-31",
-"kosul": "Yalnız Prime Mobil ya da Prime Evde İnternet müşterilerine; kod Türk Telekom uygulamasından ya da PRIME LOSTRA <TCKN> 6262 SMS; yalnız onlinelostra.com",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/online-lostra",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "e308f2e482",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"online lostra"
-],
-"eklenme": "2026-12-07"
 },
 {
 "kurum": "Papara",
@@ -5040,27 +4870,6 @@
 "eklenme": "2026-12-14"
 },
 {
-"kurum": "Porty",
-"kampanya": "Türk Telekom Prime'lılara Porty'de ayda 3 kez 2 saat ücretsiz powerbank",
-"tur": "ücretsiz hizmet",
-"fayda": "Ayda 3 × 2 saat ücretsiz powerbank kiralama",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Yalnız Prime Mobil ya da Prime Evde İnternet müşterilerine; şifre PRIME PORTY <TCKN> 6262 SMS; Porty uygulamasında 'Kupon Kodu Ekle'; 50.000 adetle sınırlı",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/porty",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "b80c7e1a30",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"porty"
-],
-"eklenme": "2026-12-07"
-},
-{
 "kurum": "Proteinocean",
 "kampanya": "Türk Telekom'lulara Proteinocean'da %10 indirim",
 "tur": "indirim",
@@ -5193,31 +5002,6 @@
 "alan": "alisveris",
 "ka": [
 "saloon burger"
-],
-"eklenme": "2026-12-07"
-},
-{
-"kurum": "Setur",
-"kampanya": "Türk Telekom Prime'lılara Setur'da otellerde ek %7, yurt dışı turlarda 5.000 TL'ye varan indirim",
-"tur": "indirim",
-"fayda": "Yurt içi seçili otellerde ek %7; yurt dışı turda 80.000 TL+ 3.000 TL, 160.000 TL+ 5.000 TL indirim",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Türk Telekom abonelerine, yalnız Prime Mobil ya da Prime Evde İnternet tarifesindekilere; şifre TT uygulamasından ya da PRIME SETUR <TCKN> yazıp 6262'ye SMS",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/setur",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"setur",
-"seyahat"
-],
-"id": "dcde0cd543",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"setur"
 ],
 "eklenme": "2026-12-07"
 },
@@ -6295,30 +6079,6 @@
 },
 {
 "kurum": "Türk Telekom",
-"kampanya": "Prime'lılara ayda bir sinema bileti alana 1 bilet hediye",
-"tur": "ücretsiz hizmet",
-"fayda": "1 alana 1 sinema bileti bedava (ayda 1 kez)",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Yalnız Türk Telekom Prime mobil abonelerine (Prime etiketli tarife gerekir); seçili salonlar, bazı filmler hariç; şifre Türk Telekom uygulaması 'Bana Özel'den ya da 6262 SMS (ücretli); sayfada 'süresi dolmuştur' rozeti de var",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/turk-telekom-prime-hediye-sinema-bileti-ayricaligi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"eglence"
-],
-"id": "2810f5cab0",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"turk telekom"
-],
-"eklenme": "2026-12-07"
-},
-{
-"kurum": "Türk Telekom",
 "kampanya": "GAMEON ev internetine Google Play 200 TL hediye çeki ve Game Pass 300 TL hediye kodu",
 "tur": "diğer",
 "fayda": "Google Play 200 TL hediye çeki; Xbox Game Pass 300 TL hediye kodu",
@@ -6362,104 +6122,6 @@
 "turk telekom"
 ],
 "eklenme": "2026-11-21"
-},
-{
-"kurum": "Türk Telekom",
-"kampanya": "Yeni Nesil Prime tarifeye geçene 500 TL dijital hediye çeki (Google Play, App Store, idefix ya da Amazon) + 3 ay YouTube Premium",
-"tur": "puan",
-"fayda": "500 TL hediye çeki (birini seç) + 3 ay YouTube Premium + 6 ay Muud ve TivibuGO",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Yeni Nesil Prime 75 GB (1.100 TL/ay, 12 ay taahhüt) gibi tarifelere geçenlere; geçişten sonraki 30 gün içinde 5555'e 'GOOGLE PLAY' (ya da APPLE STORE/IDEFIX/AMAZON) SMS; müşteri başı 1 kez, stokla sınırlı; sayfada 'süresi dolmuştur' rozeti var, geçmeden önce teyit et; tarife değişikliği ve taahhüt gerektirir",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/yeni-nesil-tarifelere-ozel-dijital-hediye-ceki-kampanyasi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"abonelik",
-"google play"
-],
-"id": "d52a3db9dc",
-"uygunlukMetni": "Uygun",
-"alan": "fintech",
-"ka": [
-"turk telekom"
-],
-"eklenme": "2026-12-07"
-},
-{
-"kurum": "Türk Telekom",
-"kampanya": "Prime Evde İnternet'e (100 Mbps+) yeni geçenlere 3 ay ücretsiz YouTube Premium",
-"tur": "ücretsiz hizmet",
-"fayda": "3 ay ücretsiz YouTube Premium",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Yalnız 100 Mbps ve üzeri limitsiz Prime Evde İnternet paketini yeni alanlara; daha önce YouTube Premium/Music denememiş olmak; internet aktivasyonundan sonra 30 gün içinde PRIME YOUTUBE <TCKN> 6262 SMS; 3 ay sonra ücretli devam eder; ayda 2.000 kişiyle sınırlı",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/prime-evde-internet-youtube-premium-kampanyasi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"abonelik",
-"youtube"
-],
-"id": "a274d3f209",
-"uygunlukMetni": "Kontrol et",
-"alan": "fintech",
-"ka": [
-"turk telekom"
-],
-"eklenme": "2026-12-07"
-},
-{
-"kurum": "Türk Telekom",
-"kampanya": "Prime Evde İnternet'e (100 Mbps+) 6 ay ücretsiz Tivibu GO Süper Paket",
-"tur": "ücretsiz hizmet",
-"fayda": "6 ay ücretsiz Tivibu GO Süper Paket, kişi başı 1 kez",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "100 Mbps ve üzeri limitsiz Prime Evde İnternet müşterilerine (yeni ve mevcut); PRIME TIVIBUGO <TCKN> 6262 SMS (ücretli); kod tivibu.com.tr/aktivasyon-kodu'nda en geç 31.01.2027'de aktive edilir",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/prime-ile-evde-internette-tivibu-go-ayricaligi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"abonelik"
-],
-"id": "b8992c5668",
-"uygunlukMetni": "Kontrol et",
-"alan": "fintech",
-"ka": [
-"turk telekom"
-],
-"eklenme": "2026-12-07"
-},
-{
-"kurum": "Türk Telekom",
-"kampanya": "Türk Telekom Prime ile Mavi'de %20 indirim",
-"tur": "indirim",
-"fayda": "2.500 TL+ ilk indirimsiz sezon alışverişinde %20, en fazla 1.000 TL",
-"baslangic": "2026-09-25",
-"bitis": "2026-12-31",
-"kosul": "Türk Telekom Prime abonelerine (Prime etiketli mobil tarife ya da 100 Mbps+ fiber gerekir); ayda 1 kez; kod Türk Telekom uygulamasından ya da 'PRIME MAVI <TCKN>' yazıp 6262'ye SMS (ücretli); sayfada 'süresi dolmuştur' rozeti de var, kodu alırken kontrol et",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/mavi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"giyim"
-],
-"id": "10ef2189fa",
-"uygunlukMetni": "Kontrol et",
-"alan": "sosyal",
-"ka": [
-"turk telekom"
-],
-"eklenme": "2026-12-07"
 },
 {
 "kurum": "Türkiye Finans",
@@ -8129,30 +7791,6 @@
 "kaynak": "resmi"
 },
 {
-"kurum": "Havabus",
-"kampanya": "Türk Telekom Prime'lılara Havabus ile Sabiha Gökçen transferi ücretsiz",
-"tur": "ücretsiz hizmet",
-"fayda": "Taksim, Kadıköy ve Yenisahra – Sabiha Gökçen arası ücretsiz transfer (her kullanımda yeni şifre)",
-"baslangic": null,
-"bitis": "2027-10-31",
-"kosul": "Yalnız Prime Mobil ya da Prime Evde İnternet müşterilerine; şifre PRIME HAVABUS <TCKN> 6262 SMS ya da uygulamadan; binmeden önce görevliye gösterilir; kullanılmayan aylık hak devretmez",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/havabus",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"ulasim"
-],
-"id": "d0b2d1a368",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"havabus"
-],
-"eklenme": "2026-12-07"
-},
-{
 "kurum": "Kuveyt Türk",
 "kampanya": "Eğitim ve sağlık harcamalarında %0 faizle 5 taksit",
 "tur": "faizsiz taksit",
@@ -8176,30 +7814,6 @@
 "kuveyt turk"
 ],
 "eklenme": "2026-11-26"
-},
-{
-"kurum": "Türk Telekom",
-"kampanya": "Prime tarifeye yeni gelene 6 ay Muud Premium + 6 ay Tivibu GO Süper + 20 GB Wi-Fi kodu",
-"tur": "ücretsiz hizmet",
-"fayda": "6 ay ücretsiz Muud Premium, 6 ay ücretsiz Tivibu GO Süper Paket, Türk Telekom Wi-Fi 20 GB kodu",
-"baslangic": null,
-"bitis": "2027-12-31",
-"kosul": "Prime mobil tarifelere aktivasyon ya da tarife değişikliğiyle yeni gelenlere; Muud ve Tivibu GO'yu ilk kez kullananlara; PRİME DİJİTAL yazıp 5555'e SMS ya da 'Bana Özel'; Tivibu GO kodu en geç 31.01.2027'de aktive edilmeli",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/prime-a-ozel-dijital-servisler",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"abonelik"
-],
-"id": "139212fa83",
-"uygunlukMetni": "Kontrol et",
-"alan": "fintech",
-"ka": [
-"turk telekom"
-],
-"eklenme": "2026-12-07"
 },
 {
 "kurum": "Türkiye Hayat Emeklilik",
@@ -11465,30 +11079,6 @@
 "eklenme": "2026-11-24"
 },
 {
-"kurum": "Ino Beauty",
-"kampanya": "Türk Telekom Prime'lılara Ino Beauty'de 1.000 TL'ye %20 indirim",
-"tur": "indirim",
-"fayda": "1.000 TL ve üzeri alışverişte %20",
-"baslangic": null,
-"bitis": null,
-"kosul": "Türk Telekom abonelerine, yalnız Prime tarifesindekilere; ayrıntı Prime Ayrıcalıkları sayfasında",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"giyim"
-],
-"id": "0eb51af9e7",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"ino beauty"
-],
-"eklenme": "2026-12-07"
-},
-{
 "kurum": "Ipsos",
 "kampanya": "Ipsos Panelist Türkiye: anket doldur, puan topla",
 "tur": "anket/görev",
@@ -13947,32 +13537,6 @@
 ],
 "id": "a0f4b81186",
 "uygunlukMetni": "Uygun",
-"alan": "sosyal",
-"ka": [
-"turk telekom"
-],
-"eklenme": "2026-11-21"
-},
-{
-"kurum": "Türk Telekom",
-"kampanya": "Türk Telekom Prime ile BiTaksi yolculuklarında 135 TL indirim",
-"tur": "indirim",
-"fayda": "135 TL",
-"baslangic": null,
-"bitis": null,
-"kosul": "Türk Telekom Prime üyeliği gerekir; kaynakta ~40 gün kaldı yazıyor. Kaynak: Bi Kod Vardı.",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://bikodvardi.com/kampanya/turk-telekom-prime-ile-bitaksi-yolculuklarinda-135-tl-i-ndirim",
-"oneCikan": false,
-"kaynak": "derleme",
-"etiketler": [
-"bitaksi",
-"turktelekom",
-"ulasim"
-],
-"id": "4692807507",
-"uygunlukMetni": "Kontrol et",
 "alan": "sosyal",
 "ka": [
 "turk telekom"
