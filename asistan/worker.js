@@ -114,6 +114,21 @@ export function toContents(messages) {
   return out;
 }
 
+/** Cevap boş mu (metin de araç çağrısı da yok)? Böyle bir cevapta bir kez daha sorulur. */
+export const isEmpty = (g) => {
+  const parts = g?.candidates?.[0]?.content?.parts ?? [];
+  const fr = g?.candidates?.[0]?.finishReason;
+  return !g?.promptFeedback?.blockReason && (fr === 'STOP' || fr == null) && !parts.some((p) => !p.thought && (p.functionCall || (typeof p.text === 'string' && p.text.trim())));
+};
+
+/** Google'ın önerdiği bekleme (RetryInfo), en çok 8 sn */
+function retryWait(g) {
+  const d = (g?.error?.details ?? []).find((x) => typeof x?.retryDelay === 'string')?.retryDelay;
+  const sec = d ? parseFloat(d) : 2;
+  return Math.min(8, Math.max(1, Number.isFinite(sec) ? sec : 2)) * 1000;
+}
+export const sleep = { ms: (n) => new Promise((r) => setTimeout(r, n)) };
+
 const rid = () => 'gx_' + Math.random().toString(36).slice(2, 12) + Date.now().toString(36);
 
 /** Gemini cevabını uygulamanın beklediği (Anthropic) biçime çevirir */
@@ -140,8 +155,8 @@ export function fromGemini(g) {
   const hasText = content.some((b) => b.type === 'text' && b.text.trim());
   if (!calls && !hasText) {
     const why = g?.promptFeedback?.blockReason || fr;
-    if (why && why !== 'STOP' && why !== 'MAX_TOKENS')
-      content.push({ type: 'text', text: why === 'MALFORMED_FUNCTION_CALL' ? 'Bir adımda takıldım; soruyu biraz farklı sorar mısın?' : 'Bu soruya cevap veremedim (model içeriği engelledi); farklı sorar mısın?' });
+    if (why === 'MALFORMED_FUNCTION_CALL') content.push({ type: 'text', text: 'Bir adımda takıldım; soruyu biraz farklı sorar mısın? (MALFORMED_FUNCTION_CALL)' });
+    else if (why && why !== 'MAX_TOKENS') content.push({ type: 'text', text: `Bu soruya cevap üretemedim; biraz farklı sorar mısın? (${why === 'STOP' ? 'boş cevap' : why})` });
   }
   const stop_reason = calls ? 'tool_use' : fr === 'MAX_TOKENS' ? 'max_tokens' : 'end_turn';
   const u = g?.usageMetadata;
@@ -189,19 +204,27 @@ export default {
     };
 
     const model = modelOf(env);
-    const r = await fetch(`${API}${model}:generateContent`, {
-      method: 'POST',
-      headers: { 'x-goog-api-key': env.GEMINI_API_KEY, 'content-type': 'application/json' },
-      body: JSON.stringify(payload),
-    });
-    const raw = await r.text();
-    let g = null;
-    try { g = JSON.parse(raw); } catch { /* aşağıda */ }
+    const call = async () => {
+      const r = await fetch(`${API}${model}:generateContent`, {
+        method: 'POST',
+        headers: { 'x-goog-api-key': env.GEMINI_API_KEY, 'content-type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      const raw = await r.text();
+      let g = null;
+      try { g = JSON.parse(raw); } catch { /* aşağıda */ }
+      return { r, raw, g };
+    };
+    // Kısa süreli yoğunluk/kota (429, 503) ya da boş cevapta bir kez daha dene
+    let { r, raw, g } = await call();
+    if (r.status === 429 || r.status === 503) { await sleep.ms(retryWait(g)); ({ r, raw, g } = await call()); }
+    else if (r.ok && isEmpty(g)) ({ r, raw, g } = await call());
     if (!r.ok) {
       const msg = g?.error?.message || raw.slice(0, 300);
       if ((r.status === 400 || r.status === 403) && /api key|api_key/i.test(msg))
         return json({ type: 'error', error: { type: 'auth', message: "Gemini anahtarı geçersiz: Worker'daki GEMINI_API_KEY'i kontrol et." } }, 502);
       if (r.status === 404) return json({ type: 'error', error: { type: 'model', message: `Model bulunamadı (${model}). GEMINI_MODEL ayarını kontrol et.` } }, 502);
+      if (r.status === 429) return json({ type: 'error', error: { type: 'quota', message: "Gemini kota sınırı (ücretsiz katmanda dakikalık/günlük istek sınırı). Biraz bekleyip tekrar dene; sık oluyorsa AI Studio'da faturalandırmayı aç." } }, 429);
       return json({ type: 'error', error: { type: g?.error?.status || 'api', message: msg } }, r.status);
     }
     if (!g) return json({ type: 'error', error: { type: 'api', message: 'Gemini anlaşılmayan cevap verdi' } }, 502);
