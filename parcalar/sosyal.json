@@ -1013,24 +1013,6 @@
   },
   {
    "kurum": "Türk Telekom",
-   "kampanya": "Türk Telekom Prime'lılara mobil MüzeKart hediye",
-   "tur": "ücretsiz hizmet",
-   "fayda": "Mobil MüzeKart",
-   "baslangic": null,
-   "bitis": "2026-11-30",
-   "kosul": "Türk Telekom Prime üyeliği (TT hattı) gerekir. Bitiş tarihi kaynaktaki geri sayımdan (~9 gün) tahmin. Kaynak: Bi Kod Vardı.",
-   "teyitsiz": true,
-   "uygunluk": "kontrol",
-   "link": "https://bikodvardi.com/kampanya/turk-telekom-prime-lilara-mobil-muzekart-hediye",
-   "oneCikan": false,
-   "kaynak": "derleme",
-   "etiketler": [
-    "eglence",
-    "turktelekom"
-   ]
-  },
-  {
-   "kurum": "Türk Telekom",
    "kampanya": "Türk Telekom'lulara FLO'da %15 indirim",
    "tur": "indirim",
    "fayda": "%15",
@@ -1045,25 +1027,6 @@
    "etiketler": [
     "giyim",
     "flo",
-    "turktelekom"
-   ]
-  },
-  {
-   "kurum": "Türk Telekom",
-   "kampanya": "Türk Telekom Prime ile BiTaksi yolculuklarında 135 TL indirim",
-   "tur": "indirim",
-   "fayda": "135 TL",
-   "baslangic": null,
-   "bitis": null,
-   "kosul": "Türk Telekom Prime üyeliği gerekir; kaynakta ~40 gün kaldı yazıyor. Kaynak: Bi Kod Vardı.",
-   "teyitsiz": true,
-   "uygunluk": "kontrol",
-   "link": "https://bikodvardi.com/kampanya/turk-telekom-prime-ile-bitaksi-yolculuklarinda-135-tl-i-ndirim",
-   "oneCikan": false,
-   "kaynak": "derleme",
-   "etiketler": [
-    "ulasim",
-    "bitaksi",
     "turktelekom"
    ]
   },
@@ -3128,23 +3091,6 @@
    "etiketler": [
     "abonelik",
     "egitim"
-   ]
-  },
-  {
-   "kurum": "Türk Telekom",
-   "kampanya": "Türk Telekom Prime ile Mavi'de %20 indirim",
-   "tur": "indirim",
-   "fayda": "2.500 TL+ ilk indirimsiz sezon alışverişinde %20, en fazla 1.000 TL",
-   "baslangic": "2026-09-25",
-   "bitis": "2026-12-31",
-   "kosul": "Türk Telekom Prime abonelerine (Prime etiketli mobil tarife ya da 100 Mbps+ fiber gerekir); ayda 1 kez; kod Türk Telekom uygulamasından ya da 'PRIME MAVI <TCKN>' yazıp 6262'ye SMS (ücretli); sayfada 'süresi dolmuştur' rozeti de var, kodu alırken kontrol et",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://bireysel.turktelekom.com.tr/prime/turk-telekom-prime-ayricaliklari/mavi",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "giyim"
    ]
   },
   {
