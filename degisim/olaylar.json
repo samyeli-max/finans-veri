@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-18T20:51",
+"guncelleme": "2026-12-20T20:51",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -9527,6 +9527,28 @@
 "tarih": "2026-12-18",
 "link": "https://hedeffiyat.com.tr/rapor/haftalik-ekonomi-bulteni-44836",
 "zaman": "2026-12-18T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Haftalık Altın Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-20",
+"link": "https://hedeffiyat.com.tr/rapor/haftalik-altin-raporu-44857",
+"zaman": "2026-12-20T20:51"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Haftalık Piyasa Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-20",
+"link": "https://hedeffiyat.com.tr/rapor/haftalik-piyasa-bulteni-44856",
+"zaman": "2026-12-20T20:51"
 }
 ]
 }
