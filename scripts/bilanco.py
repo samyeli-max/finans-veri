@@ -10,7 +10,8 @@ Puan (her biri 0–2):
 Enflasyon muhasebesi: kaynak, geçen yılın ara dönem gelir ve nakit akışı sütunlarını bir yıl sonrasının parasıyla (düzeltilmiş)
 verir; yani geçen yılla kıyas zaten reeldir. Son yıl sonu sütunu (gelir ve bilanço) son dönemin, önceki yıl sonu bir sonraki
 yıl sonunun parasıyladır. Düzeltme yapmayan (geçerli para birimi döviz olan) şirketlerde ara dönemler nominaldir ama yıl sonu
-sütunu yine taşınmış gelir. Bu kurallar 2026-12'de THYAO, BIMAS gibi şirketlerin açıkladığı tutarlarla karşılaştırılarak bulundu.
+sütunu yine taşınmış gelir. Bu kurallar kaynağın belgesinden değil, 2026-12'de sayılardan çıkarıldı:
+gelir/bilanço kârı oranının TÜFE'ye eşitliği ve yıl sonu çeyreğinin komşu çeyreklerle tutarlılığı (234 şirketin ortancası).
 Çıktı: bilanco/puanlar.json ve bilanco/temel.json (15 çeyreğe kadar, son dönemin parasıyla, milyon ₺). Eğitim amaçlıdır; yatırım tavsiyesi değildir."""
 import json, os, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
