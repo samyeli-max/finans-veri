@@ -3575,6 +3575,26 @@
    "etiketler": [
     "tum-harcamalar"
    ]
+  },
+  {
+   "kurum": "QNB",
+   "kampanya": "QNB kredi kartı yılbaşı: giyim, market, elektronikte toplam 10.000 TL'ye varan ParaPuan",
+   "tur": "puan",
+   "fayda": "Giyim/kozmetik ve elektronik/kitapta her 2.500 TL'ye 200 TL (+200 TL Karekod/NFC), market/restoranda 100 TL (+100 TL); toplam 10.000 TL ParaPuan",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Bireysel QNB kredi kartları; harcamadan önce 2273'e YLBGYM / YLBMRKT / YLBELEKT SMS ya da QNB Mobil ile katılım. ParaPuan 31.01.2027'ye kadar kullanılır.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.qnbcard.com.tr/kampanyalar/yilbasi-kampanyalarimiz-ile-10000-tlye-varan-parapuan-kazanin-43715",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "market",
+    "yeme",
+    "elektronik"
+   ]
   }
  ]
 }

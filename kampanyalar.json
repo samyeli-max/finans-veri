@@ -3,28 +3,6 @@
 "tarih": "2026-12-21",
 "kampanyalar": [
 {
-"kurum": "Stablex",
-"kampanya": "Hoş Geldin 1.000 TL",
-"tur": "kripto bonus",
-"fayda": "1.000 TL",
-"baslangic": "2026-09-18",
-"bitis": "2026-12-30",
-"kosul": "HG1000 kodu; 1 TL banka transferi + doğrulama; forumda ödül gecikmesi şikayeti var",
-"teyitsiz": false,
-"uygunluk": "yeni-musteri",
-"uygunlukMetni": "Yeni müşteri şartı",
-"link": "https://stablex.com.tr/kampanyalar/hos-geldin-1000-tl",
-"oneCikan": true,
-"id": "f2e340522d",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"stablex",
-"stablex kripto varlik alim satim platformu as"
-],
-"kaynak": "resmi"
-},
-{
 "kurum": "Türkiye Hayat Emeklilik",
 "kampanya": "Yıl sonu ek katkı: 2026 devlet katkısını tamamlamak için son ödeme 30 Aralık (kredi kartına 4 taksit)",
 "tur": "bes ek katkı",
@@ -713,6 +691,28 @@
 "spotify"
 ],
 "eklenme": "2026-12-03"
+},
+{
+"kurum": "Stablex",
+"kampanya": "Hoş Geldin 1.000 TL",
+"tur": "kripto bonus",
+"fayda": "1.000 TL",
+"baslangic": "2026-09-18",
+"bitis": "2026-12-31",
+"kosul": "HG1000 kodu; 1 TL banka transferi + doğrulama; forumda ödül gecikmesi şikayeti var",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"uygunlukMetni": "Yeni müşteri şartı",
+"link": "https://stablex.com.tr/kampanyalar/hos-geldin-1000-tl",
+"oneCikan": true,
+"id": "f2e340522d",
+"eklenme": "2026-11-16",
+"alan": "baslangic",
+"ka": [
+"stablex",
+"stablex kripto varlik alim satim platformu as"
+],
+"kaynak": "resmi"
 },
 {
 "kurum": "Teklifimgelsin",
@@ -5128,6 +5128,35 @@
 },
 {
 "kurum": "QNB",
+"kampanya": "QNB kredi kartı yılbaşı: giyim, market, elektronikte toplam 10.000 TL'ye varan ParaPuan",
+"tur": "puan",
+"fayda": "Giyim/kozmetik ve elektronik/kitapta her 2.500 TL'ye 200 TL (+200 TL Karekod/NFC), market/restoranda 100 TL (+100 TL); toplam 10.000 TL ParaPuan",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Bireysel QNB kredi kartları; harcamadan önce 2273'e YLBGYM / YLBMRKT / YLBELEKT SMS ya da QNB Mobil ile katılım. ParaPuan 31.01.2027'ye kadar kullanılır.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.qnbcard.com.tr/kampanyalar/yilbasi-kampanyalarimiz-ile-10000-tlye-varan-parapuan-kazanin-43715",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik",
+"giyim",
+"market",
+"yeme"
+],
+"id": "4f72d6cee5",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"cardfinans",
+"qnb",
+"qnb finansbank"
+],
+"eklenme": "2026-12-21"
+},
+{
+"kurum": "QNB",
 "kampanya": "Yeni müşteriye ücretsiz EFT + Kazananlar Kulübü",
 "tur": "ücretsiz hizmet",
 "fayda": "3 ay ücretsiz EFT, ömür boyu ücretsiz havale, %10 iade",
@@ -7875,6 +7904,27 @@
 "ziraat katilim"
 ],
 "eklenme": "2026-12-14"
+},
+{
+"kurum": "AOMEI",
+"kampanya": "Bedava: AOMEI yılbaşı yazılım hediyesi (21 araç ücretsiz lisans)",
+"tur": "ücretsiz hizmet",
+"fayda": "21 yazılım aracının lisansı 0 $ (yedekleme, bölüm yönetimi vb.)",
+"baslangic": "2026-12-14",
+"bitis": "2027-01-08",
+"kosul": "Kategori: bedava | AOMEI'nin resmi kampanya sayfasından indirilir; ücret istenmez. Sayfada 14 Aralık-8 Ocak tarihi ile 'süresi doldu' ibaresi birlikte görünüyor; indirmeden önce kontrol et. Lisans süresi (ömür boyu/1 yıl) yazmıyor. Ayrıca paylaşım yapana nakit ödüllü çekiliş var (çekiliş kısmı listeye dahil değil).",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.aomeitech.com/partners/biggest-christmas-carnival-giveaway.html",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "2e1d5cd517",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"aomei"
+],
+"eklenme": "2026-12-21"
 },
 {
 "kurum": "Paycell",
