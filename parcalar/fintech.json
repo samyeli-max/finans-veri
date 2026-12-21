@@ -462,24 +462,6 @@
   },
   {
    "kurum": "Tami",
-   "kampanya": "Hop scooter sürüşlerine toplam 100 TL iade",
-   "tur": "cashback",
-   "fayda": "Toplam 100 TL nakit iade",
-   "baslangic": null,
-   "bitis": "2026-12-31",
-   "kosul": "Tami resmi 'Aktif Kampanyalar' listesinde (01.12.2026) bitiş 31.12.2026; detay sayfasında koşul metni yok (yalnız başlık): Tami Kart ile ödeme beklenir; minimum harcama, katıl adımı ve ilk abonelik/yeni müşteri şartı olup olmadığını uygulamadan kontrol et",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://www.tami.com.tr/kampanya/hopta-toplam-100-tl-nakit-iade-hediye-aralik-26",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "ulasim",
-    "hop"
-   ]
-  },
-  {
-   "kurum": "Tami",
    "kampanya": "ChatGPT aboneliğine toplam 50 TL iade",
    "tur": "cashback",
    "fayda": "Toplam 50 TL nakit iade",
@@ -548,20 +530,6 @@
     "eglence",
     "playstation"
    ]
-  },
-  {
-   "kurum": "Tami",
-   "kampanya": "Tami kullanıcılarına Sigortam.net'te trafik %3, kasko %5, TSS %7, seyahat sağlık %10 indirim",
-   "tur": "indirim",
-   "fayda": "Trafik %3, Kasko %5, TSS %7, Seyahat Sağlık %10 (TL üst limit belirtilmemiş)",
-   "baslangic": null,
-   "bitis": "2026-12-31",
-   "kosul": "Tami uygulamasındaki Kampanyalar bölümünden Sigortam.net kuponu alınır; poliçe yenilemeleri hariç; indirim tutarı satın alımın yapıldığı karta 7 iş günü içinde iade edilir (kart türü kısıtı yazmıyor; banka kartıyla ödemede geçerli mi kontrol et); diğer indirimlerle birleşmez; 180 gün içinde iptalde geri alınır. Sayfa güncellemesi 02.03.2026, 27.11.2026'da yeniden okundu (bitiş 31.12.2026). Tami Aralık listesinde 'Sigortam.net'ten %10'a varan indirim ve ücretsiz finansal rapor fırsatı' başlığıyla da yer alıyor (bitiş 31.12.2026; ayrıntı sayfası açılmadı)",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://www.sigortam.net/tami-kullanicilarina-ozel-indirimler",
-   "oneCikan": false,
-   "kaynak": "resmi"
   },
   {
    "kurum": "Vodafone Pay",

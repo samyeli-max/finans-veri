@@ -46,20 +46,6 @@
   },
   {
    "kurum": "Kuveyt Türk",
-   "kampanya": "Pratik BES'e 2.000 TL hediye (Kuveyt Türk Mobil)",
-   "tur": "BES ek katkı",
-   "fayda": "Pratik BES'e aylık en az 2.000 TL ödeyene 2.000 TL nakit iade",
-   "baslangic": "2025-11-05",
-   "bitis": "2026-12-31",
-   "kosul": "1 Ocak 2026 sonrası Kuveyt Türk Mobil'den müşteri olanlar; ödeme Kuveyt Türk bireysel KREDİ kartıyla; aylık en az 2.000 TL taahhüt; kişi başı 1 kez; katıl/SMS adımı yok.",
-   "teyitsiz": false,
-   "uygunluk": "yeni-musteri",
-   "link": "https://www.kuveytturk.com.tr/en/campaigns/campaign-individual/become-a-customer-campaign/try-2000-gift-for-your-pratik-bes-plan-via-kuveyt-turk-mobilee",
-   "oneCikan": true,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Kuveyt Türk",
    "kampanya": "Miles&Smiles Kuveyt Türk kartıyla yurt dışı restoranda %15 indirim",
    "tur": "indirim",
    "fayda": "%15 indirim/iade; kart başına ayda en fazla 23 USD",
@@ -3445,20 +3431,6 @@
     "giyim",
     "flo"
    ]
-  },
-  {
-   "kurum": "N Kolay",
-   "kampanya": "Passo Taraftar banka kartıyla N Kolay Mobil'den ilk kez trafik sigortası alana 1.500 TL iade",
-   "tur": "cashback",
-   "fayda": "1.500 TL iade",
-   "baslangic": null,
-   "bitis": null,
-   "kosul": "Passo Taraftar banka kartı ile ilk kez trafik sigortası. Kaynak: nkolay.com kampanya listesi (otomatik izleme), resmi sayfadan teyit edilemedi.",
-   "teyitsiz": true,
-   "uygunluk": "kontrol",
-   "link": "https://www.nkolay.com/kampanyalar/passo-taraftar-trafik-sigortasi-1500-tl-iade",
-   "oneCikan": false,
-   "kaynak": "resmi"
   },
   {
    "kurum": "ING",

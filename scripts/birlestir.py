@@ -6,8 +6,9 @@ Kurallar
 - Bitiş tarihi belirsiz kampanya, parçası 21 günden eskiyse çıkar (kimse yeniden görmemiş demek).
 - Geleneksel (mevduat) bankalarının faizli fırsatları çıkar: hoş geldin faizi, yüksek mevduat faizi, faizli kredi.
   Katılım bankaları ve faizsiz fırsatlar kalır. Banka türü kaynaklar.json'dan okunur.
-- Kullanıcının istemediği türler çıkar: yakıt, çekiliş, araç kiralama, mil, otobüs/uçak bileti,
-  Turkcell/Vodafone aboneliği şartı olanlar (fonksiyon: istenmeyen).
+- Kullanıcının istemediği türler çıkar: yakıt, çekiliş, araç kiralama, mil, otobüs/uçak bileti, scooter,
+  Turkcell/Vodafone aboneliği şartı olanlar, sigorta kampanyaları; BES kampanyaları yalnız kaynakta
+  açıkça tamamen masrafsız (giriş aidatı ve yönetim gider kesintisi yok) yazıyorsa kalır (fonksiyon: istenmeyen).
 - Aynı kampanya birden fazla parçada varsa birleşir (id → aynı kurum+link → aynı kurum+bitiş+benzer başlık).
   En yeni parçadaki kayıt esas alınır, boş alanları diğerinden tamamlanır.
 - "eklenme": kampanyanın ilk görüldüğü gün; önceki kampanyalar.json'dan korunur.
@@ -101,6 +102,33 @@ RX_KIRALAMA = re.compile(r"araç kirala|arac kirala|rent ?a ?car|oto kirala|kira
 RX_MIL = re.compile(r"\bmil\b|mil[- ]?puan|miles ?(&|and) ?smiles|\bmiles\b|\bmil(ler|leri|lerini|ini|i)\b")
 RX_BILET = re.compile(r"otobüs|otobus|uçak|ucak|havayolu|hava yolu|uçuş|ucus|pegasus|bolpuan|bolbol|\bthy\b|türk hava|turkish airlines|\bajet\b|sunexpress|pamukkale (seyahat|turizm)|kamil koç")
 RX_OPERATOR = re.compile(r"(vodafone|turkcell)\s*['’]?\s*(l[ıi]|abone|müşteri|musteri|platinum|faturan|hatt|kullanıc)")
+# Scooter: yalnız başlık ve kurum (genel iade kampanyalarında örnek olarak geçen "Hop" sayılmaz)
+RX_SCOOTER = re.compile(r"scooter|sk[uü]ter|\bhop\b|binbin|\bmart[ıi] (scooter|sürüş|surus|moped|e-?bisiklet)")
+# BES: kurum emeklilik şirketi, tür "bes ek katkı" ya da başlıkta BES geçen kampanyalar
+RX_BES = re.compile(r"\bbes\b|bireysel emeklilik|otomatik katılım|otomatik katilim|devlet katkı")
+RX_MASRAFSIZ = re.compile(
+    r"masrafs[ıi]z (bes|emeklilik|plan|sözleşme)|(bes|plan|sözleşme)\S* (tamamen )?masrafs[ıi]z|tamamen masrafs[ıi]z|"
+    r"hiçbir (kesinti|masraf)|(tüm )?kesintiler(i)? (yok|alınmaz|uygulanmaz)|"
+    r"giriş aidat[ıi] (ve|,) yönetim gider(i)? kesintisi (yok|alınmaz|alinmaz|uygulanmaz)|"
+    r"yönetim gider(i)? kesintisi (ve|,) giriş aidat[ıi] (yok|alınmaz|alinmaz|uygulanmaz)")
+# Sigorta: poliçe/ürün kelimeleri başlık + faydada ya da kurum sigorta şirketi.
+# Kredi kampanyalarındaki "sigortalı" (ör. hayat sigortalı faizsiz kredi) sayılmaz.
+RX_SIGORTA = re.compile(r"sigortas[ıi]|sigortada|sigortay|kasko|poliçe|\bpolice\b|\btss\b|\bdask\b|tamamlay[ıi]c[ıi] sağl|"
+                        r"bütünleşik sigorta|sigortam\.?net|tamsağlık|ferdi kaza")
+RX_SIGORTA_KURUM = re.compile(r"sigorta|^(allianz|axa|mapfre|sompo|aksigorta|neova|zurich|generali|unico|groupama|eureko|quick)\b")
+
+
+def bes_mi(c: dict) -> bool:
+    k = _low(c.get("kurum", ""))
+    return bool(re.search(r"emeklilik|^agesa", k) or _low(c.get("tur")) == "bes ek katkı" or RX_BES.search(_low(c.get("kampanya", ""))))
+
+
+def masrafsiz(c: dict) -> bool:
+    return bool(RX_MASRAFSIZ.search(_low(f"{c.get('kampanya', '')} {c.get('fayda', '')} {c.get('kosul', '')}")))
+
+
+def sigorta_mi(c: dict) -> bool:
+    return bool(RX_SIGORTA_KURUM.search(_low(c.get("kurum", ""))) or RX_SIGORTA.search(_low(f"{c.get('kampanya', '')} {c.get('fayda', '')}")))
 
 
 def istenmeyen(c: dict):
@@ -122,6 +150,12 @@ def istenmeyen(c: dict):
         return "operatör"
     if RX_OPERATOR.search(hepsi) or (re.match(r"(paycell|vodafone pay)", k) and re.search(r"faturana yans[ıi]t", hepsi)):
         return "operatör"
+    if RX_SCOOTER.search(_low(c.get("kampanya", ""))) or re.match(r"(hop|binbin|martı scooter)\b", k):
+        return "scooter"
+    if bes_mi(c):
+        return None if masrafsiz(c) else "masraflı BES"
+    if sigorta_mi(c):
+        return "sigorta"
     return None
 
 
