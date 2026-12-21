@@ -1,6 +1,6 @@
 {
  "alan": "fintech",
- "tarih": "2026-12-14",
+ "tarih": "2026-12-21",
  "kampanyalar": [
   {
    "kurum": "Paycell",
@@ -1798,6 +1798,130 @@
    "link": "https://www.turkishairlines.com/en-int/youth-club/tkpay-campaign/",
    "oneCikan": false,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "Paycell",
+   "kampanya": "Paycell Kart ile Epic Games Store'da 200 TL'ye varan nakit iade",
+   "tur": "cashback",
+   "fayda": "Tek seferde 500-999 TL harcamaya 100 TL, 1.000 TL+ harcamaya 200 TL nakit iade",
+   "baslangic": "2026-12-01",
+   "bitis": "2027-01-03",
+   "kosul": "Paycell Kart (sanal ya da fiziksel) ile ödeme; harcamadan önce uygulamada HEMEN KATIL. Dönemdeki ilk harcama sayılır. Turkcell hattı şartı yok.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://paycell.com.tr/kampanyalar/paycell-kart-ile-epic-gamesde-200-tlye-varan-hediyeler",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence",
+    "epic"
+   ]
+  },
+  {
+   "kurum": "Paycell",
+   "kampanya": "Fizy, TV+, Storytel, Max, Exxen, GAIN, TOD, S Sport+, Mubi, Deezer üyeliklerine Paycell Kart ile %50 iade",
+   "tur": "cashback",
+   "fayda": "%50, en fazla 50 TL",
+   "baslangic": "2026-12-01",
+   "bitis": "2027-01-03",
+   "kosul": "Sanal ya da fiziksel Paycell Kart ile ödeme; HEMEN KATIL gerekli; dönemin ilk harcaması sayılır. Turkcell hattı şartı yok.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://paycell.com.tr/kampanyalar/paycell-kart-ile-dijital-platformlarda-hediye",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "exxen",
+    "gain",
+    "tod",
+    "storytel",
+    "tvplus"
+   ]
+  },
+  {
+   "kurum": "Paycell",
+   "kampanya": "Odi'de öğrencilere 250 TL+ yemek siparişine 125 TL nakit iade (Paycell Kart)",
+   "tur": "cashback",
+   "fayda": "%50, en fazla 125 TL",
+   "baslangic": "2026-12-14",
+   "bitis": "2027-01-14",
+   "kosul": "Paycell Kart (sanal yeterli) ile ödeme; Odi'de doğrulanmış öğrenci e-postası şart. Turkcell hattı şartı yok.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://paycell.com.tr/kampanyalar/odi-yemek-harcamalarinda-yuzde-50-nakit-iade",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "odi"
+   ]
+  },
+  {
+   "kurum": "Paycell",
+   "kampanya": "Paycell TROY kartla Getir'de 250 TL, GetirBüyük'te 500 TL indirim",
+   "tur": "indirim",
+   "fayda": "Getir 750 TL+ siparişe 250 TL; GetirBüyük 2.000 TL+ siparişe 500 TL",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Paycell TROY logolu kart (sanal dahil) ile Getir uygulama/web ödemesi; ödeme ekranında Kampanyalar > Kampanya Seç. 120.000 kuponla sınırlı. Turkcell şartı yok.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://paycell.com.tr/kampanyalar/troy-kartla-getir-de-500-tl-indirim",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "getir"
+   ]
+  },
+  {
+   "kurum": "Paycell",
+   "kampanya": "Paycell uygulamasından kart sipariş edip cüzdana ekleyene 160 TL kart ücreti iadesi",
+   "tur": "cashback",
+   "fayda": "160 TL nakit iade (kişi başı bir kez)",
+   "baslangic": "2026-12-03",
+   "bitis": "2026-12-31",
+   "kosul": "Uygulamadan Gri/Mavi/Lacivert Paycell Kart satın al, Cüzdanım > 'Paycell Kartını Aktive Et' ile ekle; tutar 30 dk içinde karta yüklenir. Stoklarla sınırlı.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://paycell.com.tr/kampanyalar/paycell-uygulamasindan-kartini-siparis-ver-cuzdana-ekle-kart-ucreti-iade-olsun",
+   "oneCikan": true,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Getir Finans",
+   "kampanya": "Getir Finans kartıyla kahve harcamalarına %20 nakit iade",
+   "tur": "cashback",
+   "fayda": "%20 nakit iade",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kaynak: getirfinans.com kampanya listesi (otomatik izleme), detay sayfası açılamadı; resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.getirfinans.com/kampanyalar/kahve-nakit-iade/",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme"
+   ]
+  },
+  {
+   "kurum": "UPT",
+   "kampanya": "UPTION Kart ile İstanbulkart harcamalarına %25 nakit iade",
+   "tur": "cashback",
+   "fayda": "%25 nakit iade",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "UPTION Kart ile İstanbulkart yüklemesi. Kaynak: uption.com.tr kampanya listesi (otomatik izleme), detay sayfası açılamadı; resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.uption.com.tr/en/en-son-kampanyalar/istanbulkart-harcamalarina-25-nakit-iade",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "istanbulkart"
+   ]
   }
  ]
 }

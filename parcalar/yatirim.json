@@ -1,6 +1,6 @@
 {
  "alan": "yatirim",
- "tarih": "2026-12-14",
+ "tarih": "2026-12-21",
  "kampanyalar": [
   {
    "kurum": "Stablex",
@@ -1680,6 +1680,20 @@
    "link": "https://www.yapikredi.com.tr/kampanyalar/detay/256413",
    "oneCikan": false,
    "kaynak": "derleme"
+  },
+  {
+   "kurum": "ING",
+   "kampanya": "Prim İadeli Hayat Sigortası ilk primine 100$'a varan nakit iade",
+   "tur": "diğer",
+   "fayda": "İlk primin 100$'a kadarı iade",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "ING üzerinden Prim İadeli Hayat Sigortası poliçesi. Kaynak: ing.com.tr kampanya listesi (otomatik izleme), resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.ing.com.tr/tr/sizin-icin/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi"
   }
  ]
 }
