@@ -3411,23 +3411,6 @@
    "kaynak": "derleme"
   },
   {
-   "kurum": "Akbank",
-   "kampanya": "Akbank Kart (banka kartı) ile restoran/kafe harcamalarına 600 TL'ye varan chip-para",
-   "tur": "cashback",
-   "fayda": "Her 1.250 TL+ restoran/kafe harcamasına 50 TL (Juzdan QR ile ek 25 TL), toplam en fazla 600 TL",
-   "baslangic": null,
-   "bitis": "2026-12-31",
-   "kosul": "Yalnız TROY logolu Akbank Kart (banka kartı); Axess/Wings/ticari hariç. Juzdan ya da Akbank Mobil'den 'Hemen katıl' veya RESTORAN2 yazıp 4566'ya SMS. Aynı işyerinde aynı gün ilk harcama sayılır.",
-   "teyitsiz": false,
-   "uygunluk": "uygun",
-   "link": "https://www.akbank.com/kampanyalar/akbank-kart-restoran-kampanyasi",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "yeme"
-   ]
-  },
-  {
    "kurum": "Kuveyt Türk",
    "kampanya": "Monster Notebook'ta 10.000 TL'ye varan indirim ve vade farksız 12 taksit (TROY kredi kartı)",
    "tur": "indirim",
@@ -3461,24 +3444,6 @@
    "etiketler": [
     "giyim",
     "flo"
-   ]
-  },
-  {
-   "kurum": "İş Bankası",
-   "kampanya": "Trendyol'da 3.000 TL+ alışverişe 300 TL MaxiPuan (Bankamatik dahil, Aralık)",
-   "tur": "puan",
-   "fayda": "300 TL MaxiPuan + Maximum Mobil'den katılana ek %10 (en fazla 250 TL)",
-   "baslangic": "2026-12-01",
-   "bitis": "2026-12-31",
-   "kosul": "İş Bankası bireysel kredi kartları, Bankamatik kartı ve MaxiPara dahil; min. sepet 3.000 TL; Maximum Mobil/İşCep'ten KATIL, müşteri başı bir kez. Katılım bitişi sayfada açık yazmıyor.",
-   "teyitsiz": false,
-   "uygunluk": "uygun",
-   "link": "https://www.maximum.com.tr/kampanyalar/trendyolda-maxipuan-firsati",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "eticaret",
-    "trendyol"
    ]
   },
   {
@@ -3558,6 +3523,41 @@
    "link": "https://memur365.com/emekliler/vakif-katilimdan-emeklilere-promosyon-maasa-gore-25-bin-liraya-kadar-nakit-ek-32266h",
    "oneCikan": false,
    "kaynak": "haber"
+  },
+  {
+   "kurum": "Akbank",
+   "kampanya": "Restoran ve kafelerde her 1.250 TL'ye 50 TL, toplam 600 TL chip-para (TROY Akbank Kart)",
+   "tur": "cashback",
+   "fayda": "Her 1.250 TL+ restoran/kafe harcamasına 50 TL (Juzdan QR ile ek 25 TL), toplam en fazla 600 TL",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Yalnız TROY logolu Akbank Kart (banka kartı); Axess/Wings/ticari hariç. Juzdan ya da Akbank Mobil'den 'Hemen katıl' veya RESTORAN2 yazıp 4566'ya SMS. Aynı işyerinde aynı gün ilk harcama sayılır.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.akbank.com/kampanyalar/akbank-kart-restoran-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme"
+   ]
+  },
+  {
+   "kurum": "İş Bankası",
+   "kampanya": "Trendyol: 3.000 TL sepete 300 MaxiPuan, Maximum Mobil'den katılana ek %10",
+   "tur": "puan",
+   "fayda": "300 TL MaxiPuan + Maximum Mobil'den katılana ek %10 (en fazla 250 TL)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "İş Bankası bireysel kredi kartları, Bankamatik kartı ve MaxiPara dahil; min. sepet 3.000 TL; Maximum Mobil/İşCep'ten KATIL, müşteri başı bir kez. Katılım bitişi sayfada açık yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.maximum.com.tr/kampanyalar/trendyolda-maxipuan-firsati",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "trendyol"
+   ]
   }
  ]
 }
