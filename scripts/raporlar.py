@@ -28,17 +28,35 @@ def buyuk(s):
     """Türkçe uyumlu büyük harf: "Mavi Giyim" ile "MAVİ GİYİM" eşleşsin diye İ/ı → I."""
     return s.replace('İ', 'I').replace('ı', 'i').upper()
 
-def tickers_for(title, stocks):
+# Raporlarda kısa adıyla geçen, adın ilk kelimesinden güvenle çıkarılamayan şirketler
+KISA_AD = {'THY': 'THYAO', 'Türk Hava Yolları': 'THYAO', 'TAV': 'TAVHL', 'Mavi': 'MAVI', 'ebebek': 'EBEBK', 'Ebebek': 'EBEBK', 'PC İletişim': 'PCILT', 'Şişecam': 'SISE',
+           'Yapı Kredi': 'YKBNK', 'Garanti BBVA': 'GARAN', 'Koç Holding': 'KCHOL', 'Sabancı Holding': 'SAHOL', 'Doğan Holding': 'DOHOL', 'BİM': 'BIMAS'}
+# Adın ilk kelimesi olsa da başlıkta sıradan kelime olan ya da kurumun/ülkenin kendi adı olanlar
+SIRADAN = set('''türk türkiye turk anadolu global güneş ulusal yeni doğu batı kuzey güney orta ege marmara akdeniz karadeniz avrupa asya istanbul ankara izmir
+destek direnç beyaz haftalık günlük aylık yıllık kasım ekim aralık pazar hisse rapor sektör bursa gedik osmanlı info iş ak vakıf halk ziraat deniz şeker oyak tera metro trend verusa birlik borsa sanayi enerji gayrimenkul yatırım sigorta banka bankası
+çimento demir çelik gıda tekstil kimya cam kağıt turizm ulaştırma otomotiv teknoloji elektrik petrol doğal altın gümüş portföy finans model'''.split())
+
+def ilk_kelimeler(stocks):
+    """Yalnız TEK bir şirketin adının ilk kelimesi olan, en az 5 harfli, sıradan olmayan kelimeler → kod"""
+    say = {}
+    for code, (_, name) in stocks.items():
+        w = (name.split() or [''])[0].strip('.,')
+        if len(w) >= 5 and w.replace('I', 'ı').replace('İ', 'i').lower() not in SIRADAN: say.setdefault(buyuk(w), []).append(code)
+    return {w: c[0] for w, c in say.items() if len(c) == 1}
+
+def tickers_for(title, stocks, ilk=None):
     """Başlıkta BÜYÜK harfle geçen kod (ASELS, TAVHL) ya da şirket adının ilk iki kelimesi birlikte geçiyorsa eşleşir.
     "Beyaz Eşya", "Ekim 2026" gibi küçük harfli sıradan kelimeler kodla eşleşmez."""
     caps = set(re.findall(r'\b[A-ZÇĞİÖŞÜ0-9]{4,6}\b', title))
     up = buyuk(title)
-    out = []
+    out = [c for ad, c in KISA_AD.items() if c in stocks and re.search(r'(?<!\w)' + re.escape(ad) + r"(?![\w-])", title)]
+    # İlk kelime başlıkta özel ad gibi (büyük harfle) yazılmışsa: "Petkim Marjları", "Aksigorta'nın"
+    out += [ilk[buyuk(w)] for w in re.findall(r"\b[A-ZÇĞİÖŞÜ][\wçğıöşü]{4,}", title) if ilk and buyuk(w) in ilk]
     for code, (_, name) in stocks.items():
         if code in caps: out.append(code); continue
         w = buyuk(name).split()
         if len(w) >= 2 and len(w[0]) >= 3 and re.search(r'\b' + re.escape(w[0] + ' ' + w[1]) + r'\b', up): out.append(code)
-    return out[:4]
+    return list(dict.fromkeys(out))[:4]
 
 def main():
     stocks = stock_list(ana_sayfa())
@@ -49,8 +67,9 @@ def main():
         except Exception: old = {}
     for r in fresh:
         old[r['id']] = r
+    ilk = ilk_kelimeler(stocks)
     for r in old.values():  # eşleştirme kuralı iyileşince eski kayıtlar da düzelsin
-        r['hisseler'] = tickers_for(r['baslik'], stocks)
+        r['hisseler'] = tickers_for(r['baslik'], stocks, ilk)
     cut = (datetime.now(timezone.utc) - timedelta(days=90)).strftime('%Y-%m-%d')
     rows = sorted([r for r in old.values() if (r.get('tarih') or '9999') >= cut], key=lambda r: (r.get('tarih') or '', r['id']), reverse=True)
     if len(fresh) < 10:
