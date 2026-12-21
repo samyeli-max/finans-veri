@@ -392,20 +392,6 @@
    "kaynak": "resmi"
   },
   {
-   "kurum": "Kuveyt Türk",
-   "kampanya": "Mobil'den Pratik BES'e 2.000 TL",
-   "tur": "cashback",
-   "fayda": "2.000 TL nakit iade (bir kez)",
-   "baslangic": "2025-11-05",
-   "bitis": "2026-12-31",
-   "kosul": "01.01.2026 sonrası Kuveyt Türk Mobil'den müşteri olanlar; uygulamadan aylık en az 2.000 TL katkılı Pratik BES planı kur, ödemeyi Kuveyt Türk bireysel kredi kartıyla yap (tahsilat kampanya döneminde). Yalnız Pratik BES ürünü.",
-   "teyitsiz": false,
-   "uygunluk": "kredi-karti",
-   "link": "https://www.kuveytturk.com.tr/en/campaigns/campaign-individual/become-a-customer-campaign/try-2000-gift-for-your-pratik-bes-plan-via-kuveyt-turk-mobilee",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
    "kurum": "Albaraka",
    "kampanya": "Yakınını Davet Et",
    "tur": "arkadaşını getir",
@@ -687,20 +673,6 @@
     "abonelik",
     "netflix"
    ]
-  },
-  {
-   "kurum": "Yapı Kredi",
-   "kampanya": "KATKIBIZDEN: ilk kez Yapı Kredili olup BES açana 6 ay 12.000 TL'ye varan nakit iade",
-   "tur": "yeni müşteri bonusu",
-   "fayda": "Aylık katkı payı 2.000–10.000 TL ise 1.000 TL, 10.000 TL+ ise 2.000 TL/ay iade; 6 ayda en fazla 12.000 TL",
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "kosul": "Yapı Kredi Mobil'den ilk kez müşteri olurken Referans Kodu'na KATKIBIZDEN yaz, 30 Kasım'a kadar BES sözleşmesi yap ve ilk katkı payını yeni Yapı Kredi kredi kartından tahsil ettir. İade her ay izleyen ayın ilk 10 gününde karta. Banka kartı geçmez.",
-   "teyitsiz": false,
-   "uygunluk": "kredi-karti",
-   "link": "https://www.yapikredi.com.tr/kampanyalar/detay/256413",
-   "oneCikan": false,
-   "kaynak": "resmi"
   },
   {
    "kurum": "Yapı Kredi",
@@ -1177,20 +1149,6 @@
    "kaynak": "resmi"
   },
   {
-   "kurum": "Allianz",
-   "kampanya": "Sağlıklı Puanlar Paylaştıkça Çoğalıyor",
-   "tur": "arkadaşını getir",
-   "fayda": "Davet edilen poliçedeki her yeni sigortalı için 1.000 TL Sağlıklı Puan (üst limit yok; sayfa meta açıklamasında 500 TL yazıyor)",
-   "baslangic": null,
-   "bitis": null,
-   "kosul": "Davet eden Allianz SAĞLIK sigortası sahibi olmalı (yalnız BES yetmez). Allianz'ım uygulamasındaki davet linkini paylaş; davet edilen Tamamlayıcı Sağlık Sigortası almalı ve son 1 ayda sağlık teklifi almamış olmalı. Puan poliçe oluştuktan 1 gün sonra Allianz Sağlık Cüzdanı'na yüklenir; poliçe iptalinde geri alınır; aynı kişiyi ilk davet eden kazanır. BES davetleri kapsam dışı.",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://www.allianz.com.tr/tr_TR/faaliyetlerimiz/kampanyalar/davet-et-kazan.html",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
    "kurum": "Akbank",
    "kampanya": "Akbank Mobil'de Çekiliş Kampanyası",
    "tur": "çekiliş",
@@ -1482,20 +1440,6 @@
    "teyitsiz": false,
    "uygunluk": "kontrol",
    "link": "https://www.fiverr.com/partnerships/affiliates",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Allianz",
-   "kampanya": "Davet Et Kazan: getirdiğin her yeni sağlık sigortası müşterisine 1.000 TL Sağlıklı Puan",
-   "tur": "arkadaşını getir",
-   "fayda": "Her yeni müşteri için 1.000 TL değerinde Sağlıklı Puan",
-   "baslangic": null,
-   "bitis": null,
-   "kosul": "Davet eden mevcut Allianz sağlık sigortası müşterisi olmalı; puan Allianz'ım uygulamasında.",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://www.allianz.com.tr/tr_TR/faaliyetlerimiz/kampanyalar/davet-et-kazan.html",
    "oneCikan": false,
    "kaynak": "resmi"
   },
@@ -1842,34 +1786,6 @@
    ]
   },
   {
-   "kurum": "SEDDK",
-   "kampanya": "Hak: Ürün/hizmet alırken yanında satılan 'bütünleşik sigorta' zorunlu değil; iptal edersen sigorta da kendiliğinden biter",
-   "tur": "diğer",
-   "fayda": "İstemediğin cihaz/hizmet sigortası primini ödememe; ana sözleşmeden cayınca sigorta tazminat ve ceza ödemeden sona erer",
-   "baslangic": "2026-11-12",
-   "bitis": null,
-   "kosul": "Kategori: hak | Bütünleşik Sigortalar Hakkında Yönetmelik (Resmî Gazete 12.11.2026, sayı 33428): mal/hizmet alımı sigortaya bağlanamaz; fesih uzaktan iletilebilir; prim ayrı makbuzla gösterilmeli; yıllık prim tavanı ve en fazla 2 yıl süre var; DASK, konut, sağlık, hayat ve kredi sigortaları kapsam dışı; prim iadesinin nasıl yapılacağı metinde düzenlenmemiş. Kaynak: alomaliye.com (Resmî Gazete metni), resmi sayfadan teyit edilemedi",
-   "teyitsiz": true,
-   "uygunluk": "kontrol",
-   "link": "https://www.alomaliye.com/2026/11/12/butunlesik-sigortalar-hakkinda-yonetmelik/",
-   "oneCikan": false,
-   "kaynak": "haber"
-  },
-  {
-   "kurum": "Sigorta şirketleri",
-   "kampanya": "Hak: Kredi erken kapanınca hayat sigortası prim iadesini iste; kendi poliçeni 1 ay içinde sunarsan prim kesintisiz iade",
-   "tur": "diğer",
-   "fayda": "Krediyi erken kapatınca kalan süreye düşen hayat sigortası primi (gün esaslı ya da ayrılma değeri); kendi poliçeni sunarsan bankanın kestiği primin tamamı",
-   "baslangic": null,
-   "bitis": null,
-   "kosul": "Kategori: hak | Kredi bağlantılı hayat sigortasında: poliçeyi düzenleyen şirkete ya da bankaya yazılı/kalıcı kanaldan başvur, hesap dökümü iste; iade otomatik değil; cayma 15 gün (bildirilmediyse 1 ay); anlaşmazlıkta Sigorta Tahkim Komisyonu ya da e-Devlet'ten Tüketici Hakem Heyeti. Kaynak: enuygunfinans.com rehberi (6502 s. Kanun md.29 ve Tüketici Kredisi Sözleşmeleri Yönetmeliği md.25'e dayanıyor), resmi sayfadan teyit edilemedi",
-   "teyitsiz": true,
-   "uygunluk": "kontrol",
-   "link": "https://www.enuygunfinans.com/finans-rehberi/kredi-hayat-sigortasi-iptali-ve-prim-iadesi-nasil-alinir/",
-   "oneCikan": false,
-   "kaynak": "derleme"
-  },
-  {
    "kurum": "Lionbridge",
    "kampanya": "Freelance: Lionbridge Türkçe arama alaka değerlendiricisi (uzaktan, görev bazlı)",
    "tur": "anket/görev",
@@ -1951,20 +1867,6 @@
    "uygunluk": "kontrol",
    "link": "https://www.akbank.com/kampanyalar/esnaf-davet-et-kazan-kampanyasi",
    "oneCikan": true,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Sigortam.net",
-   "kampanya": "Sigortam.net Paylaş Kazan: davet ettiğin kişiye 500 TL indirim, sana 200 TL Migros çeki",
-   "tur": "arkadaşını getir",
-   "fayda": "Davet edilene poliçede 500 TL indirim; davet edene her başarılı davet için 200 TL Migros Sanal Market çeki (toplam 50.000 TL'ye kadar)",
-   "baslangic": "2026-11-04",
-   "bitis": "2026-12-31",
-   "kosul": "Davet eden poliçe sahibi olmak zorunda değil; davet edilen son 3 ayda Sigortam.net'ten poliçe almamış, aktif poliçesi olmayan 18+ kişi. Kod/link 'Paylaş Kazan' alanından. DASK, konut, seyahat sağlık, yeşil kart, kısa süreli trafik hariç. Poliçe 45 gün iptal edilmezse çek tanımlanır (450 TL min. sepet).",
-   "teyitsiz": false,
-   "uygunluk": "uygun",
-   "link": "https://www.sigortam.net/paylas-kazan-kampanyasi",
-   "oneCikan": false,
    "kaynak": "resmi"
   }
  ]

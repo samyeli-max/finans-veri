@@ -338,20 +338,6 @@
    ]
   },
   {
-   "kurum": "Garanti BBVA",
-   "kampanya": "Yeni müşteriye %0 faizli 50.000 TL kredi + 50.000 TL taksitli avans hesap",
-   "tur": "faizsiz kredi",
-   "fayda": "50.000 TL'ye kadar 3 ay %0 faizli ihtiyaç kredisi + 50.000 TL'ye kadar 3 ay %0 taksitli avans hesap (min. 1.000 TL; kredi hayat sigortası primi ayrı, örnek 250 TL)",
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "kosul": "Kampanya döneminde mobil uygulamadan 'Müşteri Olmak İstiyorum' ile ilk kez Garanti BBVA müşterisi olmak ve 10 gün içinde mobil/internetten başvurmak; şubeden tamamlananlar hariç; kredi onayı bankanın değerlendirmesine bağlı. Resmi sayfa teyidi: Kasım dönemi 1–30 Kasım.",
-   "teyitsiz": false,
-   "uygunluk": "yeni-musteri",
-   "link": "https://garantibbva.com.tr/kampanyalar/faizsiz-kredi-kampanyasi",
-   "oneCikan": true,
-   "kaynak": "resmi"
-  },
-  {
    "kurum": "QNB",
    "kampanya": "Yeni müşteriye %0 faizli 25.000 TL ihtiyaç kredisi + 100.000 TL taksitli ek hesap",
    "tur": "faizsiz kredi",
@@ -2213,23 +2199,6 @@
    "kaynak": "resmi",
    "etiketler": [
     "yeme"
-   ]
-  },
-  {
-   "kurum": "Tami",
-   "kampanya": "Hop scooter yolculuklarına toplam 100 TL nakit iade (Kasım)",
-   "tur": "cashback",
-   "fayda": "Toplam 100 TL nakit iade",
-   "baslangic": null,
-   "bitis": "2026-11-30",
-   "kosul": "Tami Kart ile Hop ödemesi",
-   "teyitsiz": false,
-   "uygunluk": "uygun",
-   "link": "https://www.tami.com.tr/kampanya/hop-scooterda-toplam-100-tl-nakit-iade-firsati-kasim-26",
-   "oneCikan": true,
-   "kaynak": "resmi",
-   "etiketler": [
-    "ulasim"
    ]
   },
   {

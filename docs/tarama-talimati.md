@@ -28,6 +28,8 @@ Amaç: Türkiye'de geçerli, kullanıcının yararlanabileceği **tüm** kampany
 ## 3. Kapsam dışı (hiç ekleme)
 - **Geleneksel (mevduat) bankalarının faizli fırsatları:** hoş geldin faizi, yüksek/vadeli mevduat faizi, günlük kazandıran hesap faizi, faizli/düşük faizli kredi ve ek hesap. (Katılım bankalarının kâr payı fırsatları ve **faizsiz** kredi/taksit/nakit avans kampanyaları kapsam içindedir.) Birleştirme betiği de bunları süzer ama baştan ekleme.
 - Bitmiş kampanyalar, kişisel davet/referans kodları, kumar/bahis, kesinliği olmayan söylentiler, kişisel veri.
+- **Sigorta kampanyaları** (kasko, trafik, sağlık/TSS, konut, DASK, hayat sigortası, poliçe indirimi/puanı, sigorta şirketlerinin kampanyaları) ve **scooter** kampanyaları (Hop, BinBin, Martı scooter vb.): kullanıcı istemiyor. Kredi kampanyalarında koşul olarak geçen "hayat sigortalı" bu kurala girmez.
+- **BES kampanyaları** yalnız kaynakta **tamamen masrafsız** olduğu açıkça yazıyorsa eklenir (giriş aidatı ve yönetim gider kesintisi yok / masrafsız BES). Masrafı belirtilmemiş ya da masraflı BES kampanyası eklenmez. `birlestir.py` de bunları süzer.
 
 ## 4. Araştırma yöntemi (ALAN'a göre)
 - `kaynaklar.json` → `alanlar.<ALAN>` listesindeki **her** kurumu gez: resmi kampanya sayfası (url), kurumun "kampanyalar / fırsatlar / arkadaşını getir / yeni müşteri" sayfaları, mobil uygulama mağaza açıklamaları. URL çalışmıyorsa doğrusunu bul ve `kaynaklar.json`'da düzelt; listede olmayan ama bu alana giren yeni bir kurum/platform bulursan ekle.
@@ -79,7 +81,7 @@ Uygulama reel getiriyi `tufe.json`'daki aylık TÜFE değişimleriyle hesaplar. 
 |---|---|---|
 | bankalar | katılım + mevduat + dijital bankalar, kart programları (faizli fırsatlar hariç) | Pzt, Per |
 | fintech | e-cüzdan, ödeme kuruluşları, dijital cüzdanlar | Sal, Cum |
-| yatirim | kripto platformları, BES/sigorta, aracı kurumlar | Çar, Cmt |
+| yatirim | kripto platformları, tamamen masrafsız BES, aracı kurumlar (sigorta yok) | Çar, Cmt |
 | alisveris | sadakat/fiş/cashback uygulamaları, e-ticaret, telekom, seyahat ortak kampanyaları | Pzt, Per |
 | ekgelir | arkadaşını getir, yeni müşteri bonusları, anket/görev uygulamaları, satış ve freelance platformları | Sal, Cum, Paz |
 | sosyal | forum + sosyal medya + derleme siteleri: tüm alanlarda yeni ve son günü yaklaşanlar | Her gün |

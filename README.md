@@ -8,7 +8,7 @@ Finans uygulamasının internetten okuduğu veri dosyaları. Kişisel veri içer
 - `kaynaklar.json` — taranacak kurumlar, resmi kampanya sayfaları, derleme siteleri, forumlar, sosyal medya aramaları.
 - `docs/tarama-talimati.md` — zamanlanmış tarama görevlerinin ortak talimatı ve takvimi.
 
-Birleştirme kuralları (scripts/birlestir.py): biten kampanyalar ve 21 günden eski belirsiz tarihliler çıkar, geleneksel bankaların faizli fırsatları süzülür, aynı kampanya birleştirilir, ilk görülme günü (`eklenme`) korunur.
+Birleştirme kuralları (scripts/birlestir.py): biten kampanyalar ve 21 günden eski belirsiz tarihliler çıkar, geleneksel bankaların faizli fırsatları süzülür, sigorta ve scooter kampanyaları ile tamamen masrafsız olmayan BES kampanyaları çıkar, aynı kampanya birleştirilir, ilk görülme günü (`eklenme`) korunur.
 
 ## Hedef fiyat ve rapor uyarıları
 - `scripts/degisim.py` — hedef fiyat ve rapor iş akışlarında, yeni veri bir önceki commit'le karşılaştırılır: yeni hedef fiyat, hedef artırma/indirme, öneri yükseltme/düşürme, yeni rapor. Sonuç `degisim/olaylar.json`'a (son 14 gün) yazılır, Telegram'a uyarı gider.

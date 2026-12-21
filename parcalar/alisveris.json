@@ -292,24 +292,6 @@
   },
   {
    "kurum": "Getir",
-   "kampanya": "Kasko/trafik/TSS alana Getir Market kuponu (1.650 TL'ye kadar)",
-   "tur": "indirim",
-   "fayda": "Sigortam.net'ten ilk kez kasko alana 600 TL, trafik sigortasına 300 TL, tamamlayıcı sağlığa 750 TL — toplam 1.650 TL'ye kadar Getir Market kuponu",
-   "baslangic": null,
-   "bitis": "2026-12-31",
-   "kosul": "Getir kullanıcısı olmak ve Sigortam.net'ten ilk kez poliçe almak (yenileme dahil değil); Getir uygulamasında Duyurular menüsünden gelinip ödeme sayfasında 'Getir Market' kampanyası poliçeden önce seçilmeli. Kupon SMS ile gelir, 1 yıl geçerli (Getir ve GetirBüyük); minimum sepet var; poliçe 180 gün içinde iptal edilirse hediye geri alınır. Sayfa güncelleme tarihi 11.05.2026.",
-   "teyitsiz": false,
-   "uygunluk": "uygun",
-   "link": "https://www.sigortam.net/sigortam-net-getir-market-kuponu-hediye",
-   "kaynak": "resmi",
-   "oneCikan": false,
-   "etiketler": [
-    "market",
-    "getir"
-   ]
-  },
-  {
-   "kurum": "Getir",
    "kampanya": "500 TL siparişten sonra alt limitsiz 1.000 TL kupon (kişiye özel)",
    "tur": "indirim",
    "fayda": "500 TL'lik siparişten sonra tüm ürünlerde 1.000 TL'lik kupon (kullanıcı 1.100 TL'lik siparişin 100 TL'ye geldiğini yazıyor)",
@@ -1270,20 +1252,6 @@
    "oneCikan": false,
    "baslangic": null,
    "bitis": null
-  },
-  {
-   "kurum": "A101 Kapıda / A101 uygulama",
-   "kampanya": "A101 kullanıcılarına Sigortam.net'ten TSS poliçesinde indirim (trafik %4, kasko %6, sağlık %8)",
-   "tur": "indirim",
-   "fayda": "Trafik %4, kasko %6, sağlık %8 indirim",
-   "bitis": "2026-12-31",
-   "kosul": "Kod A101 uygulaması/web kampanyalar alanından ücretsiz alınır ve Sigortam.net ödeme adımında girilir; ilk kez alınan poliçe, yenilemede geçmez; indirim 7 iş günü içinde satın alınan KREDİ KARTINA iade edilir (banka kartı için açıklama yok); 180 gün içinde iptalde geri alınır.",
-   "uygunluk": "kredi-karti",
-   "link": "https://www.sigortam.net/a101-kullanicilarina-ozel-indirimler",
-   "kaynak": "resmi",
-   "teyitsiz": false,
-   "oneCikan": false,
-   "baslangic": null
   },
   {
    "kurum": "CarrefourSA Kart",
@@ -3080,20 +3048,6 @@
    "etiketler": [
     "google"
    ]
-  },
-  {
-   "kurum": "Sigortam.net",
-   "kampanya": "Türk Telekom'lulara Sigortam.net'te kaskoda 1.000 TL, trafikte 300 TL, TSS'de %6 indirim",
-   "tur": "indirim",
-   "fayda": "Kasko 1.000 TL, zorunlu trafik 300 TL, TSS %6, DASK %3, İMM %4, seyahat sağlık %7",
-   "baslangic": null,
-   "bitis": "2026-12-31",
-   "kosul": "Türk Telekom abonelerine (mobil, evde internet, ev telefonu, Tivibu); yalnız Sigortam.net'in yeni müşterileri, 10.000 katılımla sınırlı. Kod: 'SIGORTAM <TCKN>' yazıp 6262'ye SMS (ücretli) ya da uygulamada Bana Özel > Şifre Al. Sayfada hem 31.12.2026 bitiş hem 'süresi dolmuştur' uyarısı var; kullanmadan önce kontrol et.",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/sigortamnet-ile-yapilacak-kasko-trafik-ve-saglik-sigortalarinda-indirim",
-   "oneCikan": false,
-   "kaynak": "resmi"
   },
   {
    "kurum": "AOMEI",

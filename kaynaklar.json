@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "guncellendi": "2026-12-01",
- "not": "Tarama görevleri bu listeyi kullanır; çalışmayan URL bulunursa düzeltilir, yeni kurum bulunursa eklenir. Yakıt, araç kiralama, havayolu/otobüs (TKPAY hariç), Turkcell ve Vodafone kurum sayfaları kullanıcı tercihiyle izlenmiyor.",
+ "not": "Tarama görevleri bu listeyi kullanır; çalışmayan URL bulunursa düzeltilir, yeni kurum bulunursa eklenir. Yakıt, araç kiralama, havayolu/otobüs (TKPAY hariç), Turkcell ve Vodafone kurum sayfaları kullanıcı tercihiyle izlenmiyor. Sigorta şirketleri (kullanıcı sigorta kampanyası istemiyor) ve scooter kampanyaları da izlenmiyor; BES'te yalnız tamamen masrafsız olanlar listeye girer.",
  "alanlar": {
   "bankalar": [
    {
@@ -841,16 +841,6 @@
     "diger_adlar": [
      "AgeSA Hayat ve Emeklilik"
     ]
-   },
-   {
-    "kurum": "Türkiye Sigorta",
-    "tip": "sigorta",
-    "url": "https://www.turkiyesigorta.com.tr/aktif-kampanyalar"
-   },
-   {
-    "kurum": "Anadolu Sigorta",
-    "tip": "sigorta",
-    "url": "https://www.anadolusigorta.com.tr/kampanyalar-firsatlar"
    },
    {
     "kurum": "Gedik Yatırım",
