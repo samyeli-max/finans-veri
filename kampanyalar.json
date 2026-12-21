@@ -1533,7 +1533,7 @@
 "bitis": "2026-12-31",
 "kosul": "Türk Telekom Bi' Dünya Fırsat listesinde; Akbank müşterisi olup otomatik fatura ödeme talimatı vermek gerekir; ayrıntı ve kod için Bi' Dünya Fırsat sayfası",
 "teyitsiz": false,
-"uygunluk": "kontrol",
+"uygunluk": "uygun",
 "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/bi-dunya-firsat-ogretmenler-gunu-kampanyalari",
 "oneCikan": false,
 "kaynak": "resmi",
@@ -1541,7 +1541,7 @@
 "fatura"
 ],
 "id": "9b5df0dc33",
-"uygunlukMetni": "Kontrol et",
+"uygunlukMetni": "Uygun",
 "alan": "bankalar",
 "ka": [
 "akbank",
@@ -5131,6 +5131,27 @@
 "eklenme": "2026-12-07"
 },
 {
+"kurum": "Sigortam.net",
+"kampanya": "Türk Telekom'lulara Sigortam.net'te kaskoda 1.000 TL, trafikte 300 TL, TSS'de %6 indirim",
+"tur": "indirim",
+"fayda": "Kasko 1.000 TL, zorunlu trafik 300 TL, TSS %6, DASK %3, İMM %4, seyahat sağlık %7",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine (mobil, evde internet, ev telefonu, Tivibu); yalnız Sigortam.net'in yeni müşterileri, 10.000 katılımla sınırlı. Kod: 'SIGORTAM <TCKN>' yazıp 6262'ye SMS (ücretli) ya da uygulamada Bana Özel > Şifre Al. Sayfada hem 31.12.2026 bitiş hem 'süresi dolmuştur' uyarısı var; kullanmadan önce kontrol et.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/sigortamnet-ile-yapilacak-kasko-trafik-ve-saglik-sigortalarinda-indirim",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "0d3b2d9c4e",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"sigortam net"
+],
+"eklenme": "2026-12-21"
+},
+{
 "kurum": "Stablex",
 "kampanya": "TOD Taraftar Kampanyası",
 "tur": "kripto bonus",
@@ -6229,6 +6250,30 @@
 },
 {
 "kurum": "Türk Telekom",
+"kampanya": "Evde internet mevcut müşterisine hız paketine geçişte 500-1.000 TL Google Play hediye çeki (Gamer Playstore / GAMEON Loot)",
+"tur": "diğer",
+"fayda": "50-100 Mbps: 500 TL, 200-750 Mbps: 750 TL, 1000 Mbps: 1.000 TL Play Store hediye çeki",
+"baslangic": "2026-07-31",
+"bitis": "2026-12-31",
+"kosul": "Abonelik süresi 3 aydan uzun mevcut bireysel evde internet müşterisi; 18 ay taahhütlü yeni hız paketi (ör. 100 Mbps ilk 6 ay 710 TL, sonra 1.110 TL). Online İşlemler'den 'Hemen Başvur' ya da 444 0 375. Hediye çeki SMS ile gelir. Prime şartı yok.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://bireysel.turktelekom.com.tr/evde-internet/mevcut-musteri-kampanyalari/gamer-playstore-kampanyasi-1000",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"google"
+],
+"id": "7e59690e5d",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"turk telekom"
+],
+"eklenme": "2026-12-21"
+},
+{
+"kurum": "Türk Telekom",
 "kampanya": "Kazandıran Adımlar: adım at, hediye internet kazan",
 "tur": "anket/görev",
 "fayda": "Haftalık 25.000 ya da aylık 100.000 adım hedefinde günlük/haftalık hediye mobil internet paketi + Muud, Tivibu GO, McAfee ücretsiz erişim (GB miktarı açıklanmadı)",
@@ -6247,6 +6292,27 @@
 "turk telekom"
 ],
 "eklenme": "2026-11-21"
+},
+{
+"kurum": "Türk Telekom",
+"kampanya": "BiP ve Yaay kullanımı internet kotasından düşmüyor (31 Aralık'a kadar)",
+"tur": "ücretsiz hizmet",
+"fayda": "BiP ve Yaay'daki mobil veri kullanımı ücretsiz",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Faturalı ve faturasız TT Mobil müşterileri, kayıt gerekmez. Yaay'dan dış sitelere geçiş ve Wi-Fi kapsam dışı.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/yaay-ve-bip-ucretsiz-internet-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "78f0a02dbe",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"turk telekom"
+],
+"eklenme": "2026-12-21"
 },
 {
 "kurum": "Türkiye Finans",
@@ -9123,10 +9189,10 @@
 "kurum": "DeFacto",
 "kampanya": "Türk Telekom'lulara DeFacto'da 3.000 TL'ye 500 TL indirim",
 "tur": "indirim",
-"fayda": "3.000 TL+ alışverişte 500 TL",
+"fayda": "2.500 TL ve üzeri alışverişte 500 TL indirim (alt limit 3.000 TL'den 2.500 TL'ye indi)",
 "baslangic": null,
 "bitis": null,
-"kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat); kod Türk Telekom uygulamasından; bitiş tarihi listede yazmıyor",
+"kosul": "Türk Telekom abonelerine; Bi Dünya Fırsat sayfasındaki güncel koşul 2.500 TL ve üzeri alışveriş.",
 "teyitsiz": false,
 "uygunluk": "uygun",
 "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat",
@@ -13903,14 +13969,14 @@
 "fayda": "Haftalık sürpriz hediye: cepten internet, gece paketi, Muud Premium/McAfee 3 ay, Hızlıgo 1 ay, dakika",
 "baslangic": null,
 "bitis": null,
-"kosul": "Yalnız bireysel FATURASIZ Türk Telekom hatlarına (BİMcell, POCELL, Pttcell, Teknosa Mobil hariç); Online İşlemler uygulamasında oyun oynanır; faturalı hatta geçerli değil",
+"kosul": "Türk Telekom'un mevcut müşteri sayfasında faturalı sekmesinde de 'Sil Süpür Kampanyası' (her hafta sürpriz hediye) olarak listeleniyor; Türk Telekom uygulamasından oynanır.",
 "teyitsiz": false,
-"uygunluk": "kontrol",
+"uygunluk": "uygun",
 "link": "https://bireysel.turktelekom.com.tr/mobil/yeni-musteri-kampanyalari/tum-faturasiz-kampanyalar/sil-supur-kampanyasi",
 "oneCikan": false,
 "kaynak": "resmi",
 "id": "a15b60bf05",
-"uygunlukMetni": "Kontrol et",
+"uygunlukMetni": "Uygun",
 "alan": "fintech",
 "ka": [
 "turk telekom"
@@ -13937,6 +14003,48 @@
 "turk telekom"
 ],
 "eklenme": "2026-12-14"
+},
+{
+"kurum": "Türk Telekom",
+"kampanya": "E-faturaya ya da SMS faturaya geçen faturalı hatlara tek seferlik 5 GB hediye",
+"tur": "ücretsiz hizmet",
+"fayda": "5 GB internet (tek seferlik)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Basılı fatura alan bireysel faturalı mobil müşteri; e-fatura için 'AYLIK 5GB <e-posta>', SMS fatura için 'AYLIK 5GB SMS FATURA' yazıp 5555'e SMS ya da Türk Telekom uygulaması. Zaten e-fatura/SMS fatura alanlar ve BIMcell/Pttcell vb. tarifeler hariç. Bitiş tarihi sayfada yok.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/e-fatura-ve-sms-fatura-hediye-5gb-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "9d26ca6736",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"turk telekom"
+],
+"eklenme": "2026-12-21"
+},
+{
+"kurum": "Türk Telekom",
+"kampanya": "Faturasına ilk kez otomatik ödeme talimatı veren faturalı hatlara haftalık 5 GB hediye",
+"tur": "ücretsiz hizmet",
+"fayda": "5 GB internet (7 gün geçerli, tek seferlik)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Bireysel faturalı mobil hat; 17.01.2024'ten sonra ilk kez otomatik ödeme talimatı veren. Talimattan 1 gün sonra SMS ile tanımlanır. GPO ve data tarifeleri hariç. Bitiş tarihi sayfada yok.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/otomatik-fatura-odeme-talimati-kampanyasi-2",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "0269c41137",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"turk telekom"
+],
+"eklenme": "2026-12-21"
 },
 {
 "kurum": "Türk Telekom",

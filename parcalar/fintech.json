@@ -1639,9 +1639,9 @@
    "fayda": "Haftalık sürpriz hediye: cepten internet, gece paketi, Muud Premium/McAfee 3 ay, Hızlıgo 1 ay, dakika",
    "baslangic": null,
    "bitis": null,
-   "kosul": "Yalnız bireysel FATURASIZ Türk Telekom hatlarına (BİMcell, POCELL, Pttcell, Teknosa Mobil hariç); Online İşlemler uygulamasında oyun oynanır; faturalı hatta geçerli değil",
+   "kosul": "Türk Telekom'un mevcut müşteri sayfasında faturalı sekmesinde de 'Sil Süpür Kampanyası' (her hafta sürpriz hediye) olarak listeleniyor; Türk Telekom uygulamasından oynanır.",
    "teyitsiz": false,
-   "uygunluk": "kontrol",
+   "uygunluk": "uygun",
    "link": "https://bireysel.turktelekom.com.tr/mobil/yeni-musteri-kampanyalari/tum-faturasiz-kampanyalar/sil-supur-kampanyasi",
    "oneCikan": false,
    "kaynak": "resmi"
@@ -1922,6 +1922,48 @@
    "etiketler": [
     "istanbulkart"
    ]
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "E-faturaya ya da SMS faturaya geçen faturalı hatlara tek seferlik 5 GB hediye",
+   "tur": "ücretsiz hizmet",
+   "fayda": "5 GB internet (tek seferlik)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Basılı fatura alan bireysel faturalı mobil müşteri; e-fatura için 'AYLIK 5GB <e-posta>', SMS fatura için 'AYLIK 5GB SMS FATURA' yazıp 5555'e SMS ya da Türk Telekom uygulaması. Zaten e-fatura/SMS fatura alanlar ve BIMcell/Pttcell vb. tarifeler hariç. Bitiş tarihi sayfada yok.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/e-fatura-ve-sms-fatura-hediye-5gb-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "Faturasına ilk kez otomatik ödeme talimatı veren faturalı hatlara haftalık 5 GB hediye",
+   "tur": "ücretsiz hizmet",
+   "fayda": "5 GB internet (7 gün geçerli, tek seferlik)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Bireysel faturalı mobil hat; 17.01.2024'ten sonra ilk kez otomatik ödeme talimatı veren. Talimattan 1 gün sonra SMS ile tanımlanır. GPO ve data tarifeleri hariç. Bitiş tarihi sayfada yok.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/otomatik-fatura-odeme-talimati-kampanyasi-2",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "BiP ve Yaay kullanımı internet kotasından düşmüyor (31 Aralık'a kadar)",
+   "tur": "ücretsiz hizmet",
+   "fayda": "BiP ve Yaay'daki mobil veri kullanımı ücretsiz",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Faturalı ve faturasız TT Mobil müşterileri, kayıt gerekmez. Yaay'dan dış sitelere geçiş ve Wi-Fi kapsam dışı.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/yaay-ve-bip-ucretsiz-internet-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi"
   }
  ]
 }
