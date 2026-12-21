@@ -1581,6 +1581,33 @@
 },
 {
 "kurum": "Akbank",
+"kampanya": "Restoran ve kafelerde her 1.250 TL'ye 50 TL, toplam 600 TL chip-para (TROY Akbank Kart)",
+"tur": "cashback",
+"fayda": "Her 1.250 TL+ restoran/kafe harcamasına 50 TL (Juzdan QR ile ek 25 TL), toplam en fazla 600 TL",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Yalnız TROY logolu Akbank Kart (banka kartı); Axess/Wings/ticari hariç. Juzdan ya da Akbank Mobil'den 'Hemen katıl' veya RESTORAN2 yazıp 4566'ya SMS. Aynı işyerinde aynı gün ilk harcama sayılır.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.akbank.com/kampanyalar/akbank-kart-restoran-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"yeme"
+],
+"id": "6941a84d21",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"akbank",
+"akbank axess",
+"axess",
+"wings"
+],
+"eklenme": "2026-12-21"
+},
+{
+"kurum": "Akbank",
 "kampanya": "Mobilin Akbanklısı ücretsiz havale",
 "tur": "ücretsiz hizmet",
 "fayda": "Ayda 1 havale ücretsiz",
@@ -3923,6 +3950,35 @@
 "maximum mobil"
 ],
 "eklenme": "2026-12-14"
+},
+{
+"kurum": "İş Bankası",
+"kampanya": "Trendyol: 3.000 TL sepete 300 MaxiPuan, Maximum Mobil'den katılana ek %10",
+"tur": "puan",
+"fayda": "300 TL MaxiPuan + Maximum Mobil'den katılana ek %10 (en fazla 250 TL)",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "İş Bankası bireysel kredi kartları, Bankamatik kartı ve MaxiPara dahil; min. sepet 3.000 TL; Maximum Mobil/İşCep'ten KATIL, müşteri başı bir kez. Katılım bitişi sayfada açık yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.maximum.com.tr/kampanyalar/trendyolda-maxipuan-firsati",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret",
+"trendyol"
+],
+"id": "e80934f1cc",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"is bankasi",
+"is bankasi maximum",
+"iscep",
+"maximum",
+"maximum mobil"
+],
+"eklenme": "2026-12-21"
 },
 {
 "kurum": "İş Bankası",
@@ -7368,6 +7424,60 @@
 "eklenme": "2026-12-03"
 },
 {
+"kurum": "Paycell",
+"kampanya": "Paycell Kart ile Epic Games Store'da 200 TL'ye varan nakit iade",
+"tur": "cashback",
+"fayda": "Tek seferde 500-999 TL harcamaya 100 TL, 1.000 TL+ harcamaya 200 TL nakit iade",
+"baslangic": "2026-12-01",
+"bitis": "2027-01-03",
+"kosul": "Paycell Kart (sanal ya da fiziksel) ile ödeme; harcamadan önce uygulamada HEMEN KATIL. Dönemdeki ilk harcama sayılır. Operatör şartı yok.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://paycell.com.tr/kampanyalar/paycell-kart-ile-epic-gamesde-200-tlye-varan-hediyeler",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eglence",
+"epic"
+],
+"id": "58aacf9d81",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"paycell"
+],
+"eklenme": "2026-12-21"
+},
+{
+"kurum": "Paycell",
+"kampanya": "Fizy, TV+, Storytel, Max, Exxen, GAIN, TOD, S Sport+, Mubi, Deezer üyeliklerine Paycell Kart ile %50 iade",
+"tur": "cashback",
+"fayda": "%50, en fazla 50 TL",
+"baslangic": "2026-12-01",
+"bitis": "2027-01-03",
+"kosul": "Sanal ya da fiziksel Paycell Kart ile ödeme; HEMEN KATIL gerekli; dönemin ilk harcaması sayılır. Operatör şartı yok.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://paycell.com.tr/kampanyalar/paycell-kart-ile-dijital-platformlarda-hediye",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"exxen",
+"gain",
+"storytel",
+"tod",
+"tvplus"
+],
+"id": "da13e13b0e",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"paycell"
+],
+"eklenme": "2026-12-21"
+},
+{
 "kurum": "ETS Tur",
 "kampanya": "Yurt dışı turlarda ETS avantajı (indirim)",
 "tur": "indirim",
@@ -7489,6 +7599,31 @@
 "ziraat katilim"
 ],
 "eklenme": "2026-12-14"
+},
+{
+"kurum": "Paycell",
+"kampanya": "Odi'de öğrencilere 250 TL+ yemek siparişine 125 TL nakit iade (Paycell Kart)",
+"tur": "cashback",
+"fayda": "%50, en fazla 125 TL",
+"baslangic": "2026-12-14",
+"bitis": "2027-01-14",
+"kosul": "Paycell Kart (sanal yeterli) ile ödeme; Odi'de doğrulanmış öğrenci e-postası şart. Operatör şartı yok.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://paycell.com.tr/kampanyalar/odi-yemek-harcamalarinda-yuzde-50-nakit-iade",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"odi",
+"yeme"
+],
+"id": "f967c29333",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"paycell"
+],
+"eklenme": "2026-12-21"
 },
 {
 "kurum": "Akbank",
