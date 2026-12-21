@@ -100,6 +100,12 @@ def main():
     tr = datetime.now(timezone(timedelta(hours=3)))
     doc = {'guncelleme': tr.strftime('%Y-%m-%dT%H:%M'), 'kaynak': 'hedeffiyat.com.tr (hedefler), Yahoo Finance (gecikmeli kapanış)', 'hisseSayisi': len(out), 'hata': fail, 'hisseler': out}
     from hedef_sifre import yaz
+    if not limit:
+        try:
+            from kurum_karne import guncelle
+            guncelle(doc)
+        except Exception as e:   # karne bozulsa da hedef listesi yazılsın
+            print(f"kurum karnesi güncellenemedi: {type(e).__name__}", file=sys.stderr)
     yaz(doc)
     print('yazıldı', len(out), 'hata', fail, f'{time.time()-t0:.0f}s')
 
