@@ -1,6 +1,6 @@
 {
  "alan": "alisveris",
- "tarih": "2026-12-14",
+ "tarih": "2026-12-21",
  "kampanyalar": [
   {
    "kurum": "Turkcell Pasaj",
@@ -2994,6 +2994,74 @@
    "etiketler": [
     "abonelik",
     "youtube"
+   ]
+  },
+  {
+   "kurum": "MediaMarkt",
+   "kampanya": "MediaMarkt CLUB: ürün yorumu yapana 100 TL kupon",
+   "tur": "indirim",
+   "fayda": "100 TL kupon",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "MediaMarkt CLUB üyesi olmak; satın alınan ürüne yorum yazmak. Kampanyalar birbiriyle birleşmez.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.mediamarkt.com.tr/tr/specials/club-yorum-yap",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "mediamarkt"
+   ]
+  },
+  {
+   "kurum": "İBB (Metro İstanbul)",
+   "kampanya": "Bedava: Ümraniye-Ataşehir-Göztepe metrosu açılıştan yılbaşına kadar ücretsiz",
+   "tur": "ücretsiz hizmet",
+   "fayda": "Hat yılbaşına kadar ücretsiz",
+   "baslangic": "2026-12-19",
+   "bitis": "2026-12-31",
+   "kosul": "Kategori: bedava | İBB Meclisi kararıyla; hat 19 Aralık'ta açılacağı bildirildi. Kaynak: dunya.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.dunya.com/gundem/istanbulun-yeni-metro-hatti-yilbasina-kadar-ucretsiz-olacak-haberi-851287",
+   "oneCikan": false,
+   "kaynak": "haber"
+  },
+  {
+   "kurum": "Qumpara",
+   "kampanya": "200 TL ve üzeri Ülker Çikolata alışverişine 100 TL Migros dijital alışveriş kodu",
+   "tur": "cashback",
+   "fayda": "100 TL Migros dijital alışveriş kodu",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Qumpara'ya fiş yükleyerek. Kaynak: qumpara.com kampanya listesi (otomatik izleme), detay sayfası açılamadı; resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.qumpara.com/kampanyalar/200-tl-ve-uzeri-ulker-cikolata-alisverisinize-100-tl-migros-40e90ba7",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "migros"
+   ]
+  },
+  {
+   "kurum": "Qumpara",
+   "kampanya": "6'lı Kınık maden suyu alışverişine Burger King indirim kodu",
+   "tur": "indirim",
+   "fayda": "Burger King indirim kodu",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Qumpara'ya fiş yükleyerek. Kaynak: qumpara.com kampanya listesi (otomatik izleme), detay sayfası açılamadı; resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.qumpara.com/kampanyalar/6-li-kinik-maden-suyu-alisverisinize-burger-king-indirim-b8859f8a",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "yeme"
    ]
   }
  ]

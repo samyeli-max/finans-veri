@@ -1,6 +1,6 @@
 {
  "alan": "ekgelir",
- "tarih": "2026-12-14",
+ "tarih": "2026-12-21",
  "kampanyalar": [
   {
    "kurum": "Teklifimgelsin",
@@ -1937,6 +1937,20 @@
    "uygunluk": "kontrol",
    "link": "https://apps.apple.com/tr/app/toloka/id1282350367",
    "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Akbank",
+   "kampanya": "Esnaf Davet Et Kazan: davet ettiğin esnaf Akbanklı olup POS alırsa ikinize 2.500'er TL",
+   "tur": "arkadaşını getir",
+   "fayda": "Davet edilen esnaf mobilden müşteri olunca 1.500 TL + POS başvurusu onaylanınca 1.000 TL; davet eden de aynı tutarları alır (en fazla 50.000 TL)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Davet edilen gerçek kişi şahıs esnafı (18-80 yaş) olmalı; davet edenin Akbank Kart'ı ya da ticari kredi kartı olmalı. Akbank Mobil > Kampanyalar > Esnaf Davet Et Kazan > Davet Kodu Al.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.akbank.com/kampanyalar/esnaf-davet-et-kazan-kampanyasi",
+   "oneCikan": true,
    "kaynak": "resmi"
   }
  ]

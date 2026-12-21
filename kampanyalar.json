@@ -1,35 +1,7 @@
 {
-"kaynak": "Kampanya taraması – 20.12.2026",
-"tarih": "2026-12-20",
+"kaynak": "Kampanya taraması – 21.12.2026",
+"tarih": "2026-12-21",
 "kampanyalar": [
-{
-"kurum": "Akbank",
-"kampanya": "SUPERLIG koduyla mobilden Akbanklı olup QR ödeme yapana 1 ay TOD Süper Lig paketi hediye",
-"tur": "ücretsiz hizmet",
-"fayda": "1 aylık TOD Süper Lig paketi (ilk 500 kişi)",
-"baslangic": "2026-11-04",
-"bitis": "2026-12-20",
-"kosul": "Akbank'ta hesabı olmayan ya da pasif kişi; Akbank Mobil'de 'Akbanklı olmak istiyorum' adımında davet kodu alanına SUPERLIG, ardından Akbank Mobil ile QR ödeme; kupon todtv.com.tr'de kullanılır.",
-"teyitsiz": false,
-"uygunluk": "yeni-musteri",
-"link": "https://www.akbank.com/kampanyalar/mobilden-akbankli-olanlara-1-aylik-tod-superlig-paketi-hediye-kampanyasi",
-"oneCikan": true,
-"kaynak": "resmi",
-"etiketler": [
-"abonelik",
-"tod"
-],
-"id": "72ecce66ee",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "sosyal",
-"ka": [
-"akbank",
-"akbank axess",
-"axess",
-"wings"
-],
-"eklenme": "2026-11-25"
-},
 {
 "kurum": "Stablex",
 "kampanya": "Hoş Geldin 1.000 TL",
@@ -151,6 +123,30 @@
 "wings"
 ],
 "eklenme": "2026-12-14"
+},
+{
+"kurum": "Akbank",
+"kampanya": "Esnaf Davet Et Kazan: davet ettiğin esnaf Akbanklı olup POS alırsa ikinize 2.500'er TL",
+"tur": "arkadaşını getir",
+"fayda": "Davet edilen esnaf mobilden müşteri olunca 1.500 TL + POS başvurusu onaylanınca 1.000 TL; davet eden de aynı tutarları alır (en fazla 50.000 TL)",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Davet edilen gerçek kişi şahıs esnafı (18-80 yaş) olmalı; davet edenin Akbank Kart'ı ya da ticari kredi kartı olmalı. Akbank Mobil > Kampanyalar > Esnaf Davet Et Kazan > Davet Kodu Al.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.akbank.com/kampanyalar/esnaf-davet-et-kazan-kampanyasi",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "3fff62d729",
+"uygunlukMetni": "Kontrol et",
+"alan": "ekgelir",
+"ka": [
+"akbank",
+"akbank axess",
+"axess",
+"wings"
+],
+"eklenme": "2026-12-21"
 },
 {
 "kurum": "Amazon TR",
@@ -417,6 +413,35 @@
 "eklenme": "2026-12-07"
 },
 {
+"kurum": "İş Bankası",
+"kampanya": "FLO'da 2.500 TL+ alışverişe 300 TL MaxiPuan (Bankamatik dahil, Aralık)",
+"tur": "puan",
+"fayda": "300 TL MaxiPuan + Maximum Mobil'den katılana ek %10 (en fazla 250 TL)",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Bankamatik Kartı ve Maximum kredi kartları dahil; FLO mağaza ve flo.com.tr'de tek seferde ilk 2.500 TL+ alışveriş. Maximum Mobil/İşCep'ten KATIL zorunlu. Puan 20.01.2027'de yüklenir.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.maximum.com.tr/kampanyalar/flo-maxipuan-kampanyasi",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"flo",
+"giyim"
+],
+"id": "683fc7059b",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"is bankasi",
+"is bankasi maximum",
+"iscep",
+"maximum",
+"maximum mobil"
+],
+"eklenme": "2026-12-21"
+},
+{
 "kurum": "Kuveyt Türk",
 "kampanya": "Mobilden müşteri olana toplam 6.000 TL hediye",
 "tur": "yeni müşteri bonusu",
@@ -573,6 +598,52 @@
 "n11"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "Paycell",
+"kampanya": "Paycell TROY kartla Getir'de 250 TL, GetirBüyük'te 500 TL indirim",
+"tur": "indirim",
+"fayda": "Getir 750 TL+ siparişe 250 TL; GetirBüyük 2.000 TL+ siparişe 500 TL",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Paycell TROY logolu kart (sanal dahil) ile Getir uygulama/web ödemesi; ödeme ekranında Kampanyalar > Kampanya Seç. 120.000 kuponla sınırlı. Turkcell şartı yok.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://paycell.com.tr/kampanyalar/troy-kartla-getir-de-500-tl-indirim",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"getir",
+"market"
+],
+"id": "f2f3e34b89",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"paycell"
+],
+"eklenme": "2026-12-21"
+},
+{
+"kurum": "Paycell",
+"kampanya": "Paycell uygulamasından kart sipariş edip cüzdana ekleyene 160 TL kart ücreti iadesi",
+"tur": "cashback",
+"fayda": "160 TL nakit iade (kişi başı bir kez)",
+"baslangic": "2026-12-03",
+"bitis": "2026-12-31",
+"kosul": "Uygulamadan Gri/Mavi/Lacivert Paycell Kart satın al, Cüzdanım > 'Paycell Kartını Aktive Et' ile ekle; tutar 30 dk içinde karta yüklenir. Stoklarla sınırlı.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://paycell.com.tr/kampanyalar/paycell-uygulamasindan-kartini-siparis-ver-cuzdana-ekle-kart-ucreti-iade-olsun",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "054fd03cb1",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"paycell"
+],
+"eklenme": "2026-12-21"
 },
 {
 "kurum": "QNB",
@@ -1148,56 +1219,6 @@
 "turk telekom"
 ],
 "eklenme": "2026-12-14"
-},
-{
-"kurum": "N Kolay",
-"kampanya": "Ayın 20'sinde banka kartı harcamasına %50 iade (250 TL'ye kadar)",
-"tur": "cashback",
-"fayda": "%50, en fazla 250 TL",
-"baslangic": "2026-12-20",
-"bitis": "2026-12-20",
-"kosul": "Yalnız 20 Aralık günü yapılan harcamalar; önceki ay sonu itibarıyla N Kolay'da en az 50.000 TL yatırım ürünü bakiyesi (bono, fon, hisse, repo, kıymetli maden) şartı. N Kolay banka/dijital banka kartı (sanal kart hariç); online ve karekod dahil; fatura, vergi, kuyum, nakit benzeri hariç.",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://www.nkolay.com/kampanyalar/ayin-20sinde-yuzde-50-iade-kampanyasi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"tum-harcamalar"
-],
-"id": "7f63a7da69",
-"uygunlukMetni": "Kontrol et",
-"alan": "bankalar",
-"ka": [
-"aktif bank",
-"n kolay",
-"n kolay aktif bank"
-],
-"eklenme": "2026-12-03"
-},
-{
-"kurum": "Qumpara",
-"kampanya": "Ülker alışverişine 100 TL D&R hediye çeki veya 3 GB FreeByte",
-"tur": "diğer",
-"fayda": "100 TL D&R hediye çeki veya 3 GB FreeByte",
-"baslangic": "2026-11-20",
-"bitis": "2026-12-20",
-"kosul": "Ülker ürünü alışveriş fişini Qumpara'ya yükle; alt limit ve kişi başı sınır kampanya detayında (liste sayfasında yazmıyor).",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.qumpara.com/kampanyalar",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"market"
-],
-"id": "df02106abe",
-"uygunlukMetni": "Uygun",
-"alan": "sosyal",
-"ka": [
-"qumpara"
-],
-"eklenme": "2026-11-21"
 },
 {
 "kurum": "Milli Eğitim Bakanlığı",
@@ -3700,6 +3721,29 @@
 "eklenme": "2026-11-26"
 },
 {
+"kurum": "İBB (Metro İstanbul)",
+"kampanya": "Bedava: Ümraniye-Ataşehir-Göztepe metrosu açılıştan yılbaşına kadar ücretsiz",
+"tur": "ücretsiz hizmet",
+"fayda": "Hat yılbaşına kadar ücretsiz",
+"baslangic": "2026-12-19",
+"bitis": "2026-12-31",
+"kosul": "Kategori: bedava | İBB Meclisi kararıyla; hat 19 Aralık'ta açılacağı bildirildi. Kaynak: dunya.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.dunya.com/gundem/istanbulun-yeni-metro-hatti-yilbasina-kadar-ucretsiz-olacak-haberi-851287",
+"oneCikan": false,
+"kaynak": "haber",
+"id": "45aa2a5823",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"ibb",
+"ibb metro istanbul",
+"metro istanbul"
+],
+"eklenme": "2026-12-21"
+},
+{
 "kurum": "idefix",
 "kampanya": "Türk Telekom'lulara idefix'te 1.500 TL'ye 200 TL indirim",
 "tur": "indirim",
@@ -4114,6 +4158,31 @@
 "kuveyt turk"
 ],
 "eklenme": "2026-11-26"
+},
+{
+"kurum": "Kuveyt Türk",
+"kampanya": "Monster Notebook'ta 10.000 TL'ye varan indirim ve vade farksız 12 taksit (TROY kredi kartı)",
+"tur": "indirim",
+"fayda": "10.000 TL'ye varan indirim + 12 aya varan vade farksız taksit",
+"baslangic": "2026-12-18",
+"bitis": "2026-12-31",
+"kosul": "Kuveyt Türk Bireysel TROY kredi kartı ile Monster Notebook alışverişi.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/monster-notebookta-10000-tlye-varan-indirim-ve-12-taksit-firsati",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik",
+"monster"
+],
+"id": "1dda8c75d4",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"kuveyt turk"
+],
+"eklenme": "2026-12-21"
 },
 {
 "kurum": "Kuveyt Türk",
@@ -9982,6 +10051,30 @@
 "eklenme": "2026-11-24"
 },
 {
+"kurum": "Getir Finans",
+"kampanya": "Getir Finans kartıyla kahve harcamalarına %20 nakit iade",
+"tur": "cashback",
+"fayda": "%20 nakit iade",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kaynak: getirfinans.com kampanya listesi (otomatik izleme), detay sayfası açılamadı; resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.getirfinans.com/kampanyalar/kahve-nakit-iade/",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"yeme"
+],
+"id": "d71995da1d",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"getir finans"
+],
+"eklenme": "2026-12-21"
+},
+{
 "kurum": "Gizli Müşteri Ajansları",
 "kampanya": "Gizli müşteri (mystery shopper) ziyaretleri",
 "tur": "anket/görev",
@@ -11017,6 +11110,31 @@
 },
 {
 "kurum": "ING",
+"kampanya": "ING TROY Kart ile Getir'de 250 TL, GetirBüyük'te 500 TL indirim",
+"tur": "indirim",
+"fayda": "Toplam 750 TL'ye varan indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "ING TROY Kart ile Getir/GetirBüyük market siparişi. Kaynak: ing.com.tr kampanya listesi (otomatik izleme), resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.ing.com.tr/tr/sizin-icin/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"getir",
+"market"
+],
+"id": "9dd7b19f75",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"ing"
+],
+"eklenme": "2026-12-21"
+},
+{
+"kurum": "ING",
 "kampanya": "Arkadaşını Turuncu Genç Hesaplı yap: davet başına 1.000 TL nakit",
 "tur": "arkadaşını getir",
 "fayda": "Davet eden genç müşteriye her başarılı davet için 1.000 TL nakit (kişi sınırı yok)",
@@ -11077,6 +11195,27 @@
 "ing"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "ING",
+"kampanya": "Prim İadeli Hayat Sigortası ilk primine 100$'a varan nakit iade",
+"tur": "diğer",
+"fayda": "İlk primin 100$'a kadarı iade",
+"baslangic": null,
+"bitis": null,
+"kosul": "ING üzerinden Prim İadeli Hayat Sigortası poliçesi. Kaynak: ing.com.tr kampanya listesi (otomatik izleme), resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.ing.com.tr/tr/sizin-icin/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "114345b056",
+"uygunlukMetni": "Kontrol et",
+"alan": "yatirim",
+"ka": [
+"ing"
+],
+"eklenme": "2026-12-21"
 },
 {
 "kurum": "Ipsos",
@@ -11608,6 +11747,33 @@
 "eklenme": "2026-12-03"
 },
 {
+"kurum": "MediaMarkt",
+"kampanya": "MediaMarkt CLUB: ürün yorumu yapana 100 TL kupon",
+"tur": "indirim",
+"fayda": "100 TL kupon",
+"baslangic": null,
+"bitis": null,
+"kosul": "MediaMarkt CLUB üyesi olmak; satın alınan ürüne yorum yazmak. Kampanyalar birbiriyle birleşmez.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.mediamarkt.com.tr/tr/specials/club-yorum-yap",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik",
+"mediamarkt"
+],
+"id": "58210ac404",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"media markt",
+"mediamarkt",
+"mediamarkt club"
+],
+"eklenme": "2026-12-21"
+},
+{
 "kurum": "N Kolay",
 "kampanya": "N Kolay'a müşteri ol, Passo sanal banka kartıyla ilk alışverişin %50'si (1.000 TL'ye kadar)",
 "tur": "yeni müşteri bonusu",
@@ -11629,6 +11795,29 @@
 "n kolay aktif bank"
 ],
 "eklenme": "2026-11-26"
+},
+{
+"kurum": "N Kolay",
+"kampanya": "Passo Taraftar banka kartıyla N Kolay Mobil'den ilk kez trafik sigortası alana 1.500 TL iade",
+"tur": "cashback",
+"fayda": "1.500 TL iade",
+"baslangic": null,
+"bitis": null,
+"kosul": "Passo Taraftar banka kartı ile ilk kez trafik sigortası. Kaynak: nkolay.com kampanya listesi (otomatik izleme), resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.nkolay.com/kampanyalar/passo-taraftar-trafik-sigortasi-1500-tl-iade",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "9486e615a5",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"aktif bank",
+"n kolay",
+"n kolay aktif bank"
+],
+"eklenme": "2026-12-21"
 },
 {
 "kurum": "N Kolay",
@@ -12132,6 +12321,28 @@
 "on dijital bankacilik"
 ],
 "eklenme": "2026-11-26"
+},
+{
+"kurum": "ON Dijital",
+"kampanya": "ON'lulara Mr Usta'da tüm hizmetlerde %50 indirim",
+"tur": "indirim",
+"fayda": "%50 indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "ON müşterisi olmak. Kaynak: on.com.tr kampanya listesi (otomatik izleme), resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://on.com.tr/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "deebee17a0",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"on dijital",
+"on dijital bankacilik"
+],
+"eklenme": "2026-12-21"
 },
 {
 "kurum": "ON Dijital",
@@ -12812,6 +13023,56 @@
 "eklenme": "2026-11-26"
 },
 {
+"kurum": "Qumpara",
+"kampanya": "200 TL ve üzeri Ülker Çikolata alışverişine 100 TL Migros dijital alışveriş kodu",
+"tur": "cashback",
+"fayda": "100 TL Migros dijital alışveriş kodu",
+"baslangic": null,
+"bitis": null,
+"kosul": "Qumpara'ya fiş yükleyerek. Kaynak: qumpara.com kampanya listesi (otomatik izleme), detay sayfası açılamadı; resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.qumpara.com/kampanyalar/200-tl-ve-uzeri-ulker-cikolata-alisverisinize-100-tl-migros-40e90ba7",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market",
+"migros"
+],
+"id": "b8d61f00d1",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"qumpara"
+],
+"eklenme": "2026-12-21"
+},
+{
+"kurum": "Qumpara",
+"kampanya": "6'lı Kınık maden suyu alışverişine Burger King indirim kodu",
+"tur": "indirim",
+"fayda": "Burger King indirim kodu",
+"baslangic": null,
+"bitis": null,
+"kosul": "Qumpara'ya fiş yükleyerek. Kaynak: qumpara.com kampanya listesi (otomatik izleme), detay sayfası açılamadı; resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.qumpara.com/kampanyalar/6-li-kinik-maden-suyu-alisverisinize-burger-king-indirim-b8859f8a",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market",
+"yeme"
+],
+"id": "34d8fddee1",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"qumpara"
+],
+"eklenme": "2026-12-21"
+},
+{
 "kurum": "Roamler",
 "kampanya": "Roamler: mağaza denetim/fotoğraf görevleri",
 "tur": "anket/görev",
@@ -12852,6 +13113,31 @@
 "seddk"
 ],
 "eklenme": "2026-12-07"
+},
+{
+"kurum": "Şekerbank",
+"kampanya": "Şekerbank TROY Kart ile PttAVM'de 1.000 TL'ye varan indirim",
+"tur": "indirim",
+"fayda": "1.000 TL'ye varan indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Şekerbank TROY Kart ile PttAVM alışverişi. Kaynak: sekerbank.com.tr kampanya listesi (otomatik izleme), sayfa robots nedeniyle açılamadı; resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.sekerbank.com.tr/bireysel/kampanyalar/kart-kampanyalari/sekerbank-troy-kart-pttavm-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret",
+"pttavm"
+],
+"id": "36c36d0f66",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"sekerbank"
+],
+"eklenme": "2026-12-21"
 },
 {
 "kurum": "Şekerbank",
@@ -13651,6 +13937,31 @@
 "eklenme": "2026-11-24"
 },
 {
+"kurum": "UPT",
+"kampanya": "UPTION Kart ile İstanbulkart harcamalarına %25 nakit iade",
+"tur": "cashback",
+"fayda": "%25 nakit iade",
+"baslangic": null,
+"bitis": null,
+"kosul": "UPTION Kart ile İstanbulkart yüklemesi. Kaynak: uption.com.tr kampanya listesi (otomatik izleme), detay sayfası açılamadı; resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.uption.com.tr/en/en-son-kampanyalar/istanbulkart-harcamalarina-25-nakit-iade",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"istanbulkart"
+],
+"id": "b5acefdf2d",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"upt",
+"uption"
+],
+"eklenme": "2026-12-21"
+},
+{
 "kurum": "Vakıf Katılım",
 "kampanya": "Tamamla Kazan: ayda 10 görevden 6'sını yap, ödül seç (Hepsiburada 500 TL çek vb.)",
 "tur": "diğer",
@@ -13674,6 +13985,27 @@
 "vakif katilim"
 ],
 "eklenme": "2026-12-03"
+},
+{
+"kurum": "Vakıf Katılım",
+"kampanya": "Emekli promosyonu: maaşa göre 25.000 TL'ye kadar nakit, ek ödüllerle 40.000 TL",
+"tur": "emekli promosyonu",
+"fayda": "25.000 TL'ye kadar nakit + ek ödüller (toplam 40.000 TL'ye kadar)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Emekli maaşını Vakıf Katılım'a taşımak. Kaynak: memur365.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "maas-emekli",
+"link": "https://memur365.com/emekliler/vakif-katilimdan-emeklilere-promosyon-maasa-gore-25-bin-liraya-kadar-nakit-ek-32266h",
+"oneCikan": false,
+"kaynak": "haber",
+"id": "166a0962bf",
+"uygunlukMetni": "Maaş/emekli şartı",
+"alan": "bankalar",
+"ka": [
+"vakif katilim"
+],
+"eklenme": "2026-12-21"
 },
 {
 "kurum": "Vakıf Katılım",
