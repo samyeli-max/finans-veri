@@ -7,7 +7,11 @@ Puan (her biri 0–2):
   3. Borçluluk    : net borç / FAVÖK (son 12 ay)                                 net nakit ya da ≤1 → 2, ≤3 → 1
   4. Likidite     : cari oran (dönen varlık / kısa vadeli borç)                  ≥1,5 → 2, ≥1 → 1
   5. Büyüme       : satışların geçen yılın aynı dönemine göre enflasyondan arındırılmış değişimi  ≥%5 → 2, ≥−%5 → 1
-Çıktı: bilanco/puanlar.json. Eğitim amaçlıdır; yatırım tavsiyesi değildir."""
+Enflasyon muhasebesi: kaynak, geçen yılın ara dönem gelir ve nakit akışı sütunlarını bir yıl sonrasının parasıyla (düzeltilmiş)
+verir; yani geçen yılla kıyas zaten reeldir. Son yıl sonu sütunu (gelir ve bilanço) son dönemin, önceki yıl sonu bir sonraki
+yıl sonunun parasıyladır. Düzeltme yapmayan (geçerli para birimi döviz olan) şirketlerde ara dönemler nominaldir ama yıl sonu
+sütunu yine taşınmış gelir. Bu kurallar 2026-12'de THYAO, BIMAS gibi şirketlerin açıkladığı tutarlarla karşılaştırılarak bulundu.
+Çıktı: bilanco/puanlar.json ve bilanco/temel.json (15 çeyreğe kadar, son dönemin parasıyla, milyon ₺). Eğitim amaçlıdır; yatırım tavsiyesi değildir."""
 import json, os, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -65,33 +69,102 @@ def g(c, k):
     v = c.get(k)
     return v if v is not None else 0.0
 
-def ttm(cur, fy, same, k, p):
-    """Son 12 ay: yıl içi birikimli + geçen yıl tamamı − geçen yılın aynı dönemi"""
+def ttm(cur, fy, same, k, p, f=1.0):
+    """Son 12 ay: yıl içi birikimli + geçen yıl tamamı × f − geçen yılın aynı dönemi. f: yıl sonu sütununu diğerlerinin parasına getirir"""
     if p == 12: return g(cur, k)
-    return g(cur, k) + g(fy, k) - g(same, k)
+    return g(cur, k) + g(fy, k) * f - g(same, k)
 
-def tufe_yoy(tufe, y, p):
-    """(yıl, ay) itibarıyla yıllık TÜFE (%), yoksa en yakın önceki"""
-    yil = tufe.get('yillik') or {}
-    ym = f'{y}-{p:02d}'
-    keys = sorted(k for k in yil if k <= ym)
-    return yil[keys[-1]] if keys else None
+def endeks(tufe):
+    """Aylık değişimlerden fiyat endeksi: {'2026-09': 5.4, …}"""
+    x, out = 1.0, {}
+    for k in sorted(tufe['aylik']):
+        x *= 1 + tufe['aylik'][k] / 100
+        out[k] = x
+    return out
+
+def tasi(idx, a, b):
+    """(yıl, ay) a parasını b parasına çeviren çarpan; açıklanmamış ay için son açıklanan kullanılır"""
+    son = max(idx)
+    f = lambda d: idx.get(min(f'{d[0]}-{d[1]:02d}', son))
+    return f(b) / f(a) if f(a) and f(b) else 1.0
+
+ILK = (2023, 12)  # enflasyon muhasebesinin ilk raporu
+
+def duzeltmeli(kolon, son, idx):
+    """Şirket enflasyon düzeltmesi yapıyor mu? Ara dönemde bilanço kârı (2OCF) kendi parasıyla, gelir tablosu kârı (3Z) bir yıl
+    sonrasının parasıyla gelir: oran TÜFE'ye eşitse yapıyor, 1 ise yapmıyor. Belirsizse yapıyor sayılır (zorunlu uygulama)."""
+    evet = hayir = 0
+    for (y, p), c in kolon.items():
+        if p == 12 or (y + 1, p) > son or (y, p) < ILK: continue
+        a, b = c.get('3Z'), c.get('2OCF')
+        if not a or not b: continue
+        o = a / b
+        if abs(o / tasi(idx, (y, p), (y + 1, p)) - 1) < 0.015: evet += 1
+        elif abs(o - 1) < 0.005: hayir += 1
+    return not (hayir > evet)
+
+AKIS = {'satis': '3C', 'brut': '3D', 'faal': '3DF', 'amort': '4B', 'net': '3Z', 'nakit': '4C', 'yatirim': '4CAI', 'finGider': '4BB'}
+STOK = {'ozk': '2N', 'varlik': '1BL', 'donen': '1A', 'kvb': '2A', 'alacak': '1AC', 'stok': '1AF'}
+
+def seri(kolon, son, duz, idx):
+    """Çeyreklik akışlar ve dönem sonu bakiyeleri, hepsi son dönemin parasıyla (milyon ₺), eskiden yeniye"""
+    def yil_sonu(y):  # yıl sonu sütununun parası
+        if (y, 12) == son or (not duz and y < 2024): return (y, 12)
+        return min((y + 1, 12), son)
+    def akis_para(y, p):
+        if p == 12: return yil_sonu(y)
+        return (y + 1, p) if duz and ILK <= (y + 1, p) <= son else (y, p)
+    def stok_para(y, p): return yil_sonu(y) if p == 12 else (y, p)
+    donem = sorted(d for d in kolon if has(kolon[d]) and d >= (2023, 3))
+    out = {'q': []}
+    for k in list(AKIS) + list(STOK) + ['borc', 'nakitVar']: out[k] = []
+    mn = lambda v: None if v is None else round(v / 1e6, 1 if abs(v) < 1e8 else 0)
+    for (y, p) in donem:
+        c, once = kolon[(y, p)], kolon.get((y, p - 3)) if p > 3 else None
+        if p > 3 and not (once and has(once)): continue  # tek çeyrek ayrılamaz
+        out['q'].append(f'{y}/{p}')
+        for ad, k in AKIS.items():
+            if duz:
+                v = g(c, k) * tasi(idx, akis_para(y, p), son) - (g(once, k) * tasi(idx, akis_para(y, p - 3), son) if once else 0)
+            else:
+                v = (g(c, k) * tasi(idx, akis_para(y, p), (y, p)) - (g(once, k) if once else 0)) * tasi(idx, (y, p), son)
+            out[ad].append(mn(v))
+        f = tasi(idx, stok_para(y, p), son) if (y, p) >= ILK or not duz else None  # düzeltmesiz eski bilanço kıyaslanmaz
+        for ad, k in STOK.items(): out[ad].append(mn(g(c, k) * f) if f else None)
+        out['borc'].append(mn((g(c, '2AA') + g(c, '2BA')) * f) if f else None)
+        out['nakitVar'].append(mn((g(c, '1AA') + g(c, '1AB')) * f) if f else None)
+    return out
+
+def temel(code, son, t1, idx):
+    """Son dönemden geriye 16 dönem (4 istek) → çeyreklik seri"""
+    donemler, d = [], son
+    for _ in range(16): donemler.append(d); d = prev_q(*d)
+    kolon = {}
+    for i in range(0, 16, 4):
+        t = table(code, donemler[i:i + 4])
+        for j, dd in enumerate(donemler[i:i + 4]):
+            c = col(t, j)
+            if has(c): kolon[dd] = c
+    duz = duzeltmeli(kolon, son, idx)
+    s = seri(kolon, son, duz, idx)
+    if len(s['q']) < 1: return None
+    return {'donem': f'{son[0]}/{son[1]}', 'duz': duz, 'pay': round(g(col(t1, 0), '2OA')), **s}
 
 def score(v, two, one, higher=True):
     if v is None: return 0
     return (2 if v >= two else 1 if v >= one else 0) if higher else (2 if v <= two else 1 if v <= one else 0)
 
-def analyse(code, now, tufe):
-    lt = latest_table(code, now)
-    if not lt: return None
+def analyse(code, lt, idx, duz):
     (y, p), t1 = lt
     cur, fy, same = col(t1, 0), col(t1, 1), col(t1, 2)
     # Tanımlar uygulamadaki bilanço sekmesiyle aynı (src/invest/fin.ts computeFin + scoreFin)
+    f = 1.0 if duz else tasi(idx, (y, p), (y - 1, 12))  # düzeltmesizde ara dönemler nominal, yıl sonu taşınmış: geri al
+    if p == 12 and not duz: same = {k: v and v * tasi(idx, (y, 12), (y - 1, 12)) for k, v in same.items()}
     sales = g(cur, '3C')
     sales_ly = g(same, '3C')
-    net = ttm(cur, fy, same, '3Z', p) or ttm(cur, fy, same, '3L', p)
-    ltm_sales = ttm(cur, fy, same, '3C', p)
-    favok = ttm(cur, fy, same, '3DF', p) + ttm(cur, fy, same, '4B', p)
+    net = ttm(cur, fy, same, '3Z', p, f) or ttm(cur, fy, same, '3L', p, f)
+    ltm_sales = ttm(cur, fy, same, '3C', p, f)
+    favok = ttm(cur, fy, same, '3DF', p, f) + ttm(cur, fy, same, '4B', p, f)
     eq = g(cur, '2N')
     debt = g(cur, '2AA') + g(cur, '2BA')
     cash = g(cur, '1AA') + g(cur, '1AB')
@@ -106,8 +179,7 @@ def analyse(code, now, tufe):
     current = g(cur, '1A') / cl if cl > 0 else None
     growth = None
     if sales_ly > 0 and sales > 0:
-        inf = tufe_yoy(tufe, y, p)
-        growth = ((sales / sales_ly) / (1 + inf / 100) - 1) * 100 if inf is not None else None
+        growth = (sales / sales_ly / (1.0 if duz else tasi(idx, (y - 1, p), (y, p))) - 1) * 100
     if eq <= 0 and sales <= 0: return None
     pts = {
         'karlilik': score(roe, 25, 10),
@@ -129,16 +201,24 @@ def analyse(code, now, tufe):
 def main():
     now = datetime.now(TR)
     codes = json.load(open('katilim/endeks.json'))['tum']
-    tufe = json.load(open('tufe.json'))
+    idx = endeks(json.load(open('tufe.json')))
     only = [a for a in sys.argv[1:] if not a.startswith('-')]
     if only: codes = only
     old = {}
     try: old = json.load(open(f'{OUT}/puanlar.json'))['sirketler']
     except Exception: pass
-    res, fail = {}, []
+    eski = {}
+    try: eski = json.load(open(f'{OUT}/temel.json'))['sirketler']
+    except Exception: pass
+    res, fail, seriler = {}, [], {}
     def one(c):
         try:
-            return c, analyse(c, now, tufe), None
+            lt = latest_table(c, now)
+            if not lt: return c, None, None
+            s = eski.get(c)
+            if not s or s['donem'] != f'{lt[0][0]}/{lt[0][1]}': s = temel(c, lt[0], lt[1], idx)  # yeni bilanço gelince yeniden
+            if s: seriler[c] = s
+            return c, analyse(c, lt, idx, s['duz'] if s else True), None
         except Exception as e:
             return c, None, e
     with ThreadPoolExecutor(max_workers=4) as ex:  # 4 paralel istek; kaynak yavaş yanıt veriyor
@@ -148,10 +228,11 @@ def main():
                 fail.append(c)
                 if err is not None:
                     if c in old: res[c] = old[c]  # okunamazsa geçen haftanın verisi kalsın
+                    if c in eski: seriler.setdefault(c, eski[c])
                     print('hata', c, err, file=sys.stderr)
             if i % 25 == 0: print(i, c, res.get(c, {}).get('puan'), flush=True)
     if only:
-        print(json.dumps({c: res.get(c) for c in codes}, ensure_ascii=False, indent=1)); return
+        print(json.dumps({c: [res.get(c), seriler.get(c)] for c in codes}, ensure_ascii=False)); return
     os.makedirs(OUT, exist_ok=True)
     doc = {
         'guncelleme': now.strftime('%Y-%m-%dT%H:%M'),
@@ -160,7 +241,9 @@ def main():
         'okunamayan': sorted(set(fail) - set(res)),
         'sirketler': res,
     }
-    json.dump(doc, open(f'{OUT}/puanlar.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    json.dump(doc, open(f'{OUT}/puanlar.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+    tdoc = {'guncelleme': doc['guncelleme'], 'kaynak': doc['kaynak'], 'birim': 'milyon ₺, her şirketin son döneminin parasıyla', 'sirketler': {c: seriler[c] for c in sorted(seriler)}}
+    json.dump(tdoc, open(f'{OUT}/temel.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     print('tamam', len(res), 'okunamayan', len(doc['okunamayan']))
 
 if __name__ == '__main__':
