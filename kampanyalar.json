@@ -1358,6 +1358,56 @@
 "eklenme": "2026-12-14"
 },
 {
+"kurum": "AHL Pay",
+"kampanya": "AHL Card'la idefix'te 5.000 TL+ sepete 500 TL indirim (TROY500TL)",
+"tur": "indirim",
+"fayda": "500 TL indirim",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "AHL Card (TROY) ile ödeme; sepette TROY500TL kodu; kargo hariç min. 5.000 TL; seçili ürünler; kart başına bir kez, 12.000 kupon. Altın ve dijital ürünler hariç.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.ahlpay.com.tr/kampanya/idefix-sepetine-500-tl-indirim-9159",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret",
+"idefix"
+],
+"id": "c6ae108616",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"ahl pay"
+],
+"eklenme": "2026-12-21"
+},
+{
+"kurum": "AHL Pay",
+"kampanya": "AHL Card ile Getir'de 250 TL, GetirBüyük'te 500 TL indirim (TROY)",
+"tur": "indirim",
+"fayda": "Getir 750 TL+ siparişe 250 TL; GetirBüyük 2.000 TL+ siparişe 500 TL",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "TROY logolu AHL Card ile Getir uygulamasında ödeme ekranında Kampanyalar > Kampanya Seç; kullanıcı başına en fazla 2 kez; toplam 120.000 kupon. Getir Yemek/Çarşı/Su ve İstanbulkart ile ödeme hariç.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.ahlpay.com.tr/kampanya/getirde-500-tl-indirim-3957",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"getir",
+"market"
+],
+"id": "b589b2ea51",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"ahl pay"
+],
+"eklenme": "2026-12-21"
+},
+{
 "kurum": "Ak Yatırım (Akbank)",
 "kampanya": "Mobilden Akbanklı olup ilk Ak Yatırım hesabını açana 3 ay %0 hisse komisyonu",
 "tur": "komisyon indirimi",
@@ -4616,6 +4666,64 @@
 "eklenme": "2026-12-07"
 },
 {
+"kurum": "Papara",
+"kampanya": "Papara Card ile yapay zekâ aboneliklerine (ChatGPT, Claude, Google One) %25 iade",
+"tur": "cashback",
+"fayda": "%25, aylık en fazla 250 TL",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Aralık dönemi: onaylı hesap ve Papara Kart; yalnız ChatGPT, Claude ve Google One'ın kendi sitelerindeki ödemeler; Kasım+Aralık toplamında en az 750 TL Papara Kart harcaması şartı; aylık en fazla 250 TL.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.papara.com/en/cashback/ai-cashback",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"chatgpt",
+"google"
+],
+"id": "4a05d907ae",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"papara"
+],
+"eklenme": "2026-12-14"
+},
+{
+"kurum": "Papara",
+"kampanya": "Platform Cashback: YouTube, Netflix, Spotify, Prime Video, Disney+, HBO Max, tabii, TOD, Exxen ödemelerine %50 iade (aylık 150 TL)",
+"tur": "cashback",
+"fayda": "%50, aylık en fazla 150 TL",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Onaylı hesap ve Papara Kart; yalnız platformların kendi sitelerindeki ödemeler. Kasım+Aralık toplamında en az 750 TL Papara Kart harcaması şartı. İade ay sonunda hesaba geçer.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.papara.com/en/cashback/platform-cashback",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"amazon",
+"disney",
+"exxen",
+"netflix",
+"spotify",
+"tabii",
+"tod",
+"youtube"
+],
+"id": "00feac2e0f",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"papara"
+],
+"eklenme": "2026-12-21"
+},
+{
 "kurum": "Paribu",
 "kampanya": "Cineverse: Çarşamba sinema günü",
 "tur": "indirim",
@@ -6078,6 +6186,62 @@
 "tkpay thy",
 "turk hava yollari elektronik para ve odeme hizmetleri"
 ]
+},
+{
+"kurum": "TKPAY (THY)",
+"kampanya": "TKPAY dijital kartla BiTaksi'de ilk yolculuğa %20 nakit iade (200 TL'ye kadar)",
+"tur": "cashback",
+"fayda": "%20, en fazla 200 TL",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "TKPAY dijital kartla BiTaksi uygulamasından sarı taksi yolculuğu; TKPAY ile ilk yolculuk, kişi başı bir kez, ilk 5.000 kişi. İade izleyen ayın 15. iş gününe kadar TKPAY Cüzdan'a.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://tkpay.com/tr/campaign/bitaksi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"bitaksi"
+],
+"id": "b68e6f0972",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"thy",
+"tk pay",
+"tkpay",
+"tkpay thy",
+"turk hava yollari elektronik para ve odeme hizmetleri"
+],
+"eklenme": "2026-12-21"
+},
+{
+"kurum": "TKPAY (THY)",
+"kampanya": "TKPAY dijital kartla Birebir İngilizce özel ders paketlerine %30 nakit iade",
+"tur": "cashback",
+"fayda": "%30 nakit iade (üst sınır sayfada yok)",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "birebiringilizce.com.tr seviye tespit formuna kampanya adı 'TKPAY' yazılarak başvuru; ödeme TKPAY dijital kartla. Başka indirimle birleşmez.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://tkpay.com/tr/campaign/birebiringilizce",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"egitim"
+],
+"id": "35d6afe59a",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"thy",
+"tk pay",
+"tkpay",
+"tkpay thy",
+"turk hava yollari elektronik para ve odeme hizmetleri"
+],
+"eklenme": "2026-12-21"
 },
 {
 "kurum": "Tömer",
@@ -7894,6 +8058,37 @@
 "eklenme": "2026-12-03"
 },
 {
+"kurum": "TKPAY (THY)",
+"kampanya": "TKPAY Kart ile ChatGPT, Gemini, Claude harcamalarına 200 TL nakit iade",
+"tur": "cashback",
+"fayda": "Kampanya boyunca kişi başı en fazla 200 TL",
+"baslangic": null,
+"bitis": "2027-02-01",
+"kosul": "TKPAY Kart ile platformun kendi site/uygulamasından 400 TL ve üzeri harcama. Diğer TKPAY indirimleriyle birleşmez. Katılım adımı yok; iade izleyen ayın 15. iş gününe kadar.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://tkpay.com/tr/campaign/yapay-zeka-nakit-iade",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"chatgpt",
+"claude",
+"google"
+],
+"id": "e81d654b2d",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"thy",
+"tk pay",
+"tkpay",
+"tkpay thy",
+"turk hava yollari elektronik para ve odeme hizmetleri"
+],
+"eklenme": "2026-12-21"
+},
+{
 "kurum": "AgeSA",
 "kampanya": "Akbanklı Kadınlar Platformu: BES'te 3.000 TL'ye varan iade",
 "tur": "cashback",
@@ -8126,6 +8321,36 @@
 "ahl pay"
 ],
 "eklenme": "2026-11-27"
+},
+{
+"kurum": "AHL Pay",
+"kampanya": "AHL Card ile giyim markalarında %10 nakit iade (Koton, Mavi, FLO, Kiğılı, U.S. Polo, İpekyol vb.), markette %3-4",
+"tur": "cashback",
+"fayda": "Giyim/ayakkabı markalarında %10; CarrefourSA %4, A101 %3, Teknosa %3",
+"baslangic": null,
+"bitis": null,
+"kosul": "AHL Card ile ödeme. AHL Pay kampanya listesinde yer alıyor; tarih ve üst sınır liste sayfasında yazmıyor, detay sayfasından kontrol et.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.ahlpay.com.tr/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"a101",
+"carrefoursa",
+"flo",
+"giyim",
+"koton",
+"market",
+"mavi"
+],
+"id": "3c03ab549c",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"ahl pay"
+],
+"eklenme": "2026-12-21"
 },
 {
 "kurum": "Aile ve Gençlik Fonu",
@@ -12766,32 +12991,6 @@
 "google"
 ],
 "id": "018759474b",
-"uygunlukMetni": "Uygun",
-"alan": "fintech",
-"ka": [
-"papara"
-],
-"eklenme": "2026-12-14"
-},
-{
-"kurum": "Papara",
-"kampanya": "Papara Card ile yapay zekâ aboneliklerine (ChatGPT, Claude, Google One) %25 iade",
-"tur": "cashback",
-"fayda": "%25, aylık en fazla 250 TL",
-"baslangic": null,
-"bitis": null,
-"kosul": "Onaylı Papara hesabı ve Papara Card; ödeme platformun kendi sitesinden; son iki ayda en az 750 TL harcama şartı (SSS)",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.papara.com/en/cashback-lp#yapay-zeka",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"abonelik",
-"chatgpt",
-"google"
-],
-"id": "4a05d907ae",
 "uygunlukMetni": "Uygun",
 "alan": "fintech",
 "ka": [
