@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-21T19:42",
+"guncelleme": "2026-12-22T00:44",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -11054,6 +11054,127 @@
 "ortalama": 453.41,
 "link": "https://hedeffiyat.com.tr/hedef-fiyat/thyao-turk-hava-yollari-a.o.-hedef-fiyat-12360",
 "zaman": "2026-12-21T19:42"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Açığa Satış Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-21",
+"link": "https://hedeffiyat.com.tr/rapor/aciga-satis-raporu-44984",
+"zaman": "2026-12-22T00:44"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İş Yatırım Menkul Değerler",
+"baslik": "İş Varant Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-21",
+"link": "https://hedeffiyat.com.tr/rapor/is-varant-raporu-44983",
+"zaman": "2026-12-22T00:44"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Yurt Dışı Akşam Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-21",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-aksam-bulteni-44982",
+"zaman": "2026-12-22T00:44"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Akşam Teknik Analiz Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-21",
+"link": "https://hedeffiyat.com.tr/rapor/aksam-teknik-analiz-bulteni-44981",
+"zaman": "2026-12-22T00:44"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Destek Yatırım",
+"baslik": "Borusan Birleşik Boru Şirket Görüşme Notu",
+"tur": "Teknik",
+"tarih": "2026-12-21",
+"link": "https://hedeffiyat.com.tr/rapor/borusan-birlesik-boru-sirket-gorusme-notu-44980",
+"zaman": "2026-12-22T00:44"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Günlük Altın Analizi",
+"tur": "Günlük bülten",
+"tarih": "2026-12-21",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-altin-analizi-44979",
+"zaman": "2026-12-22T00:44"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Global Menkul Değerler",
+"baslik": "Yurt Dışı Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-21",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-44978",
+"zaman": "2026-12-22T00:44"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Meksa Yatırım",
+"baslik": "Günlük Yurt Dışı Hisse Haberleri",
+"tur": "Günlük bülten",
+"tarih": "2026-12-21",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-yurt-disi-hisse-haberleri-44977",
+"zaman": "2026-12-22T00:44"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "NCM Investment",
+"baslik": "Forex Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-21",
+"link": "https://hedeffiyat.com.tr/rapor/forex-bulteni-44976",
+"zaman": "2026-12-22T00:44"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "NCM Investment",
+"baslik": "Global Piyasalar Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-21",
+"link": "https://hedeffiyat.com.tr/rapor/global-piyasalar-bulteni-44975",
+"zaman": "2026-12-22T00:44"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Phillip Capital",
+"baslik": "Yurt Dışı Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-21",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-44974",
+"zaman": "2026-12-22T00:44"
 }
 ]
 }
