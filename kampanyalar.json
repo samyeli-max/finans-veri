@@ -5260,6 +5260,27 @@
 "eklenme": "2026-12-21"
 },
 {
+"kurum": "Sigortam.net",
+"kampanya": "Sigortam.net Paylaş Kazan: davet ettiğin kişiye 500 TL indirim, sana 200 TL Migros çeki",
+"tur": "arkadaşını getir",
+"fayda": "Davet edilene poliçede 500 TL indirim; davet edene her başarılı davet için 200 TL Migros Sanal Market çeki (toplam 50.000 TL'ye kadar)",
+"baslangic": "2026-11-04",
+"bitis": "2026-12-31",
+"kosul": "Davet eden poliçe sahibi olmak zorunda değil; davet edilen son 3 ayda Sigortam.net'ten poliçe almamış, aktif poliçesi olmayan 18+ kişi. Kod/link 'Paylaş Kazan' alanından. DASK, konut, seyahat sağlık, yeşil kart, kısa süreli trafik hariç. Poliçe 45 gün iptal edilmezse çek tanımlanır (450 TL min. sepet).",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.sigortam.net/paylas-kazan-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "a057dad517",
+"uygunlukMetni": "Uygun",
+"alan": "ekgelir",
+"ka": [
+"sigortam net"
+],
+"eklenme": "2026-12-21"
+},
+{
 "kurum": "Stablex",
 "kampanya": "TOD Taraftar Kampanyası",
 "tur": "kripto bonus",
@@ -6013,6 +6034,31 @@
 "teb"
 ],
 "eklenme": "2026-12-14"
+},
+{
+"kurum": "TEB",
+"kampanya": "Hedef müşteriye Aralık: TEB debit ile her 1.250 TL harcamaya 200 TL, en çok 800 TL",
+"tur": "cashback",
+"fayda": "Her 1.250 TL+ harcamaya 200 TL, toplam en fazla 800 TL",
+"baslangic": "2026-12-03",
+"bitis": "2026-12-31",
+"kosul": "TEB Banka Kartı / TEB Platinum / CEPTETEB Banka Kartı (sanal ve kredi kartı hariç); yalnız SMS ile bilgilendirilen müşteriler. Aynı gün aynı işyerinde ilk harcama sayılır; ödeme kuruluşu ve dijital cüzdan işlemleri hariç. Ödül 8 Ocak 2027. Kaynak: ekonomipolitikasi.com.tr, resmi sayfa (teb.com.tr/sizin-icin/debit-ozel-800/) robots nedeniyle açılamadı; resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://ekonomipolitikasi.com.tr/teb-bireysel-banka-karti-800-tl-nakit-iade-kampanyasi/",
+"oneCikan": false,
+"kaynak": "haber",
+"etiketler": [
+"tum-harcamalar"
+],
+"id": "2b2f4e2045",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"cepteteb",
+"teb"
+],
+"eklenme": "2026-12-21"
 },
 {
 "kurum": "TEB / CEPTETEB",

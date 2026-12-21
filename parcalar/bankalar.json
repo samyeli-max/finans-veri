@@ -3558,6 +3558,23 @@
     "eticaret",
     "trendyol"
    ]
+  },
+  {
+   "kurum": "TEB",
+   "kampanya": "Hedef müşteriye Aralık: TEB debit ile her 1.250 TL harcamaya 200 TL, en çok 800 TL",
+   "tur": "cashback",
+   "fayda": "Her 1.250 TL+ harcamaya 200 TL, toplam en fazla 800 TL",
+   "baslangic": "2026-12-03",
+   "bitis": "2026-12-31",
+   "kosul": "TEB Banka Kartı / TEB Platinum / CEPTETEB Banka Kartı (sanal ve kredi kartı hariç); yalnız SMS ile bilgilendirilen müşteriler. Aynı gün aynı işyerinde ilk harcama sayılır; ödeme kuruluşu ve dijital cüzdan işlemleri hariç. Ödül 8 Ocak 2027. Kaynak: ekonomipolitikasi.com.tr, resmi sayfa (teb.com.tr/sizin-icin/debit-ozel-800/) robots nedeniyle açılamadı; resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://ekonomipolitikasi.com.tr/teb-bireysel-banka-karti-800-tl-nakit-iade-kampanyasi/",
+   "oneCikan": false,
+   "kaynak": "haber",
+   "etiketler": [
+    "tum-harcamalar"
+   ]
   }
  ]
 }

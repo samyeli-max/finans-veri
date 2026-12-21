@@ -1952,6 +1952,20 @@
    "link": "https://www.akbank.com/kampanyalar/esnaf-davet-et-kazan-kampanyasi",
    "oneCikan": true,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "Sigortam.net",
+   "kampanya": "Sigortam.net Paylaş Kazan: davet ettiğin kişiye 500 TL indirim, sana 200 TL Migros çeki",
+   "tur": "arkadaşını getir",
+   "fayda": "Davet edilene poliçede 500 TL indirim; davet edene her başarılı davet için 200 TL Migros Sanal Market çeki (toplam 50.000 TL'ye kadar)",
+   "baslangic": "2026-11-04",
+   "bitis": "2026-12-31",
+   "kosul": "Davet eden poliçe sahibi olmak zorunda değil; davet edilen son 3 ayda Sigortam.net'ten poliçe almamış, aktif poliçesi olmayan 18+ kişi. Kod/link 'Paylaş Kazan' alanından. DASK, konut, seyahat sağlık, yeşil kart, kısa süreli trafik hariç. Poliçe 45 gün iptal edilmezse çek tanımlanır (450 TL min. sepet).",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.sigortam.net/paylas-kazan-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi"
   }
  ]
 }
