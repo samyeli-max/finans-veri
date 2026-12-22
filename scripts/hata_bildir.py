@@ -6,13 +6,13 @@ GitHub'ın kendi ortam değişkenlerini (GITHUB_WORKFLOW, GITHUB_SERVER_URL, GIT
 import os, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from degisim import gonder
+from degisim import gonder, esc
 
 ad = os.environ.get('GITHUB_WORKFLOW', 'Bir iş')
 url = '{}/{}/actions/runs/{}'.format(os.environ.get('GITHUB_SERVER_URL', 'https://github.com'),
                                        os.environ.get('GITHUB_REPOSITORY', ''), os.environ.get('GITHUB_RUN_ID', ''))
 adim = os.environ.get('HATA_ADIM')
 if adim:
-    gonder(f'⚠️ FİSG uyarı sistemi hata verdi ({ad}: {adim}). Bu çalışmadaki değişim uyarıları gelmemiş olabilir. Ayrıntı: {url}')
+    gonder(f'⚠️ <b>Uyarı sistemi hata verdi</b>\n{esc(ad)} · {esc(adim)}\nBu çalışmadaki uyarılar gelmemiş olabilir.\n<a href="{esc(url)}">Ayrıntıya bak</a>')
 else:
-    gonder(f'⚠️ FİSG veri işi başarısız oldu: {ad}\nUygulamadaki ilgili veri eski kalabilir. Ayrıntı: {url}')
+    gonder(f'⚠️ <b>Veri işi başarısız oldu</b>\n{esc(ad)}\nUygulamadaki ilgili veri eski kalabilir.\n<a href="{esc(url)}">Ayrıntıya bak</a>')

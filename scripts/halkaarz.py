@@ -239,28 +239,33 @@ def gun_metin(iso):
     return f'{d.day} {ay}'
 
 def satir(a):
-    s = f"{a['kod']} · {a['ad']}: {a['talepMetin']}, {fmt(a['fiyat'])} TL"
-    if a.get('dagitim'): s += f", {a['dagitim']}"
-    if a.get('yontem'): s += f" ({a['yontem']})"
-    return s
+    from degisim import esc
+    ad = esc(a['ad'])
+    if (a.get('link') or '').startswith('https://'): ad = f'<a href="{esc(a["link"])}">{ad}</a>'
+    fiyat = f"<b>{fmt(a['fiyat'])} TL</b>" if a.get('fiyat') is not None else 'fiyat henüz yok'
+    s = f"<b>{esc(a['kod'])}</b> · {ad}\n{esc(a['talepMetin'])} · {fiyat}"
+    ek = ', '.join(x for x in (a.get('dagitim'), a.get('yontem')) if x)
+    return s + (f'\n<i>{esc(ek)}</i>' if ek else '')
 
 def mesaj(onceki, arzlar, bugun):
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from degisim import UYARI_NOTU
     yarin = (bugun + timedelta(days=1)).isoformat()
     uygun = [a for a in arzlar if a.get('katilimUygun')]
     eski_kod = {a['kod'] for a in (onceki or {}).get('arzlar', [])}
     yeni = [a for a in uygun if onceki and a['kod'] not in eski_kod and (a.get('talepBit') or '9') >= bugun.isoformat()]
     yarin_bas = [a for a in uygun if a.get('talepBas') == yarin]
     if not (yeni or yarin_bas): return None
-    p = ['🆕 Halka arz (katılım endeksine uygun)']
+    p = ['🆕 <b>Halka arz</b>\n<i>Katılım endeksine uygun</i>']
     if yarin_bas:
-        p.append(f'\n⏰ Talep toplama yarın ({gun_metin(yarin)}) başlıyor')
-        p += ['• ' + satir(a) for a in yarin_bas]
+        p.append(f'⏰ <b>Talep toplama yarın başlıyor</b> ({gun_metin(yarin)})')
+        p += [satir(a) for a in yarin_bas]
     yeni = [a for a in yeni if a not in yarin_bas]
     if yeni:
-        p.append('\n📋 Takvime yeni eklenen')
-        p += ['• ' + satir(a) for a in yeni]
-    p.append('\nBilgi amaçlıdır, yatırım tavsiyesi değildir.')
-    return '\n'.join(p)
+        p.append('📋 <b>Takvime yeni eklenen</b>')
+        p += [satir(a) for a in yeni]
+    p.append(UYARI_NOTU)
+    return '\n\n'.join(p)
 
 def main():
     if len(sys.argv) > 1:
