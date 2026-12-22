@@ -109,61 +109,153 @@ def kaydet(olaylar):
                'olaylar': rows}, open(OLAY, 'w', encoding='utf8'), ensure_ascii=False, indent=0)
 
 # ---------- mesaj ----------
+# Telegram'a HTML biçiminde gider (kalın başlık, gizli bağlantı). Dış veriden gelen her metin esc() ile kaçırılır.
+from html import escape as _esc
+
+AYLAR = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık']
+UYARI_NOTU = '<i>Bilgi amaçlıdır, yatırım tavsiyesi değildir.</i>'
+
+def esc(x):
+    return _esc(str(x if x is not None else ''), quote=True)
+
 def fmt(x):
     if x is None: return '?'
+    if abs(x - round(x)) < 0.005 and abs(x) >= 10:  # 530,00 -> 530
+        return f'{round(x):,}'.replace(',', '.')
     return f'{x:,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
 
 def yz(x):
     return ('+' if x > 0 else '-' if x < 0 else '') + '%' + f'{abs(x):.1f}'.replace('.', ',')
 
-def satir_hedef(o):
-    s = f"{o['kod']} · {o['kurum']}: hedef {fmt(o['hedef'])} TL"
+def pot(x):
+    return ('+' if x > 0 else '-' if x < 0 else '') + '%' + f'{abs(x):.0f}'
+
+def kurum_kisa(k):
+    k = (k or '').strip()
+    for ek in (' Yatırım Menkul Değerler', ' Menkul Değerler', ' Yatırım', ' Menkul'):
+        if k.endswith(ek) and len(k) > len(ek): return k[:-len(ek)]
+    return k
+
+def tavsiye_kisa(t):
+    p = (t or '').strip().lower()
+    if 'üst' in p and 'end' in p: return 'Endeks üstü'
+    if 'paralel' in p: return 'Endekse paralel'
+    if 'alt' in p and 'end' in p: return 'Endeks altı'
+    return (t or '').strip()
+
+def zaman_metin(z=None):
+    z = z or datetime.now(TR)
+    return f'{z.day} {AYLAR[z.month - 1]}, {z:%H:%M}'
+
+def satir_kurum(o):
+    """▲ Tacirler: 530 TL (+%10,4) · Al · pot. +%48"""
     if o.get('oncekiHedef') is None:
-        s += ' (ilk hedef)'
+        isaret, degisim = '🆕', ' (ilk hedef)'
     elif o.get('hedefDegisim'):
-        s += f" ({fmt(o['oncekiHedef'])} TL'den {yz(o['hedefDegisim'])})"
+        isaret = '🟢' if o['hedefDegisim'] > 0 else '🔴'
+        degisim = f" ({yz(o['hedefDegisim'])})"
     else:
-        s += ' (aynı hedef, yeniden teyit)'
-    s += f", {o['tavsiye']}"
-    if o.get('oneriDegisim'):
-        s += f" ({'⬆️ yükseltti' if o['oneriDegisim'] == 'yukseltme' else '⬇️ düşürdü'}, önce: {o['oncekiTavsiye']})"
+        isaret, degisim = '⚪', ' (aynı)'
+    s = f"{isaret} {esc(kurum_kisa(o['kurum']))}: <b>{fmt(o['hedef'])} TL</b>{degisim} · {esc(tavsiye_kisa(o['tavsiye']))}"
     if o.get('potansiyel') is not None:
-        s += f" | son fiyat {fmt(o['fiyat'])}, potansiyel {yz(o['potansiyel'])}"
+        s += f" · pot. {pot(o['potansiyel'])}"
     return s
 
-def mesaj(olaylar, liste, diger):
+def blok_hisse(kod, olaylar):
+    fiyat = next((o.get('fiyat') for o in olaylar if o.get('fiyat') is not None), None)
+    bas = f'<b>{esc(kod)}</b>' + (f' · {fmt(fiyat)} TL' if fiyat is not None else '')
+    return '\n'.join([bas] + [satir_kurum(o) for o in olaylar])
+
+def satir_oneri(o):
+    ok = '⬆️' if o['oneriDegisim'] == 'yukseltme' else '⬇️'
+    return (f"{ok} <b>{esc(o['kod'])}</b>: {esc(tavsiye_kisa(o['oncekiTavsiye']))} → <b>{esc(tavsiye_kisa(o['tavsiye']))}</b>"
+            f" · {esc(kurum_kisa(o['kurum']))}, {fmt(o['hedef'])} TL")
+
+def satir_rapor(o):
+    hs = ', '.join(o['hisseler'][:4]) + (' …' if len(o['hisseler']) > 4 else '')
+    baslik = esc(o['baslik'])
+    if o.get('link'): baslik = f'<a href="{esc(o["link"])}">{baslik}</a>'
+    return f"📄 <b>{esc(hs)}</b> · {esc(kurum_kisa(o['kurum']))}\n{baslik}"
+
+def grupla(olaylar):
+    g = {}
+    for o in olaylar: g.setdefault(o['kod'], []).append(o)
+    return [blok_hisse(k, g[k]) for k in sorted(g)]
+
+def ozet(hedefler):
+    up = sum(1 for o in hedefler if (o.get('hedefDegisim') or 0) > 0)
+    down = sum(1 for o in hedefler if (o.get('hedefDegisim') or 0) < 0)
+    hisse = len({o['kod'] for o in hedefler})
+    s = f'{hisse} hisse, {len(hedefler)} yeni hedef'
+    parca = [f'{up} yükselen'] if up else []
+    if down: parca.append(f'{down} düşen')
+    return s + (f' ({", ".join(parca)})' if parca else '')
+
+def mesaj(olaylar, liste, diger, simdi=None):
+    """Telegram için HTML mesaj. Bloklar boş satırla ayrılır; gonder() yalnız blok aralarından böler."""
     benim = [o for o in olaylar if o['tip'] == 'hedef' and o['kod'] in liste]
     benim_r = [o for o in olaylar if o['tip'] == 'rapor' and set(o['hisseler']) & liste]
     baskasi = [o for o in olaylar if o['tip'] == 'hedef' and o['kod'] not in liste and o.get('oneriDegisim')] if diger else []
     if not (benim or benim_r or baskasi): return None
-    p = ['📊 Hedef fiyat / rapor uyarısı']
-    if benim or benim_r:
-        p.append('\n⭐ Takip listen')
-        p += ['• ' + satir_hedef(o) for o in benim]
-        p += [f"• 📄 {o['kod']} · {o['kurum']}: {o['baslik']}\n  {o['link']}" for o in benim_r]
+    if benim:
+        bas = '🎯 <b>Yeni hedef fiyatlar</b>' + (' ve <b>raporlar</b>' if benim_r else '')
+    elif benim_r:
+        bas = '📄 <b>Takip listende yeni rapor</b>'
+    else:
+        bas = '🔁 <b>Öneri değişimi</b>'
+    alt = [zaman_metin(simdi)]
+    if benim: alt.append(ozet(benim))
+    p = [bas + '\n<i>' + esc(' · '.join(alt)) + '</i>']
+    oneri = [o for o in benim if o.get('oneriDegisim')]
+    if oneri:
+        p.append('⭐ <b>Öneri değişenler</b>\n' + '\n'.join(satir_oneri(o) for o in oneri))
+    p += grupla(benim)
+    p += [satir_rapor(o) for o in benim_r]
     if baskasi:
-        p.append('\n🔁 Diğer öneri değişimleri')
-        p += ['• ' + satir_hedef(o) for o in baskasi[:12]]
-        if len(baskasi) > 12: p.append(f'… ve {len(baskasi) - 12} tane daha')
-    p.append('\nBilgi amaçlıdır, yatırım tavsiyesi değildir.')
-    return '\n'.join(p)
+        p.append('🔁 <b>Takip dışı öneri değişimleri</b>\n' + '\n'.join(satir_oneri(o) for o in baskasi[:12])
+                 + (f'\n… ve {len(baskasi) - 12} tane daha' if len(baskasi) > 12 else ''))
+    p.append(UYARI_NOTU)
+    return '\n\n'.join(p)
 
-def gonder(metin):
+def _bol(metin, sinir=3900):
+    """Uzun mesajı boş satırlardan (blok sınırlarından) böler; HTML etiketi ortadan kesilmez."""
+    parca, simdiki = [], ''
+    for blok in metin.split('\n\n'):
+        aday = blok if not simdiki else simdiki + '\n\n' + blok
+        if len(aday) <= sinir or not simdiki:
+            simdiki = aday
+        else:
+            parca.append(simdiki); simdiki = blok
+    if simdiki: parca.append(simdiki)
+    return parca
+
+def _duz(metin):
+    """HTML'i düz metne çevirir (Telegram biçimi reddederse yedek)."""
+    from html import unescape
+    metin = re.sub(r'<a href="([^"]*)">([^<]*)</a>', lambda m: f'{m.group(2)}\n{unescape(m.group(1))}', metin)
+    return unescape(re.sub(r'<[^>]+>', '', metin))
+
+def _yolla(tok, chat, metin, html):
+    alan = {'chat_id': chat, 'text': metin, 'disable_web_page_preview': 'true'}
+    if html: alan['parse_mode'] = 'HTML'
+    data = urllib.parse.urlencode(alan).encode()
+    urllib.request.urlopen(f'https://api.telegram.org/bot{tok}/sendMessage', data=data, timeout=30).read()
+
+def gonder(metin, html=True):
+    """html=True: metin Telegram HTML'idir (esc() ile kaçırılmış olmalı). Biçim reddedilirse düz metin olarak yeniden dener."""
     tok, chat = os.environ.get('TELEGRAM_TOKEN'), os.environ.get('TELEGRAM_CHAT_ID')
     if not tok or not chat:
         print('Telegram ayarlı değil, mesaj gönderilmedi'); return False
-    parca, kalan = [], metin
-    while kalan:
-        if len(kalan) <= 3900: parca.append(kalan); break
-        k = kalan.rfind('\n', 0, 3900); k = k if k > 0 else 3900
-        parca.append(kalan[:k]); kalan = kalan[k:].lstrip('\n')
     ok = True
-    for m in parca:
-        data = urllib.parse.urlencode({'chat_id': chat, 'text': m, 'disable_web_page_preview': 'true'}).encode()
+    for m in _bol(metin):
         try:
-            urllib.request.urlopen(f'https://api.telegram.org/bot{tok}/sendMessage', data=data, timeout=30).read()
+            _yolla(tok, chat, m, html)
         except Exception as e:
-            ok = False; print('Telegram hatası:', type(e).__name__)  # ayrıntı (şifre içerebilir) yazılmaz
+            hata = type(e).__name__
+            if html and getattr(e, 'code', None) == 400:
+                try: _yolla(tok, chat, _duz(m)[:4000], False); continue
+                except Exception as e2: hata = type(e2).__name__
+            ok = False; print('Telegram hatası:', hata)  # ayrıntı (şifre içerebilir) yazılmaz
     print('Telegram gönderildi' if ok else 'Telegram gönderilemedi')
     return ok
 
@@ -171,7 +263,7 @@ def main():
     mod = sys.argv[1] if len(sys.argv) > 1 else ''
     if mod == 'test':
         n = len(takip())
-        ok = gonder(f'✅ finans-veri uyarı botu çalışıyor.\nTakip listende {n} hisse var.' + ('' if n else '\nTAKIP ayarı boş: GitHub Secrets\'a TAKIP ekle.'))
+        ok = gonder(f'✅ <b>Uyarı botu çalışıyor</b>\nTakip listende {n} hisse var.' + ('' if n else '\nTAKIP ayarı boş: GitHub Secrets\'a TAKIP ekle.'))
         sys.exit(0 if ok else 1)
     if mod == 'hedef':
         from hedef_sifre import DOSYA, YEREL, coz
