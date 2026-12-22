@@ -14,7 +14,7 @@ TR = timezone(timedelta(hours=3))
 # dosya -> (alan, en fazla kaç gün eski olabilir, açıklama)
 # Hafta içi çalışan işler için sınır, hafta sonu + resmi tatili kaldıracak kadar geniş.
 BEKLENEN = {
-    'piyasa/araclar.json': ('guncelleme', 1, 'döviz/altın/endeks (2 saatte bir)'),
+    'piyasa/araclar.enc.json': ('guncelleme', 1, 'döviz/altın/endeks (2 saatte bir)'),
     'piyasa/fonlar.json': ('guncelleme', 6, 'TEFAS fon fiyatları'),
     'piyasa/altin_makas.json': ('guncelleme', 2, 'kurumlara göre altın'),
     'halkaarz/liste.json': ('guncelleme', 2, 'halka arz listesi'),
@@ -22,9 +22,9 @@ BEKLENEN = {
     'rapor/liste.json': ('guncelleme', 2, 'aracı kurum raporları'),
     'degisim/olaylar.json': ('guncelleme', 6, 'hedef/rapor değişimleri'),
     'katilim/endeks.json': ('guncelleme', 6, 'katılım endeksi üyeleri'),
-    'arindirma/endeks.json': ('guncelleme', 6, 'arındırmasız endeks'),
+    'arindirma/endeks.enc.json': ('guncelleme', 6, 'arındırmasız endeks'),
     'arindirma/uyeler.json': ('guncelleme', 15, 'KAP uygunluk formları'),
-    'bilanco/puanlar.json': ('guncelleme', 10, 'bilanço puanları'),
+    'bilanco/puanlar.enc.json': ('guncelleme', 10, 'bilanço puanları'),
     'tatil/tatiller.json': ('guncelleme', 15, 'resmi tatiller'),
     'kampanyalar.json': ('tarih', 3, 'kampanyalar (günlük izleme)'),
 }

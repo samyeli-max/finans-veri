@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Tüm TEFAS fonları (yatırım + emeklilik) getirileri ve döviz/altın/kripto/endeks özetleri.
-Çıktılar: piyasa/fonlar.json, piyasa/araclar.json. Yalnız fiyat ve getiri sayıları yazılır."""
+Çıktılar: piyasa/fonlar.json, piyasa/araclar.enc.json (şifreli; bkz. hedef_sifre.py). Yalnız fiyat ve getiri sayıları yazılır."""
 import json, os, re, sys, time, urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -121,7 +121,8 @@ def main():
     stamp = datetime.now(TR).strftime('%Y-%m-%dT%H:%M')
     ins = instruments()
     if len(ins) >= 6:
-        json.dump({'guncelleme': stamp, 'kaynak': 'Yahoo Finance (gecikmeli kapanış)', 'araclar': ins}, open('piyasa/araclar.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+        from hedef_sifre import veri_yaz  # depoda yalnız şifreli durur (kaynak yeniden yayına izin vermiyor)
+        veri_yaz('piyasa/araclar', {'guncelleme': stamp, 'kaynak': 'Yahoo Finance (gecikmeli kapanış)', 'araclar': ins})
     print('araç', len(ins), flush=True)
     if '--fonsuz' in sys.argv: return
     f = funds()
