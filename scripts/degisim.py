@@ -148,15 +148,15 @@ def zaman_metin(z=None):
     return f'{z.day} {AYLAR[z.month - 1]}, {z:%H:%M}'
 
 def satir_kurum(o):
-    """▲ Tacirler: 530 TL (+%10,4) · Al · pot. +%48"""
+    """Tacirler: 530 TL (önce 480 TL, ▲ %10,4) · Al · pot. +%48"""
     if o.get('oncekiHedef') is None:
-        isaret, degisim = '🆕', ' (ilk hedef)'
+        degisim = ' (ilk hedef)'
     elif o.get('hedefDegisim'):
-        isaret = '🟢' if o['hedefDegisim'] > 0 else '🔴'
-        degisim = f" ({yz(o['hedefDegisim'])})"
+        ok = '▲' if o['hedefDegisim'] > 0 else '▼'
+        degisim = f" (önce {fmt(o['oncekiHedef'])} TL, {ok} %{abs(o['hedefDegisim']):.1f}".replace('.', ',') + ')'
     else:
-        isaret, degisim = '⚪', ' (aynı)'
-    s = f"{isaret} {esc(kurum_kisa(o['kurum']))}: <b>{fmt(o['hedef'])} TL</b>{degisim} · {esc(tavsiye_kisa(o['tavsiye']))}"
+        degisim = ' (hedef değişmedi)'
+    s = f"• {esc(kurum_kisa(o['kurum']))}: <b>{fmt(o['hedef'])} TL</b>{degisim} · {esc(tavsiye_kisa(o['tavsiye']))}"
     if o.get('potansiyel') is not None:
         s += f" · pot. {pot(o['potansiyel'])}"
     return s
@@ -187,8 +187,8 @@ def ozet(hedefler):
     down = sum(1 for o in hedefler if (o.get('hedefDegisim') or 0) < 0)
     hisse = len({o['kod'] for o in hedefler})
     s = f'{hisse} hisse, {len(hedefler)} yeni hedef'
-    parca = [f'{up} yükselen'] if up else []
-    if down: parca.append(f'{down} düşen')
+    parca = [f'{up} yükseltildi'] if up else []
+    if down: parca.append(f'{down} düşürüldü')
     return s + (f' ({", ".join(parca)})' if parca else '')
 
 def mesaj(olaylar, liste, diger, simdi=None):
