@@ -21,3 +21,11 @@ Birleştirme kuralları (scripts/birlestir.py): biten kampanyalar ve 21 günden 
 
 ## Altın makası
 `piyasa/altin_makas.json`: kurumlara göre gram altın alış/satış fiyatı ve makas (satış − alış, satışa oranı %). `scripts/altin_makas.py` doviz.com'daki banka kurları tablosundan okur; piyasa işinde 2 saatte bir çalışır. Tablo okunamazsa eski dosya kalır. Liste en dar makastan geniş olana sıralıdır; `katilim` alanı katılım bankalarını işaretler.
+
+## Şifreli veri dosyaları
+Kaynaklarının koşulları yeniden yayına izin vermeyen dosyalar depoda yalnız şifreli durur (AES-256-GCM, hedef listesiyle aynı `HEDEF_ANAHTAR`; ayrıntı `scripts/hedef_sifre.py`):
+- `bilanco/temel.enc.json`, `bilanco/puanlar.enc.json` — İş Yatırım mali tablolarından bilanço serileri ve puanlar.
+- `piyasa/araclar.enc.json` — Yahoo Finance'ten döviz/altın/endeks/kripto getirileri.
+- `arindirma/endeks.enc.json` — Yahoo kapanışlarından arındırmasız katılım serisi.
+
+Her dosya kendi etiketiyle şifrelenir; uygulama (`finans-app/src/invest/sifreliVeri.ts`) aynı etiketlerle açar. Betikler yazarken açık halini siler. Eski açık dosyalar git geçmişinde durur.

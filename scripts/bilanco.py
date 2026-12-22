@@ -12,7 +12,7 @@ verir; yani geçen yılla kıyas zaten reeldir. Son yıl sonu sütunu (gelir ve 
 yıl sonunun parasıyladır. Düzeltme yapmayan (geçerli para birimi döviz olan) şirketlerde ara dönemler nominaldir ama yıl sonu
 sütunu yine taşınmış gelir. Bu kurallar kaynağın belgesinden değil, 2026-12'de sayılardan çıkarıldı:
 gelir/bilanço kârı oranının TÜFE'ye eşitliği ve yıl sonu çeyreğinin komşu çeyreklerle tutarlılığı (234 şirketin ortancası).
-Çıktı: bilanco/puanlar.json ve bilanco/temel.json (15 çeyreğe kadar, son dönemin parasıyla, milyon ₺). Eğitim amaçlıdır; yatırım tavsiyesi değildir."""
+Çıktı: bilanco/puanlar.enc.json ve bilanco/temel.enc.json (şifreli; bkz. hedef_sifre.py) (15 çeyreğe kadar, son dönemin parasıyla, milyon ₺). Eğitim amaçlıdır; yatırım tavsiyesi değildir."""
 import json, os, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -205,11 +205,12 @@ def main():
     idx = endeks(json.load(open('tufe.json')))
     only = [a for a in sys.argv[1:] if not a.startswith('-')]
     if only: codes = only
+    from hedef_sifre import veri_oku, veri_yaz  # depoda yalnız şifreli durur (kaynak yeniden yayına izin vermiyor)
     old = {}
-    try: old = json.load(open(f'{OUT}/puanlar.json'))['sirketler']
+    try: old = veri_oku(f'{OUT}/puanlar')['sirketler']
     except Exception: pass
     eski = {}
-    try: eski = json.load(open(f'{OUT}/temel.json'))['sirketler']
+    try: eski = veri_oku(f'{OUT}/temel')['sirketler']
     except Exception: pass
     res, fail, seriler = {}, [], {}
     def one(c):
@@ -242,9 +243,9 @@ def main():
         'okunamayan': sorted(set(fail) - set(res)),
         'sirketler': res,
     }
-    json.dump(doc, open(f'{OUT}/puanlar.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+    veri_yaz(f'{OUT}/puanlar', doc)
     tdoc = {'guncelleme': doc['guncelleme'], 'kaynak': doc['kaynak'], 'birim': 'milyon ₺, her şirketin son döneminin parasıyla', 'sirketler': {c: seriler[c] for c in sorted(seriler)}}
-    json.dump(tdoc, open(f'{OUT}/temel.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+    veri_yaz(f'{OUT}/temel', tdoc)
     print('tamam', len(res), 'okunamayan', len(doc['okunamayan']))
 
 if __name__ == '__main__':

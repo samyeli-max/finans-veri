@@ -2,7 +2,7 @@
 """Arındırma gerektirmeyen katılım hisseleri ve onlardan eşit ağırlıklı bir endeks.
 Kaynak: KAP "Katılım Finansı İlkelerine Uygunluk" formları (her şirketin kendi bildirimi) + katilim/endeks.json (BIST Katılım Tüm).
   --uyeler : KAP formlarını yeniden tara (haftalık). Yoksa sadece fiyat serisini günceller (günlük).
-Çıktılar: arindirma/uyeler.json (şirket başına oranlar), arindirma/endeks.json (eşit ağırlıklı seri, başlangıç 100).
+Çıktılar: arindirma/uyeler.json (şirket başına oranlar), arindirma/endeks.enc.json (eşit ağırlıklı seri, başlangıç 100; şifreli, bkz. hedef_sifre.py).
 Endeks bu uygulamanın kendi hesabıdır; resmî bir endeks değildir."""
 import json, os, re, sys, time, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -109,7 +109,8 @@ def build_index():
         out.append([d, round(val, 4)]); prev = d
     doc = {'guncelleme': datetime.now(TR).strftime('%Y-%m-%dT%H:%M'), 'ad': 'Arındırmasız katılım (eşit ağırlıklı, FİSG hesabı)',
            'uyeSayisi': len(series), 'uyeGuncelleme': m['guncelleme'], 'seri': out}
-    json.dump(doc, open(f'{OUT}/endeks.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    from hedef_sifre import veri_yaz  # fiyat serisi depoda yalnız şifreli durur (kaynak yeniden yayına izin vermiyor)
+    veri_yaz(f'{OUT}/endeks', doc)
     print('seri', len(out), 'gün,', len(series), 'hisse, son', out[-1] if out else None)
 
 if __name__ == '__main__':
