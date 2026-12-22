@@ -63,12 +63,12 @@ def main():
     sorunlar = kontrol()
     if not sorunlar:
         print('Tüm veriler taze.'); return
-    metin = '⚠️ FİSG veri kontrolü: bazı veriler eskidi\n' + '\n'.join(sorunlar) + \
-        '\nGitHub > finans-veri > Actions sekmesinden ilgili işin son çalışmasına bakılabilir.'
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from degisim import gonder, esc
+    metin = '⚠️ <b>Bazı veriler eskidi</b>\n\n' + '\n'.join(esc(x) for x in sorunlar) + \
+        '\n\n<i>GitHub › finans-veri › Actions sekmesinden ilgili işin son çalışmasına bakılabilir.</i>'
     print(metin)
     if '--kuru' not in sys.argv:
-        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-        from degisim import gonder
         gonder(metin)
 
 
