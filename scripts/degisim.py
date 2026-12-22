@@ -265,6 +265,22 @@ def main():
         n = len(takip())
         ok = gonder(f'✅ <b>Uyarı botu çalışıyor</b>\nTakip listende {n} hisse var.' + ('' if n else '\nTAKIP ayarı boş: GitHub Secrets\'a TAKIP ekle.'))
         sys.exit(0 if ok else 1)
+    if mod == 'ornek':
+        # Yeni mesaj düzenini görmek için: degisim/olaylar.json'daki en son hedef ve rapor uyarılarını örnek olarak yollar.
+        liste, gruplar = takip(), {}
+        for o in json.load(open(OLAY, encoding='utf8')).get('olaylar', []): gruplar.setdefault(o.get('zaman', ''), []).append(o)
+        secilen = {}
+        for z in sorted(gruplar, reverse=True):
+            xs = gruplar[z]
+            for tip in ('hedef', 'rapor'):
+                if tip not in secilen and any(o['tip'] == tip and (o['kod'] in liste if tip == 'hedef' else set(o['hisseler']) & liste) for o in xs):
+                    secilen[tip] = [o for o in xs if o['tip'] == tip]
+            if len(secilen) == 2: break
+        ok = gonder('🧪 <b>Örnek mesajlar</b>\nYeni düzen böyle görünecek. Aşağıdakiler son günlerin uyarılarından alındı.')
+        for tip in ('hedef', 'rapor'):
+            m = mesaj(secilen.get(tip, []), liste, False)
+            if m: ok = gonder(m) and ok
+        sys.exit(0 if ok else 1)
     if mod == 'hedef':
         from hedef_sifre import DOSYA, YEREL, coz
         onceki = coz(eski(DOSYA)) or eski('hedef/tum.json')  # şifreye geçişteki ilk çalışmada eski açık dosya

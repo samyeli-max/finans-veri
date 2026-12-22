@@ -1,6 +1,12 @@
 name: Telegram deneme mesajı
 on:
   workflow_dispatch:
+    inputs:
+      mod:
+        description: 'test = bot çalışıyor mu; ornek = yeni düzende örnek uyarılar'
+        type: choice
+        options: [test, ornek]
+        default: test
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -13,4 +19,4 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TAKIP: ${{ secrets.TAKIP }}
-        run: python3 scripts/degisim.py test
+        run: python3 scripts/degisim.py ${{ inputs.mod || 'test' }}
