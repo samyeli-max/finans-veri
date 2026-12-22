@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-22T15:50",
+"guncelleme": "2026-12-22T22:57",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -12261,6 +12261,94 @@
 "tarih": "2026-12-22",
 "link": "https://hedeffiyat.com.tr/rapor/yurt-ici-piyasalarda-bugun-44985",
 "zaman": "2026-12-22T15:50"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Açığa Satış Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-22",
+"link": "https://hedeffiyat.com.tr/rapor/aciga-satis-raporu-45090",
+"zaman": "2026-12-22T22:57"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İş Yatırım Menkul Değerler",
+"baslik": "İş Varant Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-22",
+"link": "https://hedeffiyat.com.tr/rapor/is-varant-raporu-45089",
+"zaman": "2026-12-22T22:57"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Yurt Dışı Akşam Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-22",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-aksam-bulteni-45088",
+"zaman": "2026-12-22T22:57"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Global Menkul Değerler",
+"baslik": "Yurt Dışı Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-22",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-45087",
+"zaman": "2026-12-22T22:57"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Günlük Altın Analizi",
+"tur": "Günlük bülten",
+"tarih": "2026-12-22",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-altin-analizi-45086",
+"zaman": "2026-12-22T22:57"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Akşam Teknik Analiz Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-22",
+"link": "https://hedeffiyat.com.tr/rapor/aksam-teknik-analiz-bulteni-45085",
+"zaman": "2026-12-22T22:57"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Meksa Yatırım",
+"baslik": "Günlük Yurt Dışı Hisse Haberleri",
+"tur": "Günlük bülten",
+"tarih": "2026-12-22",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-yurt-disi-hisse-haberleri-45084",
+"zaman": "2026-12-22T22:57"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İnfo Yatırım",
+"baslik": "Açılış Öncesi Küresel Piyasalar Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-22",
+"link": "https://hedeffiyat.com.tr/rapor/acilis-oncesi-kuresel-piyasalar-bulteni-45083",
+"zaman": "2026-12-22T22:57"
 }
 ]
 }
