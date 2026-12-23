@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-23T16:03",
+"guncelleme": "2026-12-23T22:39",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -14401,6 +14401,127 @@
 "tarih": "2026-12-23",
 "link": "https://hedeffiyat.com.tr/rapor/uluslararasi-piyasalar-kapanis-raporu-45091",
 "zaman": "2026-12-23T16:03"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Açığa Satış Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-23",
+"link": "https://hedeffiyat.com.tr/rapor/aciga-satis-raporu-45201",
+"zaman": "2026-12-23T22:39"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Tekstil Sektör Notu",
+"tur": "Araştırma",
+"tarih": "2026-12-23",
+"link": "https://hedeffiyat.com.tr/rapor/tekstil-sektor-notu-45200",
+"zaman": "2026-12-23T22:39"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ziraat Yatırım",
+"baslik": "Küresel Finansal Sistemin Değişen Yapısı - 23 Aralık",
+"tur": "Teknik",
+"tarih": "2026-12-23",
+"link": "https://hedeffiyat.com.tr/rapor/kuresel-finansal-sistemin-degisen-yapisi-23-aralik-45199",
+"zaman": "2026-12-23T22:39"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İntegral Yatırım",
+"baslik": "Forex Endeks Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-23",
+"link": "https://hedeffiyat.com.tr/rapor/forex-endeks-bulteni-45198",
+"zaman": "2026-12-23T22:39"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Global Menkul Değerler",
+"baslik": "Yurt Dışı Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-23",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-45197",
+"zaman": "2026-12-23T22:39"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Yurt Dışı Akşam Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-23",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-aksam-bulteni-45196",
+"zaman": "2026-12-23T22:39"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Günlük Altın Analizi",
+"tur": "Günlük bülten",
+"tarih": "2026-12-23",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-altin-analizi-45195",
+"zaman": "2026-12-23T22:39"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Akşam Teknik Analiz Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-23",
+"link": "https://hedeffiyat.com.tr/rapor/aksam-teknik-analiz-bulteni-45194",
+"zaman": "2026-12-23T22:39"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Meksa Yatırım",
+"baslik": "Günlük Yurt Dışı Hisse Haberleri",
+"tur": "Günlük bülten",
+"tarih": "2026-12-23",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-yurt-disi-hisse-haberleri-45193",
+"zaman": "2026-12-23T22:39"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İntegral Yatırım",
+"baslik": "Tarım Emtia Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-23",
+"link": "https://hedeffiyat.com.tr/rapor/tarim-emtia-bulteni-45192",
+"zaman": "2026-12-23T22:39"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Phillip Capital",
+"baslik": "Yurt Dışı Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-23",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-45191",
+"zaman": "2026-12-23T22:39"
 }
 ]
 }
