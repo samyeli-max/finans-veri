@@ -1,6 +1,6 @@
 {
-"kaynak": "Kampanya taraması – 22.12.2026",
-"tarih": "2026-12-22",
+"kaynak": "Kampanya taraması – 23.12.2026",
+"tarih": "2026-12-23",
 "kampanyalar": [
 {
 "kurum": "Akbank",
@@ -1092,30 +1092,6 @@
 "turk telekom"
 ],
 "eklenme": "2026-12-14"
-},
-{
-"kurum": "Milli Eğitim Bakanlığı",
-"kampanya": "Burs: MEB 1416 yurt dışı lisansüstü bursu 2026 (son başvuru 22 Aralık)",
-"tur": "diğer",
-"fayda": "Mecburi hizmet karşılığı yurt dışında yüksek lisans/doktora masrafları devletten; 509 kontenjan",
-"baslangic": "2026-12-03",
-"bitis": "2026-12-22",
-"kosul": "Kategori: devlet-vergi | Lisans mezunu; tercih alanında ALES en az 75; GNO en az 2,50/4 (65/100); yüksek lisans için en fazla 30, doktora için 33 yaş; başvuru rebus.meb.gov.tr; karşılığında Türkiye'de mecburi hizmet yükümlülüğü var",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://meb.gov.tr/quot2026-yili-1416-burslariquot-icin-basvurular-basladi/haber/42757/tr",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"egitim"
-],
-"id": "348f7c84f4",
-"uygunlukMetni": "Kontrol et",
-"alan": "ekgelir",
-"ka": [
-"milli egitim bakanligi"
-],
-"eklenme": "2026-12-07"
 },
 {
 "kurum": "Midas",
