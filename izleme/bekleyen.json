@@ -1,5 +1,5 @@
 {
-"guncel": "2026-12-23",
+"guncel": "2026-12-24",
 "islendi": "2026-12-21",
 "kaynaklar": {
 "akbank-91f756": {
@@ -20,6 +20,16 @@
 "ilk": "2026-12-23",
 "link": "https://www.akbank.com/kampanyalar/hangikredi-kodlu-kampanya",
 "t": "Hesapkurdu Kampanyası"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.akbank.com/kampanyalar/otokonfor-kampanyasi",
+"t": "Kaskosunu Akbank Mobil’den satın alanlara, Otokonfor’da ücretsiz iç-dış yıkama"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.akbank.com/kampanyalar/0faiz-oraniyla-nakit-firsati",
+"t": "%0 faiz oranıyla 140.000 TL"
 }
 ],
 "url": "https://www.akbank.com/kampanyalar"
@@ -138,6 +148,24 @@
 {
 "ilk": "2026-12-23",
 "t": "Daha fazla göster ( 3313 kampanya daha)"
+},
+{
+"ilk": "2026-12-24",
+"t": "57 program · 3365 kampanya"
+},
+{
+"ilk": "2026-12-24",
+"t": "Tüm sektörler Akaryakıt Market Giyim E-Ticaret Elektronik Eğitim Mobilya & Ev Sağlık Restoran Seyahat Eğlence & Kültür Dijital Servis Fatura & Talimat Otomotiv Kozmetik & Bakım Diğer Vergi & Kamu Tüm ödül tipleri Taksit Diğer mil puan Bonus MaxiPuan Worldpuan Chip-Para İndirim Hediye"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://avantajradar.com/kampanya/amex-amex-gelir-vergisi-kampanyasi",
+"t": "1.000.000 TL - 5.000.000 TL arası dijital.gib.gov.tr’den yapılan Gelir Vergisi ödemelerinize ücretsiz 2 taksit!"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://avantajradar.com/kampanya/bankkart-aile-yilina-ozel-alisverislerinize-10-jest-lira",
+"t": "Aile Yılı'na Özel Alışverişlerinize %10 Jest Lira Son 8 Gün Diğer Aile Yılı'na özel 5.000 TL Jest Lira"
 }
 ],
 "url": "https://avantajradar.com"
@@ -170,6 +198,16 @@
 "ilk": "2026-12-23",
 "link": "https://bikodvardi.com/kampanya/mavi-alisverislerinde-6-digiturk-fatura-i-ndirimi",
 "t": "Mavi Alışverişlerinde %6 Digiturk Fatura İndirimi"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://bikodvardi.com/kampanya/wall-street-english-te-anadolubank-a-ozel-i-lave-10-i-ndirim",
+"t": "Wall Street English’te Anadolubank’a Özel İlave %10 İndirim"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://bikodvardi.com/kampanya/trendyol-plus-uyelerine-ozel-4-ay-ucretsiz-spotify-premium",
+"t": "Trendyol Plus Üyelerine Özel 4 Ay Ücretsiz Spotify Premium"
 }
 ],
 "url": "https://bikodvardi.com"
@@ -189,9 +227,40 @@
 {
 "ilk": "2026-12-23",
 "t": "v2026.12.22.1540"
+},
+{
+"ilk": "2026-12-24",
+"t": "🟢 Bitcoin +%2,10"
+},
+{
+"ilk": "2026-12-24",
+"t": "Bitcoin (BTC), son 24 saatte yaklaşık %2,10 yükselerek ₺2.478.240 ($48.207) seviyesine ulaştı. BTC fiyatına göz at!"
+},
+{
+"ilk": "2026-12-24",
+"t": "Fed'in faiz kararlarında belirleyici olan Çekirdek Kişisel Tüketim Giderleri Endeksi (PCE) yıllık %3,4 olarak beklentilere paralel geldi. Piyasadaki son durumu incele!"
+},
+{
+"ilk": "2026-12-24",
+"t": "Bitcoin (BTC) son 24 saatte yaklaşık %4,26 yükseldi. BTC fiyatına göz at!"
 }
 ],
 "url": "https://www.bitlo.com/duyurular"
+},
+"burgan-bank-c6de75": {
+"ad": "Burgan Bank",
+"alan": "bankalar",
+"satirlar": [
+{
+"ilk": "2026-12-24",
+"t": "Burgan Mobil’den Trafik Sigortasına Özel Yakıt Hediyesi! 01 Temmuz 2026 – 31 Aralık 2027 tarihleri arasında Burgan Mobil’den Trafik Sigortası yaptırın, Petrol Ofisi’nden 500 TL değerinde bir depo yakıt kazanın."
+},
+{
+"ilk": "2026-12-24",
+"t": "Burgan Mobil’den KASKO’ya Özel: Bir depo Yakıt Hediye! 01 Temmuz 2026 – 31 Aralık 2027 tarihleri arasında Burgan Mobil’den kaskonuzu yaptırın, Petrol Ofisi’nden 2.500 TL değerinde bir depo yakıt kazanın."
+}
+],
+"url": "https://www.burgan.com.tr/tr/Pages/benim-icin/size-ozel/kampanyalar.aspx"
 },
 "cashback-verenler-3b01ca": {
 "ad": "Cashback Verenler",
@@ -200,6 +269,31 @@
 {
 "ilk": "2026-12-21",
 "t": "Netflix'ten markete 143 yerde 19 banka ve cüzdanın 307 kampanyasını karşılaştırıyoruz. Ödemeden önce bak, fazlasını geri al."
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.cashbackverenler.com/rehber/guncel-cashback-kampanyalari",
+"t": "Yeni yıla 8 gün. 256 kampanya yıl bitmeden sona eriyor"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.cashbackverenler.com/uygulama/hepsiburada#hepsiburada-halkbank-paraf-secili-e-ticaret-alisverislerinize-8-000-tlye-varan-parafpara",
+"t": "8.000 TL ParafPara"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.cashbackverenler.com/uygulama/trendyol#trendyol-is-bankasi-taksitli-e-ticaret-alisverislerinizde-maxipuan-kampanyasi",
+"t": "2.500 TL MaxiPuan"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.cashbackverenler.com/uygulama/fatura-odemeleri#qnb-otomatik-fatura-parapuan-2026-12",
+"t": "300 TL × 5 talimat (1.500 TL)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.cashbackverenler.com/uygulama/turkcell#paycell-turkcell-1000-puan-5gb-2026",
+"t": "5 GB + 1.000 puan"
 }
 ],
 "url": "https://www.cashbackverenler.com"
@@ -317,101 +411,6 @@
 "ad": "DonanımHaber Forum",
 "alan": "sosyal",
 "satirlar": [
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/amazon-depo-2-el-indirimli-urunler-ana-konu--162323093",
-"t": "Amazon Depo 2.El İndirimli Ürünler [ANA KONU]"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/bioshock-2-legacy-edition-turkce-yama-100-tamamlandi--164504863",
-"t": "BioShock 2: Legacy Edition Türkçe Yama (~%100 Tamamlandı) (1 cevap)"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/amazon-turkiye-ve-firsatlari-ana-konu--135048063",
-"t": "Amazon Türkiye İndirimleri, Fırsatları ve Kampanyaları [ANA KONU] (425522 cevap)"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/adios-kart-ile-dunyayi-kesfe-cikiyos-kampanyalar-gezi-ipuclari--43479733",
-"t": "Adios kart ile Dünyayı Keşfe Çıkıyos!-Kampanyalar!-Gezi İpuçları!- (85254 cevap)"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/dijital-pc-oyun-firsatlari-ana-konu--25478058",
-"t": "[sizer]Dijital PC Oyun Fırsatları [ANA KONU] (374373 cevap)"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/migros-guncel-kampanya-ve-firsatlari-ana-konu--132645733",
-"t": "Migros İndirim, Kampanya ve Fırsatları [Ana Konu] (202123 cevap)"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/cekilissiz-ilk-500-kisiye-12-li-kitap-seti-hediye--164505663",
-"t": "Çekilişsiz ilk 500 kişiye 12’li kitap seti hediye. (8 cevap)"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/2027-f-p-otel-firsatlari--163712520",
-"t": "2027 F/P Otel Fırsatları (16 cevap)"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/yeni-vw-golf-8-5-2024--159130740",
-"t": "YENİ VW GOLF 8.5 2024-2025-2026 Ana Konu (Fiyat-Kampanya Takip) (9 cevap)"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/netspeed-arkadasini-getir-referans-kampanyasi-ana-konu--148318388",
-"t": "Netspeed Referans ve Davetiye Paylaşım [Ana Konusu] (7 cevap)"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/gibirnet-ref-basladi--156477577",
-"t": "Gıbırnet Referans ve Davetiye Paylaşım [Ana Konusu] (4 cevap)"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/turk-telekom-evde-internet-kampanyalari-fibernet-hipernet-adsl--67591385",
-"t": "TÜRK TELEKOM EVDE İNTERNET KAMPANYALARI | FİBERNET / HİPERNET / ADSL (4 cevap)"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/1-000-mbps-ye-kadar-hizli-internet-turknet-gigafiber-599-90-tl--159039292",
-"t": "1.000 MBPS'YE VARAN YÜKSEK HIZLI İNTERNET ₺949,90 (3 cevap)"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/gigaspeed-arkadasini-getir-referans-kampanyasi--161996237",
-"t": "GigaSpeed Referans ve Davetiye Paylaşım [Ana Konusu] (2 cevap)"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/asus-rog-pelta-beyaz-rgb-kablosuz-kulak-ustu-oyuncu-kulakligi-5-689--164505782",
-"t": "Asus ROG Pelta Beyaz RGB Kablosuz Kulak Üstü Oyuncu Kulaklığı 5.689₺ (0 cevap)"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/cekilissiz-ilk-500-kisiye-12-li-kitap-seti-hediye--164505705",
-"t": "Çekilişsiz ilk 500 kişiye 12’li kitap seti hediye. (0 cevap)"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/on-dijital-500-tl-nakit-kampanyasi-500-tl-ek-odul-31-aralik-ta-bitiyor--164505698",
-"t": "🎁🔥 ON Dijital 500 TL Nakit Kampanyası + 500 TL Ek Ödül! 31 Aralık'ta Bitiyor. (0 cevap)"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://forum.donanimhaber.com/mesaj/yonlen/164500097",
-"t": "ustapuan, 2 gün"
-},
-{
-"ilk": "2026-12-22",
-"link": "https://forum.donanimhaber.com/qumpara-kampanyalari--157946672",
-"t": "Qumpara Kampanyaları"
-},
 {
 "ilk": "2026-12-22",
 "link": "https://forum.donanimhaber.com/migros-kod-paylasimi--159270404",
@@ -616,6 +615,101 @@
 "ilk": "2026-12-23",
 "link": "https://forum.donanimhaber.com/vekgold-tum-urunlerde-250-tl-yilbasi-indirimi-kod-vekgold250-31-aralik-a-kadar--164512907",
 "t": "VEKGOLD | Tüm ürünlerde 250 TL yılbaşı indirimi (kod: VEKGOLD250, 31 Aralık'a kadar) (0 cevap)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/ExternalLinkRedirect?module=tm-js&url=https://www.migros.com.tr/kahve-dunyasi-tambol-85-kakao-bitter-cikolata-77-g-p-6b4b45",
+"t": "Kahve Dünyası Tambol % 85 Kakao Bitter Çikolata..."
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/getir-getirbuyuk-getiryemek-getirsu-getircarsi-firsatlar-anakonu--150533307",
+"t": "Getir, Getirbüyük, Getiryemek, Getirsu, Getirçarşı FIRSATLAR (ANAKONU)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/bluetooth-kulaklik-firsatlari-ana-konu--130509519",
+"t": "Bluetooth Kulaklık Fırsatları [ANA KONU]"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/sigortam-net-300-indirim-kodu-2025--161412929",
+"t": "Sigortam.net 🚘 2026 İndirim Kodu: REF_132G489Y35I 🚘 2."
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/amazon-turkiye-ve-firsatlari-ana-konu--135048063",
+"t": "Amazon Türkiye İndirimleri, Fırsatları ve Kampanyaları [ANA KONU] (425753 cevap)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/migros-guncel-kampanya-ve-firsatlari-ana-konu--132645733",
+"t": "Migros İndirim, Kampanya ve Fırsatları [Ana Konu] (202371 cevap)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/dijital-pc-oyun-firsatlari-ana-konu--25478058",
+"t": "[sizer]Dijital PC Oyun Fırsatları [ANA KONU] (374442 cevap)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/amazon-yapay-zeka-icin-12-moduler-nukleer-reaktor-kuruyor--164516009",
+"t": "Amazon, yapay zeka için 12 modüler nükleer reaktör kuruyor (1 cevap)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/2027-f-p-otel-firsatlari--163712520",
+"t": "2027 F/P Otel Fırsatları (8 cevap)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/netspeed-arkadasini-getir-referans-kampanyasi-ana-konu--148318388",
+"t": "Netspeed Referans ve Davetiye Paylaşım [Ana Konusu] (5 cevap)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/turkcell-paketler-guncel-kampanyalar-firsatlar-7-gun-24-saat-soru-cevap-yardim-tavsiye-taktik--137432399",
+"t": "TURKCELL PAKETLER GÜNCEL KAMPANYALAR FIRSATLAR 7 gün / 24 Saat SORU-C (4 cevap)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/lg-den-yuzde-140-daha-parlak-oled-panel-uretimde-yapay-zeka-devrede--164514405",
+"t": "LG'den %140 daha parlak OLED panel: Üretimde yapay zeka devrede! (2 cevap)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/yeni-yol-arkadasim-citro-n-c4x-deneyim-izlenim-ve-goruslerim--159059485",
+"t": "Yeni yol arkadaşım Citroën C4X (Deneyim, izlenim ve görüşlerim) (1 cevap)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/2026-kredi-kredi-karti-kmh-yapilandirma-guncel-konu-subat-nisan-sartlar-belli-oldu--162952854",
+"t": "2026 Yapılandırma Kanunu Açıklandı 18.12.2026 Bddk (1 cevap)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/asgari-ucret-36-bin-521-tl-oldu--164511136",
+"t": "Asgari Ücret 36 Bin 521 TL Oldu (12 cevap)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/on-dijital-den-burgan-bank-500-tl-500tl-toplam-1000-tl-nakit-odul-31-aralik-son--164516555",
+"t": "🎁 ON Dijital'den( Burgan Bank ) 500 TL + 500TL Toplam 1000 TL Nakit Ödül | 31 Aralık Son ! (0 cevap)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/philips-kamerali-akilli-mama-kabi-5-999--164516554",
+"t": "Philips Kameralı Akıllı Mama Kabı 5.999₺ (1 cevap)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/philips-3000-serisi-xw3193-11-koltuk-ve-hali-yikama-makinesi-5-499tl--164516519",
+"t": "Philips 3000 Serisi XW3193/11 Koltuk ve Halı Yıkama Makinesi 5.499TL (0 cevap)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/qnb-go-davet-linkim-ile-kayit-olunca-toplamda-2500-puan-kazaniyorsunuz--164516492",
+"t": "QNB GO DAVET LİNKİM İLE KAYIT OLUNCA TOPLAMDA 2500 PUAN KAZANIYORSUNUZ (0 cevap)"
 }
 ],
 "url": "https://forum.donanimhaber.com"
@@ -643,6 +737,11 @@
 "ilk": "2026-12-23",
 "link": "https://forum.donanimhaber.com/aralik-ayina-ozel-sigortam-net-firsatlari--164512586",
 "t": "Sponsorlu: Aralık Ayına Özel Sigortam.net Fırsatları🚘"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://forum.donanimhaber.com/ExternalLinkRedirect?module=tm-js&url=https://www.migros.com.tr/kahve-dunyasi-tambol-85-kakao-bitter-cikolata-77-g-p-6b4b45",
+"t": "Kahve Dünyası Tambol % 85 Kakao Bitter Çikolata..."
 }
 ],
 "url": "https://forum.donanimhaber.com/sicak-firsatlar--f2118"
@@ -673,6 +772,29 @@
 }
 ],
 "url": "https://www.etstur.com/kampanyalar"
+},
+"fiverr-ce38d2": {
+"ad": "Fiverr",
+"alan": "ekgelir",
+"satirlar": [
+{
+"ilk": "2026-12-24",
+"t": "ip: 20.106.22.230"
+}
+],
+"url": "https://www.fiverr.com/partnerships/affiliates"
+},
+"hangikredi-47a095": {
+"ad": "HangiKredi",
+"alan": "sosyal",
+"satirlar": [
+{
+"ilk": "2026-12-24",
+"link": "https://www.hangikredi.com/uzaktan-musteri-edinimi/turkiye-is-bankasi",
+"t": "50.000 TL'ye varan anında kredi ve 100.000 TL'ye varan ek hesap fırsatı İş Bankası'nda!"
+}
+],
+"url": "https://www.hangikredi.com"
 },
 "hayat-finans-831a4a": {
 "ad": "Hayat Finans",
@@ -711,6 +833,22 @@
 ],
 "url": "https://www.hesapkurdu.com"
 },
+"hsbc-cbecdb": {
+"ad": "HSBC",
+"alan": "bankalar",
+"satirlar": [
+{
+"ilk": "2026-12-24",
+"link": "https://www.hsbc.com.tr/kartlar-ve-krediler/kampanyalar/guncel-kampanyalar/hsbc-premier-silver-logolu-mastercardriniz-ile-zorlu-psmde-1-bilet-alana-2-bilet-hediye",
+"t": "HSBC Premier Silver logolu Mastercard®’ınız ile Zorlu PSM'de 1 bilet alana 2. bilet hediye!"
+},
+{
+"ilk": "2026-12-24",
+"t": "31 Aralık 2026'ya kadar her Çarşamba HSBC Premier kredi kartınızla Zorlu PSM'den 1 bilet alana 2. bilet hediye!"
+}
+],
+"url": "https://www.hsbc.com.tr/kartlar-ve-krediler/kampanyalar/guncel-kampanyalar"
+},
 "indigo-dergisi-c1a8f5": {
 "ad": "İndigo Dergisi",
 "alan": "sosyal",
@@ -741,6 +879,31 @@
 "ilk": "2026-12-21",
 "link": "https://www.maximum.com.tr/kampanyalar/mediamarkt-maxipuan-kampanyasi#gecmis",
 "t": "MediaMarkt'ta MaxiPuan Fırsatı!"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.maximum.com.tr/kampanyalar/pazaramada-indirim-firsati#gecmis",
+"t": "Pazarama'da Sepette %15 İndirim Fırsatı!"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.maximum.com.tr/kampanyalar/is-bankasi-visa-logolu-kartlariniz-ile-beymencomdaki-secili-urunlerde-indirim-firsati#gecmis",
+"t": "İş Bankası Visa Logolu Kartlarınıza beymen.com ve beymenbeautystudio.com ’da 2.500 TL’ye varan indirim fırsatı!"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.maximum.com.tr/ticari/taksitlendirme",
+"t": "Taksitlendirme"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.maximum.com.tr/kampanyalar/diger-ticari-kampanyalar",
+"t": "Diğer Ticari Kampanyalar"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.maximum.com.tr/kampanyalar/ticari-egitim-kirtasiye-kampanyalari",
+"t": "Eğitim ve Kırtasiye Kampanyaları"
 }
 ],
 "url": "https://www.maximum.com.tr/kampanyalar"
@@ -773,6 +936,26 @@
 "ilk": "2026-12-23",
 "link": "https://www.isinolsa.com/2027-cocuk-yardiminda-tutar-artti-iki-cocuk-icin-1-718-tlye-yukseldi/",
 "t": "2027 Çocuk Yardımında Tutar Arttı! İki Çocuk İçin 1.718 TL’ye Yükseldi"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.isinolsa.com/resmi-gazetede-yayimlandi-5-puanlik-sgk-prim-indirimi-2027-sonuna-kadar-uzatildi/",
+"t": "Resmi Gazete’de Yayımlandı: 5 Puanlık SGK Prim İndirimi 2027 Sonuna Kadar Uzatıldı"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.isinolsa.com/4-kurumun-355-personel-aliminda-son-gun-25-aralik-kpss-sartsiz-kadrolar-da-var/",
+"t": "4 Kurumun 355 Personel Alımında Son Gün 25 Aralık! KPSS Şartsız Kadrolar da Var"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.isinolsa.com/kpss-2026-2-tercihlerinde-yarin-son-gun-3-bin-778-kadro-icin-sure-uzatilmayacak/",
+"t": "KPSS 2026/2 Tercihlerinde Yarın Son Gün! 3 Bin 778 Kadro İçin Süre Uzatılmayacak"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.isinolsa.com/osymde-bakim-sabah-08-00e-kadar-surecek-kpss-tercihi-icin-son-gun-yarin/",
+"t": "ÖSYM’de Bakım Sabah 08.00’e Kadar Sürecek! KPSS Tercihi İçin Son Gün Yarın"
 }
 ],
 "url": "https://www.isinolsa.com"
@@ -790,6 +973,26 @@
 "ilk": "2026-12-21",
 "link": "https://www.isbank.com.tr/kampanyalar/diger-kampanyalar",
 "t": "Diğer Kampanyalar (12)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.isbank.com.tr/kampanyalar/beyaz-esya-kampanyalari",
+"t": "Beyaz Eşya Kampanyaları (6)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.isbank.com.tr/kampanyalar/bireysel-kredi-kampanyalari",
+"t": "Bireysel Kredi Kampanyaları (4)"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.isbank.com.tr/kampanyalar/iscepten-is-bankali-olanlar-indirimli-faiz-oranli-ek-hesap-ayricaligi#gecmis",
+"t": "İşCep'ten İş Bankalı Olanlar % 0,99 Faiz Oranlı Ek Hesap Ayrıcalığından Yararlanıyor!"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.isbank.com.tr/kampanyalar/iscep-is-bankali-olanlar-aninda-kredi-firsati#gecmis",
+"t": "İşCep'ten İş Bankalı Olanlar 50.000 TL’ye varan %0,99 Faiz Oranlı Anında Kredi Fırsatından Yararlanıyor!"
 }
 ],
 "url": "https://www.isbank.com.tr/kampanyalar"
@@ -980,6 +1183,86 @@
 "ilk": "2026-12-23",
 "link": "https://kartasistanim.com/kampanyalar/masterpass",
 "t": "Masterpass kampanyaları"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://kartasistanim.com/veri/aylik/aralik-2026",
+"t": "2.381 kampanya izlendi · 780 tanesi ilk kez bu ay görüldü · banka ve kategori kırılımı"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://kartasistanim.com/kampanyalar/kategori/giyim",
+"t": "Giyim 499 aktif kampanya"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://kartasistanim.com/kampanyalar/kategori/e-ticaret",
+"t": "E-ticaret 118 aktif kampanya"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://kartasistanim.com/kampanyalar/kategori/market",
+"t": "Market 76 aktif kampanya"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://kartasistanim.com/kampanyalar/kategori/egitim",
+"t": "Eğitim 68 aktif kampanya"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://kartasistanim.com/kampanyalar/kategori/ulasim",
+"t": "Ulaşım 28 aktif kampanya"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://kartasistanim.com/kampanyalar/axess/giyim",
+"t": "Axess Giyim · 86 kampanya"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://kartasistanim.com/kampanyalar/axess/mobilya",
+"t": "Axess Mobilya · 40 kampanya"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://kartasistanim.com/kampanyalar/denizbonus/giyim",
+"t": "DenizBank Maximum Giyim · 36 kampanya"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://kartasistanim.com/kampanyalar/paraf/giyim",
+"t": "Paraf Giyim · 34 kampanya"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://kartasistanim.com/kampanyalar/bonus/e-ticaret",
+"t": "Bonus E-ticaret · 26 kampanya"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://kartasistanim.com/kampanyalar/marka/trendyol",
+"t": "Trendyol 45 kampanya"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://kartasistanim.com/kampanyalar/marka/pazarama",
+"t": "Pazarama 40 kampanya"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://kartasistanim.com/kampanyalar/marka/istanbul-havalimani",
+"t": "İstanbul Havalimanı 23 kampanya"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://kartasistanim.com/kampanyalar/marka/sabiha-gokcen-havalimani",
+"t": "Sabiha Gökçen Havalimanı 20 kampanya"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://kartasistanim.com/kampanyalar/marka/beymen",
+"t": "Beymen 19 kampanya"
 }
 ],
 "url": "https://kartasistanim.com"
@@ -1216,6 +1499,15 @@
 "ilk": "2026-12-23",
 "link": "https://kartsever.com/kampanya/axess-axess-ile-seyahat-harcamalariniza-500-tl-chip-para/",
 "t": "Axess ile Seyahat Harcamalarınıza 500 TL chip-para"
+},
+{
+"ilk": "2026-12-24",
+"t": "Son güncelleme: 24 Aralık 2026, 05:12"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://kartsever.com/kampanya/axess-axesse-ozel-incehesapcomda-pesin-fiyatina-3-ve-5-taksit-firsati/",
+"t": "Axess'e Özel İncehesap.com’da Peşin Fiyatına 3 ve 5 Taksit Fırsatı!"
 }
 ],
 "url": "https://kartsever.com"
@@ -1264,6 +1556,11 @@
 "ilk": "2026-12-23",
 "link": "https://memur365.com/haber/benzine-230-tl-zam-iste-yansiyacagi-zaman-32509h",
 "t": "Benzine 2,30 TL Zam: İşte Yansıyacağı Zaman"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://memur365.com/kamu-personel-alimi/kpss-20262-tercihlerinde-son-gun-bugun-32539h",
+"t": "KPSS 2026/2 Tercihlerinde Son Gün Bugün"
 }
 ],
 "url": "https://memur365.com"
@@ -1287,6 +1584,46 @@
 {
 "ilk": "2026-12-23",
 "t": "ON KASKO ayrıcalığıyla bir depo yakıt ON’dan! 01 Temmuz 2026 - 31 Aralık 2027 tarihleri arasında ON Dijital’den kaskonu yaptır, Petrol Ofisi’nden 2.500 TL değerinde yakıt kazanma fırsatını yakala."
+},
+{
+"ilk": "2026-12-24",
+"t": "ON Dijital’de Yeni Müşterilere Özel Hoş Geldin Faizi!"
+},
+{
+"ilk": "2026-12-24",
+"t": "Sürpriz Trendyol İndirim Kupon Kampanyası"
+},
+{
+"ilk": "2026-12-24",
+"t": "Mastercard logolu ON Maximum Kredi Kartı ve Banka Kartınla Trendyol'da geçerli 3.000TL'ye varan sürpriz indirim kuponları!"
+},
+{
+"ilk": "2026-12-24",
+"t": "Pamukkale Seyahat İndirim Kampanyası"
+},
+{
+"ilk": "2026-12-24",
+"t": "’ON Maximum Kredi Kartı ve Banka Kartı ile Pamukkale Turizm üzerinden otobüs bileti alımlarında geçerli 600 TL'ye varan indirim!"
+},
+{
+"ilk": "2026-12-24",
+"t": "LC Waikiki İndirim Kampanyası"
+},
+{
+"ilk": "2026-12-24",
+"t": "ON Maximum Kredi Kartı ve Banka Kartı ile LC Waikiki mobil uygulaması ve www.lcw.com'da 3.000 TL ve üzeri alışverişlerde 500 TL indirim"
+},
+{
+"ilk": "2026-12-24",
+"t": "Martı Üye Paketi Kampanyası"
+},
+{
+"ilk": "2026-12-24",
+"t": "ON Maximum Kredi Kartı ve ON Banka Kartı ile Martı Süper Üye Paketi alımlarında 200 TL indirim!"
+},
+{
+"ilk": "2026-12-24",
+"t": "ON Trafik Sigortası Ayrıcalığı ile Yakıtın ON’dan! 01 Temmuz 2026 –31 Aralık 2027 tarihleri arasında ON Dijital’den Trafik Sigortanı yaptır, Petrol Ofisi’nden 500 TL değerinde yakıt kazanma fırsatını yakala."
 }
 ],
 "url": "https://on.com.tr/kampanyalar"
@@ -1310,6 +1647,10 @@
 {
 "ilk": "2026-12-23",
 "t": "Son güncelleme: 20261223"
+},
+{
+"ilk": "2026-12-24",
+"t": "Son güncelleme: 20261224"
 }
 ],
 "url": "https://www.oyakyatirim.com.tr/"
@@ -1333,108 +1674,6 @@
 "ad": "Paribu Yatırım Menkul Değerler",
 "alan": "yatirim",
 "satirlar": [
-{
-"ilk": "2026-12-21",
-"t": "₺35,26 -%0,64"
-},
-{
-"ilk": "2026-12-21",
-"t": "₺48,38 -%2,26"
-},
-{
-"ilk": "2026-12-21",
-"t": "₺3,89 -%0,76"
-},
-{
-"ilk": "2026-12-21",
-"t": "₺3,37 +%1,20"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://www.paribu.com/gm?overlay=news-detail&newsId=35a2620c-e0e0-4f20-97ab-52558a0b604b",
-"t": "Bitcoin, Wall Street hisseleri yükselirken %2 geriledi"
-},
-{
-"ilk": "2026-12-21",
-"t": "₺9,694 +%33,90"
-},
-{
-"ilk": "2026-12-21",
-"t": "₺2,63 +%29,69"
-},
-{
-"ilk": "2026-12-21",
-"t": "₺1.553,49 +%28,57"
-},
-{
-"ilk": "2026-12-21",
-"t": "₺0,336 +%10,52"
-},
-{
-"ilk": "2026-12-21",
-"t": "₺9,97 +%2,88"
-},
-{
-"ilk": "2026-12-21",
-"t": "₺0,00001977 +%2,17"
-},
-{
-"ilk": "2026-12-21",
-"link": "https://www.paribu.com/gm?overlay=news-detail&newsId=d5450f8a-0083-4697-bcc3-d9c58820ee6d",
-"t": "BIST 100 haftaya %0,54 yükselişle 11.068,99 puandan başladı"
-},
-{
-"ilk": "2026-12-22",
-"t": "₺2.332.592,00 +%0,18"
-},
-{
-"ilk": "2026-12-22",
-"t": "₺75.452,00 -%1,84"
-},
-{
-"ilk": "2026-12-22",
-"t": "$442,85 -%0,03"
-},
-{
-"ilk": "2026-12-22",
-"t": "₺131,40 -%9,94"
-},
-{
-"ilk": "2026-12-22",
-"t": "$728,76 -%0,37"
-},
-{
-"ilk": "2026-12-22",
-"t": "$3,69 -%4,75"
-},
-{
-"ilk": "2026-12-22",
-"t": "$1,07 +%0,18"
-},
-{
-"ilk": "2026-12-22",
-"t": "$1,41 -%2,07"
-},
-{
-"ilk": "2026-12-22",
-"t": "$0,3121 -%5,42"
-},
-{
-"ilk": "2026-12-22",
-"t": "₺360,25 +%0,49"
-},
-{
-"ilk": "2026-12-22",
-"t": "$144,99 -%2,36"
-},
-{
-"ilk": "2026-12-22",
-"t": "₺11,04 +%7,71"
-},
-{
-"ilk": "2026-12-22",
-"t": "₺48,70 +%0,30"
-},
 {
 "ilk": "2026-12-22",
 "t": "₺9,18 -%16,69"
@@ -1576,9 +1815,166 @@
 {
 "ilk": "2026-12-23",
 "t": "₺7,78 +%7,45"
+},
+{
+"ilk": "2026-12-24",
+"t": "₺2.484.208,00 +%2,25"
+},
+{
+"ilk": "2026-12-24",
+"t": "₺80.552,00 +%3,38"
+},
+{
+"ilk": "2026-12-24",
+"t": "$461,55 +%2,49"
+},
+{
+"ilk": "2026-12-24",
+"t": "₺12,91 +%5,73"
+},
+{
+"ilk": "2026-12-24",
+"t": "$140,38 -%0,31"
+},
+{
+"ilk": "2026-12-24",
+"t": "$4,06 +%4,97"
+},
+{
+"ilk": "2026-12-24",
+"t": "$1,07 -%0,07"
+},
+{
+"ilk": "2026-12-24",
+"t": "$1,48 +%2,05"
+},
+{
+"ilk": "2026-12-24",
+"t": "$0,3275 +%6,08"
+},
+{
+"ilk": "2026-12-24",
+"t": "₺366,25 +%2,02"
+},
+{
+"ilk": "2026-12-24",
+"t": "$736,14 +%0,23"
+},
+{
+"ilk": "2026-12-24",
+"t": "₺338,25 -%0,22"
+},
+{
+"ilk": "2026-12-24",
+"t": "₺35,44 +%0,53"
+},
+{
+"ilk": "2026-12-24",
+"t": "₺44,09 -%4,77"
+},
+{
+"ilk": "2026-12-24",
+"t": "₺1,585 +%0,95"
+},
+{
+"ilk": "2026-12-24",
+"t": "₺8,20 +%16,64"
+},
+{
+"ilk": "2026-12-24",
+"t": "₺3,88 +%1,57"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.paribu.com/gm?overlay=news-detail&newsId=832ae423-feda-401d-99bc-face76ce7408",
+"t": "ABD'de PCE enflasyonu kasımda aylık %0,1, çekirdek PCE %0,2 arttı"
+},
+{
+"ilk": "2026-12-24",
+"t": "₺0,0611 +%55,81"
+},
+{
+"ilk": "2026-12-24",
+"t": "₺2,9875 +%46,87"
+},
+{
+"ilk": "2026-12-24",
+"t": "₺8,20 +%34,27"
+},
+{
+"ilk": "2026-12-24",
+"t": "₺0,1564 +%17,32"
+},
+{
+"ilk": "2026-12-24",
+"t": "₺1.750,49 +%13,79"
+},
+{
+"ilk": "2026-12-24",
+"t": "₺11,58 +%12,75"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.paribu.com/gm?overlay=news-detail&newsId=493260a1-dc26-4e25-ba9b-381adb66580e",
+"t": "Strategy'nin 855.000 BTC'si Bitcoin rallisiyle 3,5 milyar dolar kazandı"
 }
 ],
 "url": "https://www.paribu.com"
+},
+"pttavm-f2e68a": {
+"ad": "PttAVM",
+"alan": "alisveris",
+"satirlar": [
+{
+"ilk": "2026-12-24",
+"t": "Fujifilm Instax Mini Evo Siyah Fotoğraf Makinası Ve Hediye Seti 3"
+},
+{
+"ilk": "2026-12-24",
+"t": "Karaca Home Silvie %100 Pamuk Çift Kişilik Pike Takımı Kırmızı"
+},
+{
+"ilk": "2026-12-24",
+"t": "31.893,68 TL"
+},
+{
+"ilk": "2026-12-24",
+"t": "30.525,26 TL"
+},
+{
+"ilk": "2026-12-24",
+"t": "10.905,20 TL"
+},
+{
+"ilk": "2026-12-24",
+"t": "13.791,95 TL"
+},
+{
+"ilk": "2026-12-24",
+"t": "2027 Ajanda ve Takvim Fırsatları"
+},
+{
+"ilk": "2026-12-24",
+"t": "3in1 Şarjlı Tüy Ve Tiftik Toplama Temizleme Makinesi 3 Başlıklı 1 Adet Yedek Bıçak Hediyeli"
+},
+{
+"ilk": "2026-12-24",
+"t": "Soğuk Günlere Sıcacık Fırsatlar"
+},
+{
+"ilk": "2026-12-24",
+"t": "Yüncü Hanım %100 Saf Merinos Kuzu Yünü Yıkanabilir Yün Yorgan"
+},
+{
+"ilk": "2026-12-24",
+"t": "22.031,02 TL"
+},
+{
+"ilk": "2026-12-24",
+"t": "57.572,27 TL"
+}
+],
+"url": "https://www.pttavm.com"
 },
 "qnb-ece013": {
 "ad": "QNB",
@@ -1625,6 +2021,19 @@
 "ilk": "2026-12-23",
 "link": "https://www.qnbinvest.com.tr/investodak/qnbarastirma/asgari-ucret-artisi-301-oldu",
 "t": "2027 yılı asgari ücreti %30,1 artırıldı"
+},
+{
+"ilk": "2026-12-24",
+"t": "* 15 dakika gecikmelidir. 24.12.2026 13:21:33"
+},
+{
+"ilk": "2026-12-24",
+"t": "* 15 dakika gecikmelidir. 24.12.2026 00:00:00"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.qnbinvest.com.tr/investodak/qnbarastirma/sifir-otomobil-satislari-183-geriledi-",
+"t": "Sıfır otomobil satışları %18,3 geriledi"
 }
 ],
 "url": "https://www.qnbinvest.com.tr/tr-TR"
@@ -1697,6 +2106,46 @@
 "ilk": "2026-12-23",
 "link": "https://www.r10.net/site-server-administration/4909295-uptime-kuma-ile-ucretsiz-uptime-robot-kurun-telegram-dan-takip-edin.html",
 "t": "Uptime Kuma ile Ücretsiz..."
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.paytr.com/kampanya/fiziki-pos-kampanyasi?utm_source=r10&utm_medium=referral&utm_campaign=fizikiposkampanya",
+"t": "İlk kez başvuranlara özel %1,29 komisyon PayTR Fiziki POS'ta. Hemen başvurun"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.r10.net/ecommerce-yazilimlari/4959667-yil-bitmeden-firsati-yakala-kazancini-katla.html",
+"t": "Yıl bitmeden fırsatı..."
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.r10.net/kupon-satislari/4959618-herkese-benden-ucretsiz-1-aylik-hepsiburada-premium.html",
+"t": "Herkese Benden Ücretsiz..."
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.r10.net/yatirim-araclari/4917912-her-ay-10-nasil-kazanilir.html",
+"t": "Her ay %10 nasıl..."
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.r10.net/hazir-makale-icerik-satislari/4959651-10-adet-nis-makale-200-tl.html",
+"t": "10 Adet Niş Makale 200 TL"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.r10.net/site-server-administration/4959401-velopanel-ucretsiz-acik-kaynak-linux-hosting-kontrol-paneli.html",
+"t": "⚡ VeloPanel — Ücretsiz..."
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.r10.net/sponsor-hosting-arayanlar/4959568-ucretsiz-hosting-destegi-saglayabilecek-firma-ariyorum.html",
+"t": "Ücretsiz Hosting Desteği..."
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.r10.net/internet-operatorleri/4958848-turknet-davet-kodu-1-ay-ucretsiz.html",
+"t": "TurkNet Davet Kodu (1 Ay..."
 }
 ],
 "url": "https://www.r10.net"
@@ -1734,6 +2183,11 @@
 "ilk": "2026-12-23",
 "link": "https://www.tamindir.com/firsatlar/#deal-162",
 "t": "Google AI Gemini Pro — %98 indirim, 8 saat kaldı, ₺372"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.tamindir.com/haber/dungeon-crawler-ucretsiz-oldu_113578/",
+"t": "Epic Games, Türkçe Destekli Bir Oyunu Ücretsiz Veriyor"
 }
 ],
 "url": "https://www.tamindir.com/haber/kasim-indirimleri-2026_112712/"
@@ -1751,6 +2205,11 @@
 "ilk": "2026-12-22",
 "link": "https://www.teb.com.tr/sizin-icin/3-69-indirimli-tna-kampanya/",
 "t": "Size Özel Taksitli Nakit Avans Kampanyası"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.teb.com.tr/sizin-icin/e-ticaret-troy26/",
+"t": "Size Özel E-Ticaret Harcamalarınıza İndirim Fırsatı!"
 }
 ],
 "url": "https://www.teb.com.tr/sizin-icin/kampanyalar/"
@@ -1962,6 +2421,91 @@
 {
 "ilk": "2026-12-23",
 "t": "Ben Recep. Ben Ali. Bugün sizlerle UEFI Windows toplayacağız. Evet arkadaşlar önümüzde..."
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.technopat.net/sosyal/konu/5-000-tlye-mor-veya-beyaz-kulaklik-onerisi.4221881/",
+"t": "5.000 TL'ye mor veya beyaz kulaklık önerisi"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.technopat.net/sosyal/konu/google-one-ai-pro-aboneligi-neden-iade-edildi.4221876/",
+"t": "Google One AI Pro aboneliği neden iade edildi?"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.technopat.net/sosyal/konu/900-000-1-000-000-tlye-benzinli-manuel-araba-onerisi.4221859/post-31355153",
+"t": "900.000-1.000.000 TL'ye benzinli manuel araba önerisi"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.technopat.net/sosyal/konu/lunor-mk68-klavyede-cift-basma-iade-sebebi-olur-mu.4221858/",
+"t": "Lunor MK68 klavyede çift basma iade sebebi olur mu?"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.technopat.net/sosyal/konu/xiaomi-g24i-2026-sepette-4899-tl.4221633/post-31355121",
+"t": "Elektronik Xiaomi G24i 2026 Sepette 4899 TL"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.technopat.net/sosyal/konu/fortune-seller.4221613/post-31354640",
+"t": "Ücretsiz Epic Games Fortune Seller"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.technopat.net/sosyal/konu/sapphire-rx-9070-xt-pulse-visa-kart-ile-61-999tl.4221607/post-31353792",
+"t": "PC Sapphire RX 9070 XT Pulse Visa kart ile 61.999₺"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.technopat.net/sosyal/konu/iphone-12-pil-sagligi-85-iken-kasiyor.4221086/post-31354903",
+"t": "iPhone 12 pil sağlığı %85 iken kasıyor"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.technopat.net/sosyal/konu/300-tl-butce-ile-iphone-16e-kilif-onerisi.4221670/post-31353534",
+"t": "300 TL bütçe ile iPhone 16e kılıf önerisi"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.technopat.net/sosyal/konu/excalibur-g900-sistemde-linux-ve-windows-oyun-performansinda-kim-kazanir.4220818/post-31352246",
+"t": "Excalibur G900 sistemde Linux ve Windows oyun performansında kim kazanır?"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.technopat.net/sosyal/konu/50-000-tlye-laptop-onerisi.4221845/post-31355106",
+"t": "50.000 TL'ye laptop önerisi"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.technopat.net/sosyal/konu/16-000-tlye-2k-300-hz-ustu-0-5-ms-27-inc-monitor-onerisi.4220529/post-31355096",
+"t": "16.000 TL'ye 2K 300 Hz üstü 0.5 ms 27 inç monitör önerisi"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.technopat.net/sosyal/konu/wd10ezex-hdd-kullanimi-100-oluyor.4221620/post-31355171",
+"t": "WD10EZEX HDD kullanımı %100 oluyor"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.technopat.net/sosyal/konu/minecraft-1-7-10-super-kahraman-modu-nasil-bulunur.4221803/post-31354837",
+"t": "Çözüldü Minecraft 1.7.10 süper kahraman modu nasıl bulunur?"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.technopat.net/sosyal/konu/teknosa-jbl-quantum-360-kargosu-yetersiz-paketleme-nedeniyle-iadeye-dustu.4221834/post-31354768",
+"t": "Teknosa JBL Quantum 360 kargosu yetersiz paketleme nedeniyle iadeye düştü"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.technopat.net/sosyal/konu/50-000-tl-butce-ile-vizesiz-ulke-onerisi.4221601/post-31354814",
+"t": "50.000 TL bütçe ile vizesiz ülke önerisi"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.technopat.net/2026/12/24/4950k-geekbench/",
+"t": "Intel Core Ultra 9 4950K, Geekbench’te tek çekirdekte 3.695 puan aldı"
 }
 ],
 "url": "https://www.technopat.net/sosyal"
@@ -2004,9 +2548,54 @@
 {
 "ilk": "2026-12-21",
 "t": "Teknosa'da 1.500 TL Chip Para"
+},
+{
+"ilk": "2026-12-24",
+"t": "BonusFlaş'a Özel"
+},
+{
+"ilk": "2026-12-24",
+"t": "1.500 TL Bonus"
+},
+{
+"ilk": "2026-12-24",
+"t": "169.999,00 TL"
+},
+{
+"ilk": "2026-12-24",
+"t": "21.999,00 TL"
+},
+{
+"ilk": "2026-12-24",
+"t": "219.999,00 TL"
+},
+{
+"ilk": "2026-12-24",
+"t": "13.497,00 TL"
+},
+{
+"ilk": "2026-12-24",
+"t": "57.483,00 TL"
 }
 ],
 "url": "https://www.teknosa.com"
+},
+"vakifbank-77bc3e": {
+"ad": "VakıfBank",
+"alan": "bankalar",
+"satirlar": [
+{
+"ilk": "2026-12-24",
+"link": "https://www.vakifkart.com.tr/kampanyalar/adidas-magazalarindan-6000-tl-ve-uzeri-alisverise-635-tl-worldpuan-41387",
+"t": "Adidas mağazalarından 6.000 TL ve üzeri alışverişe 635 TL Worldpuan!"
+},
+{
+"ilk": "2026-12-24",
+"link": "https://www.vakifkart.com.tr/kampanyalar/ozdilekten-3500-tl-ve-uzeri-alisverisinize-350-tl-worldpuan-41386",
+"t": "Özdilek'ten 3.500 TL ve üzeri alışverişinize 350 TL Worldpuan!"
+}
+],
+"url": "https://www.vakifkart.com.tr/kampanyalar"
 },
 "yapi-kredi-4207cb": {
 "ad": "Yapı Kredi",
@@ -2034,6 +2623,28 @@
 }
 ],
 "url": "https://yougov.com"
+},
+"youthall-7bcc55": {
+"ad": "Youthall",
+"alan": "sosyal",
+"satirlar": [
+{
+"ilk": "2026-12-24",
+"t": "Çekilişe katılmak için konser gönderisinin altına yorum yapmayı unutma!"
+}
+],
+"url": "https://www.youthall.com"
+},
+"zubizu-238270": {
+"ad": "Zubizu",
+"alan": "alisveris",
+"satirlar": [
+{
+"ilk": "2026-12-24",
+"t": "Toplam 148 kampanya"
+}
+],
+"url": "https://www.zubizu.com/kampanyalar"
 }
 }
 }
