@@ -22,8 +22,25 @@ TR = timezone(timedelta(hours=3))
 OUT = 'bilanco'
 URL = 'https://www.isyatirim.com.tr/_layouts/15/IsYatirim.Website/Common/Data.aspx/MaliTablo'
 
+SURE_SN = 25 * 60      # toplam süre; normalde 4-10 dakika sürer
+UST_USTE_HATA = 12     # kaynak bu kadar istekte üst üste yanıt vermezse bırakılır
+HATA_ORANI = 0.2       # bundan fazla şirket okunamazsa dosyalar yazılmaz, iş hata verir
+_bitis = [float('inf')]
+_ust_uste = [0]
+
+class Birakildi(Exception): pass
+
 def get_json(u, timeout=40):
+    try: d = _get_json(u, timeout)
+    except Birakildi: raise
+    except Exception: _ust_uste[0] += 1; raise
+    _ust_uste[0] = 0
+    return d
+
+def _get_json(u, timeout):
     for a in range(4):
+        if time.monotonic() > _bitis[0]: raise Birakildi('süre doldu')
+        if _ust_uste[0] >= UST_USTE_HATA: raise Birakildi('kaynak yanıt vermiyor')
         try:
             return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=timeout).read().decode('utf-8', 'replace'))
         except Exception:
@@ -212,7 +229,8 @@ def main():
     eski = {}
     try: eski = veri_oku(f'{OUT}/temel')['sirketler']
     except Exception: pass
-    res, fail, seriler = {}, [], {}
+    res, fail, seriler, hatali = {}, [], {}, []
+    _bitis[0] = time.monotonic() + SURE_SN
     def one(c):
         try:
             lt = latest_table(c, now)
@@ -229,12 +247,17 @@ def main():
             else:
                 fail.append(c)
                 if err is not None:
+                    hatali.append(c)
                     if c in old: res[c] = old[c]  # okunamazsa geçen haftanın verisi kalsın
                     if c in eski: seriler.setdefault(c, eski[c])
                     print('hata', c, err, file=sys.stderr)
             if i % 25 == 0: print(i, c, res.get(c, {}).get('puan'), flush=True)
     if only:
         print(json.dumps({c: [res.get(c), seriler.get(c)] for c in codes}, ensure_ascii=False)); return
+    if len(hatali) > len(codes) * HATA_ORANI:  # eski veri kalsın, tarihi de yeni görünmesin
+        sys.exit(f'{len(hatali)}/{len(codes)} şirket okunamadı; dosyalar değiştirilmedi')
+    if len(res) < len(old) * (1 - HATA_ORANI):  # kaynak hata yerine boş tablo döndürürse
+        sys.exit(f'yalnız {len(res)} şirket okundu (öncekinde {len(old)}); dosyalar değiştirilmedi')
     os.makedirs(OUT, exist_ok=True)
     doc = {
         'guncelleme': now.strftime('%Y-%m-%dT%H:%M'),
