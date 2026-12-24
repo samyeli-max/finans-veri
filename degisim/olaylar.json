@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-23T22:39",
+"guncelleme": "2026-12-24T14:48",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -14522,6 +14522,23 @@
 "tarih": "2026-12-23",
 "link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-45191",
 "zaman": "2026-12-23T22:39"
+},
+{
+"tip": "hedef",
+"kod": "ASELS",
+"kurum": "KuveytTürk Yatırım",
+"hedef": 540.0,
+"tavsiye": "Al",
+"tarih": "2026-12-24",
+"oncekiHedef": 540.0,
+"oncekiTavsiye": "Al",
+"hedefDegisim": 0.0,
+"oneriDegisim": null,
+"fiyat": 365.75,
+"potansiyel": 47.6,
+"ortalama": 515.56,
+"link": "https://hedeffiyat.com.tr/hedef-fiyat/asels-aselsan-elektronik-sanayi-ve-ticaret-a.s.-hedef-fiyat-12417",
+"zaman": "2026-12-24T14:48"
 }
 ]
 }
