@@ -1,0 +1,27 @@
+# finans-veri deposunda .github/workflows/web-anahtar.yml olarak durur. Yalnız elle çalışır:
+# WEB_PAROLA ilk kez eklenince ve her değiştiğinde bir kez.
+name: Web anahtari (elle calistir)
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency:
+  group: web-anahtar
+jobs:
+  anahtar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - run: pip install -q cryptography==51.0.1
+      - name: Zarfi yaz
+        env:
+          HEDEF_ANAHTAR: ${{ secrets.HEDEF_ANAHTAR }}
+          WEB_PAROLA: ${{ secrets.WEB_PAROLA }}
+        run: python3 scripts/web_anahtar.py
+      - name: Kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/anahtar.json
+          git commit -m "Web anahtarı yenilendi"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done; exit 1

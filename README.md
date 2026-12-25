@@ -29,3 +29,7 @@ Kaynaklarının koşulları yeniden yayına izin vermeyen dosyalar depoda yalnı
 - `arindirma/endeks.enc.json` — Yahoo kapanışlarından arındırmasız katılım serisi.
 
 Her dosya kendi etiketiyle şifrelenir; uygulama (`finans-app/src/invest/sifreliVeri.ts`) aynı etiketlerle açar. Betikler yazarken açık halini siler. Eski açık dosyalar git geçmişinde durur.
+
+## Web sayfası
+- `web-sayfa` dalı: derlenmiş web sayfası (kaynağı finans-app/web). Verileri bu depodan okur, şifreli dosyaları tarayıcıda açar.
+- `web/anahtar.json`: veri anahtarının web parolasıyla kilitli hali; `scripts/web_anahtar.py` üretir. Secret `WEB_PAROLA` (en az 20 karakter, rastgele) eklenince ya da değişince Actions → "Web anahtari" → Run workflow. `HEDEF_ANAHTAR` değişmez.
