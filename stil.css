@@ -135,3 +135,7 @@ th:first-child, td:first-child { text-align: left; padding-left: 0; }
   .suzgec .secim select { flex: 1; width: 0; max-width: none; text-overflow: ellipsis; }
   .suzgec > span { display: contents; }
 }
+.eylemler { display: flex; gap: 4px; padding: 0 8px 6px; }
+.eylem { border: 0; background: none; color: var(--vurgu-y); font: inherit; font-size: 13px; font-weight: 600; min-height: 44px; padding: 0 8px; cursor: pointer; border-radius: 10px; }
+.eylem:hover { background: var(--yumusak); }
+.hata:empty { display: none; }
