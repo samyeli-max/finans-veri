@@ -1,297 +1,189 @@
 [
  {
-  "ad": "Fonbulucu",
-  "alan": "yatirim",
-  "url": "https://www.fonbulucu.com"
- },
- {
-  "ad": "Fonbulucu",
-  "alan": "yatirim",
-  "url": "https://www.fonbulucu.com/kampanyalar"
- },
- {
-  "ad": "Foneria",
-  "alan": "yatirim",
-  "url": "https://www.foneria.com.tr"
- },
- {
-  "ad": "Foneria",
-  "alan": "yatirim",
-  "url": "https://www.foneria.com.tr/kampanyalar"
- },
- {
-  "ad": "Fintables",
-  "alan": "yatirim",
-  "url": "https://fintables.com"
- },
- {
-  "ad": "Fintables",
-  "alan": "yatirim",
-  "url": "https://fintables.com/fiyatlandirma"
- },
- {
-  "ad": "Halal Finans",
-  "alan": "yatirim",
-  "url": "https://www.halalfinans.com"
- },
- {
-  "ad": "Paratim",
-  "alan": "fintech",
-  "url": "https://www.paratim.com.tr"
- },
- {
-  "ad": "Paratim",
-  "alan": "fintech",
-  "url": "https://www.paratim.com.tr/kampanyalar"
- },
- {
-  "ad": "Payoneer",
-  "alan": "fintech",
-  "url": "https://www.payoneer.com/tr/"
- },
- {
-  "ad": "Payoneer",
-  "alan": "fintech",
-  "url": "https://www.payoneer.com/tr/refer-a-friend/"
- },
- {
-  "ad": "Monay",
-  "alan": "fintech",
-  "url": "https://www.monay.com.tr"
- },
- {
-  "ad": "Monay",
-  "alan": "fintech",
-  "url": "https://monay.com"
- },
- {
-  "ad": "Papel",
-  "alan": "fintech",
-  "url": "https://www.papel.com.tr/kampanyalar"
- },
- {
-  "ad": "Papel",
-  "alan": "fintech",
-  "url": "https://papel.com.tr/kampanyalar"
- },
- {
-  "ad": "Pokus",
-  "alan": "fintech",
-  "url": "https://www.pokus.com.tr/kampanyalar"
- },
- {
-  "ad": "Pokus",
-  "alan": "fintech",
-  "url": "https://www.pokus.com.tr"
- },
- {
-  "ad": "MoneyPay",
-  "alan": "fintech",
-  "url": "https://www.moneypay.com.tr/kampanyalar"
- },
- {
-  "ad": "MoneyPay",
-  "alan": "fintech",
-  "url": "https://www.moneypay.com.tr"
- },
- {
-  "ad": "DenizPay",
-  "alan": "fintech",
-  "url": "https://www.denizpay.com"
- },
- {
-  "ad": "DenizPay",
-  "alan": "fintech",
-  "url": "https://www.denizpay.com.tr"
- },
- {
-  "ad": "Kuveyt Türk Sağlam Kart",
-  "alan": "bankalar",
-  "url": "https://www.saglamkart.com.tr/kampanyalar"
- },
- {
-  "ad": "Kuveyt Türk Sağlam Kart",
-  "alan": "bankalar",
-  "url": "https://www.saglamkart.com/kampanyalar"
- },
- {
-  "ad": "Kampanist",
+  "ad": "A101 Kapıda / A101 uygulama",
   "alan": "alisveris",
-  "url": "https://www.kampanist.com"
- },
- {
-  "ad": "Kampanist",
-  "alan": "alisveris",
-  "url": "https://kampanist.com.tr"
- },
- {
-  "ad": "KazanYORUM",
-  "alan": "ekgelir",
-  "url": "https://www.kazanyorum.com"
- },
- {
-  "ad": "KazanYORUM",
-  "alan": "ekgelir",
-  "url": "https://www.kazanyorum.com.tr"
- },
- {
-  "ad": "Puan Harca",
-  "alan": "alisveris",
-  "url": "https://www.puanharca.com"
- },
- {
-  "ad": "Puan Harca",
-  "alan": "alisveris",
-  "url": "https://www.puanharca.com/kampanyalar"
- },
- {
-  "ad": "Happy.com.tr",
-  "alan": "alisveris",
-  "url": "https://www.happy.com.tr"
- },
- {
-  "ad": "Happy.com.tr",
-  "alan": "alisveris",
-  "url": "https://www.happy.com.tr/kampanyalar"
- },
- {
-  "ad": "Hopi",
-  "alan": "alisveris",
-  "url": "https://www.hopi.com.tr/kampanyalar"
- },
- {
-  "ad": "Letgo",
-  "alan": "ekgelir",
-  "url": "https://www.letgo.com"
- },
- {
-  "ad": "Gardrops",
-  "alan": "ekgelir",
-  "url": "https://www.gardrops.com"
- },
- {
-  "ad": "Gardrops",
-  "alan": "ekgelir",
-  "url": "https://www.gardrops.com/kampanyalar"
- },
- {
-  "ad": "Migros",
-  "alan": "alisveris",
-  "url": "https://www.migros.com.tr/kampanyalar"
- },
- {
-  "ad": "Migros",
-  "alan": "alisveris",
-  "url": "https://www.migros.com.tr/hemen/kampanyalar"
- },
- {
-  "ad": "Tıkla Gelsin",
-  "alan": "alisveris",
-  "url": "https://www.tiklagelsin.com"
- },
- {
-  "ad": "Tıkla Gelsin",
-  "alan": "alisveris",
-  "url": "https://www.tiklagelsin.com/kampanyalar"
- },
- {
-  "ad": "TOD",
-  "alan": "alisveris",
-  "url": "https://www.tod.tv/tr/kampanyalar"
- },
- {
-  "ad": "TOD",
-  "alan": "alisveris",
-  "url": "https://www.todtv.com.tr/kampanyalar"
- },
- {
-  "ad": "TOD",
-  "alan": "alisveris",
-  "url": "https://www.digiturk.com.tr/kampanyalar"
- },
- {
-  "ad": "Exxen",
-  "alan": "alisveris",
-  "url": "https://www.exxen.com/tr"
- },
- {
-  "ad": "HBO Max",
-  "alan": "alisveris",
-  "url": "https://www.hbomax.com/tr/tr"
- },
- {
-  "ad": "Storytel",
-  "alan": "alisveris",
-  "url": "https://www.storytel.com/tr/"
- },
- {
-  "ad": "Storytel",
-  "alan": "alisveris",
-  "url": "https://www.storytel.com/tr/kampanya"
- },
- {
-  "ad": "tabii",
-  "alan": "alisveris",
-  "url": "https://www.tabii.com/tr"
- },
- {
-  "ad": "YouTube Premium",
-  "alan": "alisveris",
-  "url": "https://www.youtube.com/premium?hl=tr&gl=TR"
- },
- {
-  "ad": "Google One",
-  "alan": "alisveris",
-  "url": "https://one.google.com/about/plans?hl=tr&gl=TR"
- },
- {
-  "ad": "Biletinial",
-  "alan": "alisveris",
-  "url": "https://biletinial.com/tr-tr/kampanyalar"
- },
- {
-  "ad": "Biletinial",
-  "alan": "alisveris",
-  "url": "https://biletinial.com/tr-tr/kampanya"
- },
- {
-  "ad": "İstanbulkart",
-  "alan": "alisveris",
-  "url": "https://www.istanbulkart.istanbul"
- },
- {
-  "ad": "İstanbulkart",
-  "alan": "alisveris",
-  "url": "https://bireysel.istanbulkart.istanbul/kampanyalar"
- },
- {
-  "ad": "TurkNet",
-  "alan": "alisveris",
-  "url": "https://turk.net/kampanyalar"
- },
- {
-  "ad": "TurkNet",
-  "alan": "alisveris",
-  "url": "https://turk.net"
- },
- {
-  "ad": "Yandex Go",
-  "alan": "alisveris",
-  "url": "https://go.yandex/tr_tr"
- },
- {
-  "ad": "Yapı Kredi",
-  "alan": "bankalar",
-  "url": "https://www.yapikredi.com.tr/kampanyalar/bireysel"
- },
- {
-  "ad": "Halkbank",
-  "alan": "bankalar",
-  "url": "https://www.halkbank.com.tr/tr/bireysel/kampanyalar"
+  "url": "https://www.a101.com.tr/kapida/kampanyalar",
+  "id": "a101-kapida-a101-uygulama-661443"
  },
  {
   "ad": "Adil Katılım",
   "alan": "bankalar",
-  "url": "https://adilkatilim.com.tr/"
+  "url": "https://adilkatilim.com.tr/",
+  "id": "adil-katilim-d11ae7"
+ },
+ {
+  "ad": "Bybit TR",
+  "alan": "yatirim",
+  "url": "https://announcements.bybit.tr/tr-TUR/",
+  "id": "bybit-tr-02e199"
+ },
+ {
+  "ad": "Cepte Şok",
+  "alan": "alisveris",
+  "url": "https://www.sokmarket.com.tr/kampanyalar",
+  "id": "cepte-sok-a7c589"
+ },
+ {
+  "ad": "Chippin",
+  "alan": "alisveris",
+  "url": "https://www.chippin.com/kampanyalar",
+  "id": "chippin-1bfefb"
+ },
+ {
+  "ad": "Fups Bank",
+  "alan": "bankalar",
+  "url": "https://www.fups.com",
+  "id": "fups-bank-d16c1c"
+ },
+ {
+  "ad": "Google One",
+  "alan": "alisveris",
+  "url": "https://one.google.com/about/plans?hl=tr&gl=TR",
+  "id": "google-one-2c6ca3"
+ },
+ {
+  "ad": "Halkbank",
+  "alan": "bankalar",
+  "url": "https://www.halkbank.com.tr/tr/bireysel/kampanyalar",
+  "id": "halkbank-3f202a"
+ },
+ {
+  "ad": "HBO Max",
+  "alan": "alisveris",
+  "url": "https://www.hbomax.com/tr/tr",
+  "id": "hbo-max-25a0e8"
+ },
+ {
+  "ad": "Info Yatırım",
+  "alan": "yatirim",
+  "url": "https://infoyatirim.com/kampanyalar",
+  "id": "info-yatirim-d4fe8b"
+ },
+ {
+  "ad": "Kampanist",
+  "alan": "sosyal",
+  "url": "https://kampanist.com/",
+  "id": "kampanist-0a056c"
+ },
+ {
+  "ad": "Kart Avantaj (tüm kampanyalar)",
+  "alan": "sosyal",
+  "url": "https://kartavantaj.com/kampanyalar",
+  "id": "kart-avantaj-tum-kampanyalar-707402"
+ },
+ {
+  "ad": "MediaMarkt",
+  "alan": "alisveris",
+  "url": "https://www.mediamarkt.com.tr/tr/campaign/kampanyalar",
+  "id": "mediamarkt-cf7041"
+ },
+ {
+  "ad": "Migros Money",
+  "alan": "alisveris",
+  "url": "https://www.migros.com.tr/kampanyalar",
+  "id": "migros-money-1fabd5"
+ },
+ {
+  "ad": "Migros Money",
+  "alan": "alisveris",
+  "url": "https://www.money.com.tr",
+  "id": "migros-money-b6f0be"
+ },
+ {
+  "ad": "Öğrenci indirimleri (anbean Kampüs)",
+  "alan": "alisveris",
+  "url": "https://anbeankampus.co/ogrenci-indirimleri/",
+  "id": "ogrenci-indirimleri-anbean-kampus-0ac4a5"
+ },
+ {
+  "ad": "Öğrenci indirimleri (Youthall)",
+  "alan": "alisveris",
+  "url": "https://www.youthall.com/tr/ayricaliklar/",
+  "id": "ogrenci-indirimleri-youthall-f78a48"
+ },
+ {
+  "ad": "Paratim",
+  "alan": "fintech",
+  "url": "https://paratim.com.tr/",
+  "id": "paratim-a1d934"
+ },
+ {
+  "ad": "Paribu Cineverse",
+  "alan": "alisveris",
+  "url": "https://www.paribucineverse.com/kampanyalar",
+  "id": "paribu-cineverse-c88de7"
+ },
+ {
+  "ad": "Pokus",
+  "alan": "fintech",
+  "url": "https://pokus.com.tr/kampanyalar",
+  "id": "pokus-100cf8"
+ },
+ {
+  "ad": "Storytel",
+  "alan": "alisveris",
+  "url": "https://www.storytel.com/tr",
+  "id": "storytel-8471bd"
+ },
+ {
+  "ad": "TEB",
+  "alan": "bankalar",
+  "url": "https://www.cepteteb.com.tr/kampanyalar",
+  "id": "teb-9e3cce"
+ },
+ {
+  "ad": "Tıkla Gelsin",
+  "alan": "alisveris",
+  "url": "https://www.tiklagelsin.com/kampanyalar",
+  "id": "tikla-gelsin-c6451f"
+ },
+ {
+  "ad": "TKPAY (THY)",
+  "alan": "fintech",
+  "url": "https://www.tkpay.com/tr/all-campaigns",
+  "id": "tkpay-thy-657491",
+  "js": true
+ },
+ {
+  "ad": "Türk Telekom",
+  "alan": "alisveris",
+  "url": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat",
+  "id": "turk-telekom-17ad15"
+ },
+ {
+  "ad": "Türk Telekom",
+  "alan": "alisveris",
+  "url": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar",
+  "id": "turk-telekom-b0ce5b"
+ },
+ {
+  "ad": "Yapı Kredi",
+  "alan": "bankalar",
+  "url": "https://www.yapikredi.com.tr/kampanyalar/bireysel",
+  "id": "yapi-kredi-319e57"
+ },
+ {
+  "ad": "YouTube Premium",
+  "alan": "alisveris",
+  "url": "https://www.youtube.com/premium?hl=tr&gl=TR",
+  "id": "youtube-premium-1fdafb"
+ },
+ {
+  "ad": "Ziraat Yatırım",
+  "alan": "yatirim",
+  "url": "https://www.ziraatyatirim.com.tr/kampanyalar",
+  "id": "ziraat-yatirim-f02960"
+ },
+ {
+  "ad": "Bitlo",
+  "alan": "yatirim",
+  "url": "https://www.bitlo.com/duyurular",
+  "id": "bitlo-b63e27"
+ },
+ {
+  "ad": "İş Bankası",
+  "alan": "bankalar",
+  "url": "https://www.maximum.com.tr/kampanyalar",
+  "id": "is-bankasi-21b5dc"
  }
 ]

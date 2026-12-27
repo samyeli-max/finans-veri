@@ -58,7 +58,7 @@ def tarayici(grup):
 def main():
     with ThreadPoolExecutor(12) as ex:
         ilk = list(zip(ADAY, ex.map(duz, ADAY)))
-    kalan = [a for a, r in ilk if not r["sat"]]
+    kalan = [a for a, r in ilk if not r["sat"] or a.get("js")]
     sonuc = {a["url"]: (a, r) for a, r in ilk}
     gr = [kalan[i::4] for i in range(4)]
     with ThreadPoolExecutor(4) as ex:
@@ -66,7 +66,7 @@ def main():
             for a, r in grup:
                 r["duz_hata"] = sonuc[a["url"]][1].get("hata")
                 sonuc[a["url"]] = (a, r)
-    cikti = [{**a, **{k: v for k, v in r.items() if k != "sat"}, "satir": len(r["sat"]), "ornek": [t for t, _ in r["sat"]][:25]} for a, r in sonuc.values()]
+    cikti = [{**a, **{k: v for k, v in r.items() if k != "sat"}, "satir": len(r["sat"]), "ornek": [[t, h] for t, h in r["sat"]][:400]} for a, r in sonuc.values()]
     (ROOT / "izleme/ornek.json").write_text(json.dumps(cikti, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(len(cikti), "aday;", sum(1 for c in cikti if c["satir"]), "okundu")
 
