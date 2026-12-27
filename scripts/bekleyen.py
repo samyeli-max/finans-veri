@@ -11,7 +11,7 @@ k = json.loads((ROOT / "kampanyalar.json").read_text(encoding="utf-8"))["kampany
 # Kampanya taşımayan satırlar yazdırılmaz (veriden silinmez): yalnız fiyat, sayaç, "son güncelleme", IP adresi
 GURULTU = re.compile(
     r"^[\W\d]*(tl|₺)?\W*$|^(toplam )?\d[\d.]* (program|kampanya)\b|\d+ (aktif )?kampanya$|^daha fazla göster|"
-    r"^son güncelleme|^tüm sektörler|\bip( address)?: ?\d|^[\d.]+ [0-9a-f]{16}$|^\d[\d.]* kampanya izlendi",
+    r"^son güncelleme|^\W*15 dakika gecikmeli|^tüm sektörler|\bip( address)?: ?\d|^[\d.]+ [0-9a-f]{16}$|^\d[\d.]* kampanya izlendi",
     re.I,
 )
 gizli = 0
