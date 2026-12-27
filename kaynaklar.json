@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncellendi": "2026-12-01",
+ "guncellendi": "2026-12-27",
  "not": "Tarama görevleri bu listeyi kullanır; çalışmayan URL bulunursa düzeltilir, yeni kurum bulunursa eklenir. Yakıt, araç kiralama, havayolu/otobüs (TKPAY hariç), Turkcell ve Vodafone kurum sayfaları kullanıcı tercihiyle izlenmiyor. Sigorta şirketleri (kullanıcı sigorta kampanyası istemiyor) ve scooter kampanyaları da izlenmiyor; BES'te yalnız tamamen masrafsız olanlar listeye girer.",
  "alanlar": {
   "bankalar": [
@@ -109,6 +109,9 @@
     "diger_adlar": [
      "World",
      "Worldcard"
+    ],
+    "ek_url": [
+     "https://www.yapikredi.com.tr/kampanyalar/bireysel"
     ]
    },
    {
@@ -131,6 +134,9 @@
     "url": "https://www.paraf.com.tr/kampanyalar",
     "diger_adlar": [
      "Paraf"
+    ],
+    "ek_url": [
+     "https://www.halkbank.com.tr/tr/bireysel/kampanyalar"
     ]
    },
    {
@@ -155,6 +161,9 @@
     "url": "https://www.teb.com.tr/sizin-icin/kampanyalar/",
     "diger_adlar": [
      "CEPTETEB"
+    ],
+    "ek_url": [
+     "https://www.cepteteb.com.tr/kampanyalar"
     ]
    },
    {
@@ -236,7 +245,12 @@
    {
     "kurum": "Fups Bank",
     "tip": "mevduat",
-    "url": null
+    "url": "https://www.fups.com"
+   },
+   {
+    "kurum": "Adil Katılım",
+    "tip": "katilim",
+    "url": "https://adilkatilim.com.tr/"
    }
   ],
   "fintech": [
@@ -361,7 +375,7 @@
    {
     "kurum": "Paratim",
     "tip": "fintech",
-    "url": null
+    "url": "https://paratim.com.tr/"
    },
    {
     "kurum": "MARS",
@@ -389,7 +403,10 @@
     "kurum": "Pokus",
     "tip": "fintech",
     "url": "https://apps.apple.com/tr/app/pokus/id1532737959",
-    "not": "TT Ödeme ve Elektronik Para Hizmetleri A.Ş. hizmeti (TCMB faal liste kodu 870; Türk Telekom ile bağı mağaza metninde 'Türk Telekom mobil faturan' ifadesiyle geçiyor). Forumdaki kampanyalar (Ekspres Hesap 250 TL, Çiçeksepeti %15) 2025'te bitmiş; 30.06.2026'dan itibaren kullanılmayan hesaplardan 19,90 TL aylık ücret alınacağı SMS'i paylaşılmış (kullanıcı beyanı)."
+    "not": "TT Ödeme ve Elektronik Para Hizmetleri A.Ş. hizmeti (TCMB faal liste kodu 870; Türk Telekom ile bağı mağaza metninde 'Türk Telekom mobil faturan' ifadesiyle geçiyor). Forumdaki kampanyalar (Ekspres Hesap 250 TL, Çiçeksepeti %15) 2025'te bitmiş; 30.06.2026'dan itibaren kullanılmayan hesaplardan 19,90 TL aylık ücret alınacağı SMS'i paylaşılmış (kullanıcı beyanı).",
+    "ek_url": [
+     "https://pokus.com.tr/kampanyalar"
+    ]
    },
    {
     "kurum": "OldubiL",
@@ -726,7 +743,10 @@
      "TK Pay",
      "Türk Hava Yolları Elektronik Para ve Ödeme Hizmetleri"
     ],
-    "not": "YENİ LİSANS: Türk Hava Yolları Elektronik Para ve Ödeme Hizmetleri A.Ş. (haber 28.03.2025, Paratic; TCMB faal liste kodu 932). Miles&Smiles üyelerine cüzdan + ön ödemeli kart; yalnız THY ödemesi. Kampanya sayfası tkpay.com/tr/all-campaigns 01.12.2026'da açılamadı (onay zaman aşımı)."
+    "not": "YENİ LİSANS: Türk Hava Yolları Elektronik Para ve Ödeme Hizmetleri A.Ş. (haber 28.03.2025, Paratic; TCMB faal liste kodu 932). Miles&Smiles üyelerine cüzdan + ön ödemeli kart; yalnız THY ödemesi. Kampanya sayfası tkpay.com/tr/all-campaigns 01.12.2026'da açılamadı (onay zaman aşımı).",
+    "ek_url": [
+     "https://www.tkpay.com/tr/all-campaigns"
+    ]
    }
   ],
   "yatirim": [
@@ -779,7 +799,10 @@
     "diger_adlar": [
      "Bybit Kripto Varlık Alım Satım Platformu AŞ"
     ],
-    "not": "Site bybit.tr alan adına taşındı; sayfalar JS/robots nedeniyle okunamadı (25.11.2026). Arama sonuçlarında kampanya sayfaları www.bybit.tr/tr-TUR/promo/campaign/<slug>, duyurular announcements.bybit.tr/tr-TUR/ altında görünüyor (doğrulanmadı)."
+    "not": "Site bybit.tr alan adına taşındı; sayfalar JS/robots nedeniyle okunamadı (25.11.2026). Arama sonuçlarında kampanya sayfaları www.bybit.tr/tr-TUR/promo/campaign/<slug>, duyurular announcements.bybit.tr/tr-TUR/ altında görünüyor (doğrulanmadı).",
+    "ek_url": [
+     "https://announcements.bybit.tr/tr-TUR/"
+    ]
    },
    {
     "kurum": "Bitlo",
@@ -859,7 +882,10 @@
    {
     "kurum": "Ziraat Yatırım",
     "tip": "aracikurum",
-    "url": "https://www.ziraatbank.com.tr/tr/super-platform/ziraat-yatirim-kampanyasi"
+    "url": "https://www.ziraatbank.com.tr/tr/super-platform/ziraat-yatirim-kampanyasi",
+    "ek_url": [
+     "https://www.ziraatyatirim.com.tr/kampanyalar"
+    ]
    },
    {
     "kurum": "A1 Capital",
@@ -1324,6 +1350,15 @@
     "diger_adlar": [
      "Osmanlı Menkul Değerler"
     ]
+   },
+   {
+    "kurum": "Info Yatırım",
+    "tip": "aracikurum",
+    "url": "https://infoyatirim.com/kampanyalar",
+    "diger_adlar": [
+     "İnfo Yatırım",
+     "Info Yatırım Menkul Değerler"
+    ]
    }
   ],
   "alisveris": [
@@ -1355,7 +1390,7 @@
    {
     "kurum": "Chippin",
     "tip": "sadakat",
-    "url": null
+    "url": "https://www.chippin.com/kampanyalar"
    },
    {
     "kurum": "Macellan / Paraşüt",
@@ -1365,7 +1400,10 @@
    {
     "kurum": "Migros Money",
     "tip": "sadakat",
-    "url": null
+    "url": "https://www.migros.com.tr/kampanyalar",
+    "ek_url": [
+     "https://www.money.com.tr"
+    ]
    },
    {
     "kurum": "CarrefourSA Kart",
@@ -1375,7 +1413,7 @@
    {
     "kurum": "A101 Kapıda / A101 uygulama",
     "tip": "sadakat",
-    "url": null
+    "url": "https://www.a101.com.tr/kapida/kampanyalar"
    },
    {
     "kurum": "Trendyol",
@@ -1415,7 +1453,10 @@
    {
     "kurum": "Türk Telekom",
     "tip": "telco",
-    "url": null
+    "url": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat",
+    "ek_url": [
+     "https://bireysel.turktelekom.com.tr/mobil/kampanyalar"
+    ]
    },
    {
     "kurum": "Enuygun",
@@ -1430,7 +1471,7 @@
    {
     "kurum": "MediaMarkt",
     "tip": "eticaret",
-    "url": "https://www.mediamarkt.com.tr",
+    "url": "https://www.mediamarkt.com.tr/tr/campaign/kampanyalar",
     "diger_adlar": [
      "Media Markt",
      "MediaMarkt CLUB"
@@ -1445,6 +1486,48 @@
     "kurum": "PttAVM",
     "tip": "eticaret",
     "url": "https://www.pttavm.com"
+   },
+   {
+    "kurum": "Cepte Şok",
+    "tip": "sadakat",
+    "url": "https://www.sokmarket.com.tr/kampanyalar",
+    "diger_adlar": [
+     "ŞOK Marketler",
+     "ŞOK"
+    ]
+   },
+   {
+    "kurum": "Tıkla Gelsin",
+    "tip": "yemek",
+    "url": "https://www.tiklagelsin.com/kampanyalar"
+   },
+   {
+    "kurum": "Paribu Cineverse",
+    "tip": "eglence",
+    "url": "https://www.paribucineverse.com/kampanyalar"
+   },
+   {
+    "kurum": "HBO Max",
+    "tip": "abonelik",
+    "url": "https://www.hbomax.com/tr/tr"
+   },
+   {
+    "kurum": "Storytel",
+    "tip": "abonelik",
+    "url": "https://www.storytel.com/tr"
+   },
+   {
+    "kurum": "YouTube Premium",
+    "tip": "abonelik",
+    "url": "https://www.youtube.com/premium?hl=tr&gl=TR"
+   },
+   {
+    "kurum": "Google One",
+    "tip": "abonelik",
+    "url": "https://one.google.com/about/plans?hl=tr&gl=TR",
+    "diger_adlar": [
+     "Google AI Pro"
+    ]
    }
   ],
   "ekgelir": [
@@ -1694,6 +1777,10 @@
   {
    "ad": "Tamindir Kasım indirimleri",
    "url": "https://www.tamindir.com/haber/kasim-indirimleri-2026_112712/"
+  },
+  {
+   "ad": "Kampanist",
+   "url": "https://kampanist.com/"
   }
  ],
  "forum": [
@@ -1747,6 +1834,24 @@
    "ad": "DonanımHaber Sıcak Fırsatlar",
    "alan": "sosyal",
    "url": "https://forum.donanimhaber.com/sicak-firsatlar--f2118"
+  },
+  {
+   "ad": "Kart Avantaj (tüm kampanyalar)",
+   "alan": "sosyal",
+   "url": "https://kartavantaj.com/kampanyalar"
+  },
+  {
+   "ad": "Öğrenci indirimleri (anbean Kampüs)",
+   "alan": "alisveris",
+   "url": "https://anbeankampus.co/ogrenci-indirimleri/"
+  },
+  {
+   "ad": "Öğrenci indirimleri (Youthall)",
+   "alan": "alisveris",
+   "url": "https://www.youthall.com/tr/ayricaliklar/"
   }
+ ],
+ "tarayici": [
+  "https://www.tkpay.com/tr/all-campaigns"
  ]
 }

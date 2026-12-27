@@ -161,7 +161,9 @@ def main():
     liste = kaynaklar()
     with ThreadPoolExecutor(16) as ex:
         sonuc = list(ex.map(cek, liste))
-    tekrar = tarayici([x for x, d, _, _ in sonuc if d != "ok"])
+    # kaynaklar.json > "tarayici": listesi JavaScript'le yüklenen sayfalar (düz çekim yalnız menüyü görür)
+    zorunlu = set(json.loads((ROOT / "kaynaklar.json").read_text(encoding="utf-8")).get("tarayici", []))
+    tekrar = tarayici([x for x, d, _, _ in sonuc if d != "ok" or x["url"] in zorunlu])
     sonuc = [(x, *tekrar[x["url"]], ) if x["url"] in tekrar and tekrar[x["url"]][0] == "ok" else (x, d, h, s) for x, d, h, s in sonuc]
     tarayicili = sum(1 for x, d, _, _ in sonuc if x["url"] in tekrar and d == "ok")
     yeni_top = 0
