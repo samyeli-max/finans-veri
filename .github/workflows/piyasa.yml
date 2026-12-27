@@ -2,6 +2,7 @@ name: Fonlar ve piyasa araçları
 on:
   schedule:
     - cron: '13 17 * * 1-5'          # 20:13 TR: TEFAS fiyatları açıklandıktan sonra (fonlar + araçlar)
+    - cron: '23 8 * * 1-5'           # 11:23 TR: günün fon fiyatı sabah açıklanır; telefonlar TEFAS'a tek tek sormasın
     - cron: '37 6-18/2 * * *'        # 2 saatte bir: yalnız döviz/altın/kripto/endeks
   workflow_dispatch:
 permissions:

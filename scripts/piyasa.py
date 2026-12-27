@@ -48,7 +48,8 @@ def kategori(ad):
         if key in a: return lab
     return 'Diğer'
 
-def funds():
+def funds(son_satirlar):
+    """Fon listesi. Son 8 günün ham satırları son_satirlar'a da eklenir (fon_gecmis.py)"""
     now = datetime.now(TR).replace(hour=0, minute=0, second=0, microsecond=0)
     targets = {'son': now, '1a': now - timedelta(days=30), '3a': now - timedelta(days=91), '6a': now - timedelta(days=182), '1y': now - timedelta(days=365),
                'ybb': datetime(now.year - 1, 12, 31, tzinfo=TR)}
@@ -60,6 +61,7 @@ def funds():
             snaps[name] = last_on_or_before(rows, t)
             print(kind, name, len(rows), len(snaps[name]), flush=True)
             if name == 'son':
+                son_satirlar += rows
                 # önceki iş günü (günlük değişim) aynı pencereden
                 prev = {}
                 for r in rows:
@@ -125,10 +127,16 @@ def main():
         veri_yaz('piyasa/araclar', {'guncelleme': stamp, 'kaynak': 'Yahoo Finance (gecikmeli kapanış)', 'araclar': ins})
     print('araç', len(ins), flush=True)
     if '--fonsuz' in sys.argv: return
-    f = funds()
+    satirlar = []
+    f = funds(satirlar)
     if len(f) < 500: print('fon az', len(f), file=sys.stderr); sys.exit(1)
     json.dump({'guncelleme': stamp, 'kaynak': 'TEFAS', 'fonSayisi': len(f), 'fonlar': f}, open('piyasa/fonlar.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     print('fon', len(f))
+    try:
+        import fon_gecmis
+        fon_gecmis.guncelle(satirlar, stamp, tefas)
+    except Exception as e:  # geçmiş güncellenemese de günün fiyatları yayınlanır; saglik.py eskiyen dosyayı haber verir
+        print('fon geçmişi güncellenemedi:', e, file=sys.stderr)
 
 if __name__ == '__main__':
     main()

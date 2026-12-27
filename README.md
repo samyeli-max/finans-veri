@@ -22,6 +22,9 @@ Birleştirme kuralları (scripts/birlestir.py): biten kampanyalar ve 21 günden 
 ## Altın makası
 `piyasa/altin_makas.json`: kurumlara göre gram altın alış/satış fiyatı ve makas (satış − alış, satışa oranı %). `scripts/altin_makas.py` doviz.com'daki banka kurları tablosundan okur; piyasa işinde 2 saatte bir çalışır. Tablo okunamazsa eski dosya kalır. Liste en dar makastan geniş olana sıralıdır; `katilim` alanı katılım bankalarını işaretler.
 
+## Fon fiyat geçmişi
+`piyasa/fon_gecmis.json`: katılım fonlarının (yatırım + BES) son ~1 yıllık günlük fiyatları, TEFAS'tan. Fon listesi işi (`scripts/piyasa.py`, hafta içi 11:23 ve 20:13 TR) zaten indirdiği son 8 günün satırlarını ekler; TEFAS'a ek istek gitmez. Biçim: ilk satır başlık ve günler, sonra her fon ayrı satırda (`"KOD":[fiyat, …]`, günlerle aynı sırada, fiyatı olmayan gün `null`). İlk kurulum ya da uzun boşluk: `python3 scripts/fon_gecmis.py --doldur` (~5 dk).
+
 ## Şifreli veri dosyaları
 Kaynaklarının koşulları yeniden yayına izin vermeyen dosyalar depoda yalnız şifreli durur (AES-256-GCM, hedef listesiyle aynı `HEDEF_ANAHTAR`; ayrıntı `scripts/hedef_sifre.py`):
 - `bilanco/temel.enc.json`, `bilanco/puanlar.enc.json` — İş Yatırım mali tablolarından bilanço serileri ve puanlar.
