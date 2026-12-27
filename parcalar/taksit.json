@@ -1,0 +1,51 @@
+{
+ "alan": "bankalar",
+ "tarih": "2026-12-27",
+ "kampanyalar": [
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Mağazalarda vade farksız taksit listesi",
+   "tur": "faizsiz taksit",
+   "fayda": "5 mağazada 5-6 taksit",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Albaraka kredi kartıyla, vade farksız. 6 taksit: Beymen Club, Civil, Kiğılı ve Abdullah Kiğılı, LC Waikiki · 5 taksit: Deichmann. Taksit sayısı ürüne ve sepet tutarına göre azalabilir; ödeme ekranında taksiti seç.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.albaraka.com.tr/tr/world-dunyasi/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "alan": "bankalar"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Mağazalarda vade farksız taksit listesi",
+   "tur": "faizsiz taksit",
+   "fayda": "38 mağazada 2-12 taksit",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım kredi kartıyla, vade farksız. 12 taksit: Monster Notebook · 9 taksit: Dyson, Konfor Mobilya, Schafer, Trendyol · 8 taksit: Alfemo, Yataş · 7 taksit: Vestel · 6 taksit: A101, ADV, Casper, D’S Damat, Damat Tween, Goodyear, Gürgençler, Hepsiburada, ITOPYA, İncehesap, Lastikcim, LastikPark, Miele, Özdilek (son gün 03.01.2027), Pazarama, Vatan, Zsa Zsa Zsu · 5 taksit: Kip, Koçtaş · 4 taksit: Divarese, Evidea, İpekyol, Network, Twist, VAKKO, Vakkorama · 3 taksit: Madame Coco, N11, PttAVM · 2 taksit: Nezih. Taksit sayısı ürüne ve sepet tutarına göre azalabilir; ödeme ekranında taksiti seç.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "alan": "bankalar"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "kampanya": "Mağazalarda vade farksız taksit listesi",
+   "tur": "faizsiz taksit",
+   "fayda": "47 mağazada 2-12 taksit",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Kuveyt Türk kredi kartıyla, vade farksız. 12 taksit: DemirDöküm, Getmobil, Gree Klima, Kuba Motor, Monster Notebook, Vaillant, Yenilio, Yuki Motor · 9 taksit: Adore Mobilya, Almila Mobilya, Gündoğdu Mobilya, Gürgençler, Konfor, Lajivert ve Ritmik Mobilya, Lazzoni, Weltew, Wome Deluxe Hotel · 6 taksit: Columbia, İmza, İşbir Yatak (son gün 31.12.2027), Koçtaş, Lastikcim · 5 taksit: Avansas, BabyMall, Doğtaş Grubu, Saat&Saat, Vivense · 4 taksit: Barçın Spor, Beymen, Civil, Colin’s, Divarese, Evidea, Kiğılı, Korayspor, Penelope ve Othello, Ramsey, Yalı Spor · 3 taksit: Brandy’s, Enplus, Fakir, Kayra, Starwood Yapı Market, Tergan, Vatan · 2 taksit: Altınyıldız Classics, Desa Grup. Taksit sayısı ürüne ve sepet tutarına göre azalabilir; ödeme ekranında taksiti seç.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.kuveytturk.com.tr/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "alan": "bankalar"
+  }
+ ]
+}

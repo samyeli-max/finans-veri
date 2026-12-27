@@ -39,11 +39,19 @@
 "tarih": "2026-12-27",
 "url": "https://www.akbank.com/kampanyalar"
 },
+"albaraka-1887a7": {
+"ad": "Albaraka",
+"alan": "bankalar",
+"durum": "ok",
+"satir": 15,
+"tarih": "2026-12-27",
+"url": "https://www.albaraka.com.tr/tr/world-dunyasi/kampanyalar"
+},
 "albaraka-dd9e3a": {
 "ad": "Albaraka",
 "alan": "bankalar",
 "durum": "ok",
-"satir": 38,
+"satir": 106,
 "tarih": "2026-12-27",
 "url": "https://www.albaraka.com.tr/tr/kampanyalar"
 },
@@ -203,8 +211,8 @@
 "bybit-tr-72ab4c": {
 "ad": "Bybit TR",
 "alan": "yatirim",
-"durum": "ok",
-"satir": 1,
+"durum": "bos",
+"satir": 0,
 "tarih": "2026-12-27",
 "url": "https://www.bybit.tr"
 },
@@ -279,7 +287,7 @@
 "ad": "DonanımHaber Banka-Kredi Kartı Fırsatları",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 33,
+"satir": 32,
 "tarih": "2026-12-27",
 "url": "https://forum.donanimhaber.com/banka-kredi-karti-firsatlari--f2119"
 },
@@ -287,7 +295,7 @@
 "ad": "DonanımHaber Forum",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 76,
+"satir": 72,
 "tarih": "2026-12-27",
 "url": "https://forum.donanimhaber.com"
 },
@@ -295,7 +303,7 @@
 "ad": "DonanımHaber Sıcak Fırsatlar",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 43,
+"satir": 42,
 "tarih": "2026-12-27",
 "url": "https://forum.donanimhaber.com/sicak-firsatlar--f2118"
 },
@@ -303,7 +311,7 @@
 "ad": "Dünya Katılım",
 "alan": "bankalar",
 "durum": "ok",
-"satir": 13,
+"satir": 405,
 "tarih": "2026-12-27",
 "url": "https://dunyakatilim.com.tr/kampanyalar"
 },
@@ -636,8 +644,8 @@
 "is-bankasi-21b5dc": {
 "ad": "İş Bankası",
 "alan": "bankalar",
-"durum": "bos",
-"satir": 0,
+"durum": "ok",
+"satir": 45,
 "tarih": "2026-12-27",
 "url": "https://www.maximum.com.tr/kampanyalar"
 },
@@ -677,7 +685,7 @@
 "ad": "Kampanist",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 48,
+"satir": 44,
 "tarih": "2026-12-27",
 "url": "https://kampanist.com/"
 },
@@ -741,7 +749,7 @@
 "ad": "Kuveyt Türk",
 "alan": "bankalar",
 "durum": "ok",
-"satir": 47,
+"satir": 316,
 "tarih": "2026-12-27",
 "url": "https://www.kuveytturk.com.tr/kampanyalar"
 },
@@ -1039,9 +1047,8 @@
 "pttavm-f2e68a": {
 "ad": "PttAVM",
 "alan": "alisveris",
-"durum": "hata",
-"hata": "HTTP Error 403: Forbidden",
-"satir": 0,
+"durum": "ok",
+"satir": 25,
 "tarih": "2026-12-27",
 "url": "https://www.pttavm.com"
 },
@@ -1065,7 +1072,7 @@
 "ad": "Qumpara",
 "alan": "alisveris",
 "durum": "ok",
-"satir": 47,
+"satir": 46,
 "tarih": "2026-12-27",
 "url": "https://www.qumpara.com/kampanyalar"
 },
@@ -1073,7 +1080,7 @@
 "ad": "R10.net",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 53,
+"satir": 46,
 "tarih": "2026-12-27",
 "url": "https://www.r10.net"
 },
@@ -1180,7 +1187,7 @@
 "ad": "Technopat Sosyal",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 25,
+"satir": 32,
 "tarih": "2026-12-27",
 "url": "https://www.technopat.net/sosyal"
 },
@@ -1195,9 +1202,8 @@
 "teknosa-ea99c5": {
 "ad": "Teknosa",
 "alan": "alisveris",
-"durum": "hata",
-"hata": "HTTP Error 403: Forbidden",
-"satir": 0,
+"durum": "ok",
+"satir": 32,
 "tarih": "2026-12-27",
 "url": "https://www.teknosa.com"
 },
@@ -1311,7 +1317,7 @@
 "ad": "Vakıf Katılım",
 "alan": "bankalar",
 "durum": "ok",
-"satir": 18,
+"satir": 30,
 "tarih": "2026-12-27",
 "url": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar"
 },
