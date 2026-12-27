@@ -7,6 +7,8 @@ Haftalık görev yalnız bu yeni satırları okur; sayfaları yeniden gezmez.
 izleme/gorulen.json : kaynak → görülmüş satırların kısa özetleri (sha1[:10])
 izleme/bekleyen.json: kaynak → henüz işlenmemiş yeni satırlar (metin + varsa link)
 izleme/durum.json   : kaynak → son çekme sonucu (ok / bos / hata)
+kaynaklar.json > "daha_fazla": kampanyalarını "Daha fazla" düğmesinin arkasında saklayan sayfalar. "yol" yazanlar satır satır
+değil kart kart işlenir (scripts/kartlar.py); ötekilerde düğmeye basıldıktan sonra görünen satırlar okunur.
 """
 import hashlib, json, re, sys, unicodedata
 from concurrent.futures import ThreadPoolExecutor
@@ -118,8 +120,75 @@ JS_OKU = """() => {
 }"""
 
 
-def tarayici(liste):
-    """urllib ile okunamayan (engelli ya da JavaScript'le yüklenen) sayfalar için gerçek tarayıcı (Playwright). Yoksa atlanır."""
+JS_DAHA = """() => {
+  const re = /^(daha fazla)(\\s+(kampanya|fırsat|göster|gör|yükle)\\S*){0,3}$/;
+  document.querySelectorAll('[data-df]').forEach(e => e.removeAttribute('data-df'));
+  let n = 0;
+  for (const e of document.querySelectorAll('button, a, [role=button], span, div')) {
+    const t = (e.innerText || '').replace(/\\s+/g, ' ').trim();
+    if (!t || t.length > 40 || !re.test(t.toLocaleLowerCase('tr'))) continue;
+    if ([...e.children].some(c => (c.innerText || '').replace(/\\s+/g, ' ').trim() === t)) continue;  // en içteki öğe
+    const r = e.getBoundingClientRect(); if (r.width < 5 || r.height < 5) continue;
+    const a = e.closest('a'), h = a ? a.getAttribute('href') || '' : '';
+    if (h && !h.startsWith('#') && !h.toLowerCase().startsWith('javascript')) continue;  // başka sayfaya giden bağlantı
+    e.setAttribute('data-df', n++);
+  }
+  return n;
+}"""
+JS_KART = """(yol) => {
+  const m = {}, son0 = yol.replace(/\\/$/, '');
+  for (const a of document.querySelectorAll('a[href]')) {
+    let u; try { u = new URL(a.href); } catch { continue; }
+    if (!u.pathname.includes(yol) || u.pathname.replace(/\\/$/, '').endsWith(son0)) continue;
+    let e = a, kutu = a;
+    for (let i = 0; i < 7 && e; i++) {  // tek kampanyayı saran en büyük kutu
+      const adet = new Set([...e.querySelectorAll('a[href]')].map(x => x.href.split('#')[0]).filter(h => h.includes(yol))).size;
+      if ((e.innerText || '').trim().length > 700 || adet > 1) break;
+      kutu = e; e = e.parentElement;
+    }
+    const k = u.href.split('#')[0], t = (kutu.innerText || '').replace(/\\s*\\n\\s*/g, ' ‖ ').trim();
+    if (!m[k] || t.length > m[k].length) m[k] = t;
+  }
+  return m;
+}"""
+
+
+def hepsini_ac(pg, sinir=45):
+    """"Daha fazla" düğmesine yeni içerik geldikçe basar (listenin düğmesi sayfanın en altındaki)"""
+    for ret in ("Reddet", "Tümünü Reddet", "Çerezleri Reddet"):  # çerez penceresi düğmeyi örtmesin
+        try:
+            e = pg.get_by_text(ret, exact=True).first
+            if e.count():
+                e.click(timeout=1500)
+                break
+        except Exception:  # noqa: BLE001
+            pass
+    bos = 0
+    for _ in range(sinir):
+        n = pg.evaluate(JS_DAHA)
+        if not n:
+            return
+        once = len(pg.evaluate("document.body.innerText"))
+        try:
+            e = pg.locator(f'[data-df="{n - 1}"]').first
+            e.scroll_into_view_if_needed(timeout=2000)
+            e.click(timeout=2500, force=True)
+        except Exception:  # noqa: BLE001
+            return
+        for _ in range(12):
+            pg.wait_for_timeout(400)
+            if len(pg.evaluate("document.body.innerText")) > once + 40:
+                bos = 0
+                break
+        else:
+            bos += 1
+            if bos > 1:
+                return
+
+
+def tarayici(liste, genis=None, kartlar=None):
+    """urllib ile okunamayan (engelli ya da JavaScript'le yüklenen) sayfalar için gerçek tarayıcı (Playwright). Yoksa atlanır.
+    genis: "Daha fazla" düğmesi olan sayfalar; "yol" yazanların kampanya kartları kartlar sözlüğüne konur."""
     try:
         from playwright.sync_api import sync_playwright
     except ImportError:
@@ -133,7 +202,14 @@ def tarayici(liste):
             try:
                 pg.goto(x["url"], timeout=30000, wait_until="domcontentloaded")
                 pg.wait_for_timeout(3500)
+                g = (genis or {}).get(x["url"])
+                if g:
+                    hepsini_ac(pg)
                 r = pg.evaluate(JS_OKU)
+                if g and g.get("yol") and kartlar is not None:
+                    k = pg.evaluate(JS_KART, g["yol"])
+                    if k:
+                        kartlar[x["url"]] = {"ad": x["ad"], "alan": x["alan"], "kart": k, "menu": [re.sub(r"\s+", " ", t).strip() for t in r["text"].split("\n")]}
                 sat = []
                 for t in r["text"].split("\n"):
                     t = re.sub(r"\s+", " ", t).strip()
@@ -162,8 +238,11 @@ def main():
     with ThreadPoolExecutor(16) as ex:
         sonuc = list(ex.map(cek, liste))
     # kaynaklar.json > "tarayici": listesi JavaScript'le yüklenen sayfalar (düz çekim yalnız menüyü görür)
-    zorunlu = set(json.loads((ROOT / "kaynaklar.json").read_text(encoding="utf-8")).get("tarayici", []))
-    tekrar = tarayici([x for x, d, _, _ in sonuc if d != "ok" or x["url"] in zorunlu])
+    kj = json.loads((ROOT / "kaynaklar.json").read_text(encoding="utf-8"))
+    genis = {g["url"]: g for g in kj.get("daha_fazla", [])}
+    zorunlu = set(kj.get("tarayici", [])) | set(genis)
+    kart = {}
+    tekrar = tarayici([x for x, d, _, _ in sonuc if d != "ok" or x["url"] in zorunlu], genis, kart)
     sonuc = [(x, *tekrar[x["url"]], ) if x["url"] in tekrar and tekrar[x["url"]][0] == "ok" else (x, d, h, s) for x, d, h, s in sonuc]
     tarayicili = sum(1 for x, d, _, _ in sonuc if x["url"] in tekrar and d == "ok")
     yeni_top = 0
@@ -183,7 +262,7 @@ def main():
             g.append(k)
             yeni.append({"t": t, **({"link": h} if h else {}), "ilk": bugun})
         del g[:-GORULEN_SINIR]
-        if ilk_kez or not yeni:  # ilk çekiş yalnız taban çizgisi
+        if ilk_kez or not yeni or x["url"] in kart:  # ilk çekiş yalnız taban çizgisi; kartlı sayfaları kartlar.py işler
             continue
         b = bekleyen["kaynaklar"].setdefault(x["id"], {"ad": x["ad"], "alan": x["alan"], "url": x["url"], "satirlar": []})
         b["satirlar"] = (b["satirlar"] + yeni)[-SATIR_SINIR:]
@@ -191,6 +270,12 @@ def main():
     bekleyen["guncel"] = bugun
     for ad, v in (("gorulen.json", gorulen), ("bekleyen.json", bekleyen), ("durum.json", durum)):
         (IZ / ad).write_text(json.dumps(v, ensure_ascii=False, indent=0 if ad != "gorulen.json" else None, sort_keys=True) + "\n", encoding="utf-8")
+    if kart:
+        try:
+            import kartlar
+            print(kartlar.isle(kart, bugun=bugun))
+        except Exception as e:  # noqa: BLE001  (kart işleme bozulursa günlük izleme yine kaydedilsin)
+            print(f"UYARI kartlar işlenemedi: {type(e).__name__} {str(e)[:200]}")
     say = {k: sum(1 for v in durum.values() if v["durum"] == k) for k in ("ok", "bos", "hata")}
     print(f"Tarayıcıyla kurtarılan: {tarayicili}")
     print(f"İzleme: {len(liste)} sayfa · ok {say['ok']} · boş {say['bos']} · hata {say['hata']} · yeni satır {yeni_top} · bekleyen kaynak {len(bekleyen['kaynaklar'])}")

@@ -378,48 +378,6 @@
    "kaynak": "resmi"
   },
   {
-   "kurum": "Kuveyt Türk",
-   "kampanya": "Kampüs'e gelenlere toplam 7.250 TL",
-   "tur": "yeni müşteri bonusu",
-   "fayda": "Sayfa artık toplam 13.500 TL'ye varan diyor: davet koduyla katılana 500 TL harcama iadesi + 500 TL Kampüs'e hoş geldin hediyesi + Kampüs Kart harcamalarına 1.500 TL'ye varan ödül + yılda 1 ücretsiz yurt dışı çıkış harcı + 10 kişi davete 10.000 TL",
-   "baslangic": "2025-06-23",
-   "bitis": "2026-12-31",
-   "kosul": "Kuveyt Türk Mobil'den müşteri olup Kampüs programına katıl (üniversite öğrencisi/genç şartı; sayfada yaş belirtilmemiş, eski sayfalarda 18–25). İlk 30.000 kişi; dijital cüzdan harcamaları hariç; başka kampanyayla birleşmez.",
-   "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://www.kuveytturk.com.tr/en/campaigns/campaign-individual/become-a-customer-campaign/a-total-of-try-13500-in-rewards-for-those-joining-kuveyt-turk-campus",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Albaraka",
-   "kampanya": "Yakınını Davet Et",
-   "tur": "arkadaşını getir",
-   "fayda": "Davetli başına 500 TL Worldpuan, en fazla 10 kişi = 5.000 TL; davetli de 500 TL Worldpuan alır",
-   "baslangic": "2024-04-14",
-   "bitis": "2026-12-31",
-   "kosul": "Albaraka Mobil > Profil ve Ayarlar > 'Yakınını Davet Et'ten kodu paylaş. Davet edenin kampanya süresince aktif World markalı KREDİ KARTI olmalı. Davetli 18+ ve Albaraka müşterisi olmamalı; görüntülü görüşmeyle müşteri olmalı, kodu müşteri olduktan sonra 10 gün içinde ve en geç 31.12.2026'ya kadar girmeli.",
-   "teyitsiz": false,
-   "uygunluk": "kredi-karti",
-   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/yakinini-davet-et-kampanyasi",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Dünya Katılım",
-   "kampanya": "Davet Et, Altın Kazan",
-   "tur": "arkadaşını getir",
-   "fayda": "Davetli başına 0,1 gr altın, en fazla 10 kişi = 1 gr altın (Mayıs 2026 forum hesabıyla 0,1 gr ≈ 650 TL; 1 gr ≈ 6.500 TL)",
-   "baslangic": null,
-   "bitis": null,
-   "kosul": "Davet edenin de Paraf Kart (kredi kartı) başvurusu olmalı. Davetli uzaktan (mobil) müşteri olurken kodu girmeli ve Paraf Kart başvurusu yapmalı; altın, davetlinin müşteriliği ve Paraf Kart'ı aktif olunca mobil şubedeki Altın Kese'ye yüklenir. Altın Kese 1 grama ulaşmadan kullanılamaz/transfer edilemez. Banka kartının yeterli olup olmadığı sayfada yazmıyor.",
-   "teyitsiz": false,
-   "uygunluk": "kredi-karti",
-   "link": "https://dunyakatilim.com.tr/kampanyalar/davetetkazan",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
    "kurum": "Vakıf Katılım",
    "kampanya": "Mobilden Vakıf Katılımlı olana Hepsiburada'dan (veya BİM'den) 500 TL hediye çeki",
    "tur": "yeni müşteri bonusu",

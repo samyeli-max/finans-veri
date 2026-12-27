@@ -25,6 +25,8 @@ for kid, v in sorted(b["kaynaklar"].items(), key=lambda x: (x[1]["alan"], x[1]["
     print(f"\n## [{v['alan']}] {v['ad']} — {v['url']}")
     for s in satirlar:
         print(f"- {s['t']}" + (f"  <{s['link']}>" if s.get("link") else ""))
+        for t in s.get("detay", []):  # resmi sayfanın metni (kartlar.py ekler): bu satır için ayrıca sayfa açmak gerekmez
+            print(f"    | {t}")
     f = fold(v["ad"])
     mev = [c["kampanya"][:70] for c in k if f and (f in fold(c["kurum"]) or f in c.get("ka", []))]
     if mev:

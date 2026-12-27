@@ -1092,6 +1092,20 @@
    "link": "https://www.getmidas.com/ayricaliklar/mevcut-kullanicilar-icin-baremli-odul-kampanyasi-27-11-2026-27-12-2026",
    "oneCikan": false,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "albaFX'te hisse komisyonu %0,05",
+   "tur": "komisyon indirimi",
+   "fayda": "%0,05 komisyon (onbinde 5)",
+   "baslangic": "2026-12-09",
+   "bitis": "2026-12-31",
+   "kosul": "albaFX uygulamasında yatırım hesabı açanlar; yurt içi bütün hisse işlemleri.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/albafxte-005-komisyon-donemi-basladi-2",
+   "oneCikan": false,
+   "kaynak": "resmi"
   }
  ]
 }

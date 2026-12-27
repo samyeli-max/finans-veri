@@ -2070,6 +2070,24 @@
     "carrefoursa",
     "a101"
    ]
+  },
+  {
+   "kurum": "TROY",
+   "kampanya": "Turkcell Pasaj'da TROY kartla 500 TL indirim",
+   "tur": "indirim",
+   "fayda": "5.000 TL ve üzeri alışverişe 500 TL indirim",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "TROY logolu banka ya da kredi kartı (sanal dahil); sepette \"Kampanya Kodu Ekle\" alanına TROY500. Kişi başı 1 kez, 5.000 kuponla sınırlı; dijital kod hariç.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar/troy-kart-ile-turkcell-pasajda-aninda-indirim",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "eticaret"
+   ]
   }
  ]
 }

@@ -16,6 +16,9 @@
     "url": "https://www.albaraka.com.tr/tr/kampanyalar",
     "diger_adlar": [
      "Albaraka Türk"
+    ],
+    "ek_url": [
+     "https://www.albaraka.com.tr/tr/world-dunyasi/kampanyalar"
     ]
    },
    {
@@ -1853,5 +1856,26 @@
  ],
  "tarayici": [
   "https://www.tkpay.com/tr/all-campaigns"
+ ],
+ "daha_fazla": [
+  {
+   "url": "https://dunyakatilim.com.tr/kampanyalar",
+   "yol": "/kampanyalar/"
+  },
+  {
+   "url": "https://www.kuveytturk.com.tr/kampanyalar",
+   "yol": "/kampanyalar/kendim-icin/"
+  },
+  {
+   "url": "https://www.albaraka.com.tr/tr/kampanyalar",
+   "yol": "/kampanyalar/detay/"
+  },
+  {
+   "url": "https://www.albaraka.com.tr/tr/world-dunyasi/kampanyalar",
+   "yol": "/world-dunyasi/detay/"
+  },
+  {
+   "url": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar"
+  }
  ]
 }

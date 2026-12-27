@@ -4,48 +4,6 @@
  "kampanyalar": [
   {
    "kurum": "Kuveyt Türk",
-   "kampanya": "Mobilden müşteri olana toplam 6.000 TL hediye",
-   "tur": "yeni müşteri bonusu",
-   "fayda": "Toplam 7.250 TL'ye kadar: 500 TL harcama iadesi + davet ettiğin 10 kişiye 5.000 TL + ilk 3 otomatik ödeme talimatına 500 TL; yurt dışı çıkış harcı iadesi (kredi kartıyla) dahil. Kredi kartı gerektirmeyen kısım 6.000 TL.",
-   "baslangic": "2024-02-01",
-   "bitis": "2026-12-31",
-   "kosul": "Mobil veya Self Nokta'dan ilk kez bireysel müşteri olmak; 30.000 kişi sınırı; diğer kampanyalarla birleşmez. Harç iadesi Kuveyt Türk kredi kartıyla ödemede. Resmi sayfa 03.12.2026'da kontrol edildi.",
-   "teyitsiz": false,
-   "uygunluk": "yeni-musteri",
-   "link": "https://www.kuveytturk.com.tr/en/campaigns/campaign-individual/become-a-customer-campaign/total-of-try-7250-gift-for-those-who-become-kuveyt-turk-customers-via-mobile",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Kuveyt Türk",
-   "kampanya": "Kuveyt Türk Campus'a katılana toplam 7.250 TL ödül",
-   "tur": "yeni müşteri bonusu",
-   "fayda": "Toplam 13.500 TL'ye kadar: davet koduyla katılana 500 TL harcama iadesi + 10 kişi davetine 10.000 TL + Campus Hoş Geldin 500 TL + Campus Card harcamalarına 1.500 TL'ye kadar; yılda 1 ücretsiz yurt dışı çıkış harcı",
-   "baslangic": "2025-06-23",
-   "bitis": "2026-12-31",
-   "kosul": "Mobilden müşteri olup Kuveyt Türk Campus'a kaydolan (öğrenci/genç) müşteriler; 30.000 kişi sınırı; e-cüzdan harcamaları hariç; diğer kampanyalarla birleşmez. Resmi sayfa 03.12.2026'da kontrol edildi.",
-   "teyitsiz": false,
-   "uygunluk": "yeni-musteri",
-   "link": "https://www.kuveytturk.com.tr/en/campaigns/campaign-individual/become-a-customer-campaign/a-total-of-try-13500-in-rewards-for-those-joining-kuveyt-turk-campus",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Kuveyt Türk",
-   "kampanya": "Yakınını Kuveyt Türk'e davet et, toplam 5.000 TL'ye kadar hediye",
-   "tur": "arkadaşını getir",
-   "fayda": "Davet ettiğin her yeni müşteri için 500 TL (en fazla 10 kişi, toplam 5.000 TL); davet edilene de ilk 500 TL+ alışverişine 500 TL iade",
-   "baslangic": "2025-06-15",
-   "bitis": "2026-12-31",
-   "kosul": "Davet eden mevcut Kuveyt Türk müşterisi; davetli kodla Kuveyt Türk Mobil veya Self Nokta'dan hesap açmalı ve Sağlam Nakit Kart (banka kartı) ile en az 1 harcama yapmalı. Dijital cüzdan/mail-order harcamaları sayılmaz. Kod: Mobil > Daha Fazla > Davet Et ve Kazan.",
-   "teyitsiz": false,
-   "uygunluk": "uygun",
-   "link": "https://www.kuveytturk.com.tr/en/campaigns/campaign-individual/become-a-customer-campaign/invite-your-loved-ones-to-kuveyt-turk-and-earn-gifts-up-to-try-5000-in-total",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Kuveyt Türk",
    "kampanya": "Miles&Smiles Kuveyt Türk kartıyla yurt dışı restoranda %15 indirim",
    "tur": "indirim",
    "fayda": "%15 indirim/iade; kart başına ayda en fazla 23 USD",
@@ -61,69 +19,6 @@
     "yeme",
     "seyahat"
    ]
-  },
-  {
-   "kurum": "Kuveyt Türk",
-   "kampanya": "Eğitim harcamalarında 5 taksit imkânı",
-   "tur": "diğer",
-   "fayda": "Eğitim harcamalarında 5 taksit (faizsiz olup olmadığı liste sayfasında belirtilmemiş)",
-   "baslangic": "2024-02-12",
-   "bitis": "2026-12-31",
-   "kosul": "Kuveyt Türk kartıyla (kart türü varsayım: kredi kartı); detay sayfası okunamadı.",
-   "teyitsiz": true,
-   "uygunluk": "kredi-karti",
-   "link": "https://www.kuveytturk.com.tr/en/campaigns/campaign-individual/card-campaign/5-installment-opportunity-for-your-education-expenses",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "egitim"
-   ]
-  },
-  {
-   "kurum": "Kuveyt Türk",
-   "kampanya": "Eğitim ve sağlık harcamalarında %0 faizle 5 taksit",
-   "tur": "faizsiz taksit",
-   "fayda": "Eğitim ve sağlık harcamalarında faizsiz 5 taksit (liste metnine göre)",
-   "baslangic": "2024-06-21",
-   "bitis": "2027-12-31",
-   "kosul": "Kuveyt Türk kartıyla (kart türü varsayım: kredi kartı); detay sayfası okunamadı.",
-   "teyitsiz": true,
-   "uygunluk": "kredi-karti",
-   "link": "https://www.kuveytturk.com.tr/en/campaigns/campaign-individual/card-campaign/5-installment-opportunity-for-your-education-and-health-expenses",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "egitim",
-    "saglik"
-   ]
-  },
-  {
-   "kurum": "Kuveyt Türk",
-   "kampanya": "Yeni üyelere İhtiyaç Kartı'nda %1,99 kâr payı oranlı finansman",
-   "tur": "diğer",
-   "fayda": "100.000 TL'ye kadar %1,99 oranlı finansman, 2 ay erteleme, 12 aya kadar taksit (kâr payı oranlı; faizsiz değil)",
-   "baslangic": "2025-10-22",
-   "bitis": "2026-12-31",
-   "kosul": "Sayfada 'yeni üyeler' ifadesi var; detay sayfası okunamadı, koşullar doğrulanmadı.",
-   "teyitsiz": true,
-   "uygunluk": "yeni-musteri",
-   "link": "https://www.kuveytturk.com.tr/en/campaigns/campaign-individual/financing-campaign/special-199-rate-opportunity-on-ihtiyac-card-for-new-members",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Albaraka",
-   "kampanya": "Yakınını Davet Et: davet eden ve edilene 500'er TL Worldpuan",
-   "tur": "arkadaşını getir",
-   "fayda": "Her başarılı davet için ikisine de 500 TL Worldpuan; toplam en fazla 5.000 TL (10 davet)",
-   "baslangic": "2024-04-14",
-   "bitis": "2026-12-31",
-   "kosul": "Davet edilen: daha önce Albaraka müşterisi olmamış, 18 yaş üstü, Albaraka Mobil'de görüntülü görüşmeyle müşteri olmalı (diğer kanallar ödül dışı). Davet eden: World özellikli aktif KREDİ kartı. Kod müşteri olunca 10 gün içinde girilir; min. harcama yok.",
-   "teyitsiz": false,
-   "uygunluk": "uygun",
-   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/yakinini-davet-et-kampanyasi",
-   "oneCikan": false,
-   "kaynak": "resmi"
   },
   {
    "kurum": "Albaraka",
@@ -155,68 +50,6 @@
    "etiketler": [
     "seyahat"
    ]
-  },
-  {
-   "kurum": "Albaraka",
-   "kampanya": "HGS talimatı verene 500 TL Worldpuan",
-   "tur": "puan",
-   "fayda": "HGS talimatı verene 500 TL Worldpuan (başlıktan)",
-   "baslangic": null,
-   "bitis": "2026-12-31",
-   "kosul": "(teyitsiz) Resmi liste sayfasında 'son gün 31 Aralık' yazıyor, yıl belirtilmemiş (2026 varsayıldı); detay sayfası okunamadı; World kredi kartı gerekebilir.",
-   "teyitsiz": true,
-   "uygunluk": "kontrol",
-   "link": "https://www.albaraka.com.tr/en/campaigns/detail/earn-500-tl-worldpoints-with-your-hgs-instruction",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "ulasim"
-   ]
-  },
-  {
-   "kurum": "Albaraka",
-   "kampanya": "Albaraka müşterilerine özel ücretsiz İSPARK kampanyası",
-   "tur": "ücretsiz hizmet",
-   "fayda": "İSPARK otopark ödemelerinde ücretsiz/avantajlı kullanım (ayrıntı okunamadı)",
-   "baslangic": null,
-   "bitis": "2026-12-31",
-   "kosul": "(teyitsiz) Resmi liste sayfasında 'son gün 31 Aralık' yazıyor, yıl belirtilmemiş (2026 varsayıldı); detay sayfası okunamadı.",
-   "teyitsiz": true,
-   "uygunluk": "kontrol",
-   "link": "https://www.albaraka.com.tr/en/campaigns/detail/special-free-ispark-campaign-for-albaraka-customers",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "ulasim"
-   ]
-  },
-  {
-   "kurum": "Albaraka",
-   "kampanya": "Albaraka Türk Yeni Müşteri Hediye Kampanyası",
-   "tur": "yeni müşteri bonusu",
-   "fayda": "Yeni müşteriye hediye (tutar ve şartlar okunamadı)",
-   "baslangic": null,
-   "bitis": null,
-   "kosul": "(teyitsiz) Resmi kampanya sayfası arama sonucunda göründü ancak okunamadı (sayfa hatası); tarih ve koşullar doğrulanmadı.",
-   "teyitsiz": true,
-   "uygunluk": "yeni-musteri",
-   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/albaraka-turk-yeni-musteri-hediye-kampanyasi",
-   "oneCikan": false,
-   "kaynak": "resmi"
-  },
-  {
-   "kurum": "Albaraka",
-   "kampanya": "QR kodlu ödemelerde 300 TL'ye varan Worldpuan",
-   "tur": "puan",
-   "fayda": "300 TL'ye varan Worldpuan (başlıktan)",
-   "baslangic": null,
-   "bitis": null,
-   "kosul": "(teyitsiz) Önceki taramadan taşındı; 26.11.2026'da yeniden doğrulanamadı. Worldpuan genelde Albaraka kredi kartıyla kazanılır; banka kartıyla geçerli mi, tarih ve şartlar belirsiz.",
-   "teyitsiz": true,
-   "uygunluk": "kontrol",
-   "link": "https://www.albaraka.com.tr/en/campaigns/detail/earn-up-to-300-tl-in-world-points-on-your-qr-code-payments",
-   "oneCikan": false,
-   "kaynak": "resmi"
   },
   {
    "kurum": "Türkiye Finans",
@@ -425,59 +258,6 @@
    "link": "https://dunyakatilim.com.tr/kampanyalar/altina-altin",
    "oneCikan": false,
    "kaynak": "resmi"
-  },
-  {
-   "kurum": "Dünya Katılım",
-   "kampanya": "Peşin okul ödemelerine ücretsiz 6 taksit (Paraf)",
-   "tur": "faizsiz taksit",
-   "fayda": "10.000–2.500.000 TL peşin okul ödemesinde ücretsiz 6 taksit",
-   "baslangic": null,
-   "bitis": "2026-11-30",
-   "kosul": "Paraf POS, TROY logolu KREDİ kartı; OKUL1 yazıp 6066'ya SMS (bankaya kayıtlı numara); yalnız peşin okul ödemesi (kırtasiye/servis/yemek hariç); banka kartları ve ticari kartlar hariç.",
-   "teyitsiz": false,
-   "uygunluk": "kredi-karti",
-   "link": "https://dunyakatilim.com.tr/kampanyalar/okul-odemesi",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "egitim"
-   ]
-  },
-  {
-   "kurum": "Dünya Katılım",
-   "kampanya": "PttAVM'de peşin fiyatına 6 taksit",
-   "tur": "faizsiz taksit",
-   "fayda": "5.000 TL ve üzeri seçili ürünlerde peşin fiyatına 6 aya kadar taksit",
-   "baslangic": null,
-   "bitis": "2026-11-30",
-   "kosul": "Dünya Katılım Paraf kart (kredi kartı olarak anlaşılıyor); ödeme ekranında taksit seçilmeli; ParafPara ve iade işlemleri hariç; bazı kategoriler hariç.",
-   "teyitsiz": false,
-   "uygunluk": "kredi-karti",
-   "link": "https://dunyakatilim.com.tr/kampanyalar/pttavm",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "eticaret",
-    "pttavm"
-   ]
-  },
-  {
-   "kurum": "Dünya Katılım",
-   "kampanya": "Vatan Bilgisayar'da peşin fiyatına 6 aya varan taksit",
-   "tur": "faizsiz taksit",
-   "fayda": "Vade farksız 2/3/4/6 taksit (ürün grubuna göre yasal sınırla değişir)",
-   "baslangic": null,
-   "bitis": "2026-11-30",
-   "kosul": "Dünya Katılım Paraf kart (kredi kartı olarak anlaşılıyor); vatanbilgisayar.com ve mağazalar, Paraf POS; ParafPara ve iade işlemleri hariç.",
-   "teyitsiz": false,
-   "uygunluk": "kredi-karti",
-   "link": "https://dunyakatilim.com.tr/kampanyalar/vatan",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "elektronik",
-    "vatan"
-   ]
   },
   {
    "kurum": "Emlak Katılım",
@@ -3397,24 +3177,6 @@
    "kaynak": "derleme"
   },
   {
-   "kurum": "Kuveyt Türk",
-   "kampanya": "Monster Notebook'ta 10.000 TL'ye varan indirim ve vade farksız 12 taksit (TROY kredi kartı)",
-   "tur": "indirim",
-   "fayda": "10.000 TL'ye varan indirim + 12 aya varan vade farksız taksit",
-   "baslangic": "2026-12-18",
-   "bitis": "2026-12-31",
-   "kosul": "Kuveyt Türk Bireysel TROY kredi kartı ile Monster Notebook alışverişi.",
-   "teyitsiz": false,
-   "uygunluk": "kredi-karti",
-   "link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/monster-notebookta-10000-tlye-varan-indirim-ve-12-taksit-firsati",
-   "oneCikan": false,
-   "kaynak": "resmi",
-   "etiketler": [
-    "elektronik",
-    "monster"
-   ]
-  },
-  {
    "kurum": "İş Bankası",
    "kampanya": "FLO'da 2.500 TL+ alışverişe 300 TL MaxiPuan (Bankamatik dahil, Aralık)",
    "tur": "puan",
@@ -3567,6 +3329,1236 @@
     "yeme",
     "elektronik"
    ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Seçili e-ticaret sitelerinde 2.000 TL'ye varan ParafPara",
+   "tur": "puan",
+   "fayda": "her 3.500 TL'ye 250 TL, toplam 2.000 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce E2000 yazıp 6066'ya SMS at (ücretsiz). Amazon, Çiçeksepeti, Hepsiburada, idefix, n11, Pazarama, PttAVM, Trendyol. Market, altın, hat ve bilet kategorileri ile cüzdanla ödeme hariç.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/e-ticarette-2000-parafpara",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "amazon",
+    "ciceksepeti",
+    "hepsiburada",
+    "idefix",
+    "n11",
+    "pazarama",
+    "pttavm",
+    "trendyol"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Taksitli e-ticaret alışverişine 8.000 TL'ye varan ParafPara",
+   "tur": "puan",
+   "fayda": "8.000 TL'ye varan ParafPara (15.000 TL ve üzeri ilk taksitli alışverişe 1.000 TL)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce ET8000 yazıp 6066'ya SMS at (ücretsiz). İlk taksitli alışveriş 15.000-29.999 TL ise 1.000, 30.000-89.999 TL ise 1.500, 90.000 TL ve üzeri ise 8.000 TL. Amazon, Çiçeksepeti, Hepsiburada, idefix, n11, Pazarama, PttAVM, Trendyol. Market, altın, hat, bilet hariç. 2.000 TL'lik kampanyayla birlikte kullanılabilir.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/e-ticarette-8000-parafpara",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Market harcamasına 2.000 TL'ye varan ParafPara",
+   "tur": "puan",
+   "fayda": "her 2.500 TL'ye 150 TL, toplam 1.500 TL; mobil/QR ile 2.000 TL'ye varan ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce GIDA1 yazıp 6066'ya SMS at (ücretsiz). Market, bakkal, kasap, manav, şarküteri (mağaza ve online). Dünya Katılım Mobil'de karekodla ödersen her işleme ek 50 TL.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/market",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Toplam 30.000 TL market harcamasına 1.000 TL ParafPara",
+   "tur": "puan",
+   "fayda": "1.000 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce MARKET1 yazıp 6066'ya SMS at (ücretsiz). Kampanya döneminde toplam 30.000 TL ve üzeri market, bakkal, kasap, manav, şarküteri harcaması.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/gida",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Giyim, optik ve saat alışverişine 3.000 TL'ye varan ParafPara",
+   "tur": "puan",
+   "fayda": "her 3.000 TL'ye 200 TL, toplam 2.000 TL; mobil/QR ile 3.000 TL'ye varan ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce GİYİM yazıp 6066'ya SMS at (ücretsiz). Karekodla ödersen her işleme ek 100 TL. Pazar yeri siteleri ve kozmetik hariç.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/giyim-optik-ve-saat",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Toplam 30.000 TL giyim ve kozmetiğe 2.500 TL ParafPara",
+   "tur": "puan",
+   "fayda": "2.500 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce KAZAN1 yazıp 6066'ya SMS at (ücretsiz). Kampanya döneminde toplam 30.000 TL ve üzeri giyim, kozmetik, optik ve saat harcaması. Pazar yeri siteleri hariç.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/giyim-kozmetik",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "kozmetik"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Beyaz eşya, elektronik ve bilgisayara 5.000 TL'ye varan ParafPara",
+   "tur": "puan",
+   "fayda": "15.000 TL ve üzeri ilk alışverişe 1.500 TL, 100.000 TL ve üzerine 5.000 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce BEYAZ yazıp 6066'ya SMS at (ücretsiz). 15.000-39.999 TL'ye 1.500, 40.000-99.999 TL'ye 2.500, 100.000 TL ve üzerine 5.000 TL; ilk alışverişe, 1 kez. Pazar yeri siteleri hariç.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/beyaz-esya-ve-elektronik",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Monster Notebook'ta 10.000 TL ParafPara",
+   "tur": "puan",
+   "fayda": "50.000 TL ve üzeri ilk alışverişe 10.000 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce MONSTER1 yazıp 6066'ya SMS at (ücretsiz). Monster mağazaları ve sitesi. Paraf POS'unda (mağazada kasada, sitede Paraf ödeme ekranında) geçerli, kişi başı 1 kez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/monster-parafpara",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "monster"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Kozmetik, güzellik salonu ve kuaföre 1.250 TL'ye varan ParafPara",
+   "tur": "puan",
+   "fayda": "her 2.500 TL'ye 200 TL, toplam 1.000 TL; mobil/QR ile 1.250 TL'ye varan ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce KOZMETİK yazıp 6066'ya SMS at (ücretsiz). Karekodla ödersen her işleme ek 50 TL. Pazar yeri siteleri hariç.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/kozmetik-guzellik-salonu-ve-kuafor",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "kozmetik"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Kitap, kırtasiye ve oyuncağa 1.500 TL'ye varan ParafPara",
+   "tur": "puan",
+   "fayda": "her 1.500 TL'ye 100 TL, toplam 1.000 TL; mobil/QR ile 1.500 TL'ye varan ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce KİTAP yazıp 6066'ya SMS at (ücretsiz). Karekodla ödersen her işleme ek 50 TL.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/kirtasiye",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "kitap",
+    "kirtasiye"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Restoran ve kafede TROY Paraf kartla 400 TL indirim",
+   "tur": "indirim",
+   "fayda": "her 1.500 TL'ye 100 TL, toplam 400 TL indirim",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "TROY logolu Dünya Katılım Paraf kredi kartıyla, yurt içi bütün restoran, yemek ve kafelerde (her bankanın POS'u olur). Harcamadan önce TROY10 yazıp 6066'ya SMS at (ücretsiz).",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/paraf-400",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Dürümle'de 150 TL indirim",
+   "tur": "indirim",
+   "fayda": "750 TL ve üzeri ilk işleme 150 TL indirim",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce DÜRÜMLE yazıp 6066'ya SMS at (ücretsiz). Anlaşmalı restoranlarda, Paraf POS'undan; sanal kart ve eve sipariş hariç. Ayda 1 kez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/durumle",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "durumle"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Veteriner ve pet shop'a 600 TL ParafPara",
+   "tur": "puan",
+   "fayda": "her 1.000 TL'ye 150 TL, toplam 600 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce PETSHOP yazıp 6066'ya SMS at (ücretsiz).",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/veteriner-ve-pet-shop",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Mobilya, dekorasyon ve yapı marketine 1.500 TL'ye varan ParafPara",
+   "tur": "puan",
+   "fayda": "15.000 TL ve üzeri ilk harcamaya 1.000 TL, 30.000 TL ve üzerine 1.500 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce MOBİLYA yazıp 6066'ya SMS at (ücretsiz). 75.000 TL ve üzeri için ayrı kampanya var (MOBİLYA2).",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/mobilya-dekorasyon-ve-yapi-marketi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "mobilya"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "75.000 TL üstü mobilya ve yapı marketine 7.000 TL'ye varan ParafPara",
+   "tur": "puan",
+   "fayda": "75.000 TL ve üzeri ilk harcamaya 4.000 TL, 200.000 TL ve üzerine 7.000 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce MOBİLYA2 yazıp 6066'ya SMS at (ücretsiz).",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/mobilya-dekorasyon-ve-yapi-marketi-2",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "mobilya"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Seyahat ve konaklamaya 3.500 TL'ye varan ParafPara",
+   "tur": "puan",
+   "fayda": "toplam 25.000 TL'ye 750 TL, 75.000 TL'ye 1.750 TL, 150.000 TL'ye 3.500 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce SEYAHAT1 yazıp 6066'ya SMS at (ücretsiz). Yurt içi seyahat ve konaklama harcamaları toplanır.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/seyahat-konaklama",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "konaklama"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Touristica'da tatile 8.500 TL'ye varan ParafPara",
+   "tur": "puan",
+   "fayda": "35.000 TL ve üzeri ilk tatil alışverişine 2.500 TL, 120.000 TL ve üzerine 8.500 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce TOU yazıp 6066'ya SMS at (ücretsiz). 35.000-49.999: 2.500; 50.000-99.999: 5.000; 100.000-119.999: 7.000; 120.000 ve üzeri: 8.500 TL. Seçili otellerde tek çekimde %8 indirim, 9 taksit.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/touristica",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "konaklama"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Lastik, yedek parça ve araç bakımına 1.500 TL'ye varan ParafPara",
+   "tur": "puan",
+   "fayda": "10.000 TL ve üzeri harcamaya 500 TL, 30.000 TL ve üzerine 1.000 TL, 60.000 TL ve üzerine 1.500 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce ARAÇ yazıp 6066'ya SMS at (ücretsiz). Tek seferde, 1 kez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/otomotiv-lastik-yedek-parca-ve-arac-bakim",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "SO CHIC'te ilk alışverişe 500 TL indirim",
+   "tur": "indirim",
+   "fayda": "3.000 TL ve üzeri ilk alışverişe 500 TL indirim",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce SOCHIC yazıp 6066'ya SMS at (ücretsiz). Mağaza ve sochic.com. İndirim ekstreye yansır. Paraf POS'unda (mağazada kasada, sitede Paraf ödeme ekranında) geçerli, kişi başı 1 kez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/sochic",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Schafer'da 1.000 TL'ye varan ParafPara",
+   "tur": "puan",
+   "fayda": "5.000 TL ve üzeri ilk alışverişe 500 TL, 10.000 TL ve üzerine 1.000 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce SCHAFER1 yazıp 6066'ya SMS at (ücretsiz). Schafer mağazaları. Paraf POS'unda (mağazada kasada, sitede Paraf ödeme ekranında) geçerli, kişi başı 1 kez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/schafer-1000",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Fakir'de 3.000 TL'ye varan ParafPara",
+   "tur": "puan",
+   "fayda": "10.000 TL ve üzeri ilk alışverişe 1.500 TL, 20.000 TL ve üzerine 3.000 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce FAKİR yazıp 6066'ya SMS at (ücretsiz). Mağaza ve fakir.com.tr. Paraf POS'unda (mağazada kasada, sitede Paraf ödeme ekranında) geçerli, kişi başı 1 kez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/fakir",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Madame Coco'da 400 TL ParafPara",
+   "tur": "puan",
+   "fayda": "3.500 TL ve üzeri ilk alışverişe 400 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce MADAME yazıp 6066'ya SMS at (ücretsiz). Mağaza ve madamecoco.com. Paraf POS'unda (mağazada kasada, sitede Paraf ödeme ekranında) geçerli, kişi başı 1 kez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/madame-coco",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Gratis'te 250 TL ParafPara",
+   "tur": "puan",
+   "fayda": "2.500 TL ve üzeri ilk alışverişe 250 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce GRATIS yazıp 6066'ya SMS at (ücretsiz). Mağaza, site ve uygulama. Paraf POS'unda (mağazada kasada, sitede Paraf ödeme ekranında) geçerli, kişi başı 1 kez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/gratis-parafpara",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "kozmetik",
+    "gratis"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Atasun Optik'te güneş gözlüğüne 500 TL ParafPara",
+   "tur": "puan",
+   "fayda": "7.500 TL ve üzeri ilk güneş gözlüğü alışverişine 500 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce ATASUN yazıp 6066'ya SMS at (ücretsiz). Paraf POS'unda (mağazada kasada, sitede Paraf ödeme ekranında) geçerli, kişi başı 1 kez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/atasun",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Barbour mağazalarında 3.000 TL ParafPara",
+   "tur": "puan",
+   "fayda": "25.000 TL ve üzeri ilk alışverişe 3.000 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce BARBOUR yazıp 6066'ya SMS at (ücretsiz). Yalnız mağazalar, site hariç. Paraf POS'unda (mağazada kasada, sitede Paraf ödeme ekranında) geçerli, kişi başı 1 kez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/barbour",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Damat Tween'de 2.000 TL ParafPara",
+   "tur": "puan",
+   "fayda": "30.000 TL ve üzeri ilk alışverişe 2.000 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce DAMAT1 yazıp 6066'ya SMS at (ücretsiz). Paraf POS'unda (mağazada kasada, sitede Paraf ödeme ekranında) geçerli, kişi başı 1 kez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/damat-tween-parafpara",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "D'S Damat'ta 1.000 TL ParafPara",
+   "tur": "puan",
+   "fayda": "20.000 TL ve üzeri ilk alışverişe 1.000 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce DS1 yazıp 6066'ya SMS at (ücretsiz). Paraf POS'unda (mağazada kasada, sitede Paraf ödeme ekranında) geçerli, kişi başı 1 kez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/dsdamat-parafpara",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "ADV mağazalarında 1.000 TL ParafPara",
+   "tur": "puan",
+   "fayda": "10.000 TL ve üzeri ilk alışverişe 1.000 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce ADV yazıp 6066'ya SMS at (ücretsiz). Paraf POS'unda (mağazada kasada, sitede Paraf ödeme ekranında) geçerli, kişi başı 1 kez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/adv-paraf",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Gusto'da 1.000 TL ParafPara",
+   "tur": "puan",
+   "fayda": "7.500 TL ve üzeri ilk alışverişe 1.000 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce GUSTO yazıp 6066'ya SMS at (ücretsiz). Paraf POS'unda (mağazada kasada, sitede Paraf ödeme ekranında) geçerli, kişi başı 1 kez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/gusto",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Metatechtr'de 6.000 TL'ye varan ParafPara ve 6 taksit",
+   "tur": "puan",
+   "fayda": "25.000 TL ve üzeri ilk alışverişe 1.500 TL, 45.000 TL ve üzerine 3.000 TL, 100.000 TL ve üzerine 6.000 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce META yazıp 6066'ya SMS at (ücretsiz). store.metatechtr.com. Paraf POS'unda (mağazada kasada, sitede Paraf ödeme ekranında) geçerli, kişi başı 1 kez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/metatechtr",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Vaillant'ta 3.000 TL ParafPara ve 9 taksit",
+   "tur": "puan",
+   "fayda": "30.000 TL ve üzeri ilk alışverişe 3.000 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce VLNT yazıp 6066'ya SMS at (ücretsiz). Yalnız Vaillant'ın kendi POS'u; bayi POS'u hariç.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/vaillant",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "DemirDöküm'de 3.000 TL ParafPara ve 9 taksit",
+   "tur": "puan",
+   "fayda": "30.000 TL ve üzeri ilk alışverişe 3.000 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce DD yazıp 6066'ya SMS at (ücretsiz). Yalnız DemirDöküm'ün kendi sanal POS'u; bayi POS'u hariç.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/demirdokum",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Viessmann'da 5.000 TL'ye varan ParafPara ve 12 taksit",
+   "tur": "puan",
+   "fayda": "30.000 TL ve üzeri ilk alışverişe 3.000 TL, 50.000 TL ve üzerine 5.000 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce VIESSMANN1 yazıp 6066'ya SMS at (ücretsiz). Viessmann bayileri, Paraf POS'u.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/viessmann",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Copa ısı bayilerinde 1.500 TL ParafPara ve 12 taksit",
+   "tur": "puan",
+   "fayda": "30.000 TL ve üzeri ilk alışverişe 1.500 TL ParafPara",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce COPA1 yazıp 6066'ya SMS at (ücretsiz). Paraf üyesi Copa bayileri.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/copa",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "İder Mobilya'da %15 indirim ve 7 taksit",
+   "tur": "indirim",
+   "fayda": "%15 indirim (6 ya da 7 taksitte)",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. İder Mobilya mağazaları, Paraf POS'u; franchise mağazalarda oran değişebilir. Taksiti satış görevlisine söyle.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/ider",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "mobilya"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Ahlatcı Store'da 3 taksitli bileziğe 5.000 TL'ye varan indirim",
+   "tur": "indirim",
+   "fayda": "%2,5 ekstre indirimi, en fazla 5.000 TL",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım bireysel Paraf kredi kartıyla 3 taksitli bilezik alışverişi. 25.000-200.000 TL arasında %2,5; üstünde en fazla 5.000 TL.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/ahlatci-store",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Sağlık harcamasına vade farksız 4 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "2.000-1.000.000 TL arası peşin harcama 4 taksite bölünür",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce SAĞLIK yazıp 6066'ya SMS at (ücretsiz). Hastane, eczane, diş, işitme cihazı, veteriner. Tek çekim öde, dönem içine girince kendisi bölünür; her bankanın POS'u olur.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/paraf-saglik",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "saglik"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Peşin okul ödemelerine ücretsiz 6 taksit (Paraf)",
+   "tur": "faizsiz taksit",
+   "fayda": "10.000-2.500.000 TL arası okul ödemesi 6 taksite bölünür",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "TROY logolu Dünya Katılım Paraf kredi kartıyla, Paraf POS'undan peşin okul ödemesi. Harcamadan önce OKUL yazıp 6066'ya SMS at (ücretsiz).",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/okul-odemesi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "egitim"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Taksitli okul ödemesine +5 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "2-7 taksitli okul ödemesine +5 taksit",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Harcamadan önce EĞİTİM yazıp 6066'ya SMS at (ücretsiz). Paraf POS'undan, 1.000 TL ve üzeri okul ödemesi; kırtasiye, servis, yemekhane hariç.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/egitim",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "egitim"
+   ]
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Vergi ödemesine vade farksız 4 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "2.000-1.000.000 TL arası peşin ödeme 4 taksite bölünür",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "TROY logolu Dünya Katılım Paraf bireysel kredi kartıyla. Harcamadan önce VERGİ yazıp 6066'ya SMS at (ücretsiz). gib.gov.tr'den ödenen vergi ve harçlar dahil; yapılandırma ve öğrenim kredisi borcu hariç.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/vergi-ve-sigorta",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Enerya doğalgaz faturasına vade farksız 3 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "mesken doğalgaz faturası 3 taksite bölünür",
+   "baslangic": "2026-10-15",
+   "bitis": "2027-03-31",
+   "kosul": "Dünya Katılım Paraf kredi kartıyla. Yalnız Enerya aboneleri; Enerya sitesinden ödeme. Önce FATURA3 yazıp 6066'ya SMS at, bir kez katılmak yeter.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/dogalgaz",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "fatura",
+    "dogalgaz",
+    "enerya"
+   ],
+   "eklenme": "2026-11-16"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "kampanya": "Altın Kazandıran Alışveriş",
+   "tur": "puan",
+   "fayda": "banka kartıyla her 7.500 TL'ye, kredi kartıyla her 12.500 TL'ye 0,01 gr altın",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "DKart Debit, DKart kredi kartı ve Paraf kredi kartları. Harcamalar toplanır; altın Altın Kesem'de birikir, 1 gram olunca fiziki altın olarak ücretsiz gönderilir. Yılda en fazla 5 gram.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://dunyakatilim.com.tr/kampanyalar/altin-kesemTicari",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "tum-harcamalar"
+   ],
+   "eklenme": "2026-11-16"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "kampanya": "E-ticaret harcamasına 2.000 TL'ye varan Altın Puan (Sağlam Kart Troy)",
+   "tur": "puan",
+   "fayda": "5.000 TL ve üzerine 250 TL, 15.000 TL ve üzerine 750 TL, 25.000 TL ve üzerine 1.000 TL Altın Puan (toplam en fazla 2.000 TL)",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Bireysel Sağlam Kart Troy (sanal ve ek kart dahil). Önce Kuveyt Türk Mobil'den kampanyaya katıl; en çok 3 işlemden kazanılır.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/e-ticaret-harcamalariniza-2000-tlye-varan-altin-puan",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret"
+   ]
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "kampanya": "Vatan'da 10.000 TL'ye varan indirim (Troy kredi kartı)",
+   "tur": "indirim",
+   "fayda": "10.000 TL'ye varan indirim",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Kuveyt Türk Troy kredi kartları (Sağlam Kart Troy dahil). Tutar kademeleri kampanya sayfasında.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/vatanda-10000-tlye-varan-indirim-firsati",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "vatan"
+   ]
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "kampanya": "Monster Notebook'ta 10.000 TL'ye varan indirim ve vade farksız 12 taksit (TROY kredi kartı)",
+   "tur": "indirim",
+   "fayda": "90.000 TL ve üzeri alışverişe 5.000 TL, 120.000 TL ve üzerine 10.000 TL indirim",
+   "baslangic": "2026-12-18",
+   "bitis": "2026-12-31",
+   "kosul": "Bireysel Troy kredi kartıyla ilk alışverişe, 1 kez; indirim ekstreye yansır. Bütün bireysel kredi kartlarına vade farksız taksit: 90.000 TL'ye kadar 6, 120.000 TL'ye kadar 9, üstüne 12.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/monster-notebookta-10000-tlye-varan-indirim-ve-12-taksit-firsati",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "monster"
+   ]
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "kampanya": "Yeni Sağlam Kart Troy alana vade farksız 5 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "50.000 TL'ye kadar 1 harcama 2-5 taksite bölünür",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Aralık 2026'da Sağlam Kart Troy'a başvuranlar (Visa/Mastercard Sağlam Kart'ı olan da ayrıca başvurabilir). 31 Ocak 2027'ye kadar 1.000-50.000 TL arası 1 işlem sektör sınırı olmadan; mobilde Kart işlemleri > \"Ücretsiz Taksitlendir\".",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/yeni-saglam-kart-troylulara-ozel-vade-farksiz-5-aya-varan-taksit-imkani",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "eklenme": "2026-11-16"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "kampanya": "İGDAŞ doğalgaz faturasına 3 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "100-7.500 TL arası fatura 3 taksite bölünür",
+   "baslangic": "2025-10-16",
+   "bitis": "2027-05-31",
+   "kosul": "Kuveyt Türk bireysel kredi kartı; Kuveyt Türk mobil/internet, İGDAŞ sitesi ve vezneleri. Ödemeden önce ONAY IGDAS yazıp 2848'e SMS at; bir kez katılmak yeter.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/dogalgazin-en-guzeli-3-taksitle-odeneni",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "fatura",
+    "dogalgaz",
+    "igdas"
+   ]
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "kampanya": "Eğitim ve sağlık harcamasına vade farksız 5 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "ayda 2 harcama 5 taksite bölünür",
+   "baslangic": "2024-06-21",
+   "bitis": "2027-12-31",
+   "kosul": "Sağlam Kart ile eğitim ve sağlıkta 1.000 TL ve üzeri, ayda toplam 2 işlem. İşlemden sonra Kuveyt Türk Mobil'den vade farksız taksitlendir.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/egitim-ve-saglik-harcamalarinizda-5-taksit-firsati",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "egitim",
+    "saglik"
+   ]
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "kampanya": "Halalbooking'e ilk kayıtta 1.000 TL indirim",
+   "tur": "indirim",
+   "fayda": "1.000 TL indirim (10.000 TL ve üzeri rezervasyon)",
+   "baslangic": "2025-07-30",
+   "bitis": "2026-12-31",
+   "kosul": "Sağlam Kart sahibi, Halalbooking'e ilk kez kampanya sayfasındaki bağlantıdan kaydolmalı. Kart türüne göre 1 yıl Gold/Platin/Diamond üyelik ve seçili otellerde %20'ye varan indirim; 9 taksite kadar.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/saglam-kart-sahipleri-halalbookingde-de-avantajli",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "konaklama"
+   ]
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "kampanya": "Fatura talimatlarına toplam 500 TL hediye",
+   "tur": "cashback",
+   "fayda": "ilk talimata 100 TL, ikinciye 150 TL, üçüncüye 250 TL hediye",
+   "baslangic": "2025-06-16",
+   "bitis": "2026-12-31",
+   "kosul": "16 Haziran 2025'ten sonra mobilden ya da XTM'den müşteri olanlar; talimat otomatik ödenmeli. 20.000 kişiyle sınırlı.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/musteri-ol-kampanyalari/fatura-talimatlariniza-toplam-500-tl-hediye",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "fatura"
+   ]
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "kampanya": "Espressolab online mağazada %15",
+   "tur": "indirim",
+   "fayda": "%15 indirim",
+   "baslangic": "2026-09-30",
+   "bitis": "2026-12-31",
+   "kosul": "Kuveyt Türk kredi, banka ya da ön ödemeli kartıyla Espressolab online mağazası; ödeme adımında ONKTKB15 kodu. Mağaza, içecek ve tatlı hariç.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/kuveyt-turk-kartlari-ile-espressolab-online-magazada-15-indirim",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "espressolab"
+   ],
+   "eklenme": "2026-11-16"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "kampanya": "Yurt dışında PocketSIM internetinde 1 GB hediye ve %35 indirim",
+   "tur": "indirim",
+   "fayda": "1 GB hediye internet, sonraki alımlarda %35 indirim",
+   "baslangic": "2026-02-02",
+   "bitis": "2026-12-31",
+   "kosul": "KT POCKETSIM26 yazıp 2848'e SMS at, gelen kodu PocketSIM ödeme ekranına gir (1 hafta geçerli). Sonraki alımlarda KTPRIME35 kodu %35 indirim.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/seyahat-kampanyalari/kuveyt-turk-ile-yurt-disi-seyahatlerinde-ayricaliklar-sizinle",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat"
+   ]
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "kampanya": "Kampüs'e gelenlere toplam 7.250 TL",
+   "tur": "yeni müşteri bonusu",
+   "fayda": "toplam 7.250 TL'ye varan hediye",
+   "baslangic": "2025-06-23",
+   "bitis": "2026-12-31",
+   "kosul": "Öğrenci/genç (Kampüs) müşteriler: davet koduyla mobilden müşteri olana 500 TL + 10 davete 5.000 TL + Kampüs Hoş Geldin 500 TL + Kampüs Kart harcamalarına 1.250 TL. 30.000 kişiyle sınırlı.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/musteri-ol-kampanyalari/kuveyt-turk-kampuse-gelenlere-toplamda-7250-tl-hediye",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "eklenme": "2026-11-16"
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Otomatik fatura talimatına 2.000 TL Worldpuan",
+   "tur": "puan",
+   "fayda": "her yeni talimata 500 TL, toplam 2.000 TL Worldpuan",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Önce Albaraka Mobil > Kampanyalar'dan \"Hemen Katıl\". Talimatta ödeme tipi kredi kartı olmalı ve 31 Ocak 2027'ye kadar en az 1 fatura otomatik ödenmeli. Daha önce talimatlı fatura sayılmaz; 3 ödeme dolmadan iptal edilirse puan geri alınır. Puanlar 1-5 Şubat 2027'de.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/otomatik-fatura-odeme-talimatlariniza-toplamda-2000-tl-worldpuan-16",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "fatura"
+   ],
+   "eklenme": "2026-11-16"
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "İGDAŞ faturasına 3 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "1.000-25.000 TL arası fatura 3 taksite bölünür",
+   "baslangic": "2026-10-01",
+   "bitis": "2027-05-31",
+   "kosul": "Albaraka kredi kartı; Albaraka mobil/internet, İGDAŞ sitesi, vezneleri ve POS'u. Önce KATIL IGDAS yazıp 4460'a SMS at ya da Albaraka Mobil > Kampanyalar'dan katıl; bir kez katılmak yeter.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/albaraka-kredi-kartinizla-igdas-faturalarinizda-3-taksit-firsati-5",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "fatura",
+    "dogalgaz",
+    "igdas"
+   ]
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Otopark ve valeye %50 iade",
+   "tur": "cashback",
+   "fayda": "%50 iade, en fazla 300 TL",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Albaraka TROY kredi kartı; harcamadan önce Albaraka Mobil > Kampanyalar'dan katıl. İade 5 iş günü içinde.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/otopark-ve-vale-harcamalariniza-50-iade-albarakada-12",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "otopark"
+   ]
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "HGS talimatı verene 500 TL Worldpuan",
+   "tur": "puan",
+   "fayda": "500 TL Worldpuan",
+   "baslangic": "2026-10-01",
+   "bitis": "2026-12-31",
+   "kosul": "TROY kredi kartı; bankadan ilk kez HGS alanlar. Önce Albaraka Mobil'den kampanyaya katıl, plakanla HGS başvurusu yap, otomatik yüklemede ödeme tipini TROY kredi kartı seç.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/hgs-talimatiniza-500-tl-worldpuan",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "ulasim"
+   ]
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Sağlık harcamasına vade farksız 6 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "1.000-100.000 TL arası ilk 5 harcama 6 taksite bölünür",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Albaraka TROY kredi kartı; harcamadan önce Albaraka Mobil > Kampanyalar'dan katıl, tek çekim öde.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/saglik-harcamalarina-vade-farksiz-6-taksit-kampanyasi-troy-3",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "saglik"
+   ]
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Eğitim harcamasına vade farksız 6 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "30.000-500.000 TL arası harcama 6 taksite bölünür",
+   "baslangic": "2026-10-01",
+   "bitis": "2026-12-31",
+   "kosul": "Albaraka TROY kredi kartı; harcamadan önce Albaraka Mobil > Kampanyalar'dan katıl, tek çekim öde. Ayda 2, toplam 6 işlem.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/egitim-kampanyasi-2",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "egitim"
+   ]
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Kırtasiye harcamasına vade farksız 4 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "1.000-20.000 TL arası harcama 4 taksite bölünür",
+   "baslangic": "2026-10-01",
+   "bitis": "2026-12-31",
+   "kosul": "Albaraka TROY kredi kartı; harcamadan önce Albaraka Mobil > Kampanyalar'dan katıl, tek çekim öde.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/kirtasiye-kampanyasi-troy",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "kirtasiye"
+   ]
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Pasaport harcı ve defter bedeline vade farksız 3 taksit",
+   "tur": "faizsiz taksit",
+   "fayda": "pasaport harcı ve defter bedeli 3 taksite bölünür",
+   "baslangic": "2026-12-21",
+   "bitis": "2026-12-31",
+   "kosul": "Albaraka TROY kredi kartı; ödeme Albaraka mobil, internet, ATM, telefon ya da şubeden. Ödeme anında 3 taksit seç; Gelir İdaresi sitesinden ödeme geçmez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/pasaport-harci-ve-defter-bedeli-odemelerinizde-vade-farksiz-3-taksit-firsati",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Vade farksız 150.000 TL'ye varan destek (sağlık, eğitim, umre)",
+   "tur": "faizsiz taksit",
+   "fayda": "100.000 TL'ye kadar sağlık/eğitim harcamasına 6 taksit + 50.000 TL'ye kadar umre finansmanına 4 taksit",
+   "baslangic": "2026-09-18",
+   "bitis": "2026-12-31",
+   "kosul": "Taksit için Albaraka kredi kartı ve Albaraka Mobil'den kampanyaya katılım; umre finansmanı için mobilden başvuru ve banka onayı gerekir.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/vade-farksiz-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "saglik",
+    "egitim"
+   ],
+   "eklenme": "2026-11-16"
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Yakınını Davet Et: davet eden ve edilene 500'er TL Worldpuan",
+   "tur": "arkadaşını getir",
+   "fayda": "Her başarılı davet için ikisine de 500 TL Worldpuan; toplam en fazla 5.000 TL (10 davet)",
+   "baslangic": "2024-04-14",
+   "bitis": "2026-12-31",
+   "kosul": "Davet eden: World özellikli açık kredi kartı. Davet edilen: ilk kez müşteri, Albaraka Mobil'de görüntülü görüşmeyle; davet kodunu formda ya da Profil ve Ayarlar > Davet Kodu Gir'den girer.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/yakinini-davet-et-kampanyasi",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "eklenme": "2026-11-16"
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "İlk TROY kredi kartına 400 TL iade",
+   "tur": "cashback",
+   "fayda": "400 TL ve üzeri harcamaya 400 TL iade",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "1 Aralık 2026'dan sonra ilk kez Albaraka TROY kredi kartına başvurup onaylananlar; harcamadan önce Albaraka Mobil'den katıl. Kişi başı 1 kez.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/troy-kart-ile-ayricalikli-alisveris-troy-400",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Albaraka Kültür yayınlarında ek %10 indirim ve 4 taksit",
+   "tur": "indirim",
+   "fayda": "%10 indirim",
+   "baslangic": "2026-10-01",
+   "bitis": "2026-12-31",
+   "kosul": "Albaraka kredi kartı; Albaraka Mobil > Kampanyalar'dan kod al, albarakakultur.com.tr sepetinde \"Hediye Çeki Kullan\" alanına gir. Diğer indirimlere eklenir.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/satirdan-sanata-ek-10-indirim-ve-vade-farksiz-4-taksit-albarakada-1_1",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "kitap"
+   ]
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Trend kredi kartıyla sinemada %25 indirim",
+   "tur": "indirim",
+   "fayda": "%25 indirim, ayda en fazla 250 TL",
+   "baslangic": "2026-01-01",
+   "bitis": "2026-12-31",
+   "kosul": "Yalnız Albaraka Trend kredi kartı (sanal ve ek kart hariç); Albaraka Mobil'den katıl. Yalnız gişede, online bilet hariç.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/trend-kredi-kart-ile-sinema-harcamalarina-25-indirim",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence",
+    "sinema"
+   ]
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Trend kredi kartıyla kitap ve kırtasiyede %10 indirim",
+   "tur": "indirim",
+   "fayda": "%10 indirim, ayda en fazla 250 TL",
+   "baslangic": "2026-01-01",
+   "bitis": "2026-12-31",
+   "kosul": "Yalnız Albaraka Trend kredi kartı (sanal ve ek kart hariç); Albaraka Mobil'den katıl. Yalnız mağazada; ayda 2.000 kişiyle sınırlı.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/trend-kredi-kart-kirtasiye-harcamalari-indirim-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "kitap",
+    "kirtasiye"
+   ]
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Albaraka Mobil'de Seçkin Fırsatlar indirim kodları",
+   "tur": "indirim",
+   "fayda": "markaya göre değişen indirim (ör. eSIMbooking'de %50)",
+   "baslangic": "2025-05-28",
+   "bitis": "2026-12-31",
+   "kosul": "Albaraka Mobil > Kampanyalar > \"Seçkin Fırsatlar\"dan kod al (GastroClub: kafe, restoran, market, giyim, seyahat). Kullanım sınırı yok; menü görünmüyorsa şubeye sor.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/seckin-firsatlar",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Yurt dışı çıkış harcına 1.250 TL Worldpuan",
+   "tur": "puan",
+   "fayda": "1.250 TL Worldpuan",
+   "baslangic": "2026-11-01",
+   "bitis": "2026-12-31",
+   "kosul": "1 Kasım 2026'dan sonra görüntülü görüşmeyle müşteri olanlar; TROY kredi kartı, harç Albaraka Mobil'den ödenir, önce kampanyaya katılınır.",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/yurt-disi-cikis-harci-kampanyasi-1250-tl-worldpuan-5",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "eklenme": "2026-11-16"
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Restoran harcamasına %10 iade (yeni müşteri)",
+   "tur": "cashback",
+   "fayda": "%10 iade, en fazla 2.000 TL",
+   "baslangic": "2026-11-01",
+   "bitis": "2026-12-31",
+   "kosul": "1 Kasım 2026'dan sonra müşteri olup TROY kredi kartı alanlar; önce Albaraka Mobil'den katıl.",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/restoran-harcamanizda-hesap-albaraka-usulu-kasim",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme"
+   ]
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Konaklamaya %10 iade (yeni müşteri)",
+   "tur": "cashback",
+   "fayda": "%10 iade, en fazla 2.000 TL",
+   "baslangic": "2026-11-01",
+   "bitis": "2026-12-31",
+   "kosul": "1 Kasım 2026'dan sonra müşteri olup TROY kredi kartı alanlar; tek seferde 10.000 TL ve üzeri konaklama, önce Albaraka Mobil'den katıl.",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/keyifli-konaklamanin-albaraka-hali",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat",
+    "konaklama"
+   ]
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Görüntülü görüşmeyle müşteri ol, 15.000 TL'ye varan ödül",
+   "tur": "yeni müşteri bonusu",
+   "fayda": "15.000 TL'ye varan Worldpuan ve iade",
+   "baslangic": "2026-11-04",
+   "bitis": "2026-12-31",
+   "kosul": "İlk 1 ayda: davetlere 5.000 TL, fatura talimatlarına 2.000 TL, restoran ve konaklamaya 2.000'er TL iade, yurt dışı çıkış harcına 1.250 TL, HGS talimatına 500 TL. Çoğu için TROY kredi kartı gerekir.",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/yeni-musteri-15000-tlye-varan-odul",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "eklenme": "2026-11-16"
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Dijital katılma hesabına 98/2 kâr paylaşımı (yeni müşteri)",
+   "tur": "hoş geldin faizi",
+   "fayda": "kâr paylaşım oranı 98/2 (TL katılma hesabı)",
+   "baslangic": "2026-04-01",
+   "bitis": "2026-12-31",
+   "kosul": "1 Nisan 2026'dan sonra Albaraka Mobil'den görüntülü görüşmeyle ilk kez müşteri olan gerçek kişiler; hesap mobilden açılır.",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/dijital-katilma-hesabina-ozel-paylasim-oranlari-10",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Albaraka",
+   "kampanya": "Emekli Promosyon – 30.000 TL'ye varan",
+   "tur": "emekli promosyonu",
+   "fayda": "20.000 TL'ye varan promosyon + 10.000 TL'ye varan ödül",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Emekli maaşını Aralık 2026'da Albaraka'ya taşıyanlar; tutar maaşa göre değişir.",
+   "teyitsiz": false,
+   "uygunluk": "maas-emekli",
+   "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/emekli-promosyon-kampanyasi",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "eklenme": "2026-11-16"
   }
  ]
 }
