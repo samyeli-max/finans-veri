@@ -208,8 +208,12 @@ def tarayici(liste, genis=None, kartlar=None):
                 r = pg.evaluate(JS_OKU)
                 if g and g.get("yol") and kartlar is not None:
                     k = pg.evaluate(JS_KART, g["yol"])
-                    if k:
-                        kartlar[x["url"]] = {"ad": x["ad"], "alan": x["alan"], "kart": k, "menu": [re.sub(r"\s+", " ", t).strip() for t in r["text"].split("\n")]}
+                    if k:  # menu: liste sayfasının bütün satırları (gizli menüler dahil); ayrıntı sayfalarındaki aynı satırlar atılır
+                        p = Metin(x["url"])
+                        p.feed(pg.content())
+                        p._kes()
+                        kartlar[x["url"]] = {"ad": x["ad"], "alan": x["alan"], "kart": k,
+                                             "menu": [re.sub(r"\s+", " ", t).strip() for t in r["text"].split("\n")] + [t for t, _ in p.satirlar]}
                 sat = []
                 for t in r["text"].split("\n"):
                     t = re.sub(r"\s+", " ", t).strip()

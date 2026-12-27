@@ -210,6 +210,15 @@ def baslik_benzer(a: str, b: str) -> bool:
     return len(ta & tb) / min(len(ta), len(tb)) >= 0.7
 
 
+def ayri_sayfa(a, b) -> bool:
+    """Aynı sitenin aynı bölümündeki iki ayrı ayrıntı sayfası: başlıkları benzese de ayrı kampanyalardır
+    ("Fakir'de 3.000 TL ParafPara" / "Barbour'da 3.000 TL ParafPara")."""
+    if not a or not b or GENEL_LINK.search(a) or GENEL_LINK.search(b):
+        return False
+    (ka, sa), (kb, sb) = (re.sub(r"^https?://(www\.)?", "", x.lower()).split("?")[0].rstrip("/").rpartition("/")[::2] for x in (a, b))
+    return bool(ka and "/" in ka) and ka == kb and sa != sb
+
+
 def birlestir(kayitlar: list) -> list:
     """Aynı kampanyaları birleştir; en yeni parça esas."""
     kayitlar = sorted(kayitlar, key=lambda c: c["_parca_tarih"], reverse=True)
@@ -222,7 +231,7 @@ def birlestir(kayitlar: list) -> list:
             elif fold(o["kurum"]) == fold(c["kurum"]):
                 if c["link"] and o["link"] == c["link"] and not GENEL_LINK.search(c["link"]):
                     hit = o
-                elif o["bitis"] == c["bitis"] and baslik_benzer(o["kampanya"], c["kampanya"]):
+                elif o["bitis"] == c["bitis"] and baslik_benzer(o["kampanya"], c["kampanya"]) and not ayri_sayfa(o["link"], c["link"]):
                     hit = o
             if hit:
                 break

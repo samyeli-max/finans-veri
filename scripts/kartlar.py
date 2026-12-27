@@ -154,8 +154,10 @@ def ayrinti(url, menu):
 
 
 def _ozet(satirlar):
-    t = re.sub(rf"\d{{1,2}}[./]\d{{1,2}}[./]\d{{4}}|\d{{1,2}} {AY}( \d{{4}})?|\b20\d\d\b|son \d+ gün", "", kucuk(" ".join(satirlar)))
-    return hashlib.sha1(re.sub(r"\s+", " ", t).encode()).hexdigest()[:12]
+    """Kampanyanın özü: tutarlar, yüzdeler, taksit sayıları ve SMS kodları (tarih ve sayfa düzeni sayılmaz). Aynıysa kampanya aynıdır."""
+    t = kucuk(" ".join(satirlar))
+    oz = set(re.findall(r"\d[\d.,]*\s*(?:tl|₺)", t)) | set(re.findall(r"%\s*\d+(?:[.,]\d+)?", t)) | set(re.findall(r"(\S+) yaz(?:ıp|arak|ılarak)", t)) | set(re.findall(r"\d+ (?:aya varan )?taksit", t))
+    return hashlib.sha1("|".join(sorted(re.sub(r"[\s“”\"]", "", x) for x in oz)).encode()).hexdigest()[:12]
 
 
 def isle(sayfalar, *, bugun=None, cek=ayrinti, bekle=1.2, kok=ROOT):
@@ -189,6 +191,9 @@ def isle(sayfalar, *, bugun=None, cek=ayrinti, bekle=1.2, kok=ROOT):
             say["kart"] += 1
             k = norm_link(link)
             e = gor.get(k)
+            if bit and bit < bugun:  # "geçmiş kampanyalar" da sayfada duruyor olabilir
+                say["bitmiş"] += 1
+                continue
             m = taksit_magaza(b)
             if m:
                 magazalar.setdefault((s["ad"], url), []).append((*m, bit))
@@ -202,7 +207,8 @@ def isle(sayfalar, *, bugun=None, cek=ayrinti, bekle=1.2, kok=ROOT):
                 say["istenmeyen"] += 1
                 continue
             det, dh = None, (e or {}).get("dh")
-            sure_doldu = bool(e) and (e.get("bit") or "9999") < bugun  # sitede duruyor ama bildiğimiz tarih geçmiş: yeni tarihi sor
+            # sitede duruyor ama bildiğimiz tarih yeni geçmiş: uzatılmış olabilir, 10 gün boyunca yeni tarihi sor
+            sure_doldu = bool(e) and bool(e.get("bit")) and 0 < (date.fromisoformat(bugun) - date.fromisoformat(e["bit"])).days <= 10
             if (e is None or k not in gor or e["baslik"] != b or (bit and bit != e.get("bit")) or not dh or sure_doldu) and acilan < AYRINTI_SINIR:
                 acilan += 1
                 try:
@@ -215,6 +221,10 @@ def isle(sayfalar, *, bugun=None, cek=ayrinti, bekle=1.2, kok=ROOT):
                 if bekle:
                     time.sleep(bekle)
             bit = bit or (e or {}).get("bit")
+            if bit and bit < bugun:
+                say["bitmiş"] += 1
+                gor[k] = {"ad": s["ad"], "baslik": b, "bit": bit, "ilk": (e or {}).get("ilk", bugun), "son": bugun, **({"dh": dh} if dh else {})}
+                continue
             ayni_metin = bool(e) and e["baslik"] == b and (det is None or not e.get("dh") or e["dh"] == dh)
             for c in kay:  # sitede uzatılan ya da yeni ayda yenilenen kampanya
                 # kaydımız kartı ilk gördüğümüzde zaten bitmişse koşulları eskidir: uzatılmaz, haftalık görev yeniden yazar
