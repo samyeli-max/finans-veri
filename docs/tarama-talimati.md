@@ -7,6 +7,7 @@ Eski alan bazlı zamanlanmış taramalar (web'i baştan gezen, haftada ~14 çal�
 - **Yeni sayfa eklemek:** kurumun kampanya *liste* sayfası `kaynaklar.json`'a yazılır (`url`, ikinci sayfa için `ek_url: [...]`; kuruma bağlı olmayanlar kökte `izle: [{ad, alan, url}]`). Listesi JavaScript'le yüklenen sayfanın adresi ayrıca kökteki `tarayici` listesine eklenir; gerçek tarayıcıyla açılır. İlk çekim yalnız taban çizgisidir, yeni satırlar ertesi günden itibaren gelir. Botları engelleyen siteler ("insan olduğunuzu doğrulayın", 403) eklenmez.
 - Okunamayan sayfalar `izleme/durum.json`'da (`hata` / `bos`). Bir kurumun asıl kampanya sayfası farklıysa `kaynaklar.json`'da o kuruma `ek_url: [...]` ekle; ayrıca izlenecek forum bölümü vb. için kökte `izle: [{ad, alan, url}]` listesi kullanılabilir.
 - Bitiş tarihi olmayan kampanyalar 120 gün sonra listeden düşer.
+- `python3 scripts/mevcut.py "<kurum>"` kurumun listedeki kampanyalarını, `--biten 10` son 10 günde bitenleri kurum kurum yazdırır (tekrar eklememek ve ay başında yenilenen kampanyaları aynı başlıkla geri almak için).
 
 Aşağıdaki eski talimat, alan/etiket/biçim kuralları için başvuru olarak duruyor.
 
