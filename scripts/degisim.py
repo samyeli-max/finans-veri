@@ -238,6 +238,7 @@ def _duz(metin):
 def _yolla(tok, chat, metin, html):
     alan = {'chat_id': chat, 'text': metin, 'disable_web_page_preview': 'true'}
     if html: alan['parse_mode'] = 'HTML'
+    if not 8 <= datetime.now(TR).hour < 23: alan['disable_notification'] = 'true'  # gece çalışan işin mesajı sessiz gelsin
     data = urllib.parse.urlencode(alan).encode()
     urllib.request.urlopen(f'https://api.telegram.org/bot{tok}/sendMessage', data=data, timeout=30).read()
 

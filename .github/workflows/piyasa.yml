@@ -3,11 +3,14 @@ on:
   schedule:
     - cron: '13 17 * * 1-5'          # 20:13 TR: TEFAS fiyatları açıklandıktan sonra (fonlar + araçlar)
     - cron: '23 8 * * 1-5'           # 11:23 TR: günün fon fiyatı sabah açıklanır; telefonlar TEFAS'a tek tek sormasın
-    - cron: '37 6-18/2 * * *'        # 2 saatte bir: yalnız döviz/altın/kripto/endeks
+    # 37. dakikada başlayanlar yalnız döviz/altın/kripto/endeks. Gece satırları GitHub geç kaldığında sabahı kapatır (README, "Zamanlama")
+    - cron: '37 6-18/2 * * *'        # 2 saatte bir
+    - cron: '37 0 * * *'             # 03:37 TR
+    - cron: '37 3 * * *'             # 06:37 TR
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: { group: veri-yaz, cancel-in-progress: false }
+concurrency: { group: piyasa-yaz, cancel-in-progress: false }  # yalnız piyasa/ yazar; diğer işlerin sırasını bekletmesin
 jobs:
   piyasa:
     runs-on: ubuntu-latest
@@ -21,7 +24,10 @@ jobs:
         env:
           HEDEF_ANAHTAR: ${{ secrets.HEDEF_ANAHTAR }}
         run: |
-          if [ "${{ github.event.schedule }}" = "37 6-18/2 * * *" ]; then python3 scripts/piyasa.py --fonsuz; else python3 scripts/piyasa.py; fi
+          case "${{ github.event.schedule }}" in
+            "37 "*) python3 scripts/piyasa.py --fonsuz ;;
+            *) python3 scripts/piyasa.py ;;
+          esac
       - name: Altın makası (kurumlara göre gram altın)
         run: python3 scripts/altin_makas.py || echo "altın makası okunamadı, eski dosya kaldı"
       - name: Gönder

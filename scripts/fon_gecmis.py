@@ -59,6 +59,7 @@ def guncelle(rows, stamp, tefas=None, yol=YOL):
     if tefas and simdi - eksik > timedelta(days=7):
         for tip in ('YAT', 'EMK'): rows = rows + tefas(tip, max(eksik, simdi - timedelta(days=29)), simdi); time.sleep(12)
     n = ekle(m, rows)
+    if not n: print('fon geçmişi: yeni fiyat yok'); return  # dosya değişmesin, telefonlar boşuna indirmesin
     print('fon geçmişi:', n, 'yeni fiyat,', yaz(m, stamp, yol), 'fon')
 
 

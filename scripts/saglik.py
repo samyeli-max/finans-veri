@@ -16,7 +16,7 @@ TR = timezone(timedelta(hours=3))
 BEKLENEN = {
     'piyasa/araclar.enc.json': ('guncelleme', 1, 'döviz/altın/endeks (2 saatte bir)'),
     'piyasa/fonlar.json': ('guncelleme', 6, 'TEFAS fon fiyatları'),
-    'piyasa/fon_gecmis.json': ('guncelleme', 6, 'katılım fonlarının fiyat geçmişi'),
+    'piyasa/fon_gecmis.json': ('guncelleme', 12, 'katılım fonlarının fiyat geçmişi'),  # yalnız yeni fiyat gelince yazılır; uzun bayram
     'piyasa/altin_makas.json': ('guncelleme', 2, 'kurumlara göre altın'),
     'halkaarz/liste.json': ('guncelleme', 2, 'halka arz listesi'),
     'hedef/tum.enc.json': ('guncelleme', 6, 'hedef fiyatlar (şifreli)'),

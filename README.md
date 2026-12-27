@@ -25,6 +25,9 @@ Birleştirme kuralları (scripts/birlestir.py): biten kampanyalar ve 21 günden 
 ## Fon fiyat geçmişi
 `piyasa/fon_gecmis.json`: katılım fonlarının (yatırım + BES) son ~1 yıllık günlük fiyatları, TEFAS'tan. Fon listesi işi (`scripts/piyasa.py`, hafta içi 11:23 ve 20:13 TR) zaten indirdiği son 8 günün satırlarını ekler; TEFAS'a ek istek gitmez. Biçim: ilk satır başlık ve günler, sonra her fon ayrı satırda (`"KOD":[fiyat, …]`, günlerle aynı sırada, fiyatı olmayan gün `null`). İlk kurulum ya da uzun boşluk: `python3 scripts/fon_gecmis.py --doldur` (~5 dk).
 
+## Zamanlama
+GitHub zamanlanmış işleri dakikasında başlatmaz. 20 Aralık 2026'ya kadar 30-90 dakika, o günden beri 5-7 saat geç başlatıyor (nedeni açıklanmadı). Çalışma kayıtlarına göre bu durumda tek cron satırına yazılmış saatlerden (`23 5,9,13`), önceki gecikirken geçenler hiç çalışmıyor; ayrı satırlar birbirini beklemiyor. Bu yüzden sık gereken işlerde saatler ayrı satırdadır ve gece satırları vardır. Gerçek başlangıçlar: Actions sekmesi.
+
 ## Şifreli veri dosyaları
 Kaynaklarının koşulları yeniden yayına izin vermeyen dosyalar depoda yalnız şifreli durur (AES-256-GCM, hedef listesiyle aynı `HEDEF_ANAHTAR`; ayrıntı `scripts/hedef_sifre.py`):
 - `bilanco/temel.enc.json`, `bilanco/puanlar.enc.json` — İş Yatırım mali tablolarından bilanço serileri ve puanlar.
