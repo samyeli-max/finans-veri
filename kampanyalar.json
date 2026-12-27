@@ -1939,7 +1939,6 @@
 "oneCikan": false,
 "kaynak": "resmi",
 "etiketler": [
-"eticaret",
 "hizlicicek"
 ],
 "id": "db4b26b1cd",
@@ -5181,8 +5180,7 @@
 "oneCikan": false,
 "kaynak": "resmi",
 "etiketler": [
-"espressolab",
-"yeme"
+"espressolab"
 ],
 "eklenme": "2026-11-16",
 "id": "8b7bdd2f08",
@@ -5205,9 +5203,6 @@
 "link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/seyahat-kampanyalari/kuveyt-turk-ile-yurt-disi-seyahatlerinde-ayricaliklar-sizinle",
 "oneCikan": false,
 "kaynak": "resmi",
-"etiketler": [
-"seyahat"
-],
 "id": "1ac0eaf2d5",
 "uygunlukMetni": "Uygun",
 "alan": "bankalar",
