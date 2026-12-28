@@ -4,7 +4,7 @@ Haftalık taramada WebFetch ile açılamayan (izin onayı bekleyen, engellenen, 
 
 `GG.AA.YYYY | alan adı | neden`
 
-21.12.2026 | hangikredi.com | 4. tur: /uzaktan-musteri-edinimi/ziraat-katilim client_error
+28.12.2026 | hangikredi.com | 5. tur: /uzaktan-musteri-edinimi/ziraat-katilim client_error
 07.12.2026 | blog.papara.com | robots.txt okunamadı (kampanya etiketi ve Aralık yazısı)
 14.12.2026 | tosla.com | /kampanyalar yine robots.txt okunamadı (aramayla bulundu)
 07.12.2026 | techolay.net | bu tur denenmedi (önceki: client_error)
@@ -42,7 +42,6 @@ Haftalık taramada WebFetch ile açılamayan (izin onayı bekleyen, engellenen, 
 14.12.2026 | mastercard.com.tr | client_error (LCW Masterpass katılım koşulları)
 14.12.2026 | amazon.com.tr | robots_disallowed (arama/kampanya listeleri)
 14.12.2026 | support.tiktok.com | robots_disallowed (Creativity Program sayfası)
-21.12.2026 | yapikredi.com.tr (detay sayfaları) | kampanyalar/detay/257769 client_error
 14.12.2026 | haberdijital.com.tr (bazı haberler) | client_error (TEB 800 TL ve e-ticaret iade haberleri); diğer haberler açılıyor
 21.12.2026 | play.google.com (giftcards) | store/apps/collection/promot içerik boş (JS); Play Pass sayfası ülkeyi tanımıyor
 14.12.2026 | borsaningundemi.com | 302 ile borsavegundem.com'a yönlendiriyor (Info Yatırım eğitim haberi)
@@ -54,3 +53,9 @@ Haftalık taramada WebFetch ile açılamayan (izin onayı bekleyen, engellenen, 
 21.12.2026 | bybit.tr (promo sayfaları) | /promo/campaign/... ana sayfayı döndürüyor (içerik JS); announcements.bybit.tr açılıyor
 21.12.2026 | tkpay.com (all-campaigns) | liste boş geliyor (JS); /campaign/... detay sayfaları açılıyor
 21.12.2026 | allianz.com.tr (kampanya detayları) | bes-ek-katki-payi ve bireysel-emeklilik-kampanyasi adresleri ana kampanya sayfasına düşüyor
+28.12.2026 | papara.com (kampanyalar listesi) | client_error; papara.com/cashback/play-store açılıyor ve bütün iadeleri listeliyor
+28.12.2026 | play.google | robots.txt okunamadı (Play Puan %50 teklif koşulları)
+28.12.2026 | sametozsuleyman.com.tr | robots.txt okunamadı (iade derlemesi)
+28.12.2026 | turkiyefinans.com.tr | robots.txt okunamadı
+28.12.2026 | garantibbvakripto.com.tr (kampanyalar) | içerik JavaScript ile geliyor, boş
+28.12.2026 | migros.com.tr (hoş geldin sayfası) | sayfa açılıyor, kampanya metni boş
