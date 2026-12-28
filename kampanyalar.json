@@ -648,6 +648,37 @@
 "eklenme": "2026-12-07"
 },
 {
+"kurum": "Hayat Finans",
+"kampanya": "Netflix, Spotify, YouTube Premium, ChatGPT, HBO Max, tabii ve TOD ödemelerine Biz Kart ve banka kartıyla %75 iade",
+"tur": "cashback",
+"fayda": "%75 iade, toplam en fazla 300 TL",
+"baslangic": "2026-06-16",
+"bitis": "2026-12-31",
+"kosul": "Hayat Finans banka kartı ve yakınına tanımladığın en az 1 Biz Kart ile; iki karttan yapılan ödemeler birlikte en fazla 300 TL. Platformun kendi sitesinden/uygulamasından öde; App Store, Google Play, AppGallery ödemesi sayılmaz (tabii'de yalnız Google Play geçer). Kart yurt dışı ve şifresiz internet alışverişine açık olmalı. Ödül ertesi ayın ilk iş gününde.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://hayatfinans.com.tr/kampanyalar/biz-kart-dijital-uyelikler-kampanyasi",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"chatgpt",
+"hbo max",
+"netflix",
+"spotify",
+"tabii",
+"tod",
+"youtube"
+],
+"id": "1d9e788ea5",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"hayat finans"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Hopi",
 "kampanya": "Hopi ile Exxen'de 2 ay ücretsiz Reklamlı Eğlence Paketi",
 "tur": "ücretsiz hizmet",
@@ -749,6 +780,34 @@
 "maximum mobil"
 ],
 "eklenme": "2026-12-21"
+},
+{
+"kurum": "İstanbulkart",
+"kampanya": "LC Waikiki Online'da İstanbulkart Plus ile 500 TL indirim",
+"tur": "indirim",
+"fayda": "3.000 TL ve üzeri tek alışverişe 500 TL indirim",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Masterpass uygulamasından kampanyayı seçip kupon al, LC Waikiki uygulaması ya da lcw.com sepetinde kupon alanına gir; ödeme Masterpass'e kayıtlı (sanal) İstanbulkart Plus ile. Mağazada geçmez, kişi başı 1 kez, stokla sınırlı.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.istanbulkart.istanbul/kampanyalar/detay?id=2964",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret",
+"giyim",
+"lcwaikiki"
+],
+"id": "57dccf0628",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"belbim",
+"belbim elektronik para ve odeme hizmetleri",
+"istanbulkart"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Kuveyt Türk",
@@ -1069,25 +1128,30 @@
 "eklenme": "2026-12-21"
 },
 {
-"kurum": "Paycell",
-"kampanya": "Paycell uygulamasından kart sipariş edip cüzdana ekleyene 160 TL kart ücreti iadesi",
-"tur": "cashback",
-"fayda": "160 TL nakit iade (kişi başı bir kez)",
-"baslangic": "2026-12-03",
+"kurum": "QNB",
+"kampanya": "Dijital platform aboneliklerine %20 indirim (DJTL)",
+"tur": "indirim",
+"fayda": "%20, toplam en fazla 200 TL",
+"baslangic": null,
 "bitis": "2026-12-31",
-"kosul": "Uygulamadan Gri/Mavi/Lacivert Paycell Kart satın al, Cüzdanım > 'Paycell Kartını Aktive Et' ile ekle; tutar 30 dk içinde karta yüklenir. Stoklarla sınırlı.",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://paycell.com.tr/kampanyalar/paycell-uygulamasindan-kartini-siparis-ver-cuzdana-ekle-kart-ucreti-iade-olsun",
+"kosul": "QNB kredi kartı; ödemeden önce QNB Mobil'den ya da DJTL yazıp 2273'e SMS ile katıl. Kaynak: karekod.org ve cashbacktr.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://www.karekod.org/blog/cashback-veren-kartlar/",
 "oneCikan": true,
-"kaynak": "resmi",
-"id": "054fd03cb1",
-"uygunlukMetni": "Uygun",
-"alan": "fintech",
-"ka": [
-"paycell"
+"kaynak": "derleme",
+"etiketler": [
+"abonelik"
 ],
-"eklenme": "2026-12-21"
+"id": "8ad1072cae",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"cardfinans",
+"qnb",
+"qnb finansbank"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "QNB",
@@ -1179,6 +1243,32 @@
 "stablex kripto varlik alim satim platformu as"
 ],
 "kaynak": "resmi"
+},
+{
+"kurum": "TEB",
+"kampanya": "TEB kredi kartıyla dijital platform ödemelerine %25 indirim, toplam 300 TL",
+"tur": "indirim",
+"fayda": "%25 indirim, toplam en fazla 300 TL",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "TEB kredi kartı; tek işlemde en fazla 750 TL'lik ödeme, SMS ile katılım gerekiyor. Kaynak: kartavantaj.com ve cashbacktr.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://kartavantaj.com/kampanya/dijital-platform-indirim",
+"oneCikan": true,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik",
+"playstation"
+],
+"id": "f6b71cb08e",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"cepteteb",
+"teb"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Teklifimgelsin",
@@ -1363,7 +1453,7 @@
 "fayda": "25.000 TL ve üzeri alışverişe 2.035 TL Worldpuan",
 "baslangic": "2026-12-21",
 "bitis": "2026-12-31",
-"kosul": "VakıfBank kredi kartı gerekir (Albaraka World kartı sayfada geçmiyor). 21–31 Aralık (tarih derleme sitesinden).",
+"kosul": "VakıfBank kredi kartı gerekir. 21–31 Aralık (tarih derleme sitesinden).",
 "teyitsiz": false,
 "uygunluk": "kredi-karti",
 "link": "https://www.vakifkart.com.tr/kampanyalar/mediamarkttan-25000-tl-ve-uzeri-alisverisinize-2035-tl-worldpuan-41380",
@@ -1618,6 +1708,34 @@
 "uygunlukMetni": "Uygun",
 "alan": "fintech",
 "ka": [
+"belbim",
+"belbim elektronik para ve odeme hizmetleri",
+"istanbulkart"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "İstanbulkart",
+"kampanya": "Kafe, restoran ve fast food harcamalarına İstanbulkart Plus'tan %10 iade",
+"tur": "cashback",
+"fayda": "300 TL ve üzeri her harcamaya 30 TL, ayda en fazla 150 TL (her ay yenilenir)",
+"baslangic": "2026-09-01",
+"bitis": "2027-03-31",
+"kosul": "İstanbulkart Plus, sanal Plus ya da TR Karekod ile. Günde 1, ayda en fazla 5 farklı gün. İstanbulkart kişiselleştirilmiş olmalı; açık rıza ve en az bir ticari ileti izni açık olmalı. İade ertesi gün İstanbulkart Mobil'e yatar, nakde çevrilemez.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.istanbulkart.istanbul/kampanyalar/detay?id=2794",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"yeme"
+],
+"id": "6be2fb6699",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"belbim",
+"belbim elektronik para ve odeme hizmetleri",
 "istanbulkart"
 ],
 "eklenme": "2026-12-28"
@@ -5013,60 +5131,6 @@
 },
 {
 "kurum": "Enpara",
-"kampanya": "Netflix, Spotify ve YouTube Premium harcamalarının %50'si Enpara'dan",
-"tur": "cashback",
-"fayda": "Aylık 300 TL'ye kadar platform harcamasının %50'si; aylık en fazla 150 TL, toplam 1.650 TL",
-"baslangic": "2026-02-01",
-"bitis": "2026-12-31",
-"kosul": "Enpara KREDİ kartı (sanal dahil); Ayın Enparalısı olmak yeterli; platformların web/mobil kanalları; telekom faturalandırma hariç; yeni müşteri/katıl şartı belirtilmemiş.",
-"teyitsiz": true,
-"uygunluk": "kredi-karti",
-"link": "https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"abonelik",
-"netflix",
-"spotify",
-"youtube"
-],
-"id": "b9146ded4a",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "bankalar",
-"ka": [
-"enpara"
-],
-"eklenme": "2026-11-16"
-},
-{
-"kurum": "Enpara",
-"kampanya": "Oyun harcamalarında (PlayStation, Steam, Epic, Xbox) 150 TL iade",
-"tur": "cashback",
-"fayda": "Ayda tek seferde 750 TL ve üzeri ilk harcamada 150 TL iade; aylık en fazla 150 TL, toplam 1.650 TL",
-"baslangic": "2026-02-01",
-"bitis": "2026-12-31",
-"kosul": "Enpara KREDİ kartı (sanal dahil); PlayStation Store, Steam, Epic Games, Microsoft Store (Xbox) web/mobil; telekom faturalandırma hariç; Ayın Enparalısı.",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"link": "https://www.enpara.com/kampanyalar/oyun-kampanyasi",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"eglence",
-"microsoft",
-"playstation",
-"steam"
-],
-"id": "fe30045a57",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "bankalar",
-"ka": [
-"enpara"
-],
-"eklenme": "2026-11-26"
-},
-{
-"kurum": "Enpara",
 "kampanya": "Trendyol Plus üyelik ücreti Enpara'dan",
 "tur": "cashback",
 "fayda": "Trendyol Plus üyelik ücreti iadesi (oran/üst sınır sayfada belirtilmemiş)",
@@ -5373,6 +5437,33 @@
 "flyzone"
 ],
 "eklenme": "2026-12-14"
+},
+{
+"kurum": "Garanti BBVA",
+"kampanya": "Bonus Genç ile Steam ve App Store harcamalarına toplam 500 TL bonus",
+"tur": "puan",
+"fayda": "Her 300 TL ve üzeri harcamaya bonus, toplam 500 TL",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Bonus Genç kart; önce 'Hemen Katıl' gerekiyor. İşlem başı bonus tutarı kaynakta yazmıyor. Kaynak: cashbacktr.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanyalari",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"eglence",
+"steam"
+],
+"id": "e9c8d7133c",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"bonus",
+"garanti",
+"garanti bbva"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Garanti BBVA",
@@ -5744,37 +5835,6 @@
 "hayat finans"
 ],
 "eklenme": "2026-11-26"
-},
-{
-"kurum": "Hayat Finans",
-"kampanya": "Netflix, Spotify, YouTube Premium, ChatGPT, HBO Max, tabii ve TOD ödemelerine Biz Kart ve banka kartıyla %75 iade",
-"tur": "cashback",
-"fayda": "%75 iade, toplam en fazla 300 TL",
-"baslangic": "2026-06-16",
-"bitis": "2026-12-31",
-"kosul": "Hayat Finans banka kartı ya da Biz Kart ile platformun kendi sitesi veya uygulamasından öde; App Store/Google Play üzerinden ödeme sayılmaz (tabii'de yalnız Google Play). Kart yurt dışı ve şifresiz internet alışverişine açık olmalı. İade ay kapanışından sonra cari hesaba. Kaynak: kartavantaj.com, resmi sayfadan teyit edilemedi.",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://kartavantaj.com/kampanya/biz-kart-ile-dijital-uyeliklerde-75-nakit-iade-firsati",
-"oneCikan": false,
-"kaynak": "derleme",
-"etiketler": [
-"abonelik",
-"chatgpt",
-"hbo max",
-"netflix",
-"spotify",
-"tabii",
-"tod",
-"youtube"
-],
-"id": "1d9e788ea5",
-"uygunlukMetni": "Kontrol et",
-"alan": "fintech",
-"ka": [
-"hayat finans"
-],
-"eklenme": "2026-12-28"
 },
 {
 "kurum": "Hayat Pay",
@@ -6349,6 +6409,36 @@
 },
 {
 "kurum": "İş Bankası",
+"kampanya": "Maximum Genç ile dijital platform ve oyun ödemelerine %50 MaxiPuan",
+"tur": "puan",
+"fayda": "%50 MaxiPuan, ayda en fazla 100 TL",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Maximum Genç kart; alt limit yok, PlayStation dahil. Kart türü kaynakta yazmıyor. Kaynak: kartavantaj.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://kartavantaj.com/kampanya/dijital-ve-gaming-platformlari-odemelerinde-50-maxipuan",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik",
+"eglence",
+"playstation"
+],
+"id": "46585b8a88",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"is bankasi",
+"is bankasi maximum",
+"iscep",
+"maximum",
+"maximum mobil"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "İş Bankası",
 "kampanya": "İş Black ücretsiz ATM / transfer",
 "tur": "ücretsiz hizmet",
 "fayda": "Ücretsiz havale/EFT/FAST, ATM",
@@ -6440,6 +6530,8 @@
 "uygunlukMetni": "Uygun",
 "alan": "fintech",
 "ka": [
+"belbim",
+"belbim elektronik para ve odeme hizmetleri",
 "istanbulkart"
 ],
 "eklenme": "2026-12-07"
@@ -6844,6 +6936,33 @@
 "eklenme": "2026-12-03"
 },
 {
+"kurum": "N Kolay",
+"kampanya": "N Kolay Kart ile dijital oyun harcamasına 500 TL'ye varan iade",
+"tur": "cashback",
+"fayda": "%11,43'e kadar nakit iade, en fazla 500 TL",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Tek işlemde en az 2.000 TL; PlayStation dahil seçili oyun markaları. Kartın türü kaynakta yazmıyor. Kaynak: kartavantaj.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://kartavantaj.com/kampanya/dijital-oyun-harcamana-500-tl-ye-varan-iade",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"eglence",
+"playstation"
+],
+"id": "30b4e73271",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"aktif bank",
+"n kolay",
+"n kolay aktif bank"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "NovaBike",
 "kampanya": "Türk Telekom'lulara NovaBike'ta ilk 30 dakika ücretsiz",
 "tur": "ücretsiz hizmet",
@@ -7086,27 +7205,6 @@
 "ka": [
 "paribu",
 "paribu kripto varlik alim satim platformu as"
-],
-"kaynak": "resmi"
-},
-{
-"kurum": "Paycell",
-"kampanya": "Sticker Kart aktivasyonunda kart ücreti iade",
-"tur": "cashback",
-"fayda": "Kart ücreti iade",
-"baslangic": "2026-10-06",
-"bitis": "2026-12-31",
-"kosul": "Uygulamadan Sticker Kart aktive et",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"uygunlukMetni": "Uygun",
-"link": "https://www.paycell.com.tr/kampanyalar",
-"oneCikan": false,
-"id": "86537a6657",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"paycell"
 ],
 "kaynak": "resmi"
 },
@@ -9071,6 +9169,32 @@
 "eklenme": "2026-11-25"
 },
 {
+"kurum": "UPT",
+"kampanya": "UPTION Kart YouTube Premium iadesi: ayda 30 TL'ye kadar",
+"tur": "cashback",
+"fayda": "Ayda 30 TL'ye kadar nakit iade",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "UPTION Kart; son 90 günde yurt dışı para gönderme/alma ya da 30.000 TL ve üzeri EFT/FAST şartı var. Kaynak: cashbacktr.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://cashbacktr.com/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik",
+"youtube premium"
+],
+"id": "7d9b3b0c4d",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"upt",
+"uption"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "UPTION (MetropolCard)",
 "kampanya": "MetropolCard ile QR ödemelerde %10 nakit iade",
 "tur": "cashback",
@@ -9316,7 +9440,7 @@
 "fayda": "%10",
 "baslangic": "2026-12-21",
 "bitis": "2026-12-31",
-"kosul": "VakıfBank kredi kartı gerekir (Albaraka World kartı sayfada geçmiyor). 21–31 Aralık (tarih derleme sitesinden).",
+"kosul": "VakıfBank kredi kartı gerekir. 21–31 Aralık (tarih derleme sitesinden).",
 "teyitsiz": false,
 "uygunluk": "kredi-karti",
 "link": "https://www.vakifkart.com.tr/kampanyalar/gumus-logolu-mastercard-ile-vakkoda-secili-urunlerde-10-indirim-41390",
@@ -9356,6 +9480,31 @@
 "tabii"
 ],
 "id": "e5838eb475",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"vakifbank",
+"vakifkart"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "VakıfBank",
+"kampanya": "Dijital platform ödemelerine %25 Worldpuan, toplam 200 TL",
+"tur": "puan",
+"fayda": "%25 Worldpuan, işlem başı en fazla 50 TL, toplam 200 TL",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Önce 'Hemen Katıl' gerekiyor; platform listesi ve kart türü kaynakta yazmıyor. Kaynak: cashbacktr.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.vakifkart.com.tr/kampanyalar/dijital-platformlarda-200-tl-worldpuan-41292",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik"
+],
+"id": "adfb9e55a3",
 "uygunlukMetni": "Kontrol et",
 "alan": "bankalar",
 "ka": [
@@ -9537,6 +9686,33 @@
 "tv+"
 ],
 "id": "67fdade7ca",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"world",
+"worldcard",
+"yapi kredi"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Yapı Kredi",
+"kampanya": "Yapı Kredi Play ile seçili çevrimiçi oyun harcamalarına %50 indirim",
+"tur": "indirim",
+"fayda": "%50 indirim, en fazla 150 TL",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Yapı Kredi Play müşterilerine görünüyor; PlayStation dahil seçili oyun harcamaları. Kart türü kaynakta yazmıyor. Kaynak: kartavantaj.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://kartavantaj.com/kampanya/yapi-kredi-play-ile-secili-cevrimici-oyun-harcamalarina-50-indirim",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"eglence",
+"playstation"
+],
+"id": "1c43c3fe1c",
 "uygunlukMetni": "Kontrol et",
 "alan": "bankalar",
 "ka": [
@@ -10145,6 +10321,31 @@
 "eklenme": "2026-12-21"
 },
 {
+"kurum": "Paycell",
+"kampanya": "Paycell Kart ile PlayStation Network'te %20 nakit iade, 300 TL'ye kadar",
+"tur": "cashback",
+"fayda": "%20 nakit iade, en fazla 300 TL",
+"baslangic": null,
+"bitis": "2027-01-03",
+"kosul": "Paycell Kart ile PlayStation harcaması; alt limit yok. Kaynak: kartavantaj.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://kartavantaj.com/kampanya/playstation-network-te-aninda-20-nakit-iade",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"eglence",
+"playstation"
+],
+"id": "0960aaec35",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"paycell"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "ETS Tur",
 "kampanya": "Yurt dışı turlarda ETS avantajı (indirim)",
 "tur": "indirim",
@@ -10266,6 +10467,31 @@
 "eklenme": "2026-12-07"
 },
 {
+"kurum": "Epic Games",
+"kampanya": "Ucuz alım: Epic Games Store Yılbaşı İndirimi (10 Aralık 2026 – 7 Ocak 2027)",
+"tur": "indirim",
+"fayda": "Seçili oyunlarda indirim (ör. Ghostrunner 2 %80, Monument Valley %65, Castlevania Anniversary Collection %60)",
+"baslangic": "2026-12-10",
+"bitis": "2027-01-07",
+"kosul": "Kategori: ucuz-alim. Çoğu indirim 7 Ocak 2027 19.00'da bitiyor. Oranlar indirim başlamadan önce (7 Aralık) yayımlanan yazıdan; güncel fiyatı mağazada kontrol et. Kaynak: oyuneks.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://oyuneks.com/blog/epic-games-yilbasi-indirimi-2026",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"eglence",
+"epic"
+],
+"id": "286e687bda",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"epic games"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Ziraat Katılım",
 "kampanya": "Market alışverişlerine toplam 1.500 TL Bankkart Lira",
 "tur": "puan",
@@ -10333,6 +10559,31 @@
 "aomei"
 ],
 "eklenme": "2026-12-21"
+},
+{
+"kurum": "PlayStation",
+"kampanya": "Ucuz alım: PlayStation Store yılbaşı indirimi (22 Aralık'tan itibaren)",
+"tur": "indirim",
+"fayda": "Seçili oyunlarda %75'e varan indirim (ör. Battlefield 6 2.900 TL yerine 725 TL, NBA 2K27 3.999 TL yerine 1.599,60 TL)",
+"baslangic": "2026-12-22",
+"bitis": "2027-01-08",
+"kosul": "Kategori: ucuz-alim. Haberde öne çıkan oyunların indirimi 9 Ocak 2027 02.59'da bitiyor; kampanyanın geneli için 27 Ocak 02.59 yazıyor ama yılı hatalı basılmış, mağazadan kontrol et. Bazı ürünlerde PS Plus üyelerine %5–40 ek indirim. Kaynak: yeniankara.com.tr, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.yeniankara.com.tr/guncel/playstation-store-yilbasi-indiriminin-basladigini-duyurdu-194812",
+"oneCikan": false,
+"kaynak": "haber",
+"etiketler": [
+"eglence",
+"playstation"
+],
+"id": "33b23c17ca",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"playstation"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Paycell",
@@ -10434,6 +10685,61 @@
 "axess",
 "wings"
 ]
+},
+{
+"kurum": "Enpara",
+"kampanya": "Netflix, Spotify ve YouTube Premium harcamalarının %50'si Enpara'dan",
+"tur": "cashback",
+"fayda": "Aylık 300 TL'ye kadar platform harcamasının %50'si; aylık en fazla 150 TL, toplam 1.650 TL",
+"baslangic": "2026-02-01",
+"bitis": "2027-01-31",
+"kosul": "Enpara KREDİ kartı (sanal dahil); Ayın Enparalısı olmak yeterli; platformların web/mobil kanalları; telekom faturalandırma hariç; yeni müşteri/katıl şartı belirtilmemiş. Bitişin 31 Ocak 2027'ye uzadığı derlemede yazıyor (cashbacktr.com); resmi listede tarih yok, uygulamadan bak.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"netflix",
+"spotify",
+"youtube premium"
+],
+"id": "b9146ded4a",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"enpara"
+],
+"eklenme": "2026-11-16"
+},
+{
+"kurum": "Enpara",
+"kampanya": "Oyun harcamalarında (PlayStation, Steam, Epic, Xbox) 150 TL iade",
+"tur": "cashback",
+"fayda": "Ayda tek seferde 750 TL ve üzeri ilk harcamada 150 TL iade; aylık en fazla 150 TL, toplam 1.650 TL",
+"baslangic": "2026-02-01",
+"bitis": "2027-01-31",
+"kosul": "Enpara KREDİ kartı (sanal dahil); PlayStation Store, Steam, Epic Games, Microsoft Store (Xbox) web/mobil; telekom faturalandırma hariç; Ayın Enparalısı. Bitişin 31 Ocak 2027'ye uzadığı derlemede yazıyor (kartavantaj.com); resmi listede tarih yok, uygulamadan bak.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://www.enpara.com/kampanyalar/oyun-kampanyasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eglence",
+"epic",
+"playstation",
+"steam",
+"xbox"
+],
+"id": "fe30045a57",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"enpara"
+],
+"eklenme": "2026-11-26"
 },
 {
 "kurum": "Getir Finans",
@@ -10587,6 +10893,48 @@
 "eklenme": "2026-12-03"
 },
 {
+"kurum": "Paycell",
+"kampanya": "Sticker Kart aktivasyonunda kart ücreti iade",
+"tur": "cashback",
+"fayda": "Kart ücreti iade",
+"baslangic": "2026-10-06",
+"bitis": "2027-01-31",
+"kosul": "Uygulamadan Sticker Kart aktive et",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"uygunlukMetni": "Uygun",
+"link": "https://paycell.com.tr/kampanyalar/sticker-kart-ini-aktive-edene-kart-ucreti-iade",
+"oneCikan": false,
+"id": "86537a6657",
+"eklenme": "2026-11-16",
+"kaynak": "resmi",
+"alan": "baslangic",
+"ka": [
+"paycell"
+]
+},
+{
+"kurum": "Paycell",
+"kampanya": "Paycell uygulamasından kart sipariş edip cüzdana ekleyene 160 TL kart ücreti iadesi",
+"tur": "cashback",
+"fayda": "160 TL nakit iade (kişi başı bir kez)",
+"baslangic": "2026-12-03",
+"bitis": "2027-01-31",
+"kosul": "Uygulamadan Gri/Mavi/Lacivert Paycell Kart satın al, Cüzdanım > 'Paycell Kartını Aktive Et' ile ekle; tutar 30 dk içinde karta yüklenir. Stoklarla sınırlı.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://paycell.com.tr/kampanyalar/paycell-uygulamasindan-kartini-siparis-ver-cuzdana-ekle-kart-ucreti-iade-olsun",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "054fd03cb1",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"paycell"
+],
+"eklenme": "2026-12-21"
+},
+{
 "kurum": "TKPAY (THY)",
 "kampanya": "TKPAY Kart ile ChatGPT, Gemini, Claude harcamalarına 200 TL nakit iade",
 "tur": "cashback",
@@ -10667,6 +11015,33 @@
 "ka": [
 "dunya katilim"
 ]
+},
+{
+"kurum": "İstanbulkart",
+"kampanya": "BİM'de İstanbulkart Plus ile 200 TL'ye varan iade",
+"tur": "cashback",
+"fayda": "Tek seferde 500 TL ve üzeri her alışverişe 50 TL, toplam en fazla 200 TL",
+"baslangic": "2026-09-16",
+"bitis": "2027-03-31",
+"kosul": "İstanbul'daki BİM'lerde İstanbulkart Plus ya da TR Karekod ile. Günde 1, toplam 4 farklı gün. İstanbulkart kişiselleştirilmiş olmalı; açık rıza ve en az bir ticari ileti izni açık olmalı. İade ertesi gün İstanbulkart Mobil'e yatar, nakde çevrilemez.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.istanbulkart.istanbul/kampanyalar/detay?id=2831",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"bim",
+"market"
+],
+"id": "e4d203384a",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"belbim",
+"belbim elektronik para ve odeme hizmetleri",
+"istanbulkart"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Albaraka",
@@ -12167,7 +12542,7 @@
 "fayda": "1.000 TL ve üzeri alışverişlere toplam 150 TL Worldpuan",
 "baslangic": null,
 "bitis": null,
-"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; hangi bankaların kartının geçtiği listede yazmıyor. Bitiş tarihi yok.",
 "teyitsiz": false,
 "uygunluk": "kontrol",
 "link": "https://www.chippin.com/kampanyalar",
@@ -12193,7 +12568,7 @@
 "fayda": "200 TL üzeri alışverişe 100 TL Worldpuan",
 "baslangic": null,
 "bitis": null,
-"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; hangi bankaların kartının geçtiği listede yazmıyor. Bitiş tarihi yok.",
 "teyitsiz": false,
 "uygunluk": "kontrol",
 "link": "https://www.chippin.com/kampanyalar",
@@ -12366,7 +12741,7 @@
 "fayda": "3.500 TL ve üzeri alışverişe 335 TL Worldpuan",
 "baslangic": null,
 "bitis": null,
-"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; hangi bankaların kartının geçtiği listede yazmıyor. Bitiş tarihi yok.",
 "teyitsiz": false,
 "uygunluk": "kontrol",
 "link": "https://www.chippin.com/kampanyalar",
@@ -12462,7 +12837,7 @@
 "fayda": "1.035 TL'ye varan Worldpuan",
 "baslangic": null,
 "bitis": null,
-"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; hangi bankaların kartının geçtiği listede yazmıyor. Bitiş tarihi yok.",
 "teyitsiz": false,
 "uygunluk": "kontrol",
 "link": "https://www.chippin.com/kampanyalar",
@@ -12487,7 +12862,7 @@
 "fayda": "3.000 TL'ye varan Worldpuan",
 "baslangic": null,
 "bitis": null,
-"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; hangi bankaların kartının geçtiği listede yazmıyor. Bitiş tarihi yok.",
 "teyitsiz": false,
 "uygunluk": "kontrol",
 "link": "https://www.chippin.com/kampanyalar",
@@ -12511,7 +12886,7 @@
 "fayda": "5.000 TL ve üzeri alışverişe 250 TL ChipPuan; World'ün 35. yılına özel ayrıca 635 TL Worldpuan",
 "baslangic": null,
 "bitis": null,
-"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; hangi bankaların kartının geçtiği listede yazmıyor. Bitiş tarihi yok.",
 "teyitsiz": false,
 "uygunluk": "kontrol",
 "link": "https://www.chippin.com/kampanyalar",
@@ -12536,7 +12911,7 @@
 "fayda": "8.000 TL ve üzeri alışverişe 400 TL ChipPuan; World'ün 35. yılına özel ayrıca 1.035 TL Worldpuan",
 "baslangic": null,
 "bitis": null,
-"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; hangi bankaların kartının geçtiği listede yazmıyor. Bitiş tarihi yok.",
 "teyitsiz": false,
 "uygunluk": "kontrol",
 "link": "https://www.chippin.com/kampanyalar",
@@ -12560,7 +12935,7 @@
 "fayda": "10.000 TL ve üzeri alışverişe 1.000 TL Worldpuan",
 "baslangic": null,
 "bitis": null,
-"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; hangi bankaların kartının geçtiği listede yazmıyor. Bitiş tarihi yok.",
 "teyitsiz": false,
 "uygunluk": "kontrol",
 "link": "https://www.chippin.com/kampanyalar",
@@ -12632,7 +13007,7 @@
 "fayda": "25.000 TL ve üzeri alışverişe 1.000 TL Worldpuan",
 "baslangic": null,
 "bitis": null,
-"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; hangi bankaların kartının geçtiği listede yazmıyor. Bitiş tarihi yok.",
 "teyitsiz": false,
 "uygunluk": "kontrol",
 "link": "https://www.chippin.com/kampanyalar",
@@ -14156,7 +14531,7 @@
 "fayda": "Tek seferde 500 TL alışverişe ücretsiz İSPARK otoparkı",
 "baslangic": null,
 "bitis": null,
-"kosul": "Paraf kredi kartı gerekir; Dünya Katılım'ın Paraf'ının geçerli olduğu sayfada yazmıyor. Bitiş tarihi listede yazmıyor.",
+"kosul": "Paraf kredi kartı gerekir; diğer bankaların Paraf kartının geçip geçmediği sayfada yazmıyor. Bitiş tarihi listede yazmıyor.",
 "teyitsiz": false,
 "uygunluk": "kredi-karti",
 "link": "https://www.halkbank.com.tr/tr/bireysel/kampanyalar",
@@ -15597,6 +15972,8 @@
 "uygunlukMetni": "Kontrol et",
 "alan": "alisveris",
 "ka": [
+"belbim",
+"belbim elektronik para ve odeme hizmetleri",
 "istanbulkart"
 ],
 "eklenme": "2026-12-28"
@@ -15618,8 +15995,217 @@
 "eklenme": "2026-11-16",
 "alan": "baslangic",
 "ka": [
+"belbim",
+"belbim elektronik para ve odeme hizmetleri",
 "istanbulkart"
 ]
+},
+{
+"kurum": "İstanbulkart",
+"kampanya": "Kitap alışverişinde Plus kartla %30 iade",
+"tur": "cashback",
+"fayda": "%30 iade (üst sınır listede yazmıyor)",
+"baslangic": null,
+"bitis": null,
+"kosul": "İstanbulkart Plus ile ödeme. Üst sınır, koşul ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.istanbulkart.istanbul/kampanyalar/detay?id=2867",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"egitim"
+],
+"id": "385897c4e6",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"belbim",
+"belbim elektronik para ve odeme hizmetleri",
+"istanbulkart"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "İstanbulkart",
+"kampanya": "Şehir Tiyatroları biletinde %20 nakit iade",
+"tur": "cashback",
+"fayda": "%20 nakit iade (üst sınır listede yazmıyor)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kart türü listede yazmıyor. Üst sınır, koşul ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.istanbulkart.istanbul/kampanyalar/detay?id=2854",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eglence"
+],
+"id": "ad8b05bcf9",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"belbim",
+"belbim elektronik para ve odeme hizmetleri",
+"istanbulkart"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "İstanbulkart",
+"kampanya": "Halk Ekmek büfelerinde %15 iade",
+"tur": "cashback",
+"fayda": "%15 iade (üst sınır listede yazmıyor)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kart türü listede yazmıyor. Üst sınır, koşul ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.istanbulkart.istanbul/kampanyalar/detay?id=2439",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"halkekmek",
+"market"
+],
+"id": "af42f411d9",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"belbim",
+"belbim elektronik para ve odeme hizmetleri",
+"istanbulkart"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "İstanbulkart",
+"kampanya": "Beltur kafelerinde %10 nakit iade",
+"tur": "cashback",
+"fayda": "%10 nakit iade (üst sınır listede yazmıyor)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kart türü listede yazmıyor. Üst sınır, koşul ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.istanbulkart.istanbul/kampanyalar/detay?id=2611",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"beltur",
+"yeme"
+],
+"id": "f9edc841d4",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"belbim",
+"belbim elektronik para ve odeme hizmetleri",
+"istanbulkart"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "İstanbulkart",
+"kampanya": "Bahcemarket.com alışverişine %10 Plus desteği",
+"tur": "cashback",
+"fayda": "%10 (üst sınır listede yazmıyor)",
+"baslangic": null,
+"bitis": null,
+"kosul": "İstanbulkart Plus ile ödeme. Üst sınır, koşul ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.istanbulkart.istanbul/kampanyalar/detay?id=2607",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret"
+],
+"id": "6dd4200ae1",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"belbim",
+"belbim elektronik para ve odeme hizmetleri",
+"istanbulkart"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "İstanbulkart",
+"kampanya": "İstanbulkart Plus'ı ücretsiz al, kapına ücretsiz gelsin",
+"tur": "ücretsiz hizmet",
+"fayda": "Kart ve teslimat ücretsiz",
+"baslangic": null,
+"bitis": null,
+"kosul": "İki ayrı kampanya olarak listeleniyor (ücretsiz kart ve ücretsiz teslimat). Koşul ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.istanbulkart.istanbul/kampanyalar/detay?id=2950",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "3a79f8e25c",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"belbim",
+"belbim elektronik para ve odeme hizmetleri",
+"istanbulkart"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "İstanbulkart",
+"kampanya": "Plus'a özel: ilk 2 toplu taşıma geçişinin ücreti iade",
+"tur": "cashback",
+"fayda": "İlk 2 geçişin ücreti iade",
+"baslangic": null,
+"bitis": null,
+"kosul": "İstanbulkart Plus ile. Üst sınır, koşul ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.istanbulkart.istanbul/kampanyalar/detay?id=2960",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"ulasim"
+],
+"id": "198e75615f",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"belbim",
+"belbim elektronik para ve odeme hizmetleri",
+"istanbulkart"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "İstanbulkart",
+"kampanya": "1.500 TL ve 2.000 TL bakiye yüklemede işlem ücreti yok",
+"tur": "ücretsiz hizmet",
+"fayda": "Yükleme işlem ücreti alınmaz",
+"baslangic": null,
+"bitis": null,
+"kosul": "İstanbulkart'a 1.500 TL ya da 2.000 TL yüklemede. Koşul ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.istanbulkart.istanbul/kampanyalar/detay?id=2457",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"ulasim"
+],
+"id": "9b95c85c42",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"belbim",
+"belbim elektronik para ve odeme hizmetleri",
+"istanbulkart"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Jack & Jones",
@@ -17350,32 +17936,6 @@
 },
 {
 "kurum": "QNB",
-"kampanya": "Dijital platform aboneliklerine %20 indirim (DJTL)",
-"tur": "indirim",
-"fayda": "%20, toplam en fazla 200 TL",
-"baslangic": null,
-"bitis": null,
-"kosul": "QNB kredi kartı; ödemeden önce QNB Mobil'den ya da DJTL yazıp 2273'e SMS ile katıl. Kaynak: karekod.org, resmi sayfadan teyit edilemedi.",
-"teyitsiz": true,
-"uygunluk": "kredi-karti",
-"link": "https://www.karekod.org/blog/cashback-veren-kartlar/",
-"oneCikan": false,
-"kaynak": "derleme",
-"etiketler": [
-"abonelik"
-],
-"id": "8ad1072cae",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "bankalar",
-"ka": [
-"cardfinans",
-"qnb",
-"qnb finansbank"
-],
-"eklenme": "2026-12-28"
-},
-{
-"kurum": "QNB",
 "kampanya": "Emekli promosyonu",
 "tur": "emekli promosyonu",
 "fayda": "8.500 / 13.500 / 16.500 / 20.000 TL",
@@ -17709,6 +18269,28 @@
 "sgk"
 ],
 "eklenme": "2026-12-03"
+},
+{
+"kurum": "Sipay",
+"kampanya": "Yeni kullanıcıya ilk 6 ay %40'a varan iade, toplam 300 TL",
+"tur": "cashback",
+"fayda": "%40'a varan iade, toplam 300 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "Yeni kullanıcı şartı; oran ve sınırlar Sipay uygulamasında duyuruluyor, bitiş tarihi yazmıyor. Kaynak: cashbacktr.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://cashbacktr.com/",
+"oneCikan": false,
+"kaynak": "derleme",
+"id": "679384440a",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"sipay",
+"sipay elektronik para ve odeme hizmetleri"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Storytel",
@@ -18544,7 +19126,7 @@
 "fayda": "%50 nakit iade (üst sınır listede yazmıyor)",
 "baslangic": null,
 "bitis": null,
-"kosul": "Abonelikleri TKPAY Kart ile öde; iade TKPAY Cüzdan'a gelir. Bitiş tarihi listede yazmıyor.",
+"kosul": "Abonelikleri TKPAY Kart ile öde; iade TKPAY Cüzdan'a gelir. Derlemeye göre 31 Aralık 2026'da bitiyor; resmi listede tarih ve üst sınır yok.",
 "teyitsiz": false,
 "uygunluk": "uygun",
 "link": "https://www.tkpay.com/tr/all-campaigns#dijital-platform",
@@ -18574,10 +19156,10 @@
 "kurum": "TKPAY (THY)",
 "kampanya": "Epic Games, PlayStation, Steam, Nintendo ve Xbox ödemelerine TKPAY Kart ile %50 iade",
 "tur": "cashback",
-"fayda": "%50 nakit iade (üst sınır listede yazmıyor)",
+"fayda": "%50 nakit iade (derlemeye göre en fazla 150 TL)",
 "baslangic": null,
 "bitis": null,
-"kosul": "Oyun platformu ödemesini TKPAY Kart ile yap; iade TKPAY Cüzdan'a gelir. Bitiş tarihi listede yazmıyor.",
+"kosul": "Oyun platformu ödemesini TKPAY Kart ile yap; iade TKPAY Cüzdan'a gelir. Derlemeye göre 31 Aralık 2026'da bitiyor; resmi listede tarih ve üst sınır yok.",
 "teyitsiz": false,
 "uygunluk": "uygun",
 "link": "https://www.tkpay.com/tr/all-campaigns#oyun-platformu",
@@ -19475,7 +20057,7 @@
 "fayda": "6.000 TL ve üzeri alışverişe 635 TL Worldpuan",
 "baslangic": null,
 "bitis": null,
-"kosul": "VakıfBank kredi kartı gerekir (Albaraka World kartı sayfada geçmiyor). Bitiş tarihi listede yazmıyor.",
+"kosul": "VakıfBank kredi kartı gerekir. Bitiş tarihi listede yazmıyor.",
 "teyitsiz": false,
 "uygunluk": "kredi-karti",
 "link": "https://www.vakifkart.com.tr/kampanyalar/adidas-magazalarindan-6000-tl-ve-uzeri-alisverise-635-tl-worldpuan-41387",
@@ -19501,7 +20083,7 @@
 "fayda": "3.500 TL ve üzeri alışverişe 350 TL Worldpuan",
 "baslangic": null,
 "bitis": null,
-"kosul": "VakıfBank kredi kartı gerekir (Albaraka World kartı sayfada geçmiyor). Bitiş tarihi listede yazmıyor.",
+"kosul": "VakıfBank kredi kartı gerekir. Bitiş tarihi listede yazmıyor.",
 "teyitsiz": false,
 "uygunluk": "kredi-karti",
 "link": "https://www.vakifkart.com.tr/kampanyalar/ozdilekten-3500-tl-ve-uzeri-alisverisinize-350-tl-worldpuan-41386",
@@ -19527,7 +20109,7 @@
 "fayda": "%15",
 "baslangic": null,
 "bitis": null,
-"kosul": "VakıfBank kredi kartı gerekir (Albaraka World kartı sayfada geçmiyor). Bitiş tarihi listede yazmıyor.",
+"kosul": "VakıfBank kredi kartı gerekir. Bitiş tarihi listede yazmıyor.",
 "teyitsiz": false,
 "uygunluk": "kredi-karti",
 "link": "https://www.vakifkart.com.tr/kampanyalar/karcher-onlinedan-yapacaginiz-alisverislere-15-indirim-41388",

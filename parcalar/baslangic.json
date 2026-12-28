@@ -1432,16 +1432,17 @@
    "kampanya": "Sticker Kart aktivasyonunda kart ücreti iade",
    "tur": "cashback",
    "fayda": "Kart ücreti iade",
-   "baslangic": null,
-   "bitis": "2026-12-31",
+   "baslangic": "2026-10-06",
+   "bitis": "2027-01-31",
    "kosul": "Uygulamadan Sticker Kart aktive et",
    "teyitsiz": false,
    "uygunluk": "uygun",
    "uygunlukMetni": "Uygun",
-   "link": "https://www.paycell.com.tr/kampanyalar",
+   "link": "https://paycell.com.tr/kampanyalar/sticker-kart-ini-aktive-edene-kart-ucreti-iade",
    "oneCikan": false,
    "id": "86537a6657",
-   "eklenme": "2026-11-16"
+   "eklenme": "2026-11-16",
+   "kaynak": "resmi"
   },
   {
    "kurum": "Paycell",

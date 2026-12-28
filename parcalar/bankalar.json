@@ -992,9 +992,9 @@
    "tur": "cashback",
    "fayda": "Aylık 300 TL'ye kadar platform harcamasının %50'si; aylık en fazla 150 TL, toplam 1.650 TL",
    "baslangic": "2026-02-01",
-   "bitis": "2026-12-31",
-   "kosul": "Enpara KREDİ kartı (sanal dahil); Ayın Enparalısı olmak yeterli; platformların web/mobil kanalları; telekom faturalandırma hariç; yeni müşteri/katıl şartı belirtilmemiş.",
-   "teyitsiz": false,
+   "bitis": "2027-01-31",
+   "kosul": "Enpara KREDİ kartı (sanal dahil); Ayın Enparalısı olmak yeterli; platformların web/mobil kanalları; telekom faturalandırma hariç; yeni müşteri/katıl şartı belirtilmemiş. Bitişin 31 Ocak 2027'ye uzadığı derlemede yazıyor (cashbacktr.com); resmi listede tarih yok, uygulamadan bak.",
+   "teyitsiz": true,
    "uygunluk": "kredi-karti",
    "link": "https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi",
    "oneCikan": false,
@@ -1003,7 +1003,7 @@
     "abonelik",
     "netflix",
     "spotify",
-    "youtube"
+    "youtube premium"
    ]
   },
   {
@@ -1012,18 +1012,19 @@
    "tur": "cashback",
    "fayda": "Ayda tek seferde 750 TL ve üzeri ilk harcamada 150 TL iade; aylık en fazla 150 TL, toplam 1.650 TL",
    "baslangic": "2026-02-01",
-   "bitis": "2026-12-31",
-   "kosul": "Enpara KREDİ kartı (sanal dahil); PlayStation Store, Steam, Epic Games, Microsoft Store (Xbox) web/mobil; telekom faturalandırma hariç; Ayın Enparalısı.",
-   "teyitsiz": false,
+   "bitis": "2027-01-31",
+   "kosul": "Enpara KREDİ kartı (sanal dahil); PlayStation Store, Steam, Epic Games, Microsoft Store (Xbox) web/mobil; telekom faturalandırma hariç; Ayın Enparalısı. Bitişin 31 Ocak 2027'ye uzadığı derlemede yazıyor (kartavantaj.com); resmi listede tarih yok, uygulamadan bak.",
+   "teyitsiz": true,
    "uygunluk": "kredi-karti",
    "link": "https://www.enpara.com/kampanyalar/oyun-kampanyasi",
    "oneCikan": false,
    "kaynak": "resmi",
    "etiketler": [
     "eglence",
-    "steam",
     "playstation",
-    "microsoft"
+    "steam",
+    "epic",
+    "xbox"
    ]
   },
   {
@@ -4954,7 +4955,7 @@
    "fayda": "Tek seferde 500 TL alışverişe ücretsiz İSPARK otoparkı",
    "baslangic": null,
    "bitis": null,
-   "kosul": "Paraf kredi kartı gerekir; Dünya Katılım'ın Paraf'ının geçerli olduğu sayfada yazmıyor. Bitiş tarihi listede yazmıyor.",
+   "kosul": "Paraf kredi kartı gerekir; diğer bankaların Paraf kartının geçip geçmediği sayfada yazmıyor. Bitiş tarihi listede yazmıyor.",
    "teyitsiz": false,
    "uygunluk": "kredi-karti",
    "link": "https://www.halkbank.com.tr/tr/bireysel/kampanyalar",
@@ -5002,12 +5003,12 @@
    "tur": "indirim",
    "fayda": "%20, toplam en fazla 200 TL",
    "baslangic": null,
-   "bitis": null,
-   "kosul": "QNB kredi kartı; ödemeden önce QNB Mobil'den ya da DJTL yazıp 2273'e SMS ile katıl. Kaynak: karekod.org, resmi sayfadan teyit edilemedi.",
+   "bitis": "2026-12-31",
+   "kosul": "QNB kredi kartı; ödemeden önce QNB Mobil'den ya da DJTL yazıp 2273'e SMS ile katıl. Kaynak: karekod.org ve cashbacktr.com, resmi sayfadan teyit edilemedi.",
    "teyitsiz": true,
    "uygunluk": "kredi-karti",
    "link": "https://www.karekod.org/blog/cashback-veren-kartlar/",
-   "oneCikan": false,
+   "oneCikan": true,
    "kaynak": "derleme",
    "etiketler": [
     "abonelik"
@@ -5297,7 +5298,7 @@
    "fayda": "6.000 TL ve üzeri alışverişe 635 TL Worldpuan",
    "baslangic": null,
    "bitis": null,
-   "kosul": "VakıfBank kredi kartı gerekir (Albaraka World kartı sayfada geçmiyor). Bitiş tarihi listede yazmıyor.",
+   "kosul": "VakıfBank kredi kartı gerekir. Bitiş tarihi listede yazmıyor.",
    "teyitsiz": false,
    "uygunluk": "kredi-karti",
    "link": "https://www.vakifkart.com.tr/kampanyalar/adidas-magazalarindan-6000-tl-ve-uzeri-alisverise-635-tl-worldpuan-41387",
@@ -5315,7 +5316,7 @@
    "fayda": "3.500 TL ve üzeri alışverişe 350 TL Worldpuan",
    "baslangic": null,
    "bitis": null,
-   "kosul": "VakıfBank kredi kartı gerekir (Albaraka World kartı sayfada geçmiyor). Bitiş tarihi listede yazmıyor.",
+   "kosul": "VakıfBank kredi kartı gerekir. Bitiş tarihi listede yazmıyor.",
    "teyitsiz": false,
    "uygunluk": "kredi-karti",
    "link": "https://www.vakifkart.com.tr/kampanyalar/ozdilekten-3500-tl-ve-uzeri-alisverisinize-350-tl-worldpuan-41386",
@@ -5333,7 +5334,7 @@
    "fayda": "25.000 TL ve üzeri alışverişe 2.035 TL Worldpuan",
    "baslangic": "2026-12-21",
    "bitis": "2026-12-31",
-   "kosul": "VakıfBank kredi kartı gerekir (Albaraka World kartı sayfada geçmiyor). 21–31 Aralık (tarih derleme sitesinden).",
+   "kosul": "VakıfBank kredi kartı gerekir. 21–31 Aralık (tarih derleme sitesinden).",
    "teyitsiz": false,
    "uygunluk": "kredi-karti",
    "link": "https://www.vakifkart.com.tr/kampanyalar/mediamarkttan-25000-tl-ve-uzeri-alisverisinize-2035-tl-worldpuan-41380",
@@ -5351,7 +5352,7 @@
    "fayda": "%15",
    "baslangic": null,
    "bitis": null,
-   "kosul": "VakıfBank kredi kartı gerekir (Albaraka World kartı sayfada geçmiyor). Bitiş tarihi listede yazmıyor.",
+   "kosul": "VakıfBank kredi kartı gerekir. Bitiş tarihi listede yazmıyor.",
    "teyitsiz": false,
    "uygunluk": "kredi-karti",
    "link": "https://www.vakifkart.com.tr/kampanyalar/karcher-onlinedan-yapacaginiz-alisverislere-15-indirim-41388",
@@ -5368,7 +5369,7 @@
    "fayda": "%10",
    "baslangic": "2026-12-21",
    "bitis": "2026-12-31",
-   "kosul": "VakıfBank kredi kartı gerekir (Albaraka World kartı sayfada geçmiyor). 21–31 Aralık (tarih derleme sitesinden).",
+   "kosul": "VakıfBank kredi kartı gerekir. 21–31 Aralık (tarih derleme sitesinden).",
    "teyitsiz": false,
    "uygunluk": "kredi-karti",
    "link": "https://www.vakifkart.com.tr/kampanyalar/gumus-logolu-mastercard-ile-vakkoda-secili-urunlerde-10-indirim-41390",
@@ -5858,6 +5859,96 @@
    "kaynak": "haber",
    "etiketler": [
     "market"
+   ]
+  },
+  {
+   "kurum": "Yapı Kredi",
+   "kampanya": "Yapı Kredi Play ile seçili çevrimiçi oyun harcamalarına %50 indirim",
+   "tur": "indirim",
+   "fayda": "%50 indirim, en fazla 150 TL",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Yapı Kredi Play müşterilerine görünüyor; PlayStation dahil seçili oyun harcamaları. Kart türü kaynakta yazmıyor. Kaynak: kartavantaj.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://kartavantaj.com/kampanya/yapi-kredi-play-ile-secili-cevrimici-oyun-harcamalarina-50-indirim",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "eglence",
+    "playstation"
+   ]
+  },
+  {
+   "kurum": "İş Bankası",
+   "kampanya": "Maximum Genç ile dijital platform ve oyun ödemelerine %50 MaxiPuan",
+   "tur": "puan",
+   "fayda": "%50 MaxiPuan, ayda en fazla 100 TL",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Maximum Genç kart; alt limit yok, PlayStation dahil. Kart türü kaynakta yazmıyor. Kaynak: kartavantaj.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://kartavantaj.com/kampanya/dijital-ve-gaming-platformlari-odemelerinde-50-maxipuan",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "eglence",
+    "abonelik",
+    "playstation"
+   ]
+  },
+  {
+   "kurum": "TEB",
+   "kampanya": "TEB kredi kartıyla dijital platform ödemelerine %25 indirim, toplam 300 TL",
+   "tur": "indirim",
+   "fayda": "%25 indirim, toplam en fazla 300 TL",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "TEB kredi kartı; tek işlemde en fazla 750 TL'lik ödeme, SMS ile katılım gerekiyor. Kaynak: kartavantaj.com ve cashbacktr.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kredi-karti",
+   "link": "https://kartavantaj.com/kampanya/dijital-platform-indirim",
+   "oneCikan": true,
+   "kaynak": "derleme",
+   "etiketler": [
+    "abonelik",
+    "playstation"
+   ]
+  },
+  {
+   "kurum": "VakıfBank",
+   "kampanya": "Dijital platform ödemelerine %25 Worldpuan, toplam 200 TL",
+   "tur": "puan",
+   "fayda": "%25 Worldpuan, işlem başı en fazla 50 TL, toplam 200 TL",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Önce 'Hemen Katıl' gerekiyor; platform listesi ve kart türü kaynakta yazmıyor. Kaynak: cashbacktr.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.vakifkart.com.tr/kampanyalar/dijital-platformlarda-200-tl-worldpuan-41292",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "abonelik"
+   ]
+  },
+  {
+   "kurum": "Garanti BBVA",
+   "kampanya": "Bonus Genç ile Steam ve App Store harcamalarına toplam 500 TL bonus",
+   "tur": "puan",
+   "fayda": "Her 300 TL ve üzeri harcamaya bonus, toplam 500 TL",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Bonus Genç kart; önce 'Hemen Katıl' gerekiyor. İşlem başı bonus tutarı kaynakta yazmıyor. Kaynak: cashbacktr.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanyalari",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "eglence",
+    "steam"
    ]
   }
  ]

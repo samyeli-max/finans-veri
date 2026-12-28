@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncellendi": "2026-12-27",
+ "guncellendi": "2026-12-28",
  "not": "Tarama görevleri bu listeyi kullanır; çalışmayan URL bulunursa düzeltilir, yeni kurum bulunursa eklenir. Yakıt, araç kiralama, havayolu/otobüs (TKPAY hariç), Turkcell ve Vodafone kurum sayfaları kullanıcı tercihiyle izlenmiyor. Sigorta şirketleri (kullanıcı sigorta kampanyası istemiyor) ve scooter kampanyaları da izlenmiyor; BES'te yalnız tamamen masrafsız olanlar listeye girer.",
  "alanlar": {
   "bankalar": [
@@ -34,7 +34,10 @@
    {
     "kurum": "Ziraat Katılım",
     "tip": "katilim",
-    "url": "https://www.ziraatkatilim.com.tr/kampanyalar"
+    "url": "https://www.ziraatkatilim.com.tr/kampanyalar",
+    "ek_url": [
+     "https://www.ziraatkatilim.com.tr/kart-kampanyalari"
+    ]
    },
    {
     "kurum": "Emlak Katılım",
@@ -261,7 +264,10 @@
     "kurum": "Papara",
     "tip": "fintech",
     "url": "https://www.papara.com/kampanyalar",
-    "not": "LİSANS/DURUM (01.12.2026): TCMB iptal kararı (30.10.2025) 21.01.2026'da kaldırıldı; TCMB faal listesinde 'Papara Elektronik Para A.Ş.' (kod 829). TMSF ihalesini Emlak Katılım kazandı (SPK 16.04.2026; Rekabet Kurulu 07.05.2026). Kart/ödeme hizmetleri 15.09.2026'da yeniden açıldı (Timeturk, tek kaynak). papara.com/kampanyalar bu taramada açılamadı (onay zaman aşımı); papara.com/en/cashback/<marka> sayfaları: Gratis (1–30 Kasım) ve su faturası (Eylül) bitmiş, app-store ve carrefoursa 4xx; blog robots. Genel cashback kaydı teyitsiz."
+    "not": "LİSANS/DURUM (01.12.2026): TCMB iptal kararı (30.10.2025) 21.01.2026'da kaldırıldı; TCMB faal listesinde 'Papara Elektronik Para A.Ş.' (kod 829). TMSF ihalesini Emlak Katılım kazandı (SPK 16.04.2026; Rekabet Kurulu 07.05.2026). Kart/ödeme hizmetleri 15.09.2026'da yeniden açıldı (Timeturk, tek kaynak). papara.com/kampanyalar bu taramada açılamadı (onay zaman aşımı); papara.com/en/cashback/<marka> sayfaları: Gratis (1–30 Kasım) ve su faturası (Eylül) bitmiş, app-store ve carrefoursa 4xx; blog robots. Genel cashback kaydı teyitsiz.",
+    "ek_url": [
+     "https://www.papara.com/cashback/play-store"
+    ]
    },
    {
     "kurum": "Paycell",
@@ -668,9 +674,10 @@
    {
     "kurum": "Belbim",
     "tip": "fintech",
-    "url": null,
+    "url": "https://www.istanbulkart.istanbul/kampanyalar",
     "diger_adlar": [
-     "Belbim Elektronik Para ve Ödeme Hizmetleri"
+     "Belbim Elektronik Para ve Ödeme Hizmetleri",
+     "İstanbulkart"
     ],
     "not": "TCMB faal e-para listesinde 'Belbim Elektronik Para ve Ödeme Hizmetleri A.Ş.' (kod 828; 01.12.2026'da okundu, listede tarih yok). Tüketici markası/uygulaması ve kampanyası araştırılmadı; marka eşleşmesi teyitsiz. Tüketiciye dönük ürünü varsa kampanya aranır."
    },
