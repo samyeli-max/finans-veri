@@ -860,31 +860,6 @@
 },
 {
 "kurum": "Kuveyt Türk",
-"kampanya": "Monster Notebook'ta 10.000 TL'ye varan indirim ve vade farksız 12 taksit (TROY kredi kartı)",
-"tur": "indirim",
-"fayda": "90.000 TL ve üzeri alışverişe 5.000 TL, 120.000 TL ve üzerine 10.000 TL indirim",
-"baslangic": "2026-12-18",
-"bitis": "2026-12-31",
-"kosul": "Bireysel Troy kredi kartıyla ilk alışverişe, 1 kez; indirim ekstreye yansır. Bütün bireysel kredi kartlarına vade farksız taksit: 90.000 TL'ye kadar 6, 120.000 TL'ye kadar 9, üstüne 12.",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/monster-notebookta-10000-tlye-varan-indirim-ve-12-taksit-firsati",
-"oneCikan": true,
-"kaynak": "resmi",
-"etiketler": [
-"elektronik",
-"monster"
-],
-"id": "1dda8c75d4",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "bankalar",
-"ka": [
-"kuveyt turk"
-],
-"eklenme": "2026-12-28"
-},
-{
-"kurum": "Kuveyt Türk",
 "kampanya": "Mobilden Kuveyt Türklü olanlara toplam 6.000 TL",
 "tur": "yeni müşteri bonusu",
 "fayda": "500 TL iade + davetlere 5.000 TL + fatura talimatına 500 TL",
@@ -1759,6 +1734,31 @@
 "ka": [
 "enpara"
 ]
+},
+{
+"kurum": "Kuveyt Türk",
+"kampanya": "Monster Notebook'ta 10.000 TL'ye varan indirim ve vade farksız 12 taksit (TROY kredi kartı)",
+"tur": "indirim",
+"fayda": "90.000 TL ve üzeri alışverişe 5.000 TL, 120.000 TL ve üzerine 10.000 TL indirim",
+"baslangic": "2026-12-23",
+"bitis": "2027-12-31",
+"kosul": "Bireysel Troy kredi kartıyla ilk alışverişe, 1 kez; indirim ekstreye yansır. Bütün bireysel kredi kartlarına vade farksız taksit: 90.000 TL'ye kadar 6, 120.000 TL'ye kadar 9, üstüne 12.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/monster-notebookta-10000-tlye-varan-indirim-ve-12-taksit-firsati",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik",
+"monster"
+],
+"id": "1dda8c75d4",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"kuveyt turk"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Spotify",
@@ -4903,27 +4903,6 @@
 },
 {
 "kurum": "Dünya Katılım",
-"kampanya": "Ahlatcı Store'da 3 taksitli bileziğe 5.000 TL'ye varan indirim",
-"tur": "indirim",
-"fayda": "25.000 TL ve üzeri bileziğe %2,5 ekstre indirimi, en fazla 5.000 TL",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Dünya Katılım bireysel Paraf kredi kartıyla 3 taksitli bilezik alışverişi. 25.000-200.000 TL arasında %2,5; üstünde en fazla 5.000 TL.",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"link": "https://dunyakatilim.com.tr/kampanyalar/ahlatci-store",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "518b68b4ac",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "bankalar",
-"ka": [
-"dunya katilim"
-],
-"eklenme": "2026-12-28"
-},
-{
-"kurum": "Dünya Katılım",
 "kampanya": "Sağlık harcamasına vade farksız 4 taksit",
 "tur": "faizsiz taksit",
 "fayda": "2.000-1.000.000 TL arası peşin harcama 4 taksite bölünür",
@@ -6631,31 +6610,6 @@
 },
 {
 "kurum": "Kuveyt Türk",
-"kampanya": "Halalbooking'e ilk kayıtta 1.000 TL indirim",
-"tur": "indirim",
-"fayda": "10.000 TL ve üzeri rezervasyona 1.000 TL indirim",
-"baslangic": "2025-07-30",
-"bitis": "2026-12-31",
-"kosul": "Sağlam Kart sahibi, Halalbooking'e ilk kez kampanya sayfasındaki bağlantıdan kaydolmalı. Kart türüne göre 1 yıl Gold/Platin/Diamond üyelik ve seçili otellerde %20'ye varan indirim; 9 taksite kadar.",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/saglam-kart-sahipleri-halalbookingde-de-avantajli",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"konaklama",
-"seyahat"
-],
-"id": "9ea40deafc",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "bankalar",
-"ka": [
-"kuveyt turk"
-],
-"eklenme": "2026-12-28"
-},
-{
-"kurum": "Kuveyt Türk",
 "kampanya": "Fatura talimatlarına toplam 500 TL hediye",
 "tur": "cashback",
 "fayda": "ilk talimata 100 TL, ikinciye 150 TL, üçüncüye 250 TL hediye",
@@ -6763,27 +6717,6 @@
 "ka": [
 "kuveyt turk"
 ]
-},
-{
-"kurum": "Kuveyt Türk",
-"kampanya": "Mağazalarda vade farksız taksit listesi",
-"tur": "faizsiz taksit",
-"fayda": "47 mağazada 2-12 taksit",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Kuveyt Türk kredi kartıyla, vade farksız. 12 taksit: DemirDöküm, Getmobil, Gree Klima, Kuba Motor, Monster Notebook, Vaillant, Yenilio, Yuki Motor · 9 taksit: Adore Mobilya, Almila Mobilya, Gündoğdu Mobilya, Gürgençler, Konfor, Lajivert ve Ritmik Mobilya, Lazzoni, Weltew, Wome Deluxe Hotel · 6 taksit: Columbia, İmza, İşbir Yatak (son gün 31.12.2027), Koçtaş, Lastikcim · 5 taksit: Avansas, BabyMall, Doğtaş Grubu, Saat&Saat, Vivense · 4 taksit: Barçın Spor, Beymen, Civil, Colin’s, Divarese, Evidea, Kiğılı, Korayspor, Penelope ve Othello, Ramsey, Yalı Spor · 3 taksit: Brandy’s, Enplus, Fakir, Kayra, Starwood Yapı Market, Tergan, Vatan · 2 taksit: Altınyıldız Classics, Desa Grup. Taksit sayısı ürüne ve sepet tutarına göre azalabilir; ödeme ekranında taksiti seç.",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"link": "https://www.kuveytturk.com.tr/kampanyalar",
-"oneCikan": false,
-"kaynak": "resmi",
-"alan": "bankalar",
-"id": "f59ceea85d",
-"uygunlukMetni": "Kredi kartı gerekir",
-"ka": [
-"kuveyt turk"
-],
-"eklenme": "2026-12-27"
 },
 {
 "kurum": "LC Waikiki",
@@ -10687,6 +10620,27 @@
 ]
 },
 {
+"kurum": "Dünya Katılım",
+"kampanya": "Ahlatcı Store'da 3 taksitli bileziğe 5.000 TL'ye varan indirim",
+"tur": "indirim",
+"fayda": "25.000 TL ve üzeri bileziğe %2,5 ekstre indirimi, en fazla 5.000 TL",
+"baslangic": null,
+"bitis": "2027-01-31",
+"kosul": "Dünya Katılım bireysel Paraf kredi kartıyla 3 taksitli bilezik alışverişi. 25.000-200.000 TL arasında %2,5; üstünde en fazla 5.000 TL.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://dunyakatilim.com.tr/kampanyalar/ahlatci-store",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "518b68b4ac",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"dunya katilim"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Enpara",
 "kampanya": "Netflix, Spotify ve YouTube Premium harcamalarının %50'si Enpara'dan",
 "tur": "cashback",
@@ -11219,6 +11173,52 @@
 "kuveyt turk"
 ],
 "eklenme": "2026-12-28"
+},
+{
+"kurum": "Kuveyt Türk",
+"kampanya": "Halalbooking'e ilk kayıtta 1.000 TL indirim",
+"tur": "indirim",
+"fayda": "10.000 TL ve üzeri rezervasyona 1.000 TL indirim",
+"baslangic": "2026-12-22",
+"bitis": "2027-12-31",
+"kosul": "Sağlam Kart sahibi, Halalbooking'e ilk kez kampanya sayfasındaki bağlantıdan kaydolmalı. Kart türüne göre 1 yıl Gold/Platin/Diamond üyelik ve seçili otellerde %20'ye varan indirim; 9 taksite kadar.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/saglam-kart-sahipleri-halalbookingde-de-avantajli",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"konaklama",
+"seyahat"
+],
+"id": "9ea40deafc",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"kuveyt turk"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Kuveyt Türk",
+"kampanya": "Mağazalarda vade farksız taksit listesi",
+"tur": "faizsiz taksit",
+"fayda": "48 mağazada 2-12 taksit",
+"baslangic": null,
+"bitis": "2027-12-31",
+"kosul": "Kuveyt Türk kredi kartıyla, vade farksız. 12 taksit: DemirDöküm, Getmobil, Gree Klima, Kuba Motor, Monster Notebook (son gün 31.12.2026), Vaillant, Yenilio, Yuki Motor · 9 taksit: Adore Mobilya, Almila Mobilya, Gündoğdu Mobilya, Gürgençler, Konfor, Lajivert ve Ritmik Mobilya, Lazzoni, Weltew, Wome Deluxe Hotel · 7 taksit: Konyalı Saat · 6 taksit: Columbia, İmza (son gün 31.12.2026), İşbir Yatak, Koçtaş, Lastikcim · 5 taksit: Avansas, BabyMall, Doğtaş Grubu, Saat&Saat, Vivense · 4 taksit: Barçın Spor (son gün 31.12.2026), Beymen, Civil, Colin’s, Divarese, Evidea, Kiğılı, Korayspor, Penelope ve Othello, Ramsey, Yalı Spor · 3 taksit: Brandy’s, Enplus, Fakir, Kayra, Starwood Yapı Market, Tergan, Vatan · 2 taksit: Altınyıldız Classics, Desa Grup. Taksit sayısı ürüne ve sepet tutarına göre azalabilir; ödeme ekranında taksiti seç.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.kuveytturk.com.tr/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"alan": "bankalar",
+"id": "f59ceea85d",
+"uygunlukMetni": "Kredi kartı gerekir",
+"ka": [
+"kuveyt turk"
+],
+"eklenme": "2026-12-27"
 },
 {
 "kurum": "Türkiye Hayat Emeklilik",
