@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-28T17:40",
+"guncelleme": "2026-12-28T23:08",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -16841,6 +16841,72 @@
 "tarih": "2026-12-28",
 "link": "https://hedeffiyat.com.tr/rapor/teknik-destek-direnc-tablosu-45498",
 "zaman": "2026-12-28T17:40"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Açığa Satış Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-28",
+"link": "https://hedeffiyat.com.tr/rapor/aciga-satis-raporu-45539",
+"zaman": "2026-12-28T23:08"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İş Yatırım Menkul Değerler",
+"baslik": "İş Varant Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-28",
+"link": "https://hedeffiyat.com.tr/rapor/is-varant-raporu-45538",
+"zaman": "2026-12-28T23:08"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Yurt Dışı Akşam Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-28",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-aksam-bulteni-45537",
+"zaman": "2026-12-28T23:08"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "QNB Finansinvest",
+"baslik": "Takasbank Haftalık Fon Hareketleri",
+"tur": "Teknik",
+"tarih": "2026-12-28",
+"link": "https://hedeffiyat.com.tr/rapor/takasbank-haftalik-fon-hareketleri-45536",
+"zaman": "2026-12-28T23:08"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Günlük Altın Analizi",
+"tur": "Günlük bülten",
+"tarih": "2026-12-28",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-altin-analizi-45535",
+"zaman": "2026-12-28T23:08"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Petrokimya Marjı Değerlendirmesi",
+"tur": "Araştırma",
+"tarih": "2026-12-28",
+"link": "https://hedeffiyat.com.tr/rapor/petrokimya-marji-degerlendirmesi-45534",
+"zaman": "2026-12-28T23:08"
 }
 ]
 }
