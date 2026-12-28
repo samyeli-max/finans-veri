@@ -1,6 +1,6 @@
 {
  "alan": "alisveris",
- "tarih": "2026-12-21",
+ "tarih": "2026-12-28",
  "kampanyalar": [
   {
    "kurum": "Turkcell Pasaj",
@@ -1826,14 +1826,14 @@
    "kurum": "DeFacto",
    "kampanya": "Türk Telekom'lulara DeFacto'da 3.000 TL'ye 500 TL indirim",
    "tur": "indirim",
-   "fayda": "2.500 TL ve üzeri alışverişte 500 TL indirim (alt limit 3.000 TL'den 2.500 TL'ye indi)",
+   "fayda": "2.500 TL ve üzeri alışverişe 500 TL indirim",
    "baslangic": null,
    "bitis": null,
-   "kosul": "Türk Telekom abonelerine; Bi Dünya Fırsat sayfasındaki güncel koşul 2.500 TL ve üzeri alışveriş.",
+   "kosul": "Türk Telekom abonelerine. Alt tutar 3.000 TL'den 2.500 TL'ye indi. Bitiş tarihi listede yazmıyor.",
    "teyitsiz": false,
    "uygunluk": "uygun",
    "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat",
-   "oneCikan": false,
+   "oneCikan": true,
    "kaynak": "resmi",
    "etiketler": [
     "giyim",
@@ -2898,17 +2898,18 @@
    "kurum": "HBO Max",
    "kampanya": "HBO Max reklamlı Temel Paket: ilk 3 ay aylık 159,90 TL (7 Aralık – 7 Ocak arası abone olanlara)",
    "tur": "indirim",
-   "fayda": "İlk 3 ay 159,90 TL/ay (normal 199,90 TL)",
+   "fayda": "İlk 3 ay %20 indirimli, aylık 159,90 TL",
    "baslangic": "2026-12-07",
-   "bitis": "2027-01-07",
-   "kosul": "Yeni aboneler. Kaynak: webrazzi.com, resmi sayfadan teyit edilemedi",
-   "teyitsiz": true,
-   "uygunluk": "kontrol",
-   "link": "https://webrazzi.com/2026/12/07/hbo-max-turkiyede-reklam-destekli-abonelik-paketini-kullanima-sundu/",
+   "bitis": "2027-01-06",
+   "kosul": "Yalnız yeni abonelere. Resmi sayfaya göre tanışma teklifi 7 Aralık 2026 – 6 Ocak 2027 arasında geçerli.",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.hbomax.com/tr/tr",
    "oneCikan": false,
-   "kaynak": "haber",
+   "kaynak": "resmi",
    "etiketler": [
-    "abonelik"
+    "abonelik",
+    "hbomax"
    ]
   },
   {
@@ -3062,6 +3063,1503 @@
    "link": "https://www.aomeitech.com/partners/biggest-christmas-carnival-giveaway.html",
    "oneCikan": false,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "Cepte Şok",
+   "kampanya": "Şok'ta Axess ile 2.000 TL ve üzeri alışverişe 200 TL chip-para",
+   "tur": "puan",
+   "fayda": "2.000 TL ve üzeri alışverişe 200 TL chip-para",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Axess kredi kartı gerekir. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "kredi-karti",
+   "link": "https://www.sokmarket.com.tr/axess-ile-2-000-tl-ve-uzeri-alisverisinize-200-tl--prm-99c43b99-2a04-4157-8f85-2d584efdf834",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "sok"
+   ]
+  },
+  {
+   "kurum": "Cepte Şok",
+   "kampanya": "Cepte Şok'ta seçili ürünlerde 1 alana 1 bedava",
+   "tur": "indirim",
+   "fayda": "Seçili ürünlerde 1 alana 1 bedava",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Geçerli ürünler kampanya sayfasında. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.sokmarket.com.tr/kampanyalar/172",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "sok"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Migros Sanal Market siparişine 300 TL indirim",
+   "tur": "indirim",
+   "fayda": "1.000 TL ve üzeri alışverişe 300 TL indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "migros"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Migros Hemen'de 600 TL'ye 300 TL",
+   "tur": "indirim",
+   "fayda": "600 TL ve üzeri alışverişe 300 TL indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "migros"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Kim Market'te puan hediye",
+   "tur": "puan",
+   "fayda": "500 TL ve üzeri alışverişlere toplam 250 TL ChipPuan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Happy Center alışverişine puan",
+   "tur": "puan",
+   "fayda": "500 TL ve üzeri alışverişlere toplam 250 TL ChipPuan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Migros ve CarrefourSA mağazalarında Worldpuan",
+   "tur": "puan",
+   "fayda": "1.000 TL ve üzeri alışverişlere toplam 150 TL Worldpuan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "migros",
+    "carrefoursa"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Burger King, Popeyes, Arby's, Sbarro, Subway, Usta Dönerci ve Usta Pideci'de 100 TL Worldpuan",
+   "tur": "puan",
+   "fayda": "200 TL üzeri alışverişe 100 TL Worldpuan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "burgerking"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Kahve Dünyası'nda 75 TL puan",
+   "tur": "puan",
+   "fayda": "250 TL ve üzeri alışverişe toplam 75 TL ChipPuan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "kahvedunyasi"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Tıkla Gelsin Gel-Al siparişinde Chippin indirimi",
+   "tur": "indirim",
+   "fayda": "300 TL ve üzeri Gel Al siparişine 75 TL indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "tiklagelsin"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "FLO'da 500 TL indirim",
+   "tur": "indirim",
+   "fayda": "3.000 TL ve üzeri alışverişe 500 TL; mağazalarda ayrıca %15 seçeneği",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "flo"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Reebok alışverişinde 700 TL indirim",
+   "tur": "indirim",
+   "fayda": "4.500 TL ve üzeri alışverişe 700 TL indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "reebok"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Puma'da %15",
+   "tur": "indirim",
+   "fayda": "%15",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "puma"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "DOGO Store'da %20",
+   "tur": "indirim",
+   "fayda": "%20",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "English Home'da 1.500 TL üstüne %15",
+   "tur": "indirim",
+   "fayda": "1.500 TL ve üzeri alışverişe %15 indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "englishhome"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Bilet.com otel rezervasyonunda 2.500 TL indirim",
+   "tur": "indirim",
+   "fayda": "10.000 TL ve üzeri otel rezervasyonuna 2.500 TL indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Evidea'da %2 ChipPuan ve ek 250 TL puan",
+   "tur": "puan",
+   "fayda": "her ödemede %2 ChipPuan; 1.250 TL ve üzeri alışverişe toplam 250 TL puan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret",
+    "evidea"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Koçtaş'ta 335 TL Worldpuan",
+   "tur": "puan",
+   "fayda": "3.500 TL ve üzeri alışverişe 335 TL Worldpuan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "koctas"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Royal Canin mamalarda %30",
+   "tur": "indirim",
+   "fayda": "1.000 TL ve üzeri alışverişe %30 indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Yayla Bakliyat'ta 250 TL indirim",
+   "tur": "indirim",
+   "fayda": "1.000 TL ve üzeri alışverişe 250 TL indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Decorelax'ta Chippin'lilere 200 TL",
+   "tur": "indirim",
+   "fayda": "200 TL indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eticaret"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Arçelik'te %3 ChipPuan, seçili ürünlerde 3.000 TL'ye varan avantaj",
+   "tur": "puan",
+   "fayda": "%3 ChipPuan, en fazla 5.550 TL; seçili ürünlerde 2.900 TL'ye, kurutmalı çamaşır makinesinde 3.000 TL'ye varan avantaj",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "arcelik"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Beko ürünlerinde ChipPuan ve ek avantaj",
+   "tur": "puan",
+   "fayda": "%3 ChipPuan, en fazla 5.550 TL; seçili ürünlerde 2.900 TL'ye, kurutmalı çamaşır makinesinde 3.000 TL'ye varan avantaj",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "beko"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "LC Waikiki'de 35. yıla özel Worldpuan",
+   "tur": "puan",
+   "fayda": "1.035 TL'ye varan Worldpuan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "lcwaikiki"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "NetWork mağazalarında Worldpuan hediyesi",
+   "tur": "puan",
+   "fayda": "3.000 TL'ye varan Worldpuan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Kiğılı mağazalarında ChipPuan ve Worldpuan",
+   "tur": "puan",
+   "fayda": "5.000 TL ve üzeri alışverişe 250 TL ChipPuan; World'ün 35. yılına özel ayrıca 635 TL Worldpuan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim",
+    "kigili"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Abdullah Kiğılı'da 8.000 TL üstüne ödül",
+   "tur": "puan",
+   "fayda": "8.000 TL ve üzeri alışverişe 400 TL ChipPuan; World'ün 35. yılına özel ayrıca 1.035 TL Worldpuan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Ipekyol ve Twist'te marka puanı",
+   "tur": "puan",
+   "fayda": "4.500 TL ve üzeri alışverişe 800 TL Ipekyol/Twist Puan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Machka'da 950 TL hediye",
+   "tur": "puan",
+   "fayda": "6.000 TL ve üzeri alışverişe 950 TL Machka Puan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Divarese alışverişine 1.000 TL Worldpuan",
+   "tur": "puan",
+   "fayda": "10.000 TL ve üzeri alışverişe 1.000 TL Worldpuan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Altınyıldız Classics'te 500 TL ChipPuan",
+   "tur": "puan",
+   "fayda": "500 TL ChipPuan (alt tutar listede yazmıyor)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Hotiç'te ayakkabı alışverişine ödül",
+   "tur": "puan",
+   "fayda": "250 TL ChipPuan (alt tutar listede yazmıyor)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "giyim"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Vivense ve Adore Mobilya'da Worldpuan",
+   "tur": "puan",
+   "fayda": "25.000 TL ve üzeri alışverişe 1.000 TL Worldpuan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Yataş'ta %1 ChipPuan'a ek 1.000 TL puan",
+   "tur": "puan",
+   "fayda": "her ödemede %1 ChipPuan; 30.000 TL ve üzeri alışverişe toplam 1.000 TL puan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": true,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Digiturk Yıldız Dolu Full Paket: Chippin'e özel fiyat",
+   "tur": "indirim",
+   "fayda": "Aylık 259 TL'den başlayan fiyat",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik"
+   ]
+  },
+  {
+   "kurum": "Chippin",
+   "kampanya": "Yurt dışı eSIM: TakeASim ve Pocket eSIM indirimleri",
+   "tur": "indirim",
+   "fayda": "TakeASim'de %30, Pocket eSIM'de %25 indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.chippin.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat"
+   ]
+  },
+  {
+   "kurum": "ETS Tur",
+   "kampanya": "Seçili cruise turlarında 5.000 TL indirim",
+   "tur": "indirim",
+   "fayda": "Seçili cruise turlarında 5.000 TL indirim kuponu",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Geçerli turlar kampanya sayfasında. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.etstur.com/Kampanyalar/Secili-Cruise-Turlarinda-5000-TL-Indirim",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat"
+   ]
+  },
+  {
+   "kurum": "Storytel",
+   "kampanya": "Storytel aboneliğinde ilk 4 ay aylık 164,99 TL",
+   "tur": "indirim",
+   "fayda": "İlk 4 ay aylık 164,99 TL",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Yeni abonelik teklifi; süre sonunda normal ücrete geçer. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://www.storytel.com/tr",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "storytel"
+   ]
+  },
+  {
+   "kurum": "Macellan / Paraşüt",
+   "kampanya": "Macellan'da 1.000 TL yüklemeye 200 TL hediye puan",
+   "tur": "puan",
+   "fayda": "1.000 TL yüklemeye 200 TL puan",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Marka adı listede yazmıyor (Mersin şubesinde geçmiyor); uygulamada kontrol et. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://macellan.app/en/for-you",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "MediaMarkt",
+   "kampanya": "Yenilenmiş cep telefonlarında CLUB kuponu",
+   "tur": "indirim",
+   "fayda": "%10",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "MediaMarkt CLUB üyeliği (ücretsiz) ve kupon gerekir. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.mediamarkt.com.tr/tr/promo-list/PFF_08A_YNLNMS_CHZ_081226",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "mediamarkt"
+   ]
+  },
+  {
+   "kurum": "MediaMarkt",
+   "kampanya": "Pişirme gereçlerinde %15 CLUB kuponu, seçili ürünlerde 3 al 2 öde",
+   "tur": "indirim",
+   "fayda": "%15; seçili pişirme ürünlerinde 3 al 2 öde",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "MediaMarkt CLUB üyeliği (ücretsiz) ve kupon gerekir. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.mediamarkt.com.tr/tr/promo-list/PFF_07A_CKWR_CLUB_071226",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "mediamarkt"
+   ]
+  },
+  {
+   "kurum": "MediaMarkt",
+   "kampanya": "Bilgisayar oyun aksesuarında 2 üründe %10, 3 üründe %15",
+   "tur": "indirim",
+   "fayda": "2 ürüne %10, 3 ürüne %15 indirim",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "MediaMarkt CLUB kuponu, sepette uygulanır.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.mediamarkt.com.tr/tr/promo-list/PFF_05A_MPG79_CLB_051226",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "mediamarkt"
+   ]
+  },
+  {
+   "kurum": "MediaMarkt",
+   "kampanya": "Seçili notebookla birlikte Microsoft Office 365 %40 indirimli",
+   "tur": "indirim",
+   "fayda": "Office 365'te %40 indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Seçili notebook ile birlikte alınmalı. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.mediamarkt.com.tr/tr/promo-list/PFF_01A_NB_M365_011226",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "mediamarkt",
+    "microsoft"
+   ]
+  },
+  {
+   "kurum": "Migros Money",
+   "kampanya": "Ülker Çokokrem siparişine 75 Money",
+   "tur": "puan",
+   "fayda": "300 TL ve üzeri ürün siparişine 75 Money",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Migros Sanal Market'ten Ülker Çokokrem ürünleri. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.migros.com.tr/300-tl-ve-uzeri-ulker-cokokrem-siparisine-75-money-hediye-l-bbcd7c9",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "migros"
+   ]
+  },
+  {
+   "kurum": "Migros Money",
+   "kampanya": "Lay's, Ruffles, Doritos ve Çerezza siparişine 65 Money",
+   "tur": "puan",
+   "fayda": "300 TL ve üzeri ürün siparişine 65 Money",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Migros Sanal Market'ten bu markaların ürünleri. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.migros.com.tr/300-tl-ve-uzeri-lays-ruffles-doritos-ve-cerezza-siparisine-65-money-hediye-l-bbcd7cb",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "migros"
+   ]
+  },
+  {
+   "kurum": "Migros Money",
+   "kampanya": "Uzman Kasap ürünlerinde ikincisi %40 indirimli",
+   "tur": "indirim",
+   "fayda": "İkinci üründe %40 indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Seçili Uzman Kasap ürünleri. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.migros.com.tr/uzman-kasap-urunlerinde-ikincisi-40-indirimli-l-bbcd93b",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "market",
+    "migros"
+   ]
+  },
+  {
+   "kurum": "Paribu Cineverse",
+   "kampanya": "CGV Çocuk Aile Kulübü üyelerine TurkNet'ten 2 ay ücretsiz internet",
+   "tur": "ücretsiz hizmet",
+   "fayda": "2 ay ücretsiz ev interneti",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "CGV Çocuk Aile Kulübü üyeliği gerekir; TurkNet abonelik koşulları geçerli. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.paribucineverse.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "fatura",
+    "turknet"
+   ]
+  },
+  {
+   "kurum": "Paribu Cineverse",
+   "kampanya": "Ailece sinemaya gidene 250 CGV Para hediye",
+   "tur": "puan",
+   "fayda": "250 CGV Para",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "CGV Cinema Club / Çocuk Aile Kulübü üyeliği gerekebilir; bilet koşulu listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.paribucineverse.com/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence",
+    "cineverse"
+   ]
+  },
+  {
+   "kurum": "Teknosa",
+   "kampanya": "5.000 TL ve üzeri alışverişte seçili ürünler sepette hediye",
+   "tur": "indirim",
+   "fayda": "5.000 TL ve üzeri alışverişe hediye ürün",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Yılbaşı kampanyası; geçerli ürünler sitede. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.teknosa.com",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik",
+    "teknosa"
+   ]
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "Seçili 5G uyumlu telefonlarda 10.000 TL'ye varan indirim",
+   "tur": "indirim",
+   "fayda": "10.000 TL'ye varan indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Türk Telekom abonelerine; seçili 5G telefonlar, taahhüt şartı olabilir. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "elektronik"
+   ]
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "Çocuğunu HİT tarifesine getiren ebeveyne 12 ay ücretsiz internet",
+   "tur": "ücretsiz hizmet",
+   "fayda": "12 ay boyunca ücretsiz mobil internet",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Türk Telekom abonelerine; çocuğun hattı faturalı HİT tarifesine geçmeli. GB miktarı listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "fatura"
+   ]
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "YouTube ek paketi alana 3 ay ücretsiz YouTube Premium",
+   "tur": "ücretsiz hizmet",
+   "fayda": "3 ay ücretsiz YouTube Premium",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Türk Telekom abonelerine; ücretli YouTube ek paketi alınmalı. Deneme bitince ücretli yenilenebilir. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "youtube"
+   ]
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "Faturasız hatta TL yükleme talimatına hediye GB",
+   "tur": "ücretsiz hizmet",
+   "fayda": "Hediye internet (GB miktarı listede yazmıyor)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Türk Telekom faturasız abonelerine; ilk kez otomatik TL yükleme talimatı. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "fatura"
+   ]
+  },
+  {
+   "kurum": "Türk Telekom",
+   "kampanya": "4.5G'ye geçene 20 GB hediye internet",
+   "tur": "ücretsiz hizmet",
+   "fayda": "20 GB hediye internet",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Türk Telekom abonelerine; 4.5G'ye ilk geçişte. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Tıkla Gelsin",
+   "kampanya": "Sana özel: 600 TL siparişe 200 TL indirim",
+   "tur": "indirim",
+   "fayda": "600 TL ve üzeri siparişe 200 TL indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Hesaba tanımlı (kişiye özel) kampanya; uygulamada görünüyorsa geçerli. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tiklagelsin.com/kampanyalar/600-200",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "tiklagelsin"
+   ]
+  },
+  {
+   "kurum": "Tıkla Gelsin",
+   "kampanya": "300 TL siparişe 75 TL",
+   "tur": "indirim",
+   "fayda": "300 TL ve üzeri siparişe 75 TL indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Tıkla Gelsin uygulaması/sitesinden siparişte. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.tiklagelsin.com/kampanyalar/300-75",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "tiklagelsin"
+   ]
+  },
+  {
+   "kurum": "Tıkla Gelsin",
+   "kampanya": "Vodafone Pay ile ödemede 500 TL'ye varan indirim",
+   "tur": "indirim",
+   "fayda": "500 TL'ye varan indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Ödeme Vodafone Pay ile; alt tutar listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://www.tiklagelsin.com/kampanyalar/vodafone-pay-kampanya-2",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "tiklagelsin"
+   ]
+  },
+  {
+   "kurum": "Tıkla Gelsin",
+   "kampanya": "King Chicken Menü 1+1",
+   "tur": "indirim",
+   "fayda": "1 menü alana 1 menü hediye",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Tıkla Gelsin uygulaması/sitesinden siparişte. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.tiklagelsin.com/kampanyalar/1-1-menu-king-chicken",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "tiklagelsin"
+   ]
+  },
+  {
+   "kurum": "Tıkla Gelsin",
+   "kampanya": "Arby's Roast Chicken Deluxe XL Menü alana aynısı hediye",
+   "tur": "indirim",
+   "fayda": "1 menü alana 1 menü hediye",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Tıkla Gelsin uygulaması/sitesinden siparişte. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.tiklagelsin.com/kampanyalar/1-1-menu-roast-chicken-deluxe-xl",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "tiklagelsin"
+   ]
+  },
+  {
+   "kurum": "Tıkla Gelsin",
+   "kampanya": "Arby's Americano alana ikincisi hediye",
+   "tur": "indirim",
+   "fayda": "1 Americano alana 1 Americano hediye",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Tıkla Gelsin uygulaması/sitesinden siparişte. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.tiklagelsin.com/kampanyalar/1-1-americano",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "tiklagelsin"
+   ]
+  },
+  {
+   "kurum": "Tıkla Gelsin",
+   "kampanya": "Big King Menü 50 TL indirimli",
+   "tur": "indirim",
+   "fayda": "50 TL indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Tıkla Gelsin uygulaması/sitesinden siparişte. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.tiklagelsin.com/kampanyalar/50-big",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "tiklagelsin"
+   ]
+  },
+  {
+   "kurum": "Tıkla Gelsin",
+   "kampanya": "Mini Burger Box Menü 40 TL indirimli",
+   "tur": "indirim",
+   "fayda": "40 TL indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Tıkla Gelsin uygulaması/sitesinden siparişte. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.tiklagelsin.com/kampanyalar/mini-40",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "tiklagelsin"
+   ]
+  },
+  {
+   "kurum": "Tıkla Gelsin",
+   "kampanya": "3 Kalp Menü'de 40 TL",
+   "tur": "indirim",
+   "fayda": "40 TL indirim",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Tıkla Gelsin uygulaması/sitesinden siparişte. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.tiklagelsin.com/kampanyalar/3-kalp-1",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "yeme",
+    "tiklagelsin"
+   ]
+  },
+  {
+   "kurum": "Hepsiburada",
+   "kampanya": "Hepsiburada Premium üyelerine 3 ay ücretsiz Yemeksepeti Pro",
+   "tur": "ücretsiz hizmet",
+   "fayda": "3 ay ücretsiz Yemeksepeti Pro",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Hepsiburada Premium üyeliği gerekir. Kaynak: bikodvardi.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://bikodvardi.com/kampanya/hepsiburada-premium-lulara-3-ay-ucretsiz-yemeksepeti-pro",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "abonelik",
+    "yeme",
+    "yemeksepeti"
+   ]
+  },
+  {
+   "kurum": "Trendyol",
+   "kampanya": "Trendyol Plus üyelerine 4 ay ücretsiz Spotify Premium",
+   "tur": "ücretsiz hizmet",
+   "fayda": "4 ay ücretsiz Spotify Premium",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Trendyol Plus üyeliği gerekir; Spotify Premium'u daha önce kullanmamış olmak istenebilir. Kaynak: bikodvardi.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://bikodvardi.com/kampanya/trendyol-plus-uyelerine-ozel-4-ay-ucretsiz-spotify-premium",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "abonelik",
+    "spotify",
+    "trendyol"
+   ]
+  },
+  {
+   "kurum": "D-Smart GO",
+   "kampanya": "D-Smart GO Mega Paket 1 ay ücretsiz",
+   "tur": "ücretsiz hizmet",
+   "fayda": "1 ay ücretsiz Mega Paket",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Deneme bitince ücretli yenilenebilir. Kaynak: bikodvardi.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://bikodvardi.com/kampanya/d-smart-go-da-1-ay-ucretsiz-mega-paket-firsati",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "abonelik"
+   ]
+  },
+  {
+   "kurum": "Hotels.com",
+   "kampanya": "Hotels.com otel rezervasyonlarında %9 indirim",
+   "tur": "indirim",
+   "fayda": "%9",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kod ya da bağlantı derleme sayfasında. Kaynak: bikodvardi.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://bikodvardi.com/kampanya/hotels-com-otel-rezervasyonlarinda-9-indirim",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "seyahat"
+   ]
+  },
+  {
+   "kurum": "Amazon TR",
+   "kampanya": "Amazon'da 2.000 TL'lik kupon promosyonu",
+   "tur": "indirim",
+   "fayda": "2.000 TL kupon",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Geçerli ürünler ve alt sepet tutarı promosyon sayfasında. Kaynak: forum.donanimhaber.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.amazon.com.tr/promotion/psp/A1DTSXIWFIEH0B?tag=populer-linkler-21&ie=UTF8&language=tr_TR",
+   "oneCikan": false,
+   "kaynak": "forum",
+   "etiketler": [
+    "eticaret",
+    "amazon"
+   ]
+  },
+  {
+   "kurum": "Togg",
+   "kampanya": "Togg'da Aralık'a özel 700.000 TL'ye faizsiz kredi",
+   "tur": "faizsiz kredi",
+   "fayda": "700.000 TL'ye sıfır faiz, 48 aya varan vade",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Aralık ayı kampanyası; kredi onayına bağlı. Kaynak: memur365.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://memur365.com/otomobil/toggda-aralik-kredi-kampanyasi-700-bin-tlye-sifir-faiz-48-aya-varan-vade-32475h",
+   "oneCikan": false,
+   "kaynak": "haber"
+  },
+  {
+   "kurum": "Škoda",
+   "kampanya": "Škoda Karoq'ta 1.020.000 TL indirim, 1 milyon TL'ye varan faizsiz kredi",
+   "tur": "indirim",
+   "fayda": "Karoq'ta 1.020.000 TL indirim; 1.000.000 TL'ye varan faizsiz kredi",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "kosul": "Aralık ayı kampanyası; kredi onayına bağlı. Kaynak: memur365.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://memur365.com/otomobil/skodada-aralik-kampanyasi-karoqta-1-milyon-20-bin-tl-indirim-1-milyon-tlye-32459h",
+   "oneCikan": false,
+   "kaynak": "haber"
+  },
+  {
+   "kurum": "MUBI",
+   "kampanya": "Öğrenci: MUBI 90 gün ücretsiz",
+   "tur": "ücretsiz hizmet",
+   "fayda": "90 gün ücretsiz MUBI",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: ogrenci-calisan. Öğrenci doğrulaması gerekir; süre bitince ücretli yenilenir. Kaynak: youthall.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.youthall.com/tr/ayricaliklar/mubi-ogrenci-kampanyasi/",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "abonelik",
+    "mubi"
+   ]
+  },
+  {
+   "kurum": "Apple Music",
+   "kampanya": "Öğrenci: Apple Music öğrenci planı (Apple TV dahil)",
+   "tur": "indirim",
+   "fayda": "İndirimli öğrenci aboneliği, Apple TV erişimiyle",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: ogrenci-calisan. Öğrenci doğrulaması gerekir; tutar derlemede yazmıyor. Kaynak: youthall.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.youthall.com/tr/ayricaliklar/apple-apple-music-ogrenci-plani-apple-tv-2/",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "abonelik",
+    "apple"
+   ]
+  },
+  {
+   "kurum": "Vizavis",
+   "kampanya": "Öğrenci: Vizavis vize başvuru paketlerinde %50 indirim",
+   "tur": "indirim",
+   "fayda": "%50",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: ogrenci-calisan. Öğrencilere özel. Kaynak: youthall.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.youthall.com/tr/ayricaliklar/vizavis-yuzde-50-indirim-1/",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "seyahat"
+   ]
+  },
+  {
+   "kurum": "beije",
+   "kampanya": "Öğrenci: beije Kampüs %30 indirim",
+   "tur": "indirim",
+   "fayda": "%30",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: ogrenci-calisan. Öğrenci doğrulaması gerekir. Kaynak: youthall.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.youthall.com/tr/ayricaliklar/beije-yuzde-30-indirim-2/",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "saglik"
+   ]
+  },
+  {
+   "kurum": "Open English",
+   "kampanya": "Öğrenci: Open English üyeliğinde %70 indirim",
+   "tur": "indirim",
+   "fayda": "%70",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: ogrenci-calisan. Anbean Kampüs kullanıcılarına özel. Kaynak: anbeankampus.co, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://anbeankampus.co/ogrenci-indirimleri/",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "egitim"
+   ]
+  },
+  {
+   "kurum": "Coderspace",
+   "kampanya": "Öğrenci: Coderspace Pro Python eğitiminde %40 indirim",
+   "tur": "indirim",
+   "fayda": "%40",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: ogrenci-calisan. Öğrencilere özel. Kaynak: anbeankampus.co, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://anbeankampus.co/ogrenci-indirimleri/",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "egitim"
+   ]
+  },
+  {
+   "kurum": "Microsoft",
+   "kampanya": "Öğrenci: Microsoft Azure öğrencilere ücretsiz",
+   "tur": "ücretsiz hizmet",
+   "fayda": "Öğrencilik boyunca ücretsiz Azure",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: ogrenci-calisan. Okul e-postasıyla doğrulama gerekir. Kaynak: anbeankampus.co, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://anbeankampus.co/ogrenci-indirimleri/",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "egitim",
+    "microsoft"
+   ]
+  },
+  {
+   "kurum": "Adobe",
+   "kampanya": "Öğrenci: Adobe Creative Cloud %55 indirim",
+   "tur": "indirim",
+   "fayda": "%55",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: ogrenci-calisan. Öğrenci doğrulaması gerekir. Kaynak: anbeankampus.co, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://anbeankampus.co/ogrenci-indirimleri/",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "abonelik",
+    "egitim"
+   ]
+  },
+  {
+   "kurum": "GitHub",
+   "kampanya": "Öğrenci: GitHub Öğrenci Paketi ile GitHub Pro ücretsiz",
+   "tur": "ücretsiz hizmet",
+   "fayda": "Ücretsiz GitHub Pro",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: ogrenci-calisan. Öğrenci doğrulaması gerekir. Kaynak: anbeankampus.co, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://anbeankampus.co/ogrenci-indirimleri/",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "egitim"
+   ]
+  },
+  {
+   "kurum": "Notion",
+   "kampanya": "Öğrenci: Notion Öğrenci Paketi ücretsiz",
+   "tur": "ücretsiz hizmet",
+   "fayda": "Ücretsiz Notion öğrenci planı",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: ogrenci-calisan. Okul e-postası gerekir. Kaynak: anbeankampus.co, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://anbeankampus.co/ogrenci-indirimleri/",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "egitim"
+   ]
+  },
+  {
+   "kurum": "HUAWEI",
+   "kampanya": "Öğrenci: HUAWEI'de öğrenci ve öğretim üyelerine %10 indirim",
+   "tur": "indirim",
+   "fayda": "%10, tüm kategorilerde",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: ogrenci-calisan. Öğrenci ya da öğretim üyesi doğrulaması gerekir. Kaynak: anbeankampus.co, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://anbeankampus.co/ogrenci-indirimleri/",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "elektronik"
+   ]
+  },
+  {
+   "kurum": "İstanbulkart",
+   "kampanya": "Öğrenci: İstanbul öğrenci abonmanı aylık 200 TL'ye düştü",
+   "tur": "indirim",
+   "fayda": "Aylık öğrenci abonmanı 200 TL",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: ogrenci-calisan. İndirimli öğrenci İstanbulkart'ı gerekir. Kaynak: isinolsa.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.isinolsa.com/istanbulda-ogrenci-abonmani-200-tlye-dustu-ayda-kac-biniste-kazandiriyor/",
+   "oneCikan": false,
+   "kaynak": "haber",
+   "etiketler": [
+    "ulasim",
+    "istanbulkart"
+   ]
+  },
+  {
+   "tur": "indirim",
+   "baslangic": null,
+   "bitis": null,
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "kurum": "ETS Tur",
+   "kampanya": "Villa tatilinde %10 indirim",
+   "fayda": "%10",
+   "kosul": "Seçili villalar. Bitiş tarihi listede yazmıyor.",
+   "link": "https://www.etstur.com/Kampanyalar/Villa-Tatilinde-Yuzde-10-Indirim-Kampanyasi",
+   "etiketler": [
+    "seyahat",
+    "ets"
+   ]
+  },
+  {
+   "tur": "indirim",
+   "baslangic": null,
+   "bitis": null,
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "kurum": "ETS Tur",
+   "kampanya": "Şehir otellerinde %8 ek indirim",
+   "fayda": "%8",
+   "kosul": "Şehir otelleri; kart şartı listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+   "link": "https://www.etstur.com/Kampanyalar/Sehir-Otellerinde-Yuzde-8-Ek-Indirim",
+   "etiketler": [
+    "seyahat",
+    "ets"
+   ]
+  },
+  {
+   "tur": "indirim",
+   "baslangic": null,
+   "bitis": null,
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "kurum": "ETS Tur",
+   "kampanya": "Seçili MSC gemi turlarında %30'a varan indirim",
+   "fayda": "%30'a varan",
+   "kosul": "Seçili MSC cruise turları. Bitiş tarihi listede yazmıyor.",
+   "link": "https://www.etstur.com/Kampanyalar/Secili-MSC-Cruise-Turlarinda-Yuzde-30-a-Varan-Indirim",
+   "etiketler": [
+    "seyahat",
+    "ets"
+   ]
+  },
+  {
+   "tur": "indirim",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "kurum": "Pazarama",
+   "kampanya": "850 TL ve üzeri alışverişe 125 TL indirim kodu",
+   "fayda": "850 TL ve üzeri alışverişe 125 TL indirim",
+   "kosul": "Kampanya koduyla (kod derlemede yazmıyor). Kaynak: ekonomipolitikasi.com.tr, resmi sayfadan teyit edilemedi.",
+   "link": "https://ekonomipolitikasi.com.tr/pazarama-850-tl-uzeri-alisverise-125-tl-indirim/",
+   "etiketler": [
+    "eticaret",
+    "pazarama"
+   ]
   }
  ]
 }

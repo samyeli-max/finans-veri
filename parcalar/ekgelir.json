@@ -1,6 +1,6 @@
 {
  "alan": "ekgelir",
- "tarih": "2026-12-21",
+ "tarih": "2026-12-28",
  "kampanyalar": [
   {
    "kurum": "Teklifimgelsin",
@@ -1826,6 +1826,34 @@
    "link": "https://www.akbank.com/kampanyalar/esnaf-davet-et-kazan-kampanyasi",
    "oneCikan": true,
    "kaynak": "resmi"
+  },
+  {
+   "kurum": "SGK",
+   "kampanya": "Hak: SGK borçlanmasını (askerlik, doğum, yurt dışı) 2027 zammından önce yap",
+   "tur": "diğer",
+   "fayda": "Borçlanma tutarı asgari ücrete bağlı; 2027'de asgari ücret %30,1 arttığı için habere göre eski tutardan borçlanmak için son gün 31 Aralık",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Kategori: hak. Son gün 31 Aralık 2026. Askerlik, doğum ya da yurt dışı süresini saydırmak isteyenlere; önce SGK'dan işine yarayıp yaramadığını sor. Kaynak: isinolsa.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.isinolsa.com/sgk-borclanmasinda-son-gun-31-aralik-askerlik-dogum-ve-yurt-disi-icin-fark-tablosu/",
+   "oneCikan": false,
+   "kaynak": "haber"
+  },
+  {
+   "kurum": "Devlet Desteği",
+   "kampanya": "Hibe: esnafa 1 milyon TL'ye kadar destek, 437.500 TL'si geri ödemesiz",
+   "tur": "diğer",
+   "fayda": "1.000.000 TL'ye kadar destek, 437.500 TL'si hibe",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Kategori: devlet-vergi. Esnaflara; başvuru koşulları haberde, destek veren kurumu resmi duyurudan kontrol et. Kaynak: isinolsa.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.isinolsa.com/erdogandan-esnafa-1-milyon-tlye-kadar-destek-437-bin-500-tlsi-hibe-olacak/",
+   "oneCikan": false,
+   "kaynak": "haber"
   }
  ]
 }

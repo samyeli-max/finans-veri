@@ -1,6 +1,6 @@
 {
  "alan": "yatirim",
- "tarih": "2026-12-21",
+ "tarih": "2026-12-28",
  "kampanyalar": [
   {
    "kurum": "Stablex",
@@ -118,15 +118,19 @@
    "kurum": "Paribu",
    "kampanya": "Cineverse: Çarşamba sinema günü",
    "tur": "indirim",
-   "fayda": "2D 160 TL, 3D 170 TL",
+   "fayda": "Çarşamba günleri 2D bilet 160 TL, 3D bilet 170 TL",
    "baslangic": "2026-01-01",
    "bitis": "2026-12-31",
-   "kosul": "Çarşamba günleri 2D/MPX/Starium 160 TL, 3D 170 TL (Sweetbox fark öder); resmi tatil Çarşambası hariç; yalnız bireysel; Acarkent, Afyon Park, Atakule, Avlu34, Gebze Center, İzmir Park, Manavgat, Viaport hariç; ödeme aracı şartı yok; 25.11'de resmi sayfa okundu",
+   "kosul": "Paribu Cineverse salonlarında her çarşamba.",
    "teyitsiz": false,
    "uygunluk": "uygun",
-   "link": "https://www.paribucineverse.com/kampanyalar/her-carsamba-sinema-gunu",
-   "oneCikan": false,
-   "kaynak": "resmi"
+   "link": "https://www.paribucineverse.com/kampanyalar",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence",
+    "cineverse"
+   ]
   },
   {
    "kurum": "Paribu",
@@ -1104,6 +1108,20 @@
    "teyitsiz": false,
    "uygunluk": "uygun",
    "link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/albafxte-005-komisyon-donemi-basladi-2",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Bybit TR",
+   "kampanya": "Pluxee ile harcayana 7.500 TL'ye kadar ödül",
+   "tur": "kripto bonus",
+   "fayda": "7.500 TL'ye kadar ödül",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Koşullar ve tarih duyuru sayfasında; harcama ve kripto şartını okumadan işlem yapma.",
+   "teyitsiz": false,
+   "uygunluk": "kontrol",
+   "link": "https://announcements.bybit.tr/tr-TUR/article/yeni-pluxee-ile-harca-7-500-try-ye-kadar-odul--art964fa0a2d4f0/",
    "oneCikan": false,
    "kaynak": "resmi"
   }

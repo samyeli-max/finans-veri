@@ -3,6 +3,32 @@
 "tarih": "2026-12-28",
 "kampanyalar": [
 {
+"kurum": "Halkbank",
+"kampanya": "Paraf ile Vatan'da 10.000 TL'ye varan ParafPara",
+"tur": "puan",
+"fayda": "10.000 TL'ye varan ParafPara",
+"baslangic": "2026-12-26",
+"bitis": "2026-12-29",
+"kosul": "Halkbank Paraf kredi kartı gerekir. 26–29 Aralık. Alt tutar listede yok. Kaynak: kampanist.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://kampanist.com/kampanyalar/halkbank-paraf-ile-vatan-da-10-000-tl-ye-varan-parafpara-6f70eb66-d38a-42d0-abf8-0c828efe30de",
+"oneCikan": true,
+"kaynak": "derleme",
+"etiketler": [
+"elektronik",
+"vatan"
+],
+"id": "6ce175c37c",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"halkbank",
+"paraf"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Akbank",
 "kampanya": "Bilet.com'da 10.000 TL+ otel alışverişine 2.500 TL indirim (Akbank Mobil kodu)",
 "tur": "indirim",
@@ -129,6 +155,28 @@
 "albaraka",
 "albaraka turk"
 ]
+},
+{
+"kurum": "Albaraka",
+"kampanya": "Pasaport harcı ve defter bedeline vade farksız 3 taksit",
+"tur": "faizsiz taksit",
+"fayda": "Pasaport harcı ve defter bedeli vade farksız 3 taksite bölünür",
+"baslangic": "2026-12-21",
+"bitis": "2026-12-31",
+"kosul": "Albaraka TROY logolu kredi kartıyla ödeme.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/pasaport-harci-ve-defter-bedeli-odemelerinizde-vade-farksiz-3-taksit-firsati",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "b455c654a1",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"albaraka",
+"albaraka turk"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Albaraka",
@@ -429,6 +477,60 @@
 },
 {
 "kurum": "Garanti BBVA",
+"kampanya": "Aralık e-ticaret harcamalarına 1.250 TL'ye varan bonus",
+"tur": "puan",
+"fayda": "toplam 15.000 TL'ye 500 TL, 30.000 TL'ye 800 TL, 50.000 TL ve üzerine 1.250 TL bonus",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Bonus kredi kartı; harcamadan önce BonusFlaş'tan ya da SMS'le katıl. idefix'te de geçiyor. Bonusun son kullanımı 3 Şubat 2027. Kaynak: idefix.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://www.idefix.com/aralik-banka-kampanyalari",
+"oneCikan": true,
+"kaynak": "derleme",
+"etiketler": [
+"eticaret",
+"idefix"
+],
+"id": "4c6ad6195c",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"bonus",
+"garanti",
+"garanti bbva"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Garanti BBVA",
+"kampanya": "GarantiPay ile 3.500 TL üstü e-ticarete 175 TL + 25 TL bonus",
+"tur": "puan",
+"fayda": "her 3.500 TL ve üzeri alışverişe 175 TL, GarantiPay ile ek 25 TL; toplam 1.200 TL bonus",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Bonus kredi kartı. Aynı gün aynı iş yerinden ilk harcama sayılır. idefix'te de geçiyor. Bonusun son kullanımı 3 Şubat 2027. Kaynak: idefix.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://www.idefix.com/aralik-banka-kampanyalari#garantipay",
+"oneCikan": true,
+"kaynak": "derleme",
+"etiketler": [
+"eticaret",
+"idefix"
+],
+"id": "c5aead421d",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"bonus",
+"garanti",
+"garanti bbva"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Garanti BBVA",
 "kampanya": "HZLCICEK: Hızlı Çiçek'te 750 TL indirim ve 750 TL bonus",
 "tur": "yeni müşteri bonusu",
 "fayda": "750 TL Hızlı Çiçek indirim kodu + Bonus kartla ilk harcamaya 750 TL bonus (toplam 1.500 TL)",
@@ -544,6 +646,30 @@
 "hopi"
 ],
 "eklenme": "2026-11-25"
+},
+{
+"kurum": "HSBC",
+"kampanya": "Zorlu PSM'de çarşamba günleri 1 bilet alana 2. bilet hediye (Premier Silver Mastercard)",
+"tur": "indirim",
+"fayda": "1 bilet alana 2. bilet hediye",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "31 Aralık'a kadar her çarşamba, Silver logolu HSBC Premier Mastercard kredi kartıyla (kalan tek gün 30 Aralık).",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.hsbc.com.tr/kartlar-ve-krediler/kampanyalar/guncel-kampanyalar/hsbc-premier-silver-logolu-mastercardriniz-ile-zorlu-psmde-1-bilet-alana-2-bilet-hediye",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"eglence"
+],
+"id": "2f02a37503",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"hsbc"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "İş Bankası",
@@ -716,6 +842,33 @@
 "kaynak": "resmi"
 },
 {
+"kurum": "MediaMarkt",
+"kampanya": "Bilgisayar oyun aksesuarında 2 üründe %10, 3 üründe %15",
+"tur": "indirim",
+"fayda": "2 ürüne %10, 3 ürüne %15 indirim",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "MediaMarkt CLUB kuponu, sepette uygulanır.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.mediamarkt.com.tr/tr/promo-list/PFF_05A_MPG79_CLB_051226",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik",
+"mediamarkt"
+],
+"id": "ef41a395e9",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"media markt",
+"mediamarkt",
+"mediamarkt club"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Migros Money",
 "kampanya": "Migros Sanal Market'e Hoş Geldin: ilk 2 siparişe 300+300 TL indirim (HOSGELDIN)",
 "tur": "yeni müşteri bonusu",
@@ -787,6 +940,32 @@
 "n11"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "Paribu",
+"kampanya": "Cineverse: Çarşamba sinema günü",
+"tur": "indirim",
+"fayda": "2D 160 TL, 3D 170 TL",
+"baslangic": "2026-01-01",
+"bitis": "2026-12-31",
+"kosul": "Resmi tatiller hariç",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"uygunlukMetni": "Uygun",
+"link": "https://www.paribucineverse.com/kampanyalar/her-carsamba-sinema-gunu",
+"oneCikan": true,
+"id": "b37b30af71",
+"eklenme": "2026-11-16",
+"alan": "baslangic",
+"ka": [
+"paribu",
+"paribu kripto varlik alim satim platformu as"
+],
+"kaynak": "resmi",
+"etiketler": [
+"cineverse",
+"eglence"
+]
 },
 {
 "kurum": "Paycell",
@@ -947,6 +1126,60 @@
 "eklenme": "2026-12-07"
 },
 {
+"kurum": "TKPAY (THY)",
+"kampanya": "Harç pulunuz TKPAY'den",
+"tur": "cashback",
+"fayda": "10.000 TL harçta 1.250 TL TK Para",
+"baslangic": "2026-10-12",
+"bitis": "2026-12-31",
+"kosul": "TKPAY Kart ile GiB'den harç pulu",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"uygunlukMetni": "Uygun",
+"link": "https://tkpay.com/tr/campaign/harc-pulu-kampanyasi",
+"oneCikan": true,
+"id": "c7e8eecbe9",
+"eklenme": "2026-11-16",
+"alan": "baslangic",
+"ka": [
+"thy",
+"tk pay",
+"tkpay",
+"tkpay thy",
+"turk hava yollari elektronik para ve odeme hizmetleri"
+],
+"kaynak": "resmi",
+"etiketler": [
+"seyahat"
+]
+},
+{
+"kurum": "TROY",
+"kampanya": "idefix'te TROY kartla 5.000 TL'ye 500 TL indirim (bireysel TROY)",
+"tur": "indirim",
+"fayda": "5.000 TL ve üzeri alışverişe 500 TL indirim",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "TROY logolu banka ya da kredi kartı; sepette kod TROY500TL (son gün 31 Aralık). Bireysel kart 1 kez; toplam 12.000 kupon, bitebilir. Altın, dijital ürün, U.S. Polo ve Pierre Cardin hariç; Worldpay/GarantiPay ile ödenirse geçmez. (Ticari TROY: 50.000 TL'ye 2.000 TL, kod TROY2000TL)",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.idefix.com/aralik-banka-kampanyalari",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret",
+"idefix",
+"troy"
+],
+"id": "4e7cea0f7f",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"troy"
+],
+"eklenme": "2026-12-01"
+},
+{
 "kurum": "TROY",
 "kampanya": "PttAVM'de TROY ile 5 kez 200 TL indirim (kod TROY200)",
 "tur": "indirim",
@@ -1048,6 +1281,153 @@
 "eklenme": "2026-12-07"
 },
 {
+"kurum": "VakıfBank",
+"kampanya": "MediaMarkt'ta 2.035 TL Worldpuan",
+"tur": "puan",
+"fayda": "25.000 TL ve üzeri alışverişe 2.035 TL Worldpuan",
+"baslangic": "2026-12-21",
+"bitis": "2026-12-31",
+"kosul": "VakıfBank kredi kartı gerekir (Albaraka World kartı sayfada geçmiyor). 21–31 Aralık (tarih derleme sitesinden).",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.vakifkart.com.tr/kampanyalar/mediamarkttan-25000-tl-ve-uzeri-alisverisinize-2035-tl-worldpuan-41380",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik",
+"mediamarkt"
+],
+"id": "f24d2a3a65",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"vakifbank",
+"vakifkart"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Yapı Kredi",
+"kampanya": "Yakınlarını Yapı Kredili olmaya davet et: her yeni müşteri için 100 TL + işlem yapan her yakın için 500 TL puan",
+"tur": "arkadaşını getir",
+"fayda": "Müşteri olan her yakın için 100 TL + işlem yapan her yakın için 500 TL puan; davet edilene de 600 TL puan",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "1–31 Aralık. Yapı Kredi Mobil'den davet gönder; yakının mobilden ilk kez müşteri olup işlem yapmalı. Yapı Kredi müşterisi olmak gerekir.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.yapikredi.com.tr/kampanyalar/bireysel/yakinlarinizi-yapi-kredili-olmaya-davet-edin-puan-kazanin",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "e43be179ed",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"world",
+"worldcard",
+"yapi kredi"
+],
+"eklenme": "2026-12-14"
+},
+{
+"kurum": "Yapı Kredi",
+"kampanya": "SINIRSIZ20BIN: ilk kez Yapı Kredili olana 20.000 TL'ye varan geri ödemesiz avans",
+"tur": "yeni müşteri bonusu",
+"fayda": "Sınırsız Hesap açana 19.000 TL + ilk kredi kartına 1.000 TL, toplam en fazla 20.000 TL",
+"baslangic": "2026-12-02",
+"bitis": "2026-12-31",
+"kosul": "2–31 Aralık arasında Yapı Kredi Mobil'den ilk kez müşteri ol, referans kodu alanına SINIRSIZ20BIN yaz, Sınırsız Hesap aç. Ödül: 2–16 Aralık katılanlara 22 Aralık, 17–31 Aralık katılanlara 10 Ocak 2027. Sayfa ödül gününde kredi kartının açık olmasını da istiyor. Bakiye tutma ya da geri alma şartı sayfada yazmıyor; başlamadan uygulamadaki tam metni oku. Başka kampanyayla birleşmez, kişi başı 1 kez.",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.yapikredi.com.tr/kampanyalar/bireysel/yeni-musterilere-ozel-geri-odemesiz-avans-firsati",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "be500bed7f",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "bankalar",
+"ka": [
+"world",
+"worldcard",
+"yapi kredi"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Yapı Kredi",
+"kampanya": "SUPERKART: yeni müşteri olup yakınlarını davet edene kart borcu indirimi",
+"tur": "arkadaşını getir",
+"fayda": "Getirdiğin müşteri kadar ekstre indirimi, toplam en fazla 20.000 TL",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "1–31 Aralık'ta SUPERKART koduyla Yapı Kredi Mobil'den ilk kez müşteri ol, sonra yakınlarını davet et. Ödül kredi kartı ekstresinden düşülür.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.yapikredi.com.tr/kampanyalar/bireysel/yakinlarinizi-davet-edin-kart-borcunuz-kendini-odesin",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "df05712379",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"world",
+"worldcard",
+"yapi kredi"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Ziraat Bankası / Bankkart",
+"kampanya": "Aile Yılı'na özel alışverişlere %10 Jest Lira",
+"tur": "puan",
+"fayda": "%10 Jest Lira, en fazla 5.000 TL",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Bankkart kredi kartı gerekir. Alt tutar listede yok; bitiş günü sayfadaki 'son 4 gün' sayacından hesaplandı. Kaynak: avantajradar.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://avantajradar.com/kampanya/bankkart-aile-yilina-ozel-alisverislerinize-10-jest-lira",
+"oneCikan": true,
+"kaynak": "derleme",
+"etiketler": [
+"tum-harcamalar"
+],
+"id": "56115dfc8f",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"bankkart",
+"ziraat bankasi",
+"ziraat bankasi bankkart"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Ziraat Bankası / Bankkart",
+"kampanya": "Bankkart Genç ile dijital platform aboneliklerine %50 Jest Lira",
+"tur": "puan",
+"fayda": "%50, dönem boyunca en fazla 500 TL Jest Lira",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Bankkart Genç özellikli kredi kartı; ödemeden önce katıl, işlem en az 30 TL. Ödül 7 Ocak 2027'de yüklenir. Kaynak: karekod.org, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://www.karekod.org/blog/cashback-veren-kartlar/",
+"oneCikan": true,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik"
+],
+"id": "ce35f55044",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"bankkart",
+"ziraat bankasi",
+"ziraat bankasi bankkart"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "BtcTurk Hisse",
 "kampanya": "Borsa İstanbul'da komisyonsuz hisse işlemi",
 "tur": "komisyon indirimi",
@@ -1138,6 +1518,30 @@
 },
 {
 "kurum": "Akbank",
+"kampanya": "Yeni müşteriye faizsiz 140.000 TL'ye varan nakit fırsatı",
+"tur": "faizsiz kredi",
+"fayda": "%0 faizle 140.000 TL'ye varan nakit",
+"baslangic": null,
+"bitis": null,
+"kosul": "Yeni müşterilere özel (Teklifimgelsin'deki ilana göre). Ürünlerin dağılımı ve vade listede yazmıyor; tutar kredi değerlendirmesine göre değişir. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.akbank.com/kampanyalar/0faiz-oraniyla-nakit-firsati",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "267ad36ee7",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "bankalar",
+"ka": [
+"akbank",
+"akbank axess",
+"axess",
+"wings"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Akbank",
 "kampanya": "Davet Et Kazan",
 "tur": "arkadaşını getir",
 "fayda": "Davet başına 100–1.200 chip-para (seviyeye göre)",
@@ -1183,6 +1587,224 @@
 "eklenme": "2026-11-21"
 },
 {
+"kurum": "Chippin",
+"kampanya": "FLO'da 500 TL indirim",
+"tur": "indirim",
+"fayda": "3.000 TL ve üzeri alışverişe 500 TL; mağazalarda ayrıca %15 seçeneği",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"flo",
+"giyim"
+],
+"id": "8453cd61d4",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Reebok alışverişinde 700 TL indirim",
+"tur": "indirim",
+"fayda": "4.500 TL ve üzeri alışverişe 700 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"giyim",
+"reebok"
+],
+"id": "a8b1a4b7db",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Bilet.com otel rezervasyonunda 2.500 TL indirim",
+"tur": "indirim",
+"fayda": "10.000 TL ve üzeri otel rezervasyonuna 2.500 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"seyahat"
+],
+"id": "7ab6564a95",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Arçelik'te %3 ChipPuan, seçili ürünlerde 3.000 TL'ye varan avantaj",
+"tur": "puan",
+"fayda": "%3 ChipPuan, en fazla 5.550 TL; seçili ürünlerde 2.900 TL'ye, kurutmalı çamaşır makinesinde 3.000 TL'ye varan avantaj",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"arcelik",
+"elektronik"
+],
+"id": "0781eafeaa",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Beko ürünlerinde ChipPuan ve ek avantaj",
+"tur": "puan",
+"fayda": "%3 ChipPuan, en fazla 5.550 TL; seçili ürünlerde 2.900 TL'ye, kurutmalı çamaşır makinesinde 3.000 TL'ye varan avantaj",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"beko",
+"elektronik"
+],
+"id": "dc3d37f662",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Ipekyol ve Twist'te marka puanı",
+"tur": "puan",
+"fayda": "4.500 TL ve üzeri alışverişe 800 TL Ipekyol/Twist Puan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"giyim"
+],
+"id": "65021fdb88",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Machka'da 950 TL hediye",
+"tur": "puan",
+"fayda": "6.000 TL ve üzeri alışverişe 950 TL Machka Puan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"giyim"
+],
+"id": "3f63ad42aa",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Yataş'ta %1 ChipPuan'a ek 1.000 TL puan",
+"tur": "puan",
+"fayda": "her ödemede %1 ChipPuan; 30.000 TL ve üzeri alışverişe toplam 1.000 TL puan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "a0499b668e",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "DeFacto",
+"kampanya": "Türk Telekom'lulara DeFacto'da 3.000 TL'ye 500 TL indirim",
+"tur": "indirim",
+"fayda": "2.500 TL ve üzeri alışverişe 500 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Türk Telekom abonelerine. Alt tutar 3.000 TL'den 2.500 TL'ye indi. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"defacto",
+"giyim"
+],
+"id": "c81cd443cf",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"defacto"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "Enpara",
 "kampanya": "Yatırım hesabında komisyonsuz BIST hisse işlemi",
 "tur": "komisyon indirimi",
@@ -1202,6 +1824,136 @@
 "enpara"
 ],
 "eklenme": "2026-11-21"
+},
+{
+"kurum": "ETS Tur",
+"kampanya": "Seçili cruise turlarında 5.000 TL indirim",
+"tur": "indirim",
+"fayda": "Seçili cruise turlarında 5.000 TL indirim kuponu",
+"baslangic": null,
+"bitis": null,
+"kosul": "Geçerli turlar kampanya sayfasında. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.etstur.com/Kampanyalar/Secili-Cruise-Turlarinda-5000-TL-Indirim",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"seyahat"
+],
+"id": "9dc5dd8774",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"ets tur"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Garanti BBVA",
+"kampanya": "Teknosa'da Bonus ile 17.500 TL ve üzeri alışverişe 1.500 TL bonus",
+"tur": "puan",
+"fayda": "17.500 TL ve üzeri alışverişe 1.500 TL bonus",
+"baslangic": null,
+"bitis": null,
+"kosul": "Bonus kredi kartı ve BonusFlaş'tan katılım gerekir (Teknosa'nın sayfası 1.500 TL bonusu doğruluyor, alt tutar derlemeden). Kaynak: kampanist.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://kampanist.com/kampanyalar/garanti-bbva-teknosa-da-17-500-tl-ve-uzeri-alisverislerde-1-500-tl-bon-809bdd71-9577-47f9-afc7-15cb9af715a6",
+"oneCikan": true,
+"kaynak": "derleme",
+"etiketler": [
+"elektronik",
+"teknosa"
+],
+"id": "42e9f0c554",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"bonus",
+"garanti",
+"garanti bbva"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Garanti BBVA",
+"kampanya": "Shop&Fly Diamond ile 50.000 TL ve üzeri alışverişe %5 indirim",
+"tur": "indirim",
+"fayda": "50.000 TL ve üzeri alışverişe %5, en fazla 5.000 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "Shop&Fly Diamond kredi kartı gerekir. Kaynak: avantajradar.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://avantajradar.com/kampanya/shopfly-shopfly-diamond-ile-yapilacak-50000-tl-ve-uzeri-alisverislerde-5-toplamda-5000-t",
+"oneCikan": true,
+"kaynak": "derleme",
+"etiketler": [
+"tum-harcamalar"
+],
+"id": "923c293e5a",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"bonus",
+"garanti",
+"garanti bbva"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Garanti BBVA",
+"kampanya": "Yurt dışı otel harcamasında Shop&Fly Diamond'a %10 indirim",
+"tur": "indirim",
+"fayda": "%10, en fazla 5.000 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "Shop&Fly Diamond kredi kartı gerekir. Kaynak: avantajradar.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://avantajradar.com/kampanya/shopfly-shopfly-diamond-ile-yurt-disi-otel-harcamalarinizda-10-toplamda-5000-tl-indirim-",
+"oneCikan": true,
+"kaynak": "derleme",
+"etiketler": [
+"seyahat"
+],
+"id": "a77b28d4fc",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"bonus",
+"garanti",
+"garanti bbva"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Garanti BBVA",
+"kampanya": "Beymen Tersane'de American Express ile %10 indirim",
+"tur": "indirim",
+"fayda": "20.000 TL ve üzeri alışverişe %10, en fazla 5.000 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "American Express kredi kartı gerekir. Kaynak: avantajradar.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://avantajradar.com/kampanya/amex-beymen-tersane-indirim-kampanyasi",
+"oneCikan": true,
+"kaynak": "derleme",
+"etiketler": [
+"beymen",
+"giyim"
+],
+"id": "61aaa03c1a",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"bonus",
+"garanti",
+"garanti bbva"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Hayat Pay",
@@ -1258,6 +2010,33 @@
 "eklenme": "2026-11-24"
 },
 {
+"kurum": "MediaMarkt",
+"kampanya": "Yenilenmiş cep telefonlarında CLUB kuponu",
+"tur": "indirim",
+"fayda": "%10",
+"baslangic": null,
+"bitis": null,
+"kosul": "MediaMarkt CLUB üyeliği (ücretsiz) ve kupon gerekir. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.mediamarkt.com.tr/tr/promo-list/PFF_08A_YNLNMS_CHZ_081226",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik",
+"mediamarkt"
+],
+"id": "b6796da2f0",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"media markt",
+"mediamarkt",
+"mediamarkt club"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Midas",
 "kampanya": "Borsa İstanbul sıfır komisyon",
 "tur": "komisyon indirimi",
@@ -1299,6 +2078,85 @@
 "okx tr kripto varlik alim satim platformu as"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "ON Dijital",
+"kampanya": "Trendyol'da 3.000 TL'ye varan sürpriz indirim kuponu (ON Mastercard)",
+"tur": "indirim",
+"fayda": "3.000 TL'ye varan sürpriz indirim kuponu",
+"baslangic": null,
+"bitis": null,
+"kosul": "Mastercard logolu ON Maximum kredi kartı ya da ON Banka Kartı. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://on.com.tr/kampanyalar",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret",
+"trendyol"
+],
+"id": "e39e8b5fef",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"on dijital",
+"on dijital bankacilik"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "ON Dijital",
+"kampanya": "LC Waikiki uygulaması ve lcw.com'da 500 TL indirim",
+"tur": "indirim",
+"fayda": "3.000 TL ve üzeri alışverişe 500 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "ON Maximum kredi kartı ya da ON Banka Kartı ile. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://on.com.tr/kampanyalar",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret",
+"giyim",
+"lcwaikiki"
+],
+"id": "9b0dc40bb2",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"on dijital",
+"on dijital bankacilik"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "ON Dijital",
+"kampanya": "dyson.com.tr'de seçili ürünlere 6.000 TL kupon",
+"tur": "indirim",
+"fayda": "Seçili ürünlerde 6.000 TL kupon",
+"baslangic": null,
+"bitis": null,
+"kosul": "ON Dijital müşterilerine özel; alt sepet tutarı listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://on.com.tr/kampanyalar",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"dyson",
+"elektronik"
+],
+"id": "054477885e",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"on dijital",
+"on dijital bankacilik"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "ON Dijital",
@@ -1345,6 +2203,100 @@
 "eklenme": "2026-11-21"
 },
 {
+"kurum": "QNB",
+"kampanya": "QNB kredi kartıyla 40.000 TL'ye varan faizsiz taksitli nakit avans",
+"tur": "faizsiz kredi",
+"fayda": "40.000 TL'ye varan taksitli nakit avans, faizsiz",
+"baslangic": null,
+"bitis": null,
+"kosul": "QNB kredi kartı gerekir. Kimlere ve kaç taksit açıldığı listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.qnbcard.com.tr/kartlar/qnb-kredi-karti-ile-40000-tlye-varan-faizsiz-taksitli-nakit-avans",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "ca560de72d",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"cardfinans",
+"qnb",
+"qnb finansbank"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "QNB",
+"kampanya": "QNB Go kredi kartı alana 2.500 TL ParaPuan",
+"tur": "yeni müşteri bonusu",
+"fayda": "2.500 TL ParaPuan",
+"baslangic": null,
+"bitis": null,
+"kosul": "QNB Go kredi kartı başvurusu gerekir; ayrıntı forum başlığında. Kaynak: forum.donanimhaber.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://forum.donanimhaber.com/qnb-go-kredi-karti-al-2500-tl-parapuan-kazan--164490296",
+"oneCikan": true,
+"kaynak": "forum",
+"id": "021cf4f015",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"cardfinans",
+"qnb",
+"qnb finansbank"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Türk Telekom",
+"kampanya": "Seçili 5G uyumlu telefonlarda 10.000 TL'ye varan indirim",
+"tur": "indirim",
+"fayda": "10.000 TL'ye varan indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Türk Telekom abonelerine; seçili 5G telefonlar, taahhüt şartı olabilir. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik"
+],
+"id": "5cdc948286",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"turk telekom"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Türk Telekom",
+"kampanya": "Çocuğunu HİT tarifesine getiren ebeveyne 12 ay ücretsiz internet",
+"tur": "ücretsiz hizmet",
+"fayda": "12 ay boyunca ücretsiz mobil internet",
+"baslangic": null,
+"bitis": null,
+"kosul": "Türk Telekom abonelerine; çocuğun hattı faturalı HİT tarifesine geçmeli. GB miktarı listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"fatura"
+],
+"id": "33e8eba711",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"turk telekom"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Türk Telekom",
 "kampanya": "Dijital Puan: uygulamada görev yap, puanı GB, Muud ve TivibuGO'ya çevir",
 "tur": "puan",
@@ -1388,6 +2340,154 @@
 "turk telekom"
 ],
 "eklenme": "2026-12-14"
+},
+{
+"kurum": "Yapı Kredi",
+"kampanya": "YK1991: World'ün 35. yılı, ilk kez müşteri olana seçili sektörlerde 5.000 TL",
+"tur": "yeni müşteri bonusu",
+"fayda": "Seçili sektörlerde toplam 5.000 TL'ye varan indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "YK1991 koduyla Yapı Kredi Mobil'den müşteri ol ve kredi kartı çıkar. Alt harcama tutarı listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.yapikredi.com.tr/kampanyalar/bireysel/35-yil-once-world-dogdu",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "8b8a77fca6",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"world",
+"worldcard",
+"yapi kredi"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Yapı Kredi",
+"kampanya": "KAFT1500: Yapı Kredi Mobil'den ilk kez müşteri olana KAFT'ta 1.500 TL indirim",
+"tur": "yeni müşteri bonusu",
+"fayda": "KAFT alışverişinde 1.500 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "KAFT1500 koduyla Yapı Kredi Mobil'den ilk kez müşteri ol. Alt sepet tutarı listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.yapikredi.com.tr/kampanyalar/bireysel/kaftta-gecerli-1-500-tl-indirim-firsati",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"giyim",
+"kaft"
+],
+"id": "f813aaba18",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "bankalar",
+"ka": [
+"world",
+"worldcard",
+"yapi kredi"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Yapı Kredi",
+"kampanya": "DIZIFILMYKB: ilk kez Yapı Kredili olana dizi-film platformu ücretlerinin 3 aylık iadesi",
+"tur": "yeni müşteri bonusu",
+"fayda": "3 ay boyunca abonelik ücreti kadar nakit iade, toplam en fazla 2.400 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "DIZIFILMYKB koduyla ilk kez Yapı Kredili ol, dizi-film platformu aboneliğini kartınla öde. Geçerli platformlar listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.yapikredi.com.tr/kampanyalar/bireysel/dizifilmykb-kodu-ile-ilk-kez-yapi-kredili-olun,-3-ay-boyunca-abonelik-ucretiniz-kadar-nakit-iade-kaz",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik"
+],
+"id": "1934e292cb",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "bankalar",
+"ka": [
+"world",
+"worldcard",
+"yapi kredi"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Yapı Kredi",
+"kampanya": "PATILIDOSTUM: ilk kez Yapı Kredili olana petshop ve veteriner harcamalarında nakit iade",
+"tur": "yeni müşteri bonusu",
+"fayda": "5 ayda toplam 2.500 TL'ye varan nakit iade",
+"baslangic": null,
+"bitis": null,
+"kosul": "PATILIDOSTUM koduyla Yapı Kredili ol, petshop/veteriner harcaması yap. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.yapikredi.com.tr/kampanyalar/bireysel/patilidostom-kodu-ile-nakit-iade-kazanin",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "d6d0e0a9ef",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "bankalar",
+"ka": [
+"world",
+"worldcard",
+"yapi kredi"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Yapı Kredi",
+"kampanya": "SOYADIYILMAZ: Yapı Kredi Mobil'den müşteri olana ev interneti faturası iadesi",
+"tur": "yeni müşteri bonusu",
+"fayda": "Ev interneti faturasında toplam 2.250 TL'ye varan iade",
+"baslangic": null,
+"bitis": null,
+"kosul": "Soyadı Yılmaz olanlar ya da soyadı Yılmaz bir tanıdığı olanlar SOYADIYILMAZ koduyla mobilden müşteri olur. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.yapikredi.com.tr/kampanyalar/bireysel/soyadiyilmaz-kodu-ile-musterimiz-olun",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"fatura"
+],
+"id": "9adaf75d72",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "bankalar",
+"ka": [
+"world",
+"worldcard",
+"yapi kredi"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Yapı Kredi",
+"kampanya": "PLAY2026: Play'lilere 15.000 TL'ye varan hoş geldin fırsatı",
+"tur": "yeni müşteri bonusu",
+"fayda": "Toplam 15.000 TL'ye varan fırsat",
+"baslangic": null,
+"bitis": null,
+"kosul": "Yapı Kredi Mobil'i indirip PLAY2026 koduyla müşteri ol (Play müşterilerine özel). Fırsatın içeriği ve harcama şartı listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.yapikredi.com.tr/kampanyalar/bireysel/yapi-kredi-mobilden-musteri-olanlara-firsat",
+"oneCikan": true,
+"kaynak": "resmi",
+"id": "eb44ef1e4d",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "bankalar",
+"ka": [
+"world",
+"worldcard",
+"yapi kredi"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Midas",
@@ -1883,28 +2983,6 @@
 },
 {
 "kurum": "Albaraka",
-"kampanya": "Mağazalarda vade farksız taksit listesi",
-"tur": "faizsiz taksit",
-"fayda": "5 mağazada 5-6 taksit",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Albaraka kredi kartıyla, vade farksız. 6 taksit: Beymen Club, Civil, Kiğılı ve Abdullah Kiğılı, LC Waikiki · 5 taksit: Deichmann. Taksit sayısı ürüne ve sepet tutarına göre azalabilir; ödeme ekranında taksiti seç.",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"link": "https://www.albaraka.com.tr/tr/world-dunyasi/kampanyalar",
-"oneCikan": false,
-"kaynak": "resmi",
-"alan": "bankalar",
-"id": "d9136dd564",
-"uygunlukMetni": "Kredi kartı gerekir",
-"ka": [
-"albaraka",
-"albaraka turk"
-],
-"eklenme": "2026-12-27"
-},
-{
-"kurum": "Albaraka",
 "kampanya": "Dijital müşterilere özel Pratik Finansman Kart (hoş geldin finansmanı)",
 "tur": "diğer",
 "fayda": "250–40.000 TL arası aylık %1,99 kâr oranı, 3 ay ödemesiz + 3 taksit; 40.001–125.000 TL arası farklı oranlar (kâr payı oranlı, faizsiz değil)",
@@ -2067,28 +3145,6 @@
 "kirtasiye"
 ],
 "id": "1043a438f8",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "bankalar",
-"ka": [
-"albaraka",
-"albaraka turk"
-],
-"eklenme": "2026-12-28"
-},
-{
-"kurum": "Albaraka",
-"kampanya": "Pasaport harcı ve defter bedeline vade farksız 3 taksit",
-"tur": "faizsiz taksit",
-"fayda": "pasaport harcı ve defter bedeli 3 taksite bölünür",
-"baslangic": "2026-12-21",
-"bitis": "2026-12-31",
-"kosul": "Albaraka TROY kredi kartı; ödeme Albaraka mobil, internet, ATM, telefon ya da şubeden. Ödeme anında 3 taksit seç; Gelir İdaresi sitesinden ödeme geçmez.",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/pasaport-harci-ve-defter-bedeli-odemelerinizde-vade-farksiz-3-taksit-firsati",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "b455c654a1",
 "uygunlukMetni": "Kredi kartı gerekir",
 "alan": "bankalar",
 "ka": [
@@ -2360,6 +3416,28 @@
 "albaraka",
 "albaraka turk"
 ]
+},
+{
+"kurum": "Albaraka",
+"kampanya": "Mağazalarda vade farksız taksit listesi",
+"tur": "faizsiz taksit",
+"fayda": "5 mağazada 5-6 taksit",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Albaraka kredi kartıyla, vade farksız. 6 taksit: Beymen Club, Civil, Kiğılı ve Abdullah Kiğılı, LC Waikiki · 5 taksit: Deichmann. Taksit sayısı ürüne ve sepet tutarına göre azalabilir; ödeme ekranında taksiti seç.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.albaraka.com.tr/tr/world-dunyasi/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"alan": "bankalar",
+"id": "d9136dd564",
+"uygunlukMetni": "Kredi kartı gerekir",
+"ka": [
+"albaraka",
+"albaraka turk"
+],
+"eklenme": "2026-12-27"
 },
 {
 "kurum": "Albaraka",
@@ -2685,27 +3763,6 @@
 "denizbank"
 ],
 "eklenme": "2026-11-24"
-},
-{
-"kurum": "Dünya Katılım",
-"kampanya": "Mağazalarda vade farksız taksit listesi",
-"tur": "faizsiz taksit",
-"fayda": "38 mağazada 2-12 taksit",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Dünya Katılım kredi kartıyla, vade farksız. 12 taksit: Monster Notebook · 9 taksit: Dyson, Konfor Mobilya, Schafer, Trendyol · 8 taksit: Alfemo, Yataş · 7 taksit: Vestel · 6 taksit: A101, ADV, Casper, D’S Damat, Damat Tween, Goodyear, Gürgençler, Hepsiburada, ITOPYA, İncehesap, Lastikcim, LastikPark, Miele, Özdilek (son gün 03.01.2027), Pazarama, Vatan, Zsa Zsa Zsu · 5 taksit: Kip, Koçtaş · 4 taksit: Divarese, Evidea, İpekyol, Network, Twist, VAKKO, Vakkorama · 3 taksit: Madame Coco, N11, PttAVM · 2 taksit: Nezih. Taksit sayısı ürüne ve sepet tutarına göre azalabilir; ödeme ekranında taksiti seç.",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"link": "https://dunyakatilim.com.tr/kampanyalar",
-"oneCikan": false,
-"kaynak": "resmi",
-"alan": "bankalar",
-"id": "2190a9ac5e",
-"uygunlukMetni": "Kredi kartı gerekir",
-"ka": [
-"dunya katilim"
-],
-"eklenme": "2026-12-27"
 },
 {
 "kurum": "Dünya Katılım",
@@ -3555,6 +4612,27 @@
 "ka": [
 "dunya katilim"
 ]
+},
+{
+"kurum": "Dünya Katılım",
+"kampanya": "Mağazalarda vade farksız taksit listesi",
+"tur": "faizsiz taksit",
+"fayda": "38 mağazada 2-12 taksit",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Dünya Katılım kredi kartıyla, vade farksız. 12 taksit: Monster Notebook · 9 taksit: Dyson, Konfor Mobilya, Schafer, Trendyol · 8 taksit: Alfemo, Yataş · 7 taksit: Vestel · 6 taksit: A101, ADV, Casper, D’S Damat, Damat Tween, Goodyear, Gürgençler, Hepsiburada, ITOPYA, İncehesap, Lastikcim, LastikPark, Miele, Özdilek (son gün 03.01.2027), Pazarama, Vatan, Zsa Zsa Zsu · 5 taksit: Kip, Koçtaş · 4 taksit: Divarese, Evidea, İpekyol, Network, Twist, VAKKO, Vakkorama · 3 taksit: Madame Coco, N11, PttAVM · 2 taksit: Nezih. Taksit sayısı ürüne ve sepet tutarına göre azalabilir; ödeme ekranında taksiti seç.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://dunyakatilim.com.tr/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"alan": "bankalar",
+"id": "2190a9ac5e",
+"uygunlukMetni": "Kredi kartı gerekir",
+"ka": [
+"dunya katilim"
+],
+"eklenme": "2026-12-27"
 },
 {
 "kurum": "Dürümle",
@@ -5077,27 +6155,6 @@
 },
 {
 "kurum": "Kuveyt Türk",
-"kampanya": "Mağazalarda vade farksız taksit listesi",
-"tur": "faizsiz taksit",
-"fayda": "47 mağazada 2-12 taksit",
-"baslangic": null,
-"bitis": "2026-12-31",
-"kosul": "Kuveyt Türk kredi kartıyla, vade farksız. 12 taksit: DemirDöküm, Getmobil, Gree Klima, Kuba Motor, Monster Notebook, Vaillant, Yenilio, Yuki Motor · 9 taksit: Adore Mobilya, Almila Mobilya, Gündoğdu Mobilya, Gürgençler, Konfor, Lajivert ve Ritmik Mobilya, Lazzoni, Weltew, Wome Deluxe Hotel · 6 taksit: Columbia, İmza, İşbir Yatak (son gün 31.12.2027), Koçtaş, Lastikcim · 5 taksit: Avansas, BabyMall, Doğtaş Grubu, Saat&Saat, Vivense · 4 taksit: Barçın Spor, Beymen, Civil, Colin’s, Divarese, Evidea, Kiğılı, Korayspor, Penelope ve Othello, Ramsey, Yalı Spor · 3 taksit: Brandy’s, Enplus, Fakir, Kayra, Starwood Yapı Market, Tergan, Vatan · 2 taksit: Altınyıldız Classics, Desa Grup. Taksit sayısı ürüne ve sepet tutarına göre azalabilir; ödeme ekranında taksiti seç.",
-"teyitsiz": false,
-"uygunluk": "kredi-karti",
-"link": "https://www.kuveytturk.com.tr/kampanyalar",
-"oneCikan": false,
-"kaynak": "resmi",
-"alan": "bankalar",
-"id": "f59ceea85d",
-"uygunlukMetni": "Kredi kartı gerekir",
-"ka": [
-"kuveyt turk"
-],
-"eklenme": "2026-12-27"
-},
-{
-"kurum": "Kuveyt Türk",
 "kampanya": "Yeni Sağlam Kart Troy alana vade farksız 5 taksit",
 "tur": "faizsiz taksit",
 "fayda": "50.000 TL'ye kadar 1 harcama 2-5 taksite bölünür",
@@ -5251,6 +6308,27 @@
 "ka": [
 "kuveyt turk"
 ]
+},
+{
+"kurum": "Kuveyt Türk",
+"kampanya": "Mağazalarda vade farksız taksit listesi",
+"tur": "faizsiz taksit",
+"fayda": "47 mağazada 2-12 taksit",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Kuveyt Türk kredi kartıyla, vade farksız. 12 taksit: DemirDöküm, Getmobil, Gree Klima, Kuba Motor, Monster Notebook, Vaillant, Yenilio, Yuki Motor · 9 taksit: Adore Mobilya, Almila Mobilya, Gündoğdu Mobilya, Gürgençler, Konfor, Lajivert ve Ritmik Mobilya, Lazzoni, Weltew, Wome Deluxe Hotel · 6 taksit: Columbia, İmza, İşbir Yatak (son gün 31.12.2027), Koçtaş, Lastikcim · 5 taksit: Avansas, BabyMall, Doğtaş Grubu, Saat&Saat, Vivense · 4 taksit: Barçın Spor, Beymen, Civil, Colin’s, Divarese, Evidea, Kiğılı, Korayspor, Penelope ve Othello, Ramsey, Yalı Spor · 3 taksit: Brandy’s, Enplus, Fakir, Kayra, Starwood Yapı Market, Tergan, Vatan · 2 taksit: Altınyıldız Classics, Desa Grup. Taksit sayısı ürüne ve sepet tutarına göre azalabilir; ödeme ekranında taksiti seç.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.kuveytturk.com.tr/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"alan": "bankalar",
+"id": "f59ceea85d",
+"uygunlukMetni": "Kredi kartı gerekir",
+"ka": [
+"kuveyt turk"
+],
+"eklenme": "2026-12-27"
 },
 {
 "kurum": "LC Waikiki",
@@ -5607,28 +6685,6 @@
 },
 {
 "kurum": "Paribu",
-"kampanya": "Cineverse: Çarşamba sinema günü",
-"tur": "indirim",
-"fayda": "2D 160 TL, 3D 170 TL",
-"baslangic": "2026-01-01",
-"bitis": "2026-12-31",
-"kosul": "Resmi tatiller hariç",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"uygunlukMetni": "Uygun",
-"link": "https://www.paribucineverse.com/kampanyalar/her-carsamba-sinema-gunu",
-"oneCikan": false,
-"id": "b37b30af71",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"paribu",
-"paribu kripto varlik alim satim platformu as"
-],
-"kaynak": "resmi"
-},
-{
-"kurum": "Paribu",
 "kampanya": "Cineverse: Pazartesi Halk Günü",
 "tur": "indirim",
 "fayda": "Bilet indirimi",
@@ -5936,6 +6992,31 @@
 "eklenme": "2026-12-14"
 },
 {
+"tur": "indirim",
+"baslangic": null,
+"bitis": "2026-12-31",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"oneCikan": false,
+"kaynak": "derleme",
+"kurum": "Pazarama",
+"kampanya": "850 TL ve üzeri alışverişe 125 TL indirim kodu",
+"fayda": "850 TL ve üzeri alışverişe 125 TL indirim",
+"kosul": "Kampanya koduyla (kod derlemede yazmıyor). Kaynak: ekonomipolitikasi.com.tr, resmi sayfadan teyit edilemedi.",
+"link": "https://ekonomipolitikasi.com.tr/pazarama-850-tl-uzeri-alisverise-125-tl-indirim/",
+"etiketler": [
+"eticaret",
+"pazarama"
+],
+"id": "fcad4cb4dc",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"pazarama"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Petlebi",
 "kampanya": "Türk Telekom'lulara Petlebi'de 1.500 TL ve üzeri alışverişe 225 TL indirim",
 "tur": "indirim",
@@ -6148,6 +7229,48 @@
 "saloon burger"
 ],
 "eklenme": "2026-12-07"
+},
+{
+"kurum": "SGK",
+"kampanya": "Hak: SGK borçlanmasını (askerlik, doğum, yurt dışı) 2027 zammından önce yap",
+"tur": "diğer",
+"fayda": "Borçlanma tutarı asgari ücrete bağlı; 2027'de asgari ücret %30,1 arttığı için habere göre eski tutardan borçlanmak için son gün 31 Aralık",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Kategori: hak. Son gün 31 Aralık 2026. Askerlik, doğum ya da yurt dışı süresini saydırmak isteyenlere; önce SGK'dan işine yarayıp yaramadığını sor. Kaynak: isinolsa.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.isinolsa.com/sgk-borclanmasinda-son-gun-31-aralik-askerlik-dogum-ve-yurt-disi-icin-fark-tablosu/",
+"oneCikan": false,
+"kaynak": "haber",
+"id": "a74ca166b9",
+"uygunlukMetni": "Kontrol et",
+"alan": "ekgelir",
+"ka": [
+"sgk"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Škoda",
+"kampanya": "Škoda Karoq'ta 1.020.000 TL indirim, 1 milyon TL'ye varan faizsiz kredi",
+"tur": "indirim",
+"fayda": "Karoq'ta 1.020.000 TL indirim; 1.000.000 TL'ye varan faizsiz kredi",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Aralık ayı kampanyası; kredi onayına bağlı. Kaynak: memur365.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://memur365.com/otomobil/skodada-aralik-kampanyasi-karoqta-1-milyon-20-bin-tl-indirim-1-milyon-tlye-32459h",
+"oneCikan": false,
+"kaynak": "haber",
+"id": "7593419db5",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"skoda"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Stablex",
@@ -7034,30 +8157,6 @@
 },
 {
 "kurum": "TKPAY (THY)",
-"kampanya": "Harç pulunuz TKPAY'den",
-"tur": "cashback",
-"fayda": "10.000 TL harçta 1.250 TL TK Para",
-"baslangic": "2026-10-12",
-"bitis": "2026-12-31",
-"kosul": "TKPAY Kart ile GiB'den harç pulu",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"uygunlukMetni": "Uygun",
-"link": "https://tkpay.com/tr/campaign/harc-pulu-kampanyasi",
-"oneCikan": false,
-"id": "c7e8eecbe9",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"thy",
-"tk pay",
-"tkpay",
-"tkpay thy",
-"turk hava yollari elektronik para ve odeme hizmetleri"
-]
-},
-{
-"kurum": "TKPAY (THY)",
 "kampanya": "TKPAY dijital kartla BiTaksi'de ilk yolculuğa %20 nakit iade (200 TL'ye kadar)",
 "tur": "cashback",
 "fayda": "%20, en fazla 200 TL",
@@ -7111,6 +8210,27 @@
 "turk hava yollari elektronik para ve odeme hizmetleri"
 ],
 "eklenme": "2026-12-21"
+},
+{
+"kurum": "Togg",
+"kampanya": "Togg'da Aralık'a özel 700.000 TL'ye faizsiz kredi",
+"tur": "faizsiz kredi",
+"fayda": "700.000 TL'ye sıfır faiz, 48 aya varan vade",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Aralık ayı kampanyası; kredi onayına bağlı. Kaynak: memur365.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://memur365.com/otomobil/toggda-aralik-kredi-kampanyasi-700-bin-tlye-sifir-faiz-48-aya-varan-vade-32475h",
+"oneCikan": false,
+"kaynak": "haber",
+"id": "fde36bcc66",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"togg"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Tömer",
@@ -7181,31 +8301,6 @@
 "troy"
 ],
 "eklenme": "2026-11-25"
-},
-{
-"kurum": "TROY",
-"kampanya": "idefix'te TROY kartla 5.000 TL'ye 500 TL indirim (bireysel TROY)",
-"tur": "indirim",
-"fayda": "Bireysel TROY ile 5.000 TL+ sepete 500 TL indirim (TROY500TL); ticari TROY ile 50.000 TL+ sepete 2.000 TL (TROY2000TL)",
-"baslangic": "2026-12-01",
-"bitis": "2026-12-31",
-"kosul": "TROY logolu kart (sanal dahil), yalnız online (uygulama, mobil web, web); minimum sepet kargo ve diğer indirimler düşülerek hesaplanır; bireysel kullanıcıya toplam 500 TL'lik tek indirim; toplam 12.000 kupon; Worldpay/Garantipay ile ödeme, altın ve seçili ürünler hariç; TROY kuponları birleşmez; kod genel; 01.12.2026'da resmi sayfadan yeniden okundu",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar/troy-kartla-idefixte-2000-tlye-varan-indirim",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"eticaret",
-"idefix"
-],
-"id": "4e7cea0f7f",
-"uygunlukMetni": "Kontrol et",
-"alan": "fintech",
-"ka": [
-"troy"
-],
-"eklenme": "2026-12-01"
 },
 {
 "kurum": "TROY",
@@ -7534,6 +8629,32 @@
 },
 {
 "kurum": "UPT",
+"kampanya": "Spotify ödemelerine UPTION Kart ile aylık 30 TL iade",
+"tur": "cashback",
+"fayda": "Ayda 30 TL'ye kadar nakit iade",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Son 90 günde uygun yurt dışı transfer ya da 30.000 TL giden EFT/FAST şartı var. Kaynak: karekod.org, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.karekod.org/blog/cashback-veren-kartlar/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik",
+"spotify"
+],
+"id": "fa688b6841",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"upt",
+"uption"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "UPT",
 "kampanya": "Uption Kart ile Hepsiburada Premium üyeliğine %100 nakit iade",
 "tur": "cashback",
 "fayda": "Üyelik bedelinin tamamı (aylık 69,90 TL)",
@@ -7798,6 +8919,32 @@
 "eklenme": "2026-11-24"
 },
 {
+"kurum": "VakıfBank",
+"kampanya": "Gümüş logolu Mastercard'a Vakko, Vakkorama ve W Collection'da seçili ürünlerde %10",
+"tur": "indirim",
+"fayda": "%10",
+"baslangic": "2026-12-21",
+"bitis": "2026-12-31",
+"kosul": "VakıfBank kredi kartı gerekir (Albaraka World kartı sayfada geçmiyor). 21–31 Aralık (tarih derleme sitesinden).",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.vakifkart.com.tr/kampanyalar/gumus-logolu-mastercard-ile-vakkoda-secili-urunlerde-10-indirim-41390",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim",
+"vakko"
+],
+"id": "45f0461300",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"vakifbank",
+"vakifkart"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Vestel",
 "kampanya": "Türk Telekom'lulara vestel.com.tr'de seçili küçük ev aleti ve elektronikte %25 indirim",
 "tur": "indirim",
@@ -7901,29 +9048,6 @@
 },
 {
 "kurum": "Yapı Kredi",
-"kampanya": "Yakınlarını Yapı Kredili olmaya davet et: her yeni müşteri için 100 TL + işlem yapan her yakın için 500 TL puan",
-"tur": "arkadaşını getir",
-"fayda": "Davet başına 600 TL'ye varan puan",
-"baslangic": "2026-12-01",
-"bitis": "2026-12-31",
-"kosul": "Davet eden Yapı Kredi müşterisi olmalı; davet edilen Yapı Kredi Mobil'den müşteri olmalı; ek 500 TL puan davet edilenin işlem yapmasına bağlı; puan kart şartı için sayfaya bak",
-"teyitsiz": false,
-"uygunluk": "kontrol",
-"link": "https://www.yapikredi.com.tr/kampanyalar/bireysel/yakinlarinizi-yapi-kredili-olmaya-davet-edin-puan-kazanin",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "e43be179ed",
-"uygunlukMetni": "Kontrol et",
-"alan": "bankalar",
-"ka": [
-"world",
-"worldcard",
-"yapi kredi"
-],
-"eklenme": "2026-12-14"
-},
-{
-"kurum": "Yapı Kredi",
 "kampanya": "World ile D&R'da 1.500 TL ve üzeri alışverişe 335 TL D&R Puan (banka kartı da geçerli)",
 "tur": "puan",
 "fayda": "1.500 TL+ tek alışverişe 335 TL D&R Puan (1 kez)",
@@ -7948,6 +9072,29 @@
 "yapi kredi"
 ],
 "eklenme": "2026-12-14"
+},
+{
+"kurum": "Yapı Kredi",
+"kampanya": "BANKAM3000: başka bankanın kredi kartını Bankam+'a ekleyene iade",
+"tur": "yeni müşteri bonusu",
+"fayda": "Eklenen her kart için 1.000 TL iade, toplam en fazla 3.000 TL",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "BANKAM3000 koduyla ilk kez müşteri ol, Yapı Kredi kredi kartı al, başka bankanın kredi kartını Bankam+'a ekle; ilk 10.000 kişi. DİKKAT: resmi sayfada tarihler çelişkili (müşteri olma 1–31 Aralık, kart ekleme 1–31 Ekim, iade 10 Kasım'a kadar); hâlâ geçerli olduğu resmi sayfadan teyit edilemedi, bankaya sor.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.yapikredi.com.tr/kampanyalar/bireysel/yapi-krediden-yeni-bir-ozellik",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "697a3656e5",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"world",
+"worldcard",
+"yapi kredi"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Yapı Kredi / Worldcard",
@@ -8548,6 +9695,31 @@
 "eklenme": "2026-12-03"
 },
 {
+"kurum": "HBO Max",
+"kampanya": "HBO Max reklamlı Temel Paket: ilk 3 ay aylık 159,90 TL (7 Aralık – 7 Ocak arası abone olanlara)",
+"tur": "indirim",
+"fayda": "İlk 3 ay %20 indirimli, aylık 159,90 TL",
+"baslangic": "2026-12-07",
+"bitis": "2027-01-06",
+"kosul": "Yalnız yeni abonelere. Resmi sayfaya göre tanışma teklifi 7 Aralık 2026 – 6 Ocak 2027 arasında geçerli.",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.hbomax.com/tr/tr",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"hbomax"
+],
+"id": "a05d0aa45f",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "alisveris",
+"ka": [
+"hbo max"
+],
+"eklenme": "2026-12-14"
+},
+{
 "kurum": "Samsung",
 "kampanya": "Samsung Fırsatları yıl sonu: seçili TV alımında 100.000 TL'ye varan S Wallet bakiye",
 "tur": "cashback",
@@ -8570,30 +9742,6 @@
 "samsung"
 ],
 "eklenme": "2026-12-07"
-},
-{
-"kurum": "HBO Max",
-"kampanya": "HBO Max reklamlı Temel Paket: ilk 3 ay aylık 159,90 TL (7 Aralık – 7 Ocak arası abone olanlara)",
-"tur": "indirim",
-"fayda": "İlk 3 ay 159,90 TL/ay (normal 199,90 TL)",
-"baslangic": "2026-12-07",
-"bitis": "2027-01-07",
-"kosul": "Yeni aboneler. Kaynak: webrazzi.com, resmi sayfadan teyit edilemedi",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://webrazzi.com/2026/12/07/hbo-max-turkiyede-reklam-destekli-abonelik-paketini-kullanima-sundu/",
-"oneCikan": false,
-"kaynak": "haber",
-"etiketler": [
-"abonelik"
-],
-"id": "a05d0aa45f",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"hbo max"
-],
-"eklenme": "2026-12-14"
 },
 {
 "kurum": "Ziraat Katılım",
@@ -9148,6 +10296,31 @@
 "eklenme": "2026-11-25"
 },
 {
+"kurum": "Adobe",
+"kampanya": "Öğrenci: Adobe Creative Cloud %55 indirim",
+"tur": "indirim",
+"fayda": "%55",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: ogrenci-calisan. Öğrenci doğrulaması gerekir. Kaynak: anbeankampus.co, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://anbeankampus.co/ogrenci-indirimleri/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik",
+"egitim"
+],
+"id": "58ac9cdbd9",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"adobe"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "AHL Pay",
 "kampanya": "AHL Card'ı aktive eden yeni kullanıcıya 200 TL harcama bakiyesi",
 "tur": "yeni müşteri bonusu",
@@ -9363,6 +10536,88 @@
 },
 {
 "kurum": "Akbank",
+"kampanya": "Axess ile market ve gıda alışverişine 500 TL chip-para",
+"tur": "puan",
+"fayda": "Toplam 500 TL chip-para",
+"baslangic": null,
+"bitis": null,
+"kosul": "Axess kredi kartı gerekir. Alt tutar ve tarih listede yok. Kaynak: kartsever.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://kartsever.com/kampanya/axess-axess-ile-market-ve-gida-alisverislerinize-500-tl-chip-para-firsati/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"market"
+],
+"id": "9a9c852ed3",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"akbank",
+"akbank axess",
+"axess",
+"wings"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Akbank",
+"kampanya": "Axess ile seyahat harcamalarına chip-para",
+"tur": "puan",
+"fayda": "Toplam 500 TL chip-para",
+"baslangic": null,
+"bitis": null,
+"kosul": "Axess kredi kartı gerekir. Alt tutar ve tarih listede yok. Kaynak: kartsever.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://kartsever.com/kampanya/axess-axess-ile-seyahat-harcamalariniza-500-tl-chip-para/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"seyahat"
+],
+"id": "ddb940ae59",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"akbank",
+"akbank axess",
+"axess",
+"wings"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Akbank",
+"kampanya": "Mavi alışverişinde 500 TL'ye varan chip-para (Axess)",
+"tur": "puan",
+"fayda": "500 TL'ye varan chip-para",
+"baslangic": null,
+"bitis": null,
+"kosul": "Axess kredi kartı gerekir. Alt tutar ve tarih listede yok. Kaynak: kartsever.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://kartsever.com/kampanya/axess-axesse-ozel-mavide-500-tlye-varan-chip-para/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"giyim",
+"mavi"
+],
+"id": "eab7a6786e",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"akbank",
+"akbank axess",
+"axess",
+"wings"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Akbank",
 "kampanya": "Emekli promosyonu (Kasım 2026)",
 "tur": "emekli promosyonu",
 "fayda": "6.250 / 10.000 / 12.500 / 15.000 TL",
@@ -9513,6 +10768,31 @@
 "amazon prime"
 ],
 "eklenme": "2026-12-14"
+},
+{
+"kurum": "Amazon TR",
+"kampanya": "Amazon'da 2.000 TL'lik kupon promosyonu",
+"tur": "indirim",
+"fayda": "2.000 TL kupon",
+"baslangic": null,
+"bitis": null,
+"kosul": "Geçerli ürünler ve alt sepet tutarı promosyon sayfasında. Kaynak: forum.donanimhaber.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.amazon.com.tr/promotion/psp/A1DTSXIWFIEH0B?tag=populer-linkler-21&ie=UTF8&language=tr_TR",
+"oneCikan": false,
+"kaynak": "forum",
+"etiketler": [
+"amazon",
+"eticaret"
+],
+"id": "8dc9dee746",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"amazon tr"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Amazon TR",
@@ -9735,6 +11015,55 @@
 "eklenme": "2026-11-26"
 },
 {
+"kurum": "Anadolubank",
+"kampanya": "Wall Street English'te ek %10 indirim",
+"tur": "indirim",
+"fayda": "Ek %10",
+"baslangic": null,
+"bitis": null,
+"kosul": "Anadolubank müşterilerine özel. Kaynak: bikodvardi.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://bikodvardi.com/kampanya/wall-street-english-te-anadolubank-a-ozel-i-lave-10-i-ndirim",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"egitim"
+],
+"id": "1f20651076",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"anadolubank"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Apple Music",
+"kampanya": "Öğrenci: Apple Music öğrenci planı (Apple TV dahil)",
+"tur": "indirim",
+"fayda": "İndirimli öğrenci aboneliği, Apple TV erişimiyle",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: ogrenci-calisan. Öğrenci doğrulaması gerekir; tutar derlemede yazmıyor. Kaynak: youthall.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.youthall.com/tr/ayricaliklar/apple-apple-music-ogrenci-plani-apple-tv-2/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik",
+"apple"
+],
+"id": "2690e78448",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"apple music"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Aslı Coffee in Bakery",
 "kampanya": "Türk Telekom'lulara Aslı Coffee in Bakery'de %15 indirim",
 "tur": "indirim",
@@ -9782,6 +11111,30 @@
 "bana bak"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "beije",
+"kampanya": "Öğrenci: beije Kampüs %30 indirim",
+"tur": "indirim",
+"fayda": "%30",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: ogrenci-calisan. Öğrenci doğrulaması gerekir. Kaynak: youthall.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.youthall.com/tr/ayricaliklar/beije-yuzde-30-indirim-2/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"saglik"
+],
+"id": "462ea7620b",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"beije"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "bfit",
@@ -9989,6 +11342,28 @@
 "eklenme": "2026-11-24"
 },
 {
+"kurum": "Bybit TR",
+"kampanya": "Pluxee ile harcayana 7.500 TL'ye kadar ödül",
+"tur": "kripto bonus",
+"fayda": "7.500 TL'ye kadar ödül",
+"baslangic": null,
+"bitis": null,
+"kosul": "Koşullar ve tarih duyuru sayfasında; harcama ve kripto şartını okumadan işlem yapma.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://announcements.bybit.tr/tr-TUR/article/yeni-pluxee-ile-harca-7-500-try-ye-kadar-odul--art964fa0a2d4f0/",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "40510022e5",
+"uygunlukMetni": "Kontrol et",
+"alan": "yatirim",
+"ka": [
+"bybit kripto varlik alim satim platformu as",
+"bybit tr"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Canva",
 "kampanya": "Canva for Campus: üniversite e-postasıyla Canva Pro ücretsiz",
 "tur": "ücretsiz hizmet",
@@ -10087,6 +11462,740 @@
 "eklenme": "2026-11-24"
 },
 {
+"kurum": "Cepte Şok",
+"kampanya": "Şok'ta Axess ile 2.000 TL ve üzeri alışverişe 200 TL chip-para",
+"tur": "puan",
+"fayda": "2.000 TL ve üzeri alışverişe 200 TL chip-para",
+"baslangic": null,
+"bitis": null,
+"kosul": "Axess kredi kartı gerekir. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.sokmarket.com.tr/axess-ile-2-000-tl-ve-uzeri-alisverisinize-200-tl--prm-99c43b99-2a04-4157-8f85-2d584efdf834",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market",
+"sok"
+],
+"id": "a382f34863",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "alisveris",
+"ka": [
+"cepte sok",
+"sok",
+"sok marketler"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Cepte Şok",
+"kampanya": "Cepte Şok'ta seçili ürünlerde 1 alana 1 bedava",
+"tur": "indirim",
+"fayda": "Seçili ürünlerde 1 alana 1 bedava",
+"baslangic": null,
+"bitis": null,
+"kosul": "Geçerli ürünler kampanya sayfasında. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.sokmarket.com.tr/kampanyalar/172",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market",
+"sok"
+],
+"id": "2dc3f70173",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"cepte sok",
+"sok",
+"sok marketler"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Migros Sanal Market siparişine 300 TL indirim",
+"tur": "indirim",
+"fayda": "1.000 TL ve üzeri alışverişe 300 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market",
+"migros"
+],
+"id": "3196ad89bf",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Migros Hemen'de 600 TL'ye 300 TL",
+"tur": "indirim",
+"fayda": "600 TL ve üzeri alışverişe 300 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market",
+"migros"
+],
+"id": "3da0d44e6a",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Kim Market'te puan hediye",
+"tur": "puan",
+"fayda": "500 TL ve üzeri alışverişlere toplam 250 TL ChipPuan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market"
+],
+"id": "3b481352f0",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Happy Center alışverişine puan",
+"tur": "puan",
+"fayda": "500 TL ve üzeri alışverişlere toplam 250 TL ChipPuan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market"
+],
+"id": "25ddec212c",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Migros ve CarrefourSA mağazalarında Worldpuan",
+"tur": "puan",
+"fayda": "1.000 TL ve üzeri alışverişlere toplam 150 TL Worldpuan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"carrefoursa",
+"market",
+"migros"
+],
+"id": "3e873db16a",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Burger King, Popeyes, Arby's, Sbarro, Subway, Usta Dönerci ve Usta Pideci'de 100 TL Worldpuan",
+"tur": "puan",
+"fayda": "200 TL üzeri alışverişe 100 TL Worldpuan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"burgerking",
+"yeme"
+],
+"id": "44f63337b2",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Kahve Dünyası'nda 75 TL puan",
+"tur": "puan",
+"fayda": "250 TL ve üzeri alışverişe toplam 75 TL ChipPuan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"kahvedunyasi",
+"yeme"
+],
+"id": "ffcb2b8edc",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Tıkla Gelsin Gel-Al siparişinde Chippin indirimi",
+"tur": "indirim",
+"fayda": "300 TL ve üzeri Gel Al siparişine 75 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"tiklagelsin",
+"yeme"
+],
+"id": "5049053f5a",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Puma'da %15",
+"tur": "indirim",
+"fayda": "%15",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim",
+"puma"
+],
+"id": "d7d5bcfdcd",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "DOGO Store'da %20",
+"tur": "indirim",
+"fayda": "%20",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim"
+],
+"id": "6767b363a7",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "English Home'da 1.500 TL üstüne %15",
+"tur": "indirim",
+"fayda": "1.500 TL ve üzeri alışverişe %15 indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"englishhome"
+],
+"id": "b59730b18b",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Evidea'da %2 ChipPuan ve ek 250 TL puan",
+"tur": "puan",
+"fayda": "her ödemede %2 ChipPuan; 1.250 TL ve üzeri alışverişe toplam 250 TL puan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret",
+"evidea"
+],
+"id": "32ed6e01fb",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Koçtaş'ta 335 TL Worldpuan",
+"tur": "puan",
+"fayda": "3.500 TL ve üzeri alışverişe 335 TL Worldpuan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"koctas"
+],
+"id": "373d038c36",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Royal Canin mamalarda %30",
+"tur": "indirim",
+"fayda": "1.000 TL ve üzeri alışverişe %30 indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret"
+],
+"id": "8736de0f2c",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Yayla Bakliyat'ta 250 TL indirim",
+"tur": "indirim",
+"fayda": "1.000 TL ve üzeri alışverişe 250 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market"
+],
+"id": "c1fd549db6",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Decorelax'ta Chippin'lilere 200 TL",
+"tur": "indirim",
+"fayda": "200 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret"
+],
+"id": "8b38e09d27",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "LC Waikiki'de 35. yıla özel Worldpuan",
+"tur": "puan",
+"fayda": "1.035 TL'ye varan Worldpuan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim",
+"lcwaikiki"
+],
+"id": "45a1538c90",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "NetWork mağazalarında Worldpuan hediyesi",
+"tur": "puan",
+"fayda": "3.000 TL'ye varan Worldpuan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim"
+],
+"id": "ab3d2f1b5c",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Kiğılı mağazalarında ChipPuan ve Worldpuan",
+"tur": "puan",
+"fayda": "5.000 TL ve üzeri alışverişe 250 TL ChipPuan; World'ün 35. yılına özel ayrıca 635 TL Worldpuan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim",
+"kigili"
+],
+"id": "0049e31516",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Abdullah Kiğılı'da 8.000 TL üstüne ödül",
+"tur": "puan",
+"fayda": "8.000 TL ve üzeri alışverişe 400 TL ChipPuan; World'ün 35. yılına özel ayrıca 1.035 TL Worldpuan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim"
+],
+"id": "9eb399c08b",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Divarese alışverişine 1.000 TL Worldpuan",
+"tur": "puan",
+"fayda": "10.000 TL ve üzeri alışverişe 1.000 TL Worldpuan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim"
+],
+"id": "f6ff41b230",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Altınyıldız Classics'te 500 TL ChipPuan",
+"tur": "puan",
+"fayda": "500 TL ChipPuan (alt tutar listede yazmıyor)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim"
+],
+"id": "232cba892d",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Hotiç'te ayakkabı alışverişine ödül",
+"tur": "puan",
+"fayda": "250 TL ChipPuan (alt tutar listede yazmıyor)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim"
+],
+"id": "b5cbb15343",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Vivense ve Adore Mobilya'da Worldpuan",
+"tur": "puan",
+"fayda": "25.000 TL ve üzeri alışverişe 1.000 TL Worldpuan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla, World kart gerekir; Albaraka World kartının geçerli olduğu listede yazmıyor. Bitiş tarihi yok.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "3b7430a979",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Digiturk Yıldız Dolu Full Paket: Chippin'e özel fiyat",
+"tur": "indirim",
+"fayda": "Aylık 259 TL'den başlayan fiyat",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik"
+],
+"id": "85a23fc0bd",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Chippin",
+"kampanya": "Yurt dışı eSIM: TakeASim ve Pocket eSIM indirimleri",
+"tur": "indirim",
+"fayda": "TakeASim'de %30, Pocket eSIM'de %25 indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Chippin uygulamasıyla. Katılım adımı ve bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.chippin.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"seyahat"
+],
+"id": "c2e3a28fb2",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"chippin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Coderspace",
+"kampanya": "Öğrenci: Coderspace Pro Python eğitiminde %40 indirim",
+"tur": "indirim",
+"fayda": "%40",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: ogrenci-calisan. Öğrencilere özel. Kaynak: anbeankampus.co, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://anbeankampus.co/ogrenci-indirimleri/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"egitim"
+],
+"id": "df9a882ff9",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"coderspace"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "D-Smart GO",
+"kampanya": "D-Smart GO Mega Paket 1 ay ücretsiz",
+"tur": "ücretsiz hizmet",
+"fayda": "1 ay ücretsiz Mega Paket",
+"baslangic": null,
+"bitis": null,
+"kosul": "Deneme bitince ücretli yenilenebilir. Kaynak: bikodvardi.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://bikodvardi.com/kampanya/d-smart-go-da-1-ay-ucretsiz-mega-paket-firsati",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik"
+],
+"id": "587b94f3e4",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"d smart go"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "DataAnnotation",
 "kampanya": "Freelance: Türkçe yapay zekâ eğitimi/değerlendirme işi (saatlik 40 USD'ye kadar)",
 "tur": "anket/görev",
@@ -10106,31 +12215,6 @@
 "dataannotation"
 ],
 "eklenme": "2026-12-03"
-},
-{
-"kurum": "DeFacto",
-"kampanya": "Türk Telekom'lulara DeFacto'da 3.000 TL'ye 500 TL indirim",
-"tur": "indirim",
-"fayda": "2.500 TL ve üzeri alışverişte 500 TL indirim (alt limit 3.000 TL'den 2.500 TL'ye indi)",
-"baslangic": null,
-"bitis": null,
-"kosul": "Türk Telekom abonelerine; Bi Dünya Fırsat sayfasındaki güncel koşul 2.500 TL ve üzeri alışveriş.",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"defacto",
-"giyim"
-],
-"id": "c81cd443cf",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"defacto"
-],
-"eklenme": "2026-12-07"
 },
 {
 "kurum": "DenizBank",
@@ -10153,6 +12237,27 @@
 "denizbank"
 ],
 "eklenme": "2026-11-25"
+},
+{
+"kurum": "Devlet Desteği",
+"kampanya": "Hibe: esnafa 1 milyon TL'ye kadar destek, 437.500 TL'si geri ödemesiz",
+"tur": "diğer",
+"fayda": "1.000.000 TL'ye kadar destek, 437.500 TL'si hibe",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: devlet-vergi. Esnaflara; başvuru koşulları haberde, destek veren kurumu resmi duyurudan kontrol et. Kaynak: isinolsa.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.isinolsa.com/erdogandan-esnafa-1-milyon-tlye-kadar-destek-437-bin-500-tlsi-hibe-olacak/",
+"oneCikan": false,
+"kaynak": "haber",
+"id": "ccbf0522da",
+"uygunlukMetni": "Kontrol et",
+"alan": "ekgelir",
+"ka": [
+"devlet destegi"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Dünya Katılım",
@@ -10715,6 +12820,81 @@
 "eklenme": "2026-12-03"
 },
 {
+"tur": "indirim",
+"baslangic": null,
+"bitis": null,
+"teyitsiz": false,
+"uygunluk": "uygun",
+"oneCikan": false,
+"kaynak": "resmi",
+"kurum": "ETS Tur",
+"kampanya": "Villa tatilinde %10 indirim",
+"fayda": "%10",
+"kosul": "Seçili villalar. Bitiş tarihi listede yazmıyor.",
+"link": "https://www.etstur.com/Kampanyalar/Villa-Tatilinde-Yuzde-10-Indirim-Kampanyasi",
+"etiketler": [
+"ets",
+"seyahat"
+],
+"id": "6ada928e6f",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"ets tur"
+],
+"eklenme": "2026-12-28"
+},
+{
+"tur": "indirim",
+"baslangic": null,
+"bitis": null,
+"teyitsiz": false,
+"uygunluk": "uygun",
+"oneCikan": false,
+"kaynak": "resmi",
+"kurum": "ETS Tur",
+"kampanya": "Şehir otellerinde %8 ek indirim",
+"fayda": "%8",
+"kosul": "Şehir otelleri; kart şartı listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+"link": "https://www.etstur.com/Kampanyalar/Sehir-Otellerinde-Yuzde-8-Ek-Indirim",
+"etiketler": [
+"ets",
+"seyahat"
+],
+"id": "23d322a2a6",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"ets tur"
+],
+"eklenme": "2026-12-28"
+},
+{
+"tur": "indirim",
+"baslangic": null,
+"bitis": null,
+"teyitsiz": false,
+"uygunluk": "uygun",
+"oneCikan": false,
+"kaynak": "resmi",
+"kurum": "ETS Tur",
+"kampanya": "Seçili MSC gemi turlarında %30'a varan indirim",
+"fayda": "%30'a varan",
+"kosul": "Seçili MSC cruise turları. Bitiş tarihi listede yazmıyor.",
+"link": "https://www.etstur.com/Kampanyalar/Secili-MSC-Cruise-Turlarinda-Yuzde-30-a-Varan-Indirim",
+"etiketler": [
+"ets",
+"seyahat"
+],
+"id": "391b88013d",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"ets tur"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Fiverr",
 "kampanya": "Fiverr Affiliates: yeni alıcı getirene ilk siparişin %25'i + 12 ay %10 gelir payı",
 "tur": "arkadaşını getir",
@@ -10780,6 +12960,109 @@
 "garanti bbva"
 ],
 "eklenme": "2026-11-26"
+},
+{
+"kurum": "Garanti BBVA",
+"kampanya": "Esnaf yakınını Garanti BBVA'ya davet et, bonus kazan",
+"tur": "arkadaşını getir",
+"fayda": "Toplam 50.000 TL'ye varan bonus",
+"baslangic": null,
+"bitis": null,
+"kosul": "Garanti BBVA Mobil'den esnaf yakınını davet et. Davet başına tutar listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.garantibbva.com.tr/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "6f804bec86",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"bonus",
+"garanti",
+"garanti bbva"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Garanti BBVA",
+"kampanya": "Trendyol'da seçili Samsung telefonlara faizsiz 3 ay alışveriş kredisi",
+"tur": "faizsiz kredi",
+"fayda": "3 ay vadeli alışveriş kredisinde faiz yok",
+"baslangic": null,
+"bitis": null,
+"kosul": "Trendyol'da seçili Samsung modelleri, Garanti BBVA Alışveriş Kredisi ile. Kredi onayına bağlı. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.garantibbva.com.tr/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik",
+"eticaret",
+"trendyol"
+],
+"id": "ae64015194",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"bonus",
+"garanti",
+"garanti bbva"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Garanti BBVA",
+"kampanya": "Zuber.com'da 1.500 TL ve üzeri alışverişe 300 TL indirim",
+"tur": "indirim",
+"fayda": "1.500 TL ve üzeri alışverişe 300 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Garanti BBVA kartı gerekir. Kaynak: kampanist.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://kampanist.com/kampanyalar/garanti-bbva-zuber-com-da-1-500-tl-ve-uzeri-alisverislerde-300-tl-indi-2c687ff9-23e6-4252-bc6c-1905e7d1dceb",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"eticaret"
+],
+"id": "1b03dd960f",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"bonus",
+"garanti",
+"garanti bbva"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Garanti BBVA",
+"kampanya": "Ovolt elektrikli araç şarjına 75 TL bonus",
+"tur": "puan",
+"fayda": "350 TL ve üzeri şarja 75 TL bonus",
+"baslangic": null,
+"bitis": null,
+"kosul": "Bonus kredi kartı gerekir. Kaynak: kampanist.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://kampanist.com/kampanyalar/garanti-bbva-ovolt-ta-350-tl-ve-uzeri-alisverise-75-tl-bonus-568d1bb3-de2e-4fe2-9f5b-c817f6533739",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"ulasim"
+],
+"id": "89cee38514",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"bonus",
+"garanti",
+"garanti bbva"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Garanti BBVA",
@@ -11205,6 +13488,30 @@
 "eklenme": "2026-12-21"
 },
 {
+"kurum": "GitHub",
+"kampanya": "Öğrenci: GitHub Öğrenci Paketi ile GitHub Pro ücretsiz",
+"tur": "ücretsiz hizmet",
+"fayda": "Ücretsiz GitHub Pro",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: ogrenci-calisan. Öğrenci doğrulaması gerekir. Kaynak: anbeankampus.co, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://anbeankampus.co/ogrenci-indirimleri/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"egitim"
+],
+"id": "1aca1bd30c",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"github"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Gizli Müşteri Ajansları",
 "kampanya": "Gizli müşteri (mystery shopper) ziyaretleri",
 "tur": "anket/görev",
@@ -11273,6 +13580,31 @@
 "eklenme": "2026-12-03"
 },
 {
+"kurum": "Halkbank",
+"kampanya": "Paraf ile 500 TL'lik alışverişe İSPARK'ta ücretsiz otopark",
+"tur": "ücretsiz hizmet",
+"fayda": "Tek seferde 500 TL alışverişe ücretsiz İSPARK otoparkı",
+"baslangic": null,
+"bitis": null,
+"kosul": "Paraf kredi kartı gerekir; Dünya Katılım'ın Paraf'ının geçerli olduğu sayfada yazmıyor. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.halkbank.com.tr/tr/bireysel/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"ulasim"
+],
+"id": "0902fa9f41",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"halkbank",
+"paraf"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Halkbank / Paraf",
 "kampanya": "Gusto'da ilk alışverişe 1.000 TL ParafPara",
 "tur": "puan",
@@ -11315,6 +13647,48 @@
 "hayat finans"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "Hayat Pay",
+"kampanya": "Hayat Finans'lı ol, 1.000 hayatpara kazan",
+"tur": "yeni müşteri bonusu",
+"fayda": "1.000 hayatpara",
+"baslangic": null,
+"bitis": null,
+"kosul": "Hayat Pay üzerinden Hayat Finans müşterisi ol. hayatpara'nın TL karşılığı listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://hayatpay.com.tr/kampanya/hayat-finansli-ol-1000-hayatpara-kazan",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "c690741df6",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "fintech",
+"ka": [
+"hayat pay"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Hayat Pay",
+"kampanya": "Arkadaşını getir: davet başına 250 hayatpara",
+"tur": "arkadaşını getir",
+"fayda": "Getirdiğin arkadaş için 250 hayatpara",
+"baslangic": null,
+"bitis": null,
+"kosul": "hayatpara'nın TL karşılığı ve üst sınır listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://hayatpay.com.tr/kampanya/arkadasini-getir",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "0f06ee814c",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"hayat pay"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Hayhay",
@@ -11610,6 +13984,32 @@
 "hepsiburada"
 ],
 "eklenme": "2026-11-23"
+},
+{
+"kurum": "Hepsiburada",
+"kampanya": "Hepsiburada Premium üyelerine 3 ay ücretsiz Yemeksepeti Pro",
+"tur": "ücretsiz hizmet",
+"fayda": "3 ay ücretsiz Yemeksepeti Pro",
+"baslangic": null,
+"bitis": null,
+"kosul": "Hepsiburada Premium üyeliği gerekir. Kaynak: bikodvardi.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://bikodvardi.com/kampanya/hepsiburada-premium-lulara-3-ay-ucretsiz-yemeksepeti-pro",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik",
+"yeme",
+"yemeksepeti"
+],
+"id": "14de170478",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"hepsiburada"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Hepsiburada",
@@ -12044,6 +14444,30 @@
 "eklenme": "2026-11-21"
 },
 {
+"kurum": "Hotels.com",
+"kampanya": "Hotels.com otel rezervasyonlarında %9 indirim",
+"tur": "indirim",
+"fayda": "%9",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kod ya da bağlantı derleme sayfasında. Kaynak: bikodvardi.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://bikodvardi.com/kampanya/hotels-com-otel-rezervasyonlarinda-9-indirim",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"seyahat"
+],
+"id": "6957282ff5",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"hotels com"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "HSBC",
 "kampanya": "Yurt dışı restoran harcamalarında %15 indirim (Silver logolu Premier)",
 "tur": "indirim",
@@ -12091,6 +14515,30 @@
 "hsbc"
 ],
 "eklenme": "2026-11-26"
+},
+{
+"kurum": "HUAWEI",
+"kampanya": "Öğrenci: HUAWEI'de öğrenci ve öğretim üyelerine %10 indirim",
+"tur": "indirim",
+"fayda": "%10, tüm kategorilerde",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: ogrenci-calisan. Öğrenci ya da öğretim üyesi doğrulaması gerekir. Kaynak: anbeankampus.co, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://anbeankampus.co/ogrenci-indirimleri/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"elektronik"
+],
+"id": "a19ab478b9",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"huawei"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "ICBC Turkey",
@@ -12400,6 +14848,63 @@
 },
 {
 "kurum": "İş Bankası",
+"kampanya": "Taksitli e-ticarette MaxiPuan",
+"tur": "puan",
+"fayda": "Taksitli e-ticaret alışverişlerine toplam 2.500 TL'ye varan MaxiPuan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Maximum kart gerekir. Alt tutar listede yok. Kaynak: kampanist.com ve cashbackverenler.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://kampanist.com/kampanyalar/is-bankasi-taksitli-e-ticaret-alisverislerinizde-2-500-tl-ye-varan-max-675f8409-4688-4f11-8b4e-54033c96baa9",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"eticaret"
+],
+"id": "da9e396bf9",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"is bankasi",
+"is bankasi maximum",
+"iscep",
+"maximum",
+"maximum mobil"
+],
+"eklenme": "2026-11-16"
+},
+{
+"kurum": "İş Bankası",
+"kampanya": "KIKO Milano'da 400 TL MaxiPuan",
+"tur": "puan",
+"fayda": "400 TL MaxiPuan",
+"baslangic": null,
+"bitis": null,
+"kosul": "Maximum kart gerekir. Alt tutar listede yok. Kaynak: kampanist.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://kampanist.com/kampanyalar/is-bankasi-kiko-milano-da-400-tl-maxipuan-c5254cd8-2f1c-456f-b45f-745e5375911b",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"giyim",
+"kiko"
+],
+"id": "fff089ecc9",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"is bankasi",
+"is bankasi maximum",
+"iscep",
+"maximum",
+"maximum mobil"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "İş Bankası",
 "kampanya": "Emekli promosyonu",
 "tur": "emekli promosyonu",
 "fayda": "6.250–15.000 TL + ekler = 25.000 TL'ye varan",
@@ -12412,30 +14917,6 @@
 "link": "https://www.ahaber.com.tr/ekonomi/2026/11/09/18-milyon-emekliye-yeni-firsat-bankalarin-promosyon-yarisi-kizisti-kasim-2026-odeme-listesi",
 "oneCikan": false,
 "id": "2de1c449d7",
-"eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"is bankasi",
-"is bankasi maximum",
-"iscep",
-"maximum",
-"maximum mobil"
-]
-},
-{
-"kurum": "İş Bankası",
-"kampanya": "Taksitli e-ticarette MaxiPuan",
-"tur": "puan",
-"fayda": "Tutar sayfada",
-"baslangic": null,
-"bitis": null,
-"kosul": "Detay açılmadı",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"uygunlukMetni": "Kontrol et",
-"link": "https://www.isbank.com.tr/kampanyalar/taksitli-e-ticaret-alisverislerinizde-maxipuan-kampanyasi",
-"oneCikan": false,
-"id": "da9e396bf9",
 "eklenme": "2026-11-16",
 "alan": "baslangic",
 "ka": [
@@ -12524,6 +15005,31 @@
 "iskur"
 ],
 "eklenme": "2026-12-03"
+},
+{
+"kurum": "İstanbulkart",
+"kampanya": "Öğrenci: İstanbul öğrenci abonmanı aylık 200 TL'ye düştü",
+"tur": "indirim",
+"fayda": "Aylık öğrenci abonmanı 200 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: ogrenci-calisan. İndirimli öğrenci İstanbulkart'ı gerekir. Kaynak: isinolsa.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.isinolsa.com/istanbulda-ogrenci-abonmani-200-tlye-dustu-ayda-kac-biniste-kazandiriyor/",
+"oneCikan": false,
+"kaynak": "haber",
+"etiketler": [
+"istanbulkart",
+"ulasim"
+],
+"id": "0fd226eabe",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"istanbulkart"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "İstanbulkart",
@@ -12824,6 +15330,186 @@
 "eklenme": "2026-12-21"
 },
 {
+"kurum": "MediaMarkt",
+"kampanya": "Pişirme gereçlerinde %15 CLUB kuponu, seçili ürünlerde 3 al 2 öde",
+"tur": "indirim",
+"fayda": "%15; seçili pişirme ürünlerinde 3 al 2 öde",
+"baslangic": null,
+"bitis": null,
+"kosul": "MediaMarkt CLUB üyeliği (ücretsiz) ve kupon gerekir. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.mediamarkt.com.tr/tr/promo-list/PFF_07A_CKWR_CLUB_071226",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik",
+"mediamarkt"
+],
+"id": "f2ec313363",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"media markt",
+"mediamarkt",
+"mediamarkt club"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "MediaMarkt",
+"kampanya": "Seçili notebookla birlikte Microsoft Office 365 %40 indirimli",
+"tur": "indirim",
+"fayda": "Office 365'te %40 indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Seçili notebook ile birlikte alınmalı. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.mediamarkt.com.tr/tr/promo-list/PFF_01A_NB_M365_011226",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik",
+"mediamarkt",
+"microsoft"
+],
+"id": "3648ae36b8",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"media markt",
+"mediamarkt",
+"mediamarkt club"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Microsoft",
+"kampanya": "Öğrenci: Microsoft Azure öğrencilere ücretsiz",
+"tur": "ücretsiz hizmet",
+"fayda": "Öğrencilik boyunca ücretsiz Azure",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: ogrenci-calisan. Okul e-postasıyla doğrulama gerekir. Kaynak: anbeankampus.co, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://anbeankampus.co/ogrenci-indirimleri/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"egitim",
+"microsoft"
+],
+"id": "83029d9e91",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"microsoft"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Migros Money",
+"kampanya": "Ülker Çokokrem siparişine 75 Money",
+"tur": "puan",
+"fayda": "300 TL ve üzeri ürün siparişine 75 Money",
+"baslangic": null,
+"bitis": null,
+"kosul": "Migros Sanal Market'ten Ülker Çokokrem ürünleri. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.migros.com.tr/300-tl-ve-uzeri-ulker-cokokrem-siparisine-75-money-hediye-l-bbcd7c9",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market",
+"migros"
+],
+"id": "7cd93cf662",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"migros money"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Migros Money",
+"kampanya": "Lay's, Ruffles, Doritos ve Çerezza siparişine 65 Money",
+"tur": "puan",
+"fayda": "300 TL ve üzeri ürün siparişine 65 Money",
+"baslangic": null,
+"bitis": null,
+"kosul": "Migros Sanal Market'ten bu markaların ürünleri. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.migros.com.tr/300-tl-ve-uzeri-lays-ruffles-doritos-ve-cerezza-siparisine-65-money-hediye-l-bbcd7cb",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market",
+"migros"
+],
+"id": "65797665ac",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"migros money"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Migros Money",
+"kampanya": "Uzman Kasap ürünlerinde ikincisi %40 indirimli",
+"tur": "indirim",
+"fayda": "İkinci üründe %40 indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Seçili Uzman Kasap ürünleri. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.migros.com.tr/uzman-kasap-urunlerinde-ikincisi-40-indirimli-l-bbcd93b",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"market",
+"migros"
+],
+"id": "d333ad5295",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"migros money"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "MUBI",
+"kampanya": "Öğrenci: MUBI 90 gün ücretsiz",
+"tur": "ücretsiz hizmet",
+"fayda": "90 gün ücretsiz MUBI",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: ogrenci-calisan. Öğrenci doğrulaması gerekir; süre bitince ücretli yenilenir. Kaynak: youthall.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.youthall.com/tr/ayricaliklar/mubi-ogrenci-kampanyasi/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik",
+"mubi"
+],
+"id": "42945135c4",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"mubi"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "N Kolay",
 "kampanya": "N Kolay'a müşteri ol, Passo sanal banka kartıyla ilk alışverişin %50'si (1.000 TL'ye kadar)",
 "tur": "yeni müşteri bonusu",
@@ -12937,6 +15623,30 @@
 "n kolay aktif bank"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "Notion",
+"kampanya": "Öğrenci: Notion Öğrenci Paketi ücretsiz",
+"tur": "ücretsiz hizmet",
+"fayda": "Ücretsiz Notion öğrenci planı",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: ogrenci-calisan. Okul e-postası gerekir. Kaynak: anbeankampus.co, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://anbeankampus.co/ogrenci-indirimleri/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"egitim"
+],
+"id": "8c04bc0f0b",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"notion"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Odeabank",
@@ -13351,6 +16061,32 @@
 },
 {
 "kurum": "ON Dijital",
+"kampanya": "Starbucks Mobil'e yüklemeye 2 içecek hediye (30 yıldız)",
+"tur": "puan",
+"fayda": "500 TL ve üzeri yüklemeye 2 içecek değerinde 30 yıldız",
+"baslangic": null,
+"bitis": null,
+"kosul": "ON Maximum kredi kartı ya da ON Banka Kartı ile Starbucks Mobil'e tek yükleme. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://on.com.tr/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"starbucks",
+"yeme"
+],
+"id": "e8314c9a7a",
+"uygunlukMetni": "Uygun",
+"alan": "bankalar",
+"ka": [
+"on dijital",
+"on dijital bankacilik"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "ON Dijital",
 "kampanya": "Migros harcamalarına %50 nakit iade (1.000 TL'ye kadar)",
 "tur": "cashback",
 "fayda": "%50, en fazla 1.000 TL",
@@ -13424,6 +16160,30 @@
 "on dijital bankacilik"
 ],
 "eklenme": "2026-12-03"
+},
+{
+"kurum": "Open English",
+"kampanya": "Öğrenci: Open English üyeliğinde %70 indirim",
+"tur": "indirim",
+"fayda": "%70",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: ogrenci-calisan. Anbean Kampüs kullanıcılarına özel. Kaynak: anbeankampus.co, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://anbeankampus.co/ogrenci-indirimleri/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"egitim"
+],
+"id": "01dedb9f97",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"open english"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "OpenTrain AI",
@@ -13579,6 +16339,54 @@
 },
 {
 "kurum": "Papara",
+"kampanya": "Kahve zincirlerinde Papara'dan %25 geri al",
+"tur": "cashback",
+"fayda": "%25, en fazla 100 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "Papara Card ile ödeme; doğrulanmış hesap ve ek harcama şartı olabilir. Kaynak: karekod.org, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.karekod.org/blog/cashback-veren-kartlar/#kahve",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"yeme"
+],
+"id": "40db2d9d13",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"papara"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Papara",
+"kampanya": "Market alışverişine Papara Card'dan %3 iade",
+"tur": "cashback",
+"fayda": "%3, en fazla 1.000 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "Papara Card ile ödeme; doğrulanmış hesap ve ek harcama şartı olabilir. Kaynak: karekod.org, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.karekod.org/blog/cashback-veren-kartlar/#market",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"market"
+],
+"id": "0464e16cb3",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"papara"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Papara",
 "kampanya": "Steam ödemelerine %50 cashback",
 "tur": "cashback",
 "fayda": "%50, en fazla 150 TL",
@@ -13644,6 +16452,56 @@
 "paribu kripto varlik alim satim platformu as"
 ],
 "kaynak": "resmi"
+},
+{
+"kurum": "Paribu Cineverse",
+"kampanya": "CGV Çocuk Aile Kulübü üyelerine TurkNet'ten 2 ay ücretsiz internet",
+"tur": "ücretsiz hizmet",
+"fayda": "2 ay ücretsiz ev interneti",
+"baslangic": null,
+"bitis": null,
+"kosul": "CGV Çocuk Aile Kulübü üyeliği gerekir; TurkNet abonelik koşulları geçerli. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.paribucineverse.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"fatura",
+"turknet"
+],
+"id": "61cd0a3ca1",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"paribu cineverse"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Paribu Cineverse",
+"kampanya": "Ailece sinemaya gidene 250 CGV Para hediye",
+"tur": "puan",
+"fayda": "250 CGV Para",
+"baslangic": null,
+"bitis": null,
+"kosul": "CGV Cinema Club / Çocuk Aile Kulübü üyeliği gerekebilir; bilet koşulu listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.paribucineverse.com/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"cineverse",
+"eglence"
+],
+"id": "304777f73a",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"paribu cineverse"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Paycell",
@@ -13732,6 +16590,28 @@
 "eklenme": "2026-12-07"
 },
 {
+"kurum": "Paytr",
+"kampanya": "PayTR fiziki POS'a ilk kez başvurana %1,29 komisyon",
+"tur": "komisyon indirimi",
+"fayda": "Fiziki POS işlemlerinde %1,29 komisyon",
+"baslangic": null,
+"bitis": null,
+"kosul": "İşletmelere, ilk başvuruya özel. Kaynak: r10.net'teki PayTR ilanı, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.paytr.com/kampanya/fiziki-pos-kampanyasi?utm_source=r10&utm_medium=referral&utm_campaign=fizikiposkampanya",
+"oneCikan": false,
+"kaynak": "forum",
+"id": "70d7d06e83",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"paytr",
+"paytr odeme ve elektronik para kurulusu"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Pazarama",
 "kampanya": "Pazarama market alışverişlerine 600 TL PazaramaPuan",
 "tur": "puan",
@@ -13802,6 +16682,32 @@
 "qnb finansbank"
 ],
 "eklenme": "2026-11-23"
+},
+{
+"kurum": "QNB",
+"kampanya": "Dijital platform aboneliklerine %20 indirim (DJTL)",
+"tur": "indirim",
+"fayda": "%20, toplam en fazla 200 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "QNB kredi kartı; ödemeden önce QNB Mobil'den ya da DJTL yazıp 2273'e SMS ile katıl. Kaynak: karekod.org, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kredi-karti",
+"link": "https://www.karekod.org/blog/cashback-veren-kartlar/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik"
+],
+"id": "8ad1072cae",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"cardfinans",
+"qnb",
+"qnb finansbank"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "QNB",
@@ -14166,6 +17072,31 @@
 "eklenme": "2026-12-03"
 },
 {
+"kurum": "Storytel",
+"kampanya": "Storytel aboneliğinde ilk 4 ay aylık 164,99 TL",
+"tur": "indirim",
+"fayda": "İlk 4 ay aylık 164,99 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "Yeni abonelik teklifi; süre sonunda normal ücrete geçer. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.storytel.com/tr",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"storytel"
+],
+"id": "dfb2362e14",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "alisveris",
+"ka": [
+"storytel"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Surveyeah",
 "kampanya": "Surveyeah Türkiye: anket doldur, Amazon.com.tr hediye kartı al",
 "tur": "anket/görev",
@@ -14269,6 +17200,223 @@
 "teb"
 ],
 "eklenme": "2026-11-26"
+},
+{
+"kurum": "TEB",
+"kampanya": "Beymen'de 2.500 TL indirim",
+"tur": "indirim",
+"fayda": "2.500 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kart türü ve alt sepet tutarı listede yazmıyor, kampanya sayfasından bak. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.teb.com.tr/sizin-icin/beymen-indirim/",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"beymen",
+"giyim"
+],
+"id": "78a95a7d10",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"cepteteb",
+"teb"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "TEB",
+"kampanya": "CEPTETEB otomatik fatura ödeme talimatlarına %20 indirim",
+"tur": "indirim",
+"fayda": "Fatura tutarının %20'si (üst sınır listede yazmıyor)",
+"baslangic": null,
+"bitis": null,
+"kosul": "CEPTETEB müşterisi olmak ve otomatik talimat vermek gerekir. Bitiş tarihi listede yazmıyor. Sayfa adresinde 'temmuz 2026' geçiyor; hâlâ geçerli mi uygulamadan bak.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/fatura-kampanyasi-2026-temmuz",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"fatura"
+],
+"id": "8e28e46371",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"cepteteb",
+"teb"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "TEB",
+"kampanya": "CEPTETEB İŞTE: TROY kartla dijital harcamalarda 5.000 TL'ye varan indirim",
+"tur": "indirim",
+"fayda": "5.000 TL'ye varan indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "CEPTETEB İŞTE (işletme/şahıs firması) müşterileri, TROY kart. Alt tutar listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.cepteteb.com.tr/kampanyalar/cepteteb-iste-kampanyalari/iste-troy-dijital",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "49e6247fc7",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"cepteteb",
+"teb"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "TEB",
+"kampanya": "Muhiku'da CEPTETEB kodu ile %20 indirim",
+"tur": "indirim",
+"fayda": "%20",
+"baslangic": null,
+"bitis": null,
+"kosul": "CEPTETEB müşterilerine özel. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/muhiku-y20",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret"
+],
+"id": "4179710567",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"cepteteb",
+"teb"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "TEB",
+"kampanya": "Auto King servislerinde %20 indirim",
+"tur": "indirim",
+"fayda": "%20",
+"baslangic": null,
+"bitis": null,
+"kosul": "CEPTETEB müşterilerine özel. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/autoking-y20",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "c572d9a446",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"cepteteb",
+"teb"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "TEB",
+"kampanya": "Ooautos'ta %20 indirim",
+"tur": "indirim",
+"fayda": "%20",
+"baslangic": null,
+"bitis": null,
+"kosul": "CEPTETEB müşterilerine özel. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/ooautos",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "46fa438c53",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"cepteteb",
+"teb"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "TEB",
+"kampanya": "Pelcare ürünlerinde %20 indirim",
+"tur": "indirim",
+"fayda": "%20",
+"baslangic": null,
+"bitis": null,
+"kosul": "CEPTETEB müşterilerine özel. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/pelcare-indirim",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"saglik"
+],
+"id": "2639614576",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"cepteteb",
+"teb"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "TEB",
+"kampanya": "Osevio.com'da %15 indirim",
+"tur": "indirim",
+"fayda": "%15",
+"baslangic": null,
+"bitis": null,
+"kosul": "CEPTETEB müşterilerine özel. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/osevio",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret"
+],
+"id": "dbd34d17a3",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"cepteteb",
+"teb"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "TEB",
+"kampanya": "Kiralarsın'da CEPTETEB'lilere %10 indirim",
+"tur": "indirim",
+"fayda": "%10",
+"baslangic": null,
+"bitis": null,
+"kosul": "CEPTETEB müşterilerine özel. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/kiralarsin",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"elektronik"
+],
+"id": "8eeb7bf3e0",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"cepteteb",
+"teb"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "TEB / CEPTETEB",
@@ -14422,24 +17570,273 @@
 "eklenme": "2026-11-24"
 },
 {
-"kurum": "TKPAY (THY)",
-"kampanya": "TKPAY Kart harcamalarında TK Para kazanımı",
-"tur": "puan",
-"fayda": "Yurt içi harcamada %3, yurt dışı harcamada %5 TK Para (TK Para yalnız THY bileti/ek hizmetinde kullanılır, nakde çevrilemez, 2 yıl geçerli)",
+"kurum": "Teknosa",
+"kampanya": "5.000 TL ve üzeri alışverişte seçili ürünler sepette hediye",
+"tur": "indirim",
+"fayda": "5.000 TL ve üzeri alışverişe hediye ürün",
 "baslangic": null,
 "bitis": null,
-"kosul": "Yalnız Miles&Smiles üyeleri (üye başına bir cüzdan); THY sayfasında tarih ve üst sınır yok, kampanya sayfası (tkpay.com/tr/all-campaigns) okunamadı; sayfada Türkiye için '300 Euro'ya varan nakit iade' ifadesi de geçiyor (tarih/koşul yok). Hizmeti TCMB izinli Türk Hava Yolları Elektronik Para ve Ödeme Hizmetleri A.Ş. sunuyor",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://www.turkishairlines.com/tr-int/tkpay-cuzdan/",
+"kosul": "Yılbaşı kampanyası; geçerli ürünler sitede. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.teknosa.com",
 "oneCikan": false,
 "kaynak": "resmi",
 "etiketler": [
-"seyahat",
-"thy"
+"elektronik",
+"teknosa"
+],
+"id": "869108c7c6",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"teknosa"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Tıkla Gelsin",
+"kampanya": "Sana özel: 600 TL siparişe 200 TL indirim",
+"tur": "indirim",
+"fayda": "600 TL ve üzeri siparişe 200 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Hesaba tanımlı (kişiye özel) kampanya; uygulamada görünüyorsa geçerli. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.tiklagelsin.com/kampanyalar/600-200",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"tiklagelsin",
+"yeme"
+],
+"id": "2914aee5f7",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"tikla gelsin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Tıkla Gelsin",
+"kampanya": "300 TL siparişe 75 TL",
+"tur": "indirim",
+"fayda": "300 TL ve üzeri siparişe 75 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Tıkla Gelsin uygulaması/sitesinden siparişte. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.tiklagelsin.com/kampanyalar/300-75",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"tiklagelsin",
+"yeme"
+],
+"id": "46ca9d9ca5",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"tikla gelsin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Tıkla Gelsin",
+"kampanya": "Vodafone Pay ile ödemede 500 TL'ye varan indirim",
+"tur": "indirim",
+"fayda": "500 TL'ye varan indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Ödeme Vodafone Pay ile; alt tutar listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.tiklagelsin.com/kampanyalar/vodafone-pay-kampanya-2",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"tiklagelsin",
+"yeme"
+],
+"id": "75f6b8da7b",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"tikla gelsin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Tıkla Gelsin",
+"kampanya": "King Chicken Menü 1+1",
+"tur": "indirim",
+"fayda": "1 menü alana 1 menü hediye",
+"baslangic": null,
+"bitis": null,
+"kosul": "Tıkla Gelsin uygulaması/sitesinden siparişte. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.tiklagelsin.com/kampanyalar/1-1-menu-king-chicken",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"tiklagelsin",
+"yeme"
+],
+"id": "812cc40115",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"tikla gelsin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Tıkla Gelsin",
+"kampanya": "Arby's Roast Chicken Deluxe XL Menü alana aynısı hediye",
+"tur": "indirim",
+"fayda": "1 menü alana 1 menü hediye",
+"baslangic": null,
+"bitis": null,
+"kosul": "Tıkla Gelsin uygulaması/sitesinden siparişte. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.tiklagelsin.com/kampanyalar/1-1-menu-roast-chicken-deluxe-xl",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"tiklagelsin",
+"yeme"
+],
+"id": "fe1c6b9fbd",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"tikla gelsin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Tıkla Gelsin",
+"kampanya": "Arby's Americano alana ikincisi hediye",
+"tur": "indirim",
+"fayda": "1 Americano alana 1 Americano hediye",
+"baslangic": null,
+"bitis": null,
+"kosul": "Tıkla Gelsin uygulaması/sitesinden siparişte. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.tiklagelsin.com/kampanyalar/1-1-americano",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"tiklagelsin",
+"yeme"
+],
+"id": "95cbca93eb",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"tikla gelsin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Tıkla Gelsin",
+"kampanya": "Big King Menü 50 TL indirimli",
+"tur": "indirim",
+"fayda": "50 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Tıkla Gelsin uygulaması/sitesinden siparişte. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.tiklagelsin.com/kampanyalar/50-big",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"tiklagelsin",
+"yeme"
+],
+"id": "2ee57c7836",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"tikla gelsin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Tıkla Gelsin",
+"kampanya": "Mini Burger Box Menü 40 TL indirimli",
+"tur": "indirim",
+"fayda": "40 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Tıkla Gelsin uygulaması/sitesinden siparişte. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.tiklagelsin.com/kampanyalar/mini-40",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"tiklagelsin",
+"yeme"
+],
+"id": "4a1bbf87cd",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"tikla gelsin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Tıkla Gelsin",
+"kampanya": "3 Kalp Menü'de 40 TL",
+"tur": "indirim",
+"fayda": "40 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Tıkla Gelsin uygulaması/sitesinden siparişte. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.tiklagelsin.com/kampanyalar/3-kalp-1",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"tiklagelsin",
+"yeme"
+],
+"id": "ab38f6a050",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"tikla gelsin"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "TKPAY (THY)",
+"kampanya": "TKPAY Kart harcamalarında TK Para kazanımı",
+"tur": "cashback",
+"fayda": "Yurt içi harcamaya %3, yurt dışı harcamaya %5 TK Para",
+"baslangic": null,
+"bitis": null,
+"kosul": "Türk Hava Yolları uygulamasındaki TKPAY Cüzdan'dan TKPAY Kart'a başvur. TK Para, Türk Hava Yolları uçuşlarında kullanılır. Üst sınır listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.tkpay.com/tr/all-campaigns#tk-para",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"tum-harcamalar"
 ],
 "id": "238fce193e",
-"uygunlukMetni": "Kontrol et",
+"uygunlukMetni": "Uygun",
 "alan": "fintech",
 "ka": [
 "thy",
@@ -14474,6 +17871,71 @@
 "turk hava yollari elektronik para ve odeme hizmetleri"
 ],
 "eklenme": "2026-12-14"
+},
+{
+"kurum": "TKPAY (THY)",
+"kampanya": "Netflix, Amazon Prime, YouTube Premium, Spotify, Apple Music aboneliklerinin yarısı TKPAY Kart'tan",
+"tur": "cashback",
+"fayda": "%50 nakit iade (üst sınır listede yazmıyor)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Abonelikleri TKPAY Kart ile öde; iade TKPAY Cüzdan'a gelir. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.tkpay.com/tr/all-campaigns#dijital-platform",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"amazon",
+"apple",
+"netflix",
+"spotify",
+"youtube"
+],
+"id": "359c839e79",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"thy",
+"tk pay",
+"tkpay",
+"tkpay thy",
+"turk hava yollari elektronik para ve odeme hizmetleri"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "TKPAY (THY)",
+"kampanya": "Epic Games, PlayStation, Steam, Nintendo ve Xbox ödemelerine TKPAY Kart ile %50 iade",
+"tur": "cashback",
+"fayda": "%50 nakit iade (üst sınır listede yazmıyor)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Oyun platformu ödemesini TKPAY Kart ile yap; iade TKPAY Cüzdan'a gelir. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.tkpay.com/tr/all-campaigns#oyun-platformu",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eglence",
+"epic",
+"playstation",
+"steam",
+"xbox"
+],
+"id": "635405f8cf",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"thy",
+"tk pay",
+"tkpay",
+"tkpay thy",
+"turk hava yollari elektronik para ve odeme hizmetleri"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Toloka",
@@ -14613,6 +18075,32 @@
 },
 {
 "kurum": "Trendyol",
+"kampanya": "Trendyol Plus üyelerine 4 ay ücretsiz Spotify Premium",
+"tur": "ücretsiz hizmet",
+"fayda": "4 ay ücretsiz Spotify Premium",
+"baslangic": null,
+"bitis": null,
+"kosul": "Trendyol Plus üyeliği gerekir; Spotify Premium'u daha önce kullanmamış olmak istenebilir. Kaynak: bikodvardi.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://bikodvardi.com/kampanya/trendyol-plus-uyelerine-ozel-4-ay-ucretsiz-spotify-premium",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik",
+"spotify",
+"trendyol"
+],
+"id": "d1f5f8c889",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"trendyol"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Trendyol",
 "kampanya": "Yeni satıcılara ilk ürün yüklemesinden sonra 60 gün %20 komisyon indirimi",
 "tur": "satış platformu",
 "fayda": "Komisyonda %20 indirim, 60 gün (ör. %15 komisyonla 10.000 TL satışta ≈300 TL tasarruf) + ilk 60 gün ücretsiz e-fatura paketi + indirimli KEP adresi + birebir e-ticaret danışmanlığı; kadın girişimci ve kooperatiflere ayrıca özel komisyon avantajı",
@@ -14676,6 +18164,76 @@
 "turk telekom"
 ],
 "eklenme": "2026-12-07"
+},
+{
+"kurum": "Türk Telekom",
+"kampanya": "YouTube ek paketi alana 3 ay ücretsiz YouTube Premium",
+"tur": "ücretsiz hizmet",
+"fayda": "3 ay ücretsiz YouTube Premium",
+"baslangic": null,
+"bitis": null,
+"kosul": "Türk Telekom abonelerine; ücretli YouTube ek paketi alınmalı. Deneme bitince ücretli yenilenebilir. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"youtube"
+],
+"id": "a2b384e3a8",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"turk telekom"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Türk Telekom",
+"kampanya": "Faturasız hatta TL yükleme talimatına hediye GB",
+"tur": "ücretsiz hizmet",
+"fayda": "Hediye internet (GB miktarı listede yazmıyor)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Türk Telekom faturasız abonelerine; ilk kez otomatik TL yükleme talimatı. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"fatura"
+],
+"id": "5300dd3ec7",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"turk telekom"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Türk Telekom",
+"kampanya": "4.5G'ye geçene 20 GB hediye internet",
+"tur": "ücretsiz hizmet",
+"fayda": "20 GB hediye internet",
+"baslangic": null,
+"bitis": null,
+"kosul": "Türk Telekom abonelerine; 4.5G'ye ilk geçişte. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "b94064a555",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"turk telekom"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Türk Telekom",
@@ -14988,6 +18546,173 @@
 },
 {
 "kurum": "Vakıf Katılım",
+"kampanya": "Dijitalden müşteri olana hisse işlemlerinde %75 komisyon indirimi",
+"tur": "komisyon indirimi",
+"fayda": "Hisse senedi komisyonunda %75 indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Dijitalden Vakıf Katılım müşterisi ol. Süre listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "yeni-musteri",
+"link": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"id": "0445ad83b7",
+"uygunlukMetni": "Yeni müşteri şartı",
+"alan": "bankalar",
+"ka": [
+"vakif katilim"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Vakıf Katılım",
+"kampanya": "Google Play harcamalarına %50 iade",
+"tur": "cashback",
+"fayda": "%50 (üst sınır listede yazmıyor)",
+"baslangic": null,
+"bitis": null,
+"kosul": "Vakıf Katılım kartıyla ödeme; kart türünü ve katılım adımını kampanya sayfasından kontrol et. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"google"
+],
+"id": "6b4f1767a3",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"vakif katilim"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Vakıf Katılım",
+"kampanya": "LC Waikiki'de 500 TL indirim",
+"tur": "indirim",
+"fayda": "500 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Vakıf Katılım kartıyla; alt sepet tutarı ve kart türü listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim",
+"lcwaikiki"
+],
+"id": "4d811a9438",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"vakif katilim"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Vakıf Katılım",
+"kampanya": "Mastercard'la eğitimde vade farksız 5 taksit",
+"tur": "faizsiz taksit",
+"fayda": "Eğitim harcaması vade farksız 5 taksite bölünür",
+"baslangic": null,
+"bitis": null,
+"kosul": "Mastercard logolu VKart kredi kartı gerekir. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"egitim"
+],
+"id": "9379971bb4",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"vakif katilim"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Vakıf Katılım",
+"kampanya": "Muhiku ve Nota Çiçek siparişlerinde %20 indirim",
+"tur": "indirim",
+"fayda": "%20",
+"baslangic": null,
+"bitis": null,
+"kosul": "Vakıf Katılım müşterilerine özel. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret"
+],
+"id": "ffe4dbcebc",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"vakif katilim"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Vakıf Katılım",
+"kampanya": "Taze Çiçek'ten çiçek gönderimine %15",
+"tur": "indirim",
+"fayda": "%15",
+"baslangic": null,
+"bitis": null,
+"kosul": "Vakıf Katılım müşterilerine özel. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret"
+],
+"id": "fcdb1af09b",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"vakif katilim"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Vakıf Katılım",
+"kampanya": "Harrem'de bütün indirimlerin üstüne ek %10",
+"tur": "indirim",
+"fayda": "Tüm indirimlere ek %10",
+"baslangic": null,
+"bitis": null,
+"kosul": "Vakıf Katılım müşterilerine özel. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kontrol",
+"link": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim"
+],
+"id": "3191ea2d01",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"vakif katilim"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Vakıf Katılım",
 "kampanya": "Günlük Hesap hoş geldin oranı",
 "tur": "hoş geldin faizi",
 "fayda": "99/1 paylaşım oranı",
@@ -15057,6 +18782,83 @@
 "eklenme": "2026-12-07"
 },
 {
+"kurum": "VakıfBank",
+"kampanya": "Adidas mağazalarında 635 TL Worldpuan",
+"tur": "puan",
+"fayda": "6.000 TL ve üzeri alışverişe 635 TL Worldpuan",
+"baslangic": null,
+"bitis": null,
+"kosul": "VakıfBank kredi kartı gerekir (Albaraka World kartı sayfada geçmiyor). Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.vakifkart.com.tr/kampanyalar/adidas-magazalarindan-6000-tl-ve-uzeri-alisverise-635-tl-worldpuan-41387",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"adidas",
+"giyim"
+],
+"id": "caf9d48b14",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"vakifbank",
+"vakifkart"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "VakıfBank",
+"kampanya": "Özdilek'te 350 TL Worldpuan",
+"tur": "puan",
+"fayda": "3.500 TL ve üzeri alışverişe 350 TL Worldpuan",
+"baslangic": null,
+"bitis": null,
+"kosul": "VakıfBank kredi kartı gerekir (Albaraka World kartı sayfada geçmiyor). Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.vakifkart.com.tr/kampanyalar/ozdilekten-3500-tl-ve-uzeri-alisverisinize-350-tl-worldpuan-41386",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"giyim",
+"ozdilek"
+],
+"id": "6d3c5f0ebc",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"vakifbank",
+"vakifkart"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "VakıfBank",
+"kampanya": "Karcher online alışverişinde %15 indirim",
+"tur": "indirim",
+"fayda": "%15",
+"baslangic": null,
+"bitis": null,
+"kosul": "VakıfBank kredi kartı gerekir (Albaraka World kartı sayfada geçmiyor). Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "kredi-karti",
+"link": "https://www.vakifkart.com.tr/kampanyalar/karcher-onlinedan-yapacaginiz-alisverislere-15-indirim-41388",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"eticaret"
+],
+"id": "ced9887cc0",
+"uygunlukMetni": "Kredi kartı gerekir",
+"alan": "bankalar",
+"ka": [
+"vakifbank",
+"vakifkart"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "VakıfBank / Vakıfkart",
 "kampanya": "MNG Turizm'de 8.500 TL Worldpuan",
 "tur": "puan",
@@ -15104,6 +18906,30 @@
 "vakifkart"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "Vizavis",
+"kampanya": "Öğrenci: Vizavis vize başvuru paketlerinde %50 indirim",
+"tur": "indirim",
+"fayda": "%50",
+"baslangic": null,
+"bitis": null,
+"kosul": "Kategori: ogrenci-calisan. Öğrencilere özel. Kaynak: youthall.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://www.youthall.com/tr/ayricaliklar/vizavis-yuzde-50-indirim-1/",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"seyahat"
+],
+"id": "c0f508d0e2",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"vizavis"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "Vodafone Pay",

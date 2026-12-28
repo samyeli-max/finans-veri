@@ -1,6 +1,6 @@
 {
  "alan": "fintech",
- "tarih": "2026-12-21",
+ "tarih": "2026-12-28",
  "kampanyalar": [
   {
    "kurum": "Paycell",
@@ -627,18 +627,19 @@
    "kurum": "TROY",
    "kampanya": "idefix'te TROY kartla 5.000 TL'ye 500 TL indirim (bireysel TROY)",
    "tur": "indirim",
-   "fayda": "Bireysel TROY ile 5.000 TL+ sepete 500 TL indirim (TROY500TL); ticari TROY ile 50.000 TL+ sepete 2.000 TL (TROY2000TL)",
+   "fayda": "5.000 TL ve üzeri alışverişe 500 TL indirim",
    "baslangic": "2026-12-01",
    "bitis": "2026-12-31",
-   "kosul": "TROY logolu kart (sanal dahil), yalnız online (uygulama, mobil web, web); minimum sepet kargo ve diğer indirimler düşülerek hesaplanır; bireysel kullanıcıya toplam 500 TL'lik tek indirim; toplam 12.000 kupon; Worldpay/Garantipay ile ödeme, altın ve seçili ürünler hariç; TROY kuponları birleşmez; kod genel; 01.12.2026'da resmi sayfadan yeniden okundu",
+   "kosul": "TROY logolu banka ya da kredi kartı; sepette kod TROY500TL (son gün 31 Aralık). Bireysel kart 1 kez; toplam 12.000 kupon, bitebilir. Altın, dijital ürün, U.S. Polo ve Pierre Cardin hariç; Worldpay/GarantiPay ile ödenirse geçmez. (Ticari TROY: 50.000 TL'ye 2.000 TL, kod TROY2000TL)",
    "teyitsiz": false,
-   "uygunluk": "kontrol",
-   "link": "https://www.troyodeme.com/tr/bireysel/kampanya-ve-firsatlar/troy-kartla-idefixte-2000-tlye-varan-indirim",
-   "oneCikan": false,
+   "uygunluk": "uygun",
+   "link": "https://www.idefix.com/aralik-banka-kampanyalari",
+   "oneCikan": true,
    "kaynak": "resmi",
    "etiketler": [
     "eticaret",
-    "idefix"
+    "idefix",
+    "troy"
    ]
   },
   {
@@ -1235,19 +1236,18 @@
   {
    "kurum": "TKPAY (THY)",
    "kampanya": "TKPAY Kart harcamalarında TK Para kazanımı",
-   "tur": "puan",
-   "fayda": "Yurt içi harcamada %3, yurt dışı harcamada %5 TK Para (TK Para yalnız THY bileti/ek hizmetinde kullanılır, nakde çevrilemez, 2 yıl geçerli)",
+   "tur": "cashback",
+   "fayda": "Yurt içi harcamaya %3, yurt dışı harcamaya %5 TK Para",
    "baslangic": null,
    "bitis": null,
-   "kosul": "(teyitsiz) Yalnız Miles&Smiles üyeleri (üye başına bir cüzdan); THY sayfasında tarih ve üst sınır yok, kampanya sayfası (tkpay.com/tr/all-campaigns) okunamadı; sayfada Türkiye için '300 Euro'ya varan nakit iade' ifadesi de geçiyor (tarih/koşul yok). Hizmeti TCMB izinli Türk Hava Yolları Elektronik Para ve Ödeme Hizmetleri A.Ş. sunuyor",
-   "teyitsiz": true,
-   "uygunluk": "kontrol",
-   "link": "https://www.turkishairlines.com/tr-int/tkpay-cuzdan/",
+   "kosul": "Türk Hava Yolları uygulamasındaki TKPAY Cüzdan'dan TKPAY Kart'a başvur. TK Para, Türk Hava Yolları uçuşlarında kullanılır. Üst sınır listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.tkpay.com/tr/all-campaigns#tk-para",
    "oneCikan": false,
    "kaynak": "resmi",
    "etiketler": [
-    "seyahat",
-    "thy"
+    "tum-harcamalar"
    ]
   },
   {
@@ -2088,6 +2088,160 @@
     "elektronik",
     "eticaret"
    ]
+  },
+  {
+   "kurum": "Hayat Pay",
+   "kampanya": "Hayat Finans'lı ol, 1.000 hayatpara kazan",
+   "tur": "yeni müşteri bonusu",
+   "fayda": "1.000 hayatpara",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Hayat Pay üzerinden Hayat Finans müşterisi ol. hayatpara'nın TL karşılığı listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "yeni-musteri",
+   "link": "https://hayatpay.com.tr/kampanya/hayat-finansli-ol-1000-hayatpara-kazan",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "Hayat Pay",
+   "kampanya": "Arkadaşını getir: davet başına 250 hayatpara",
+   "tur": "arkadaşını getir",
+   "fayda": "Getirdiğin arkadaş için 250 hayatpara",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "hayatpara'nın TL karşılığı ve üst sınır listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://hayatpay.com.tr/kampanya/arkadasini-getir",
+   "oneCikan": false,
+   "kaynak": "resmi"
+  },
+  {
+   "kurum": "TKPAY (THY)",
+   "kampanya": "Harç pulunuz TKPAY'den",
+   "tur": "cashback",
+   "fayda": "Yurt dışı çıkış harcını ödeyip yurt dışında toplam 10.000 TL harcayana 1.250 TL TK Para",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Yurt dışı çıkış harcını TKPAY Kart ile öde, ardından yurt dışında TKPAY Kart'la toplam 10.000 TL harca. TK Para, Türk Hava Yolları uçuşlarında kullanılır.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.tkpay.com/tr/all-campaigns#cikis-harci",
+   "oneCikan": true,
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat"
+   ]
+  },
+  {
+   "kurum": "TKPAY (THY)",
+   "kampanya": "Netflix, Amazon Prime, YouTube Premium, Spotify, Apple Music aboneliklerinin yarısı TKPAY Kart'tan",
+   "tur": "cashback",
+   "fayda": "%50 nakit iade (üst sınır listede yazmıyor)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Abonelikleri TKPAY Kart ile öde; iade TKPAY Cüzdan'a gelir. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.tkpay.com/tr/all-campaigns#dijital-platform",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "abonelik",
+    "netflix",
+    "amazon",
+    "youtube",
+    "spotify",
+    "apple"
+   ]
+  },
+  {
+   "kurum": "TKPAY (THY)",
+   "kampanya": "Epic Games, PlayStation, Steam, Nintendo ve Xbox ödemelerine TKPAY Kart ile %50 iade",
+   "tur": "cashback",
+   "fayda": "%50 nakit iade (üst sınır listede yazmıyor)",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Oyun platformu ödemesini TKPAY Kart ile yap; iade TKPAY Cüzdan'a gelir. Bitiş tarihi listede yazmıyor.",
+   "teyitsiz": false,
+   "uygunluk": "uygun",
+   "link": "https://www.tkpay.com/tr/all-campaigns#oyun-platformu",
+   "oneCikan": false,
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence",
+    "steam",
+    "playstation",
+    "xbox",
+    "epic"
+   ]
+  },
+  {
+   "kurum": "Papara",
+   "kampanya": "Kahve zincirlerinde Papara'dan %25 geri al",
+   "tur": "cashback",
+   "fayda": "%25, en fazla 100 TL",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Papara Card ile ödeme; doğrulanmış hesap ve ek harcama şartı olabilir. Kaynak: karekod.org, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.karekod.org/blog/cashback-veren-kartlar/#kahve",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "yeme"
+   ]
+  },
+  {
+   "kurum": "Papara",
+   "kampanya": "Market alışverişine Papara Card'dan %3 iade",
+   "tur": "cashback",
+   "fayda": "%3, en fazla 1.000 TL",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "Papara Card ile ödeme; doğrulanmış hesap ve ek harcama şartı olabilir. Kaynak: karekod.org, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.karekod.org/blog/cashback-veren-kartlar/#market",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "market"
+   ]
+  },
+  {
+   "kurum": "UPT",
+   "kampanya": "Spotify ödemelerine UPTION Kart ile aylık 30 TL iade",
+   "tur": "cashback",
+   "fayda": "Ayda 30 TL'ye kadar nakit iade",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Son 90 günde uygun yurt dışı transfer ya da 30.000 TL giden EFT/FAST şartı var. Kaynak: karekod.org, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.karekod.org/blog/cashback-veren-kartlar/",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "abonelik",
+    "spotify"
+   ]
+  },
+  {
+   "kurum": "Paytr",
+   "kampanya": "PayTR fiziki POS'a ilk kez başvurana %1,29 komisyon",
+   "tur": "komisyon indirimi",
+   "fayda": "Fiziki POS işlemlerinde %1,29 komisyon",
+   "baslangic": null,
+   "bitis": null,
+   "kosul": "İşletmelere, ilk başvuruya özel. Kaynak: r10.net'teki PayTR ilanı, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.paytr.com/kampanya/fiziki-pos-kampanyasi?utm_source=r10&utm_medium=referral&utm_campaign=fizikiposkampanya",
+   "oneCikan": false,
+   "kaynak": "forum"
   }
  ]
 }
