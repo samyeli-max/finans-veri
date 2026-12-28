@@ -4561,6 +4561,24 @@
     "eticaret",
     "pazarama"
    ]
+  },
+  {
+   "kurum": "Migros",
+   "kampanya": "Migros Sanal Market yeni müşteri: ilk 2 siparişe toplam 700 TL indirim (15 Ocak'a kadar)",
+   "tur": "indirim",
+   "fayda": "İlk iki siparişte toplam 700 TL indirim (toplam alt limit 2.500 TL)",
+   "baslangic": null,
+   "bitis": "2027-01-15",
+   "kosul": "Sanal Market'ten ilk kez sipariş verenlere; iki siparişte ayrı kod kullanılır, kodlar haberde yazmıyor. Kaynak: dogayidinle.com (19 Aralık 2026), resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://www.dogayidinle.com/indirimler/marketlerde-yil-sonu-indirimleri-bim-migros-carrefoursa-a101-sok-ve-bankalarin-kampanyalari/10929",
+   "oneCikan": false,
+   "kaynak": "haber",
+   "etiketler": [
+    "market",
+    "migros"
+   ]
   }
  ]
 }

@@ -3908,17 +3908,17 @@
    "kurum": "Vakıf Katılım",
    "kampanya": "Günlük Hesap hoş geldin oranı",
    "tur": "hoş geldin faizi",
-   "fayda": "99/1 paylaşım oranı",
+   "fayda": "Günlük hesapta hoş geldin: yıllık brüt %39,50 (99/1 paylaşım), sonrasında %35; vade günlük; en az 100.000 TL",
    "baslangic": null,
    "bitis": null,
-   "kosul": "Yeni müşteri",
+   "kosul": "Hoş geldin süresi yazmıyor. Bankanın sayfasında yalnız standart 95/5 paylaşım ve tutar dilimleri var: 100.000–250.000 TL'de 30.000 TL, 250.000–500.000 TL'de 60.000 TL kazandırmadan cari hesapta kalır (100.000 TL'de gerçek brüt yaklaşık %27,7). Kaynak: netmevduat.com ve hesapkurdu.com (27 Aralık 2026), hoş geldin oranı resmi sayfadan teyit edilemedi.",
    "teyitsiz": true,
-   "uygunluk": "yeni-musteri",
-   "uygunlukMetni": "Uygun (yeni müşteri)",
-   "link": "https://www.hesapkurdu.com/uzaktan-musteri-edinimi",
+   "uygunluk": "kontrol",
+   "link": "https://www.vakifkatilim.com.tr/tr/isim-icin/hesaplar/katilma-hesaplari/gunluk-hesap",
    "oneCikan": false,
    "id": "c8d8b48411",
-   "eklenme": "2026-11-16"
+   "eklenme": "2026-11-16",
+   "kaynak": "derleme"
   },
   {
    "kurum": "VakıfBank / Vakıfkart",
