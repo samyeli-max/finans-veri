@@ -1829,10 +1829,10 @@
    "fayda": "2.500 TL ve üzeri alışverişe 500 TL indirim",
    "baslangic": null,
    "bitis": null,
-   "kosul": "Türk Telekom abonelerine. Alt tutar 3.000 TL'den 2.500 TL'ye indi. Bitiş tarihi listede yazmıyor.",
+   "kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat). Alt tutar sayfada artık 2.500 TL (başlıktaki 3.000 TL eski). Bitiş tarihi listede yazmıyor.",
    "teyitsiz": false,
    "uygunluk": "uygun",
-   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat",
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/defacto-kampanyasi",
    "oneCikan": true,
    "kaynak": "resmi",
    "etiketler": [
@@ -1847,11 +1847,11 @@
    "fayda": "500 TL indirim",
    "baslangic": null,
    "bitis": null,
-   "kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat); kod Türk Telekom uygulamasından; alt limit ve bitiş listede yazmıyor",
+   "kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat). Yurt içi kültür turlarında geçerli. Bitiş tarihi listede yazmıyor.",
    "teyitsiz": false,
    "uygunluk": "uygun",
-   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat",
-   "oneCikan": false,
+   "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/jolly",
+   "oneCikan": true,
    "kaynak": "resmi",
    "etiketler": [
     "seyahat",
@@ -2007,15 +2007,16 @@
    "tur": "indirim",
    "fayda": "%15 indirim",
    "baslangic": null,
-   "bitis": null,
-   "kosul": "Türk Telekom abonelerine (Bi' Dünya Fırsat); kod Online İşlemler / uygulama 'Bana Özel' menüsünden",
+   "bitis": "2026-12-31",
+   "kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat).",
    "teyitsiz": false,
    "uygunluk": "uygun",
    "link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/asli",
-   "oneCikan": false,
+   "oneCikan": true,
    "kaynak": "resmi",
    "etiketler": [
-    "yeme"
+    "yeme",
+    "asli"
    ]
   },
   {

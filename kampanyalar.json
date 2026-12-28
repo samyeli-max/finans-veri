@@ -244,6 +244,31 @@
 "eklenme": "2026-11-24"
 },
 {
+"kurum": "Aslı Coffee in Bakery",
+"kampanya": "Türk Telekom'lulara Aslı Coffee in Bakery'de %15 indirim",
+"tur": "indirim",
+"fayda": "%15 indirim",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat).",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/asli",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"asli",
+"yeme"
+],
+"id": "06d401e261",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"asli coffee in bakery"
+],
+"eklenme": "2026-12-07"
+},
+{
 "kurum": "D&R",
 "kampanya": "Türk Telekom'lulara D&R Cafe'de 1 kahve hediye",
 "tur": "ücretsiz hizmet",
@@ -942,29 +967,80 @@
 "eklenme": "2026-11-24"
 },
 {
+"kurum": "Papara",
+"kampanya": "Papara Card ile App Store ve Google Play harcamalarına %25 iade (aylık 50 TL'ye kadar)",
+"tur": "cashback",
+"fayda": "%25 iade, ayda en fazla 50 TL (ayda 200 TL'ye kadar olan harcama)",
+"baslangic": "2026-12-01",
+"bitis": "2026-12-31",
+"kosul": "Google Play: 1–31 Aralık, Papara Card ile. Kasım ve Aralık'ta Papara Card, sanal kart ya da QR ile toplam en az 750 TL harcamış olmak ve doğrulanmış hesap gerekir. App Store için aynı oran ve sınır listede var, tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.papara.com/cashback/play-store",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"app store",
+"eglence",
+"google play"
+],
+"id": "018759474b",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"papara"
+],
+"eklenme": "2026-12-14"
+},
+{
+"kurum": "Papara",
+"kampanya": "10. Yıl Cashback: tüm harcamalara %1 iade (25–31 Aralık)",
+"tur": "cashback",
+"fayda": "%1 iade (üst sınır listede yazmıyor)",
+"baslangic": "2026-12-25",
+"bitis": "2026-12-31",
+"kosul": "Tüm harcamalarda, 25–31 Aralık. Üst sınır ve katılım adımı listede yazmıyor, uygulamadan bak.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.papara.com/cashback/10-yil-cashback",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"tum-harcamalar"
+],
+"id": "c6a1f16959",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"papara"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Paribu",
 "kampanya": "Cineverse: Çarşamba sinema günü",
 "tur": "indirim",
-"fayda": "2D 160 TL, 3D 170 TL",
+"fayda": "Çarşamba günleri 2D bilet 160 TL, 3D bilet 170 TL",
 "baslangic": "2026-01-01",
 "bitis": "2026-12-31",
-"kosul": "Resmi tatiller hariç",
+"kosul": "Paribu Cineverse salonlarında her çarşamba.",
 "teyitsiz": false,
 "uygunluk": "uygun",
 "uygunlukMetni": "Uygun",
-"link": "https://www.paribucineverse.com/kampanyalar/her-carsamba-sinema-gunu",
+"link": "https://www.paribucineverse.com/kampanyalar",
 "oneCikan": true,
 "id": "b37b30af71",
 "eklenme": "2026-11-16",
-"alan": "baslangic",
-"ka": [
-"paribu",
-"paribu kripto varlik alim satim platformu as"
-],
 "kaynak": "resmi",
 "etiketler": [
 "cineverse",
 "eglence"
+],
+"alan": "baslangic",
+"ka": [
+"paribu",
+"paribu kripto varlik alim satim platformu as"
 ]
 },
 {
@@ -1129,17 +1205,21 @@
 "kurum": "TKPAY (THY)",
 "kampanya": "Harç pulunuz TKPAY'den",
 "tur": "cashback",
-"fayda": "10.000 TL harçta 1.250 TL TK Para",
+"fayda": "Yurt dışı çıkış harcını ödeyip yurt dışında toplam 10.000 TL harcayana 1.250 TL TK Para",
 "baslangic": "2026-10-12",
 "bitis": "2026-12-31",
-"kosul": "TKPAY Kart ile GiB'den harç pulu",
+"kosul": "Yurt dışı çıkış harcını TKPAY Kart ile öde, ardından yurt dışında TKPAY Kart'la toplam 10.000 TL harca. TK Para, Türk Hava Yolları uçuşlarında kullanılır.",
 "teyitsiz": false,
 "uygunluk": "uygun",
 "uygunlukMetni": "Uygun",
-"link": "https://tkpay.com/tr/campaign/harc-pulu-kampanyasi",
+"link": "https://www.tkpay.com/tr/all-campaigns#cikis-harci",
 "oneCikan": true,
 "id": "c7e8eecbe9",
 "eklenme": "2026-11-16",
+"kaynak": "resmi",
+"etiketler": [
+"seyahat"
+],
 "alan": "baslangic",
 "ka": [
 "thy",
@@ -1147,10 +1227,6 @@
 "tkpay",
 "tkpay thy",
 "turk hava yollari elektronik para ve odeme hizmetleri"
-],
-"kaynak": "resmi",
-"etiketler": [
-"seyahat"
 ]
 },
 {
@@ -1472,6 +1548,36 @@
 "eklenme": "2026-11-21"
 },
 {
+"kurum": "İstanbulkart",
+"kampanya": "Netflix, YouTube, Spotify, Disney+, HBO Max ve Exxen ödemelerine İstanbulkart Plus'tan %50 iade",
+"tur": "cashback",
+"fayda": "%50 iade, ayda toplam en fazla 250 TL",
+"baslangic": "2026-09-01",
+"bitis": "2027-03-31",
+"kosul": "İstanbulkart Plus ya da sanal İstanbulkart Plus ile öde. Önce İstanbulkart Mobil'de açık rıza ve en az bir ticari ileti izni açık olmalı. İade 15 gün sonra İstanbulkart Mobil dijital hesabına yatar, nakde çevrilemez.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.istanbulkart.istanbul/kampanyalar/detay?id=2760",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"abonelik",
+"disney+",
+"exxen",
+"hbo max",
+"netflix",
+"spotify",
+"youtube"
+],
+"id": "964e736d6b",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"istanbulkart"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Enpara",
 "kampanya": "Tavsiyeler sizden, 1.000 TL ödül bizden",
 "tur": "arkadaşını getir",
@@ -1786,10 +1892,10 @@
 "fayda": "2.500 TL ve üzeri alışverişe 500 TL indirim",
 "baslangic": null,
 "bitis": null,
-"kosul": "Türk Telekom abonelerine. Alt tutar 3.000 TL'den 2.500 TL'ye indi. Bitiş tarihi listede yazmıyor.",
+"kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat). Alt tutar sayfada artık 2.500 TL (başlıktaki 3.000 TL eski). Bitiş tarihi listede yazmıyor.",
 "teyitsiz": false,
 "uygunluk": "uygun",
-"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/defacto-kampanyasi",
 "oneCikan": true,
 "kaynak": "resmi",
 "etiketler": [
@@ -2008,6 +2114,31 @@
 "maximum mobil"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "Jolly",
+"kampanya": "Türk Telekom'lulara Jolly tatilde 500 TL indirim",
+"tur": "indirim",
+"fayda": "500 TL indirim",
+"baslangic": null,
+"bitis": null,
+"kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat). Yurt içi kültür turlarında geçerli. Bitiş tarihi listede yazmıyor.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/jolly",
+"oneCikan": true,
+"kaynak": "resmi",
+"etiketler": [
+"jolly",
+"seyahat"
+],
+"id": "acab95e85a",
+"uygunlukMetni": "Uygun",
+"alan": "alisveris",
+"ka": [
+"jolly"
+],
+"eklenme": "2026-12-07"
 },
 {
 "kurum": "MediaMarkt",
@@ -5442,6 +5573,37 @@
 "eklenme": "2026-11-26"
 },
 {
+"kurum": "Hayat Finans",
+"kampanya": "Netflix, Spotify, YouTube Premium, ChatGPT, HBO Max, tabii ve TOD ödemelerine Biz Kart ve banka kartıyla %75 iade",
+"tur": "cashback",
+"fayda": "%75 iade, toplam en fazla 300 TL",
+"baslangic": "2026-06-16",
+"bitis": "2026-12-31",
+"kosul": "Hayat Finans banka kartı ya da Biz Kart ile platformun kendi sitesi veya uygulamasından öde; App Store/Google Play üzerinden ödeme sayılmaz (tabii'de yalnız Google Play). Kart yurt dışı ve şifresiz internet alışverişine açık olmalı. İade ay kapanışından sonra cari hesaba. Kaynak: kartavantaj.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://kartavantaj.com/kampanya/biz-kart-ile-dijital-uyeliklerde-75-nakit-iade-firsati",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik",
+"chatgpt",
+"hbo max",
+"netflix",
+"spotify",
+"tabii",
+"tod",
+"youtube"
+],
+"id": "1d9e788ea5",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"hayat finans"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Hayat Pay",
 "kampanya": "Market fişine hayatpara: onaylanan her fişe 10 hayatpara",
 "tur": "puan",
@@ -6604,21 +6766,20 @@
 "kurum": "Papara",
 "kampanya": "Gaming Cashback: oyun platformu harcamalarına aylık 250 TL iade",
 "tur": "cashback",
-"fayda": "Aylık 250 TL iade",
+"fayda": "Seçili oyun sitelerinde %20 iade, en fazla 250 TL",
 "baslangic": "2026-12-01",
 "bitis": "2026-12-31",
-"kosul": "Papara Card ile Steam, Epic Games, Riot Games, Xbox, PUBG Mobile, PlayStation'da toplam 750 TL harcama, doğrulanmış hesap. Sayfa tarihi belirsiz kayıtlı kopyadan okundu; forumda Papara kartla ödemenin çalışmadığı bildirimleri var, kullanmadan önce uygulamada kontrol et",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://www.papara.com/en/cashback/gaming-cashback",
+"kosul": "Papara Card ile, seçili oyun siteleri (Oyun Cashback). Oran ve sınır Papara'nın kampanya listesinden; bitiş tarihi ve ayrıntılı koşul listede yazmıyor. Play Store kampanyasındaki '2 ayda en az 750 TL harcama' şartı burada da olabilir, uygulamadan bak.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.papara.com/cashback/oyun-cashback",
 "oneCikan": false,
 "kaynak": "resmi",
 "etiketler": [
-"eglence",
-"steam"
+"eglence"
 ],
 "id": "863fa3e166",
-"uygunlukMetni": "Kontrol et",
+"uygunlukMetni": "Uygun",
 "alan": "fintech",
 "ka": [
 "papara"
@@ -8233,6 +8394,35 @@
 "eklenme": "2026-12-28"
 },
 {
+"kurum": "TOM Bank",
+"kampanya": "Netflix gibi dijital platform ve yapay zekâ ödemelerine Hadi Kart ile %50'ye varan iade",
+"tur": "cashback",
+"fayda": "%50'ye varan iade, ayda en fazla 500 TL (işlem başına en çok 50 TL)",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Hadi Kart ile, seçili markalar. Başka bir derleme (kartiade.com) tabii için üst sınırı ayda 50 TL yazıyor; uygulamadan bak. Kaynak: kartavantaj.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://kartavantaj.com/kampanya/dijital-platform-ve-yapay-zeka-odemelerinde-50ye-varan-iade",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik",
+"netflix",
+"tabii"
+],
+"id": "0b615bd83e",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"hadi",
+"tom bank",
+"tom bank hadi",
+"tom katilim"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Tömer",
 "kampanya": "Türk Telekom'lulara Tömer dil kurslarında %40'a varan indirim",
 "tur": "indirim",
@@ -8655,24 +8845,24 @@
 },
 {
 "kurum": "UPT",
-"kampanya": "Uption Kart ile Hepsiburada Premium üyeliğine %100 nakit iade",
+"kampanya": "Shahid üyeliğine UPTION Kart ile %100 iade",
 "tur": "cashback",
-"fayda": "Üyelik bedelinin tamamı (aylık 69,90 TL)",
+"fayda": "%100 iade, ayda en fazla 140 TL",
+"baslangic": null,
 "bitis": "2026-12-31",
-"kosul": "Son 90 günde en az bir yurt dışı para gönder/al işlemi ya da toplam 30.000 TL+ giden EFT/FAST. Kaynak: Kart Avantaj Kasım 2026 rehberi",
+"kosul": "UPTION Kart ile; kişi sınırı ve katılım adımı kaynakta yazmıyor. Kaynak: kartiade.com, resmi sayfadan teyit edilemedi.",
 "teyitsiz": true,
 "uygunluk": "kontrol",
-"link": "https://kartavantaj.com/kampanya/hepsiburada-premiumda-100-nakit-iade",
+"link": "https://kartiade.com/platform/shahid",
+"oneCikan": false,
 "kaynak": "derleme",
 "etiketler": [
 "abonelik",
-"hepsiburada"
+"shahid"
 ],
-"baslangic": null,
-"oneCikan": false,
-"id": "40c6eb0156",
+"id": "ba2b272330",
 "uygunlukMetni": "Kontrol et",
-"alan": "sosyal",
+"alan": "fintech",
 "ka": [
 "upt",
 "uption"
@@ -8945,6 +9135,35 @@
 "eklenme": "2026-12-28"
 },
 {
+"kurum": "VakıfBank",
+"kampanya": "HBO Max, tabii, Apple TV, beIN CONNECT ve Fizy ödemelerine %50 iade",
+"tur": "cashback",
+"fayda": "%50 iade, ayda en fazla 150 TL",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Hangi kartla geçerli olduğu (banka ya da kredi kartı) kaynakta yazmıyor. Bitiş, sayfadaki 'kalan gün' bilgisinden. Kaynak: kartiade.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://kartiade.com/platform/hbo-max",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik",
+"bein connect",
+"fizy",
+"hbo max",
+"tabii"
+],
+"id": "e5838eb475",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"vakifbank",
+"vakifkart"
+],
+"eklenme": "2026-12-28"
+},
+{
 "kurum": "Vestel",
 "kampanya": "Türk Telekom'lulara vestel.com.tr'de seçili küçük ev aleti ve elektronikte %25 indirim",
 "tur": "indirim",
@@ -9087,6 +9306,36 @@
 "oneCikan": false,
 "kaynak": "resmi",
 "id": "697a3656e5",
+"uygunlukMetni": "Kontrol et",
+"alan": "bankalar",
+"ka": [
+"world",
+"worldcard",
+"yapi kredi"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Yapı Kredi",
+"kampanya": "Yapı Kredi Play ile HBO Max, beIN CONNECT, TV+, Fizy ve Digiturk ödemelerine %50 iade",
+"tur": "cashback",
+"fayda": "%50 iade, en fazla 150 TL",
+"baslangic": null,
+"bitis": "2026-12-31",
+"kosul": "Yapı Kredi Play müşterisi olmak gerekiyor görünüyor; kart türü kaynakta yazmıyor. Bitiş, sayfadaki 'kalan gün' bilgisinden. Kaynak: kartiade.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://kartiade.com/platform/bein-connect",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik",
+"bein connect",
+"fizy",
+"hbo max",
+"tv+"
+],
+"id": "67fdade7ca",
 "uygunlukMetni": "Kontrol et",
 "alan": "bankalar",
 "ka": [
@@ -11062,30 +11311,6 @@
 "apple music"
 ],
 "eklenme": "2026-12-28"
-},
-{
-"kurum": "Aslı Coffee in Bakery",
-"kampanya": "Türk Telekom'lulara Aslı Coffee in Bakery'de %15 indirim",
-"tur": "indirim",
-"fayda": "%15 indirim",
-"baslangic": null,
-"bitis": null,
-"kosul": "Türk Telekom abonelerine (Bi' Dünya Fırsat); kod Online İşlemler / uygulama 'Bana Özel' menüsünden",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat/asli",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"yeme"
-],
-"id": "06d401e261",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"asli coffee in bakery"
-],
-"eklenme": "2026-12-07"
 },
 {
 "kurum": "Bana Bak",
@@ -13676,14 +13901,14 @@
 "fayda": "Getirdiğin arkadaş için 250 hayatpara",
 "baslangic": null,
 "bitis": null,
-"kosul": "hayatpara'nın TL karşılığı ve üst sınır listede yazmıyor. Bitiş tarihi listede yazmıyor.",
+"kosul": "Kampanya listesinde yeniden görünüyor; önceki dönemi 19.08.2026'da bitmişti, şu anki tarihleri uygulamadan kontrol et. hayatpara TL değildir (ürün/GB paketine çevrilir).",
 "teyitsiz": false,
-"uygunluk": "uygun",
+"uygunluk": "kontrol",
 "link": "https://hayatpay.com.tr/kampanya/arkadasini-getir",
 "oneCikan": false,
 "kaynak": "resmi",
 "id": "0f06ee814c",
-"uygunlukMetni": "Uygun",
+"uygunlukMetni": "Kontrol et",
 "alan": "fintech",
 "ka": [
 "hayat pay"
@@ -15076,31 +15301,6 @@
 "eklenme": "2026-11-24"
 },
 {
-"kurum": "Jolly",
-"kampanya": "Türk Telekom'lulara Jolly tatilde 500 TL indirim",
-"tur": "indirim",
-"fayda": "500 TL indirim",
-"baslangic": null,
-"bitis": null,
-"kosul": "Türk Telekom abonelerine (Bi Dünya Fırsat); kod Türk Telekom uygulamasından; alt limit ve bitiş listede yazmıyor",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://bireysel.turktelekom.com.tr/bi-dunya-firsat",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"jolly",
-"seyahat"
-],
-"id": "acab95e85a",
-"uygunlukMetni": "Uygun",
-"alan": "alisveris",
-"ka": [
-"jolly"
-],
-"eklenme": "2026-12-07"
-},
-{
 "kurum": "Kamu bankaları",
 "kampanya": "Faizsiz kredi (25–40 bin TL)",
 "tur": "faizsiz kredi",
@@ -15597,6 +15797,36 @@
 "n kolay",
 "n kolay aktif bank"
 ]
+},
+{
+"kurum": "N Kolay",
+"kampanya": "tabii, TOD, MUBI ve S Sport Plus ödemelerine N Kolay Extra ile %50 iade",
+"tur": "cashback",
+"fayda": "%50 iade, ayda en fazla 100 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "N Kolay Extra üyeliği gerekiyor görünüyor. Bitiş tarihi kaynakta net değil. Kaynak: kartiade.com, resmi sayfadan teyit edilemedi.",
+"teyitsiz": true,
+"uygunluk": "kontrol",
+"link": "https://kartiade.com/platform/tod",
+"oneCikan": false,
+"kaynak": "derleme",
+"etiketler": [
+"abonelik",
+"mubi",
+"s sport plus",
+"tabii",
+"tod"
+],
+"id": "8421bc5552",
+"uygunlukMetni": "Kontrol et",
+"alan": "fintech",
+"ka": [
+"aktif bank",
+"n kolay",
+"n kolay aktif bank"
+],
+"eklenme": "2026-12-28"
 },
 {
 "kurum": "N Kolay",
@@ -16313,48 +16543,22 @@
 },
 {
 "kurum": "Papara",
-"kampanya": "Papara Card ile App Store ve Google Play harcamalarına %25 iade (aylık 50 TL'ye kadar)",
-"tur": "cashback",
-"fayda": "%25, her mağaza için aylık en fazla 50 TL",
-"baslangic": null,
-"bitis": null,
-"kosul": "Onaylı Papara hesabı ve Papara Card (ön ödemeli) gerekir; SSS'ye göre son iki ayda toplam en az 750 TL harcama şartı; iade otomatik",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.papara.com/en/cashback-lp#play-store",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"abonelik",
-"apple",
-"google"
-],
-"id": "018759474b",
-"uygunlukMetni": "Uygun",
-"alan": "fintech",
-"ka": [
-"papara"
-],
-"eklenme": "2026-12-14"
-},
-{
-"kurum": "Papara",
 "kampanya": "Kahve zincirlerinde Papara'dan %25 geri al",
 "tur": "cashback",
-"fayda": "%25, en fazla 100 TL",
+"fayda": "%25 iade, en fazla 100 TL",
 "baslangic": null,
 "bitis": null,
-"kosul": "Papara Card ile ödeme; doğrulanmış hesap ve ek harcama şartı olabilir. Kaynak: karekod.org, resmi sayfadan teyit edilemedi.",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://www.karekod.org/blog/cashback-veren-kartlar/#kahve",
+"kosul": "Papara Card ile, seçili kahve markaları. Oran ve sınır Papara'nın kampanya listesinden; bitiş tarihi ve ayrıntılı koşul listede yazmıyor. Play Store kampanyasındaki '2 ayda en az 750 TL harcama' şartı burada da olabilir, uygulamadan bak.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.papara.com/cashback/kahve-cashback",
 "oneCikan": false,
-"kaynak": "derleme",
+"kaynak": "resmi",
 "etiketler": [
 "yeme"
 ],
 "id": "40db2d9d13",
-"uygunlukMetni": "Kontrol et",
+"uygunlukMetni": "Uygun",
 "alan": "fintech",
 "ka": [
 "papara"
@@ -16365,20 +16569,93 @@
 "kurum": "Papara",
 "kampanya": "Market alışverişine Papara Card'dan %3 iade",
 "tur": "cashback",
-"fayda": "%3, en fazla 1.000 TL",
+"fayda": "%3 iade, en fazla 1.000 TL",
 "baslangic": null,
 "bitis": null,
-"kosul": "Papara Card ile ödeme; doğrulanmış hesap ve ek harcama şartı olabilir. Kaynak: karekod.org, resmi sayfadan teyit edilemedi.",
-"teyitsiz": true,
-"uygunluk": "kontrol",
-"link": "https://www.karekod.org/blog/cashback-veren-kartlar/#market",
+"kosul": "Papara Card ile, seçili marketler. Oran ve sınır Papara'nın kampanya listesinden; bitiş tarihi ve ayrıntılı koşul listede yazmıyor. Play Store kampanyasındaki '2 ayda en az 750 TL harcama' şartı burada da olabilir, uygulamadan bak.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.papara.com/cashback/market-cashback",
 "oneCikan": false,
-"kaynak": "derleme",
+"kaynak": "resmi",
 "etiketler": [
 "market"
 ],
 "id": "0464e16cb3",
-"uygunlukMetni": "Kontrol et",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"papara"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Papara",
+"kampanya": "CarrefourSA alışverişine Papara Card'dan %7,5 iade",
+"tur": "cashback",
+"fayda": "%7,5 iade, en fazla 375 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "Papara Card ile CarrefourSA'da. Oran ve sınır Papara'nın kampanya listesinden; bitiş tarihi ve ayrıntılı koşul listede yazmıyor. Play Store kampanyasındaki '2 ayda en az 750 TL harcama' şartı burada da olabilir, uygulamadan bak.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.papara.com/cashback/carrefoursa",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"carrefoursa",
+"market"
+],
+"id": "1ef7579545",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"papara"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Papara",
+"kampanya": "Su faturasına Papara'dan %50 iade",
+"tur": "cashback",
+"fayda": "%50 iade, en fazla 50 TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "Su faturasını Papara'dan ödeyince. Oran ve sınır Papara'nın kampanya listesinden; bitiş tarihi ve ayrıntılı koşul listede yazmıyor. Play Store kampanyasındaki '2 ayda en az 750 TL harcama' şartı burada da olabilir, uygulamadan bak.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.papara.com/cashback/su-faturasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"fatura"
+],
+"id": "f7aaedee55",
+"uygunlukMetni": "Uygun",
+"alan": "fintech",
+"ka": [
+"papara"
+],
+"eklenme": "2026-12-28"
+},
+{
+"kurum": "Papara",
+"kampanya": "Elektrik, doğal gaz ve internet/TV faturalarına Papara'dan %10 iade",
+"tur": "cashback",
+"fayda": "Her fatura türünde %10 iade, en fazla 50'şer TL",
+"baslangic": null,
+"bitis": null,
+"kosul": "Üç ayrı kampanya: elektrik, doğal gaz, internet ve TV; her birinin sınırı 50 TL. Oran ve sınır Papara'nın kampanya listesinden; bitiş tarihi ve ayrıntılı koşul listede yazmıyor. Play Store kampanyasındaki '2 ayda en az 750 TL harcama' şartı burada da olabilir, uygulamadan bak.",
+"teyitsiz": false,
+"uygunluk": "uygun",
+"link": "https://www.papara.com/cashback/elektrik-faturasi",
+"oneCikan": false,
+"kaynak": "resmi",
+"etiketler": [
+"fatura"
+],
+"id": "b6116666a4",
+"uygunlukMetni": "Uygun",
 "alan": "fintech",
 "ka": [
 "papara"
@@ -16389,21 +16666,22 @@
 "kurum": "Papara",
 "kampanya": "Steam ödemelerine %50 cashback",
 "tur": "cashback",
-"fayda": "%50, en fazla 150 TL",
+"fayda": "Papara'nın güncel listesinde oyun iadesi %20, en fazla 250 TL",
 "baslangic": null,
 "bitis": null,
-"kosul": "Papara Cashback programı; tarih ve koşullar kaynakta yok. Kaynak: cashbackverenler.com",
+"kosul": "%50 oranı eski olabilir: Papara'nın Aralık 2026 kampanya listesinde seçili oyun siteleri için %20 yazıyor, uygulamadan bak.",
 "teyitsiz": true,
-"uygunluk": "uygun",
+"uygunluk": "kontrol",
 "link": "https://www.cashbackverenler.com/",
 "oneCikan": false,
-"kaynak": "derleme",
+"kaynak": "resmi",
 "etiketler": [
 "eglence",
+"papara",
 "steam"
 ],
 "id": "d9aeab262c",
-"uygunlukMetni": "Uygun",
+"uygunlukMetni": "Kontrol et",
 "alan": "sosyal",
 "ka": [
 "papara"

@@ -1267,18 +1267,19 @@
    "kurum": "Papara",
    "kampanya": "Steam ödemelerine %50 cashback",
    "tur": "cashback",
-   "fayda": "%50, en fazla 150 TL",
+   "fayda": "Papara'nın güncel listesinde oyun iadesi %20, en fazla 250 TL",
    "baslangic": null,
    "bitis": null,
-   "kosul": "Papara Cashback programı; tarih ve koşullar kaynakta yok. Kaynak: cashbackverenler.com",
+   "kosul": "%50 oranı eski olabilir: Papara'nın Aralık 2026 kampanya listesinde seçili oyun siteleri için %20 yazıyor, uygulamadan bak.",
    "teyitsiz": true,
-   "uygunluk": "uygun",
+   "uygunluk": "kontrol",
    "link": "https://www.cashbackverenler.com/",
    "oneCikan": false,
-   "kaynak": "derleme",
+   "kaynak": "resmi",
    "etiketler": [
     "eglence",
-    "steam"
+    "steam",
+    "papara"
    ]
   },
   {

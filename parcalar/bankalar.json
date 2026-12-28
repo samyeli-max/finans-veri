@@ -5537,6 +5537,48 @@
    "etiketler": [
     "egitim"
    ]
+  },
+  {
+   "kurum": "VakıfBank",
+   "kampanya": "HBO Max, tabii, Apple TV, beIN CONNECT ve Fizy ödemelerine %50 iade",
+   "tur": "cashback",
+   "fayda": "%50 iade, ayda en fazla 150 TL",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Hangi kartla geçerli olduğu (banka ya da kredi kartı) kaynakta yazmıyor. Bitiş, sayfadaki 'kalan gün' bilgisinden. Kaynak: kartiade.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://kartiade.com/platform/hbo-max",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "abonelik",
+    "hbo max",
+    "tabii",
+    "bein connect",
+    "fizy"
+   ]
+  },
+  {
+   "kurum": "Yapı Kredi",
+   "kampanya": "Yapı Kredi Play ile HBO Max, beIN CONNECT, TV+, Fizy ve Digiturk ödemelerine %50 iade",
+   "tur": "cashback",
+   "fayda": "%50 iade, en fazla 150 TL",
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "kosul": "Yapı Kredi Play müşterisi olmak gerekiyor görünüyor; kart türü kaynakta yazmıyor. Bitiş, sayfadaki 'kalan gün' bilgisinden. Kaynak: kartiade.com, resmi sayfadan teyit edilemedi.",
+   "teyitsiz": true,
+   "uygunluk": "kontrol",
+   "link": "https://kartiade.com/platform/bein-connect",
+   "oneCikan": false,
+   "kaynak": "derleme",
+   "etiketler": [
+    "abonelik",
+    "hbo max",
+    "bein connect",
+    "tv+",
+    "fizy"
+   ]
   }
  ]
 }

@@ -2791,17 +2791,21 @@
    "kurum": "İş Bankası",
    "kampanya": "Taksitli e-ticarette MaxiPuan",
    "tur": "puan",
-   "fayda": "Tutar sayfada",
+   "fayda": "Taksitli e-ticaret alışverişlerine toplam 2.500 TL'ye varan MaxiPuan",
    "baslangic": null,
    "bitis": null,
-   "kosul": "Detay açılmadı",
+   "kosul": "Maximum kart gerekir. Alt tutar listede yok. Kaynak: kampanist.com ve cashbackverenler.com, resmi sayfadan teyit edilemedi.",
    "teyitsiz": true,
    "uygunluk": "kontrol",
    "uygunlukMetni": "Kontrol et",
-   "link": "https://www.isbank.com.tr/kampanyalar/taksitli-e-ticaret-alisverislerinizde-maxipuan-kampanyasi",
+   "link": "https://kampanist.com/kampanyalar/is-bankasi-taksitli-e-ticaret-alisverislerinizde-2-500-tl-ye-varan-max-675f8409-4688-4f11-8b4e-54033c96baa9",
    "oneCikan": false,
    "id": "da9e396bf9",
-   "eklenme": "2026-11-16"
+   "eklenme": "2026-11-16",
+   "kaynak": "derleme",
+   "etiketler": [
+    "eticaret"
+   ]
   },
   {
    "kurum": "Aktif Bank",
@@ -3463,17 +3467,22 @@
    "kurum": "Paribu",
    "kampanya": "Cineverse: Çarşamba sinema günü",
    "tur": "indirim",
-   "fayda": "2D 160 TL, 3D 170 TL",
+   "fayda": "Çarşamba günleri 2D bilet 160 TL, 3D bilet 170 TL",
    "baslangic": "2026-01-01",
    "bitis": "2026-12-31",
-   "kosul": "Resmi tatiller hariç",
+   "kosul": "Paribu Cineverse salonlarında her çarşamba.",
    "teyitsiz": false,
    "uygunluk": "uygun",
    "uygunlukMetni": "Uygun",
-   "link": "https://www.paribucineverse.com/kampanyalar/her-carsamba-sinema-gunu",
-   "oneCikan": false,
+   "link": "https://www.paribucineverse.com/kampanyalar",
+   "oneCikan": true,
    "id": "b37b30af71",
-   "eklenme": "2026-11-16"
+   "eklenme": "2026-11-16",
+   "kaynak": "resmi",
+   "etiketler": [
+    "eglence",
+    "cineverse"
+   ]
   },
   {
    "kurum": "Paribu",
@@ -3719,17 +3728,21 @@
    "kurum": "TKPAY (THY)",
    "kampanya": "Harç pulunuz TKPAY'den",
    "tur": "cashback",
-   "fayda": "10.000 TL harçta 1.250 TL TK Para",
+   "fayda": "Yurt dışı çıkış harcını ödeyip yurt dışında toplam 10.000 TL harcayana 1.250 TL TK Para",
    "baslangic": "2026-10-12",
    "bitis": "2026-12-31",
-   "kosul": "TKPAY Kart ile GiB'den harç pulu",
+   "kosul": "Yurt dışı çıkış harcını TKPAY Kart ile öde, ardından yurt dışında TKPAY Kart'la toplam 10.000 TL harca. TK Para, Türk Hava Yolları uçuşlarında kullanılır.",
    "teyitsiz": false,
    "uygunluk": "uygun",
    "uygunlukMetni": "Uygun",
-   "link": "https://tkpay.com/tr/campaign/harc-pulu-kampanyasi",
-   "oneCikan": false,
+   "link": "https://www.tkpay.com/tr/all-campaigns#cikis-harci",
+   "oneCikan": true,
    "id": "c7e8eecbe9",
-   "eklenme": "2026-11-16"
+   "eklenme": "2026-11-16",
+   "kaynak": "resmi",
+   "etiketler": [
+    "seyahat"
+   ]
   },
   {
    "kurum": "TOM Bank",
