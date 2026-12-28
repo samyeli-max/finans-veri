@@ -20,15 +20,15 @@
     },
     {
      "ad": "Kuveyt Türk",
-     "oran": 32.19
+     "oran": 32.22
     },
     {
      "ad": "Emlak Katılım",
-     "oran": 30.91
+     "oran": 30.93
     },
     {
      "ad": "Vakıf Katılım",
-     "oran": 30.78
+     "oran": 30.79
     },
     {
      "ad": "Albaraka Türk",
@@ -36,7 +36,7 @@
     },
     {
      "ad": "Türkiye Finans",
-     "oran": 29.54
+     "oran": 29.61
     },
     {
      "ad": "Ziraat Katılım",
@@ -50,15 +50,15 @@
     },
     {
      "ad": "Hayat Finans",
-     "oran": 37.87
+     "oran": 37.7
     },
     {
      "ad": "Dünya Katılım",
-     "oran": 37.46
+     "oran": 37.51
     },
     {
      "ad": "Kuveyt Türk",
-     "oran": 33.54
+     "oran": 33.52
     },
     {
      "ad": "Emlak Katılım",
@@ -66,49 +66,49 @@
     },
     {
      "ad": "Albaraka Türk",
-     "oran": 31.77
+     "oran": 31.71
     },
     {
      "ad": "Vakıf Katılım",
-     "oran": 31.74
+     "oran": 31.69
     },
     {
      "ad": "Türkiye Finans",
-     "oran": 30.02
+     "oran": 30.01
     },
     {
      "ad": "Ziraat Katılım",
-     "oran": 28.63
+     "oran": 28.66
     }
    ],
    "6": [
     {
      "ad": "Hadi Katılım (TOM Bank)",
-     "oran": 40.48
+     "oran": 44.55
     },
     {
      "ad": "Hayat Finans",
-     "oran": 40.23
+     "oran": 39.88
     },
     {
      "ad": "Dünya Katılım",
-     "oran": 37.38
+     "oran": 37.52
     },
     {
      "ad": "Albaraka Türk",
-     "oran": 36.71
+     "oran": 36.66
     },
     {
      "ad": "Kuveyt Türk",
-     "oran": 36.1
+     "oran": 36.06
     },
     {
      "ad": "Emlak Katılım",
-     "oran": 33.88
+     "oran": 33.78
     },
     {
      "ad": "Vakıf Katılım",
-     "oran": 33.38
+     "oran": 33.32
     },
     {
      "ad": "Türkiye Finans",
@@ -116,29 +116,29 @@
     },
     {
      "ad": "Ziraat Katılım",
-     "oran": 29.57
+     "oran": 29.61
     }
    ],
    "12": [
     {
      "ad": "Albaraka Türk",
-     "oran": 40.34
+     "oran": 40.3
     },
     {
      "ad": "Hayat Finans",
-     "oran": 40.23
+     "oran": 39.94
     },
     {
      "ad": "Dünya Katılım",
-     "oran": 39.61
+     "oran": 39.68
     },
     {
      "ad": "Kuveyt Türk",
-     "oran": 38.6
+     "oran": 38.57
     },
     {
      "ad": "Emlak Katılım",
-     "oran": 37.53
+     "oran": 37.51
     },
     {
      "ad": "Vakıf Katılım",
@@ -146,11 +146,11 @@
     },
     {
      "ad": "Türkiye Finans",
-     "oran": 31.95
+     "oran": 32.03
     },
     {
      "ad": "Ziraat Katılım",
-     "oran": 31.86
+     "oran": 31.88
     }
    ]
   },
@@ -166,15 +166,15 @@
     },
     {
      "ad": "Dünya Katılım",
-     "oran": 1.75
+     "oran": 1.77
     },
     {
      "ad": "Kuveyt Türk",
-     "oran": 1.45
+     "oran": 1.46
     },
     {
      "ad": "Vakıf Katılım",
-     "oran": 1.17
+     "oran": 1.08
     },
     {
      "ad": "Albaraka Türk",
@@ -190,7 +190,7 @@
     },
     {
      "ad": "Türkiye Finans",
-     "oran": 0.61
+     "oran": 0.62
     }
    ],
    "3": [
@@ -200,27 +200,27 @@
     },
     {
      "ad": "Hayat Finans",
-     "oran": 2.46
+     "oran": 2.48
     },
     {
      "ad": "Dünya Katılım",
-     "oran": 1.75
+     "oran": 1.76
     },
     {
      "ad": "Kuveyt Türk",
-     "oran": 1.35
+     "oran": 1.37
     },
     {
      "ad": "Vakıf Katılım",
-     "oran": 1.13
+     "oran": 1.11
     },
     {
      "ad": "Albaraka Türk",
-     "oran": 0.92
+     "oran": 0.93
     },
     {
      "ad": "Ziraat Katılım",
-     "oran": 0.81
+     "oran": 0.82
     },
     {
      "ad": "Emlak Katılım",
@@ -228,7 +228,7 @@
     },
     {
      "ad": "Türkiye Finans",
-     "oran": 0.61
+     "oran": 0.62
     }
    ],
    "6": [
@@ -238,7 +238,7 @@
     },
     {
      "ad": "Hayat Finans",
-     "oran": 2.45
+     "oran": 2.44
     },
     {
      "ad": "Dünya Katılım",
@@ -246,15 +246,15 @@
     },
     {
      "ad": "Kuveyt Türk",
-     "oran": 1.26
+     "oran": 1.27
     },
     {
      "ad": "Vakıf Katılım",
-     "oran": 1.06
+     "oran": 1.04
     },
     {
      "ad": "Albaraka Türk",
-     "oran": 0.92
+     "oran": 0.94
     },
     {
      "ad": "Ziraat Katılım",
@@ -272,7 +272,7 @@
    "12": [
     {
      "ad": "Hayat Finans",
-     "oran": 2.44
+     "oran": 2.45
     },
     {
      "ad": "Dünya Katılım",
@@ -284,7 +284,7 @@
     },
     {
      "ad": "Albaraka Türk",
-     "oran": 0.93
+     "oran": 0.94
     },
     {
      "ad": "Ziraat Katılım",
@@ -292,7 +292,7 @@
     },
     {
      "ad": "Emlak Katılım",
-     "oran": 0.65
+     "oran": 0.66
     },
     {
      "ad": "Türkiye Finans",
@@ -312,11 +312,11 @@
     },
     {
      "ad": "Dünya Katılım",
-     "oran": 1.73
+     "oran": 1.72
     },
     {
      "ad": "Kuveyt Türk",
-     "oran": 1.12
+     "oran": 1.13
     },
     {
      "ad": "Vakıf Katılım",
@@ -336,13 +336,13 @@
     },
     {
      "ad": "Türkiye Finans",
-     "oran": 0.44
+     "oran": 0.43
     }
    ],
    "3": [
     {
      "ad": "Hayat Finans",
-     "oran": 2.21
+     "oran": 2.25
     },
     {
      "ad": "Hadi Katılım (TOM Bank)",
@@ -354,15 +354,15 @@
     },
     {
      "ad": "Kuveyt Türk",
-     "oran": 1.03
+     "oran": 1.05
     },
     {
      "ad": "Vakıf Katılım",
-     "oran": 0.7
+     "oran": 0.69
     },
     {
      "ad": "Albaraka Türk",
-     "oran": 0.61
+     "oran": 0.6
     },
     {
      "ad": "Emlak Katılım",
@@ -374,7 +374,7 @@
     },
     {
      "ad": "Türkiye Finans",
-     "oran": 0.44
+     "oran": 0.43
     }
    ],
    "6": [
@@ -392,19 +392,19 @@
     },
     {
      "ad": "Kuveyt Türk",
-     "oran": 0.94
+     "oran": 0.95
     },
     {
      "ad": "Vakıf Katılım",
-     "oran": 0.7
-    },
-    {
-     "ad": "Albaraka Türk",
-     "oran": 0.61
+     "oran": 0.68
     },
     {
      "ad": "Emlak Katılım",
      "oran": 0.6
+    },
+    {
+     "ad": "Albaraka Türk",
+     "oran": 0.59
     },
     {
      "ad": "Ziraat Katılım",
@@ -412,13 +412,13 @@
     },
     {
      "ad": "Türkiye Finans",
-     "oran": 0.44
+     "oran": 0.43
     }
    ],
    "12": [
     {
      "ad": "Hayat Finans",
-     "oran": 2.18
+     "oran": 2.2
     },
     {
      "ad": "Dünya Katılım",
@@ -438,7 +438,7 @@
     },
     {
      "ad": "Ziraat Katılım",
-     "oran": 0.51
+     "oran": 0.5
     },
     {
      "ad": "Türkiye Finans",
