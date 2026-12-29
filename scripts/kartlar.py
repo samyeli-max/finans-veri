@@ -160,6 +160,9 @@ def _ozet(satirlar):
     return hashlib.sha1("|".join(sorted(re.sub(r"[\s“”\"]", "", x) for x in oz)).encode()).hexdigest()[:12]
 
 
+BOS_OZET = _ozet([])
+
+
 def isle(sayfalar, *, bugun=None, cek=ayrinti, bekle=1.2, kok=ROOT):
     """sayfalar: {url: {"ad", "alan", "kart": {link: metin}, "menu": [...]}} · dönüş: özet metni"""
     bugun = bugun or date.today().isoformat()
@@ -225,10 +228,12 @@ def isle(sayfalar, *, bugun=None, cek=ayrinti, bekle=1.2, kok=ROOT):
                 say["bitmiş"] += 1
                 gor[k] = {"ad": s["ad"], "baslik": b, "bit": bit, "ilk": (e or {}).get("ilk", bugun), "son": bugun, **({"dh": dh} if dh else {})}
                 continue
-            ayni_metin = bool(e) and e["baslik"] == b and (det is None or not e.get("dh") or e["dh"] == dh)
+            # başlık oynamış (ya da karta menü yazısı karışmış) olabilir: adres ve kampanyanın özü aynıysa kampanya aynıdır
+            ayni_kart = bool(e) and (e["baslik"] == b or (det is not None and dh != BOS_OZET and e.get("dh") == dh and _ozet([e["baslik"]]) == _ozet([b])))
+            ayni_metin = ayni_kart and (det is None or not e.get("dh") or e["dh"] == dh)
             for c in kay:  # sitede uzatılan ya da yeni ayda yenilenen kampanya
                 # kaydımız kartı ilk gördüğümüzde zaten bitmişse koşulları eskidir: uzatılmaz, haftalık görev yeniden yazar
-                if e and e["baslik"] == b and bit and c.get("bitis") and e["ilk"] <= c["bitis"] < bit:
+                if ayni_kart and bit and c.get("bitis") and e["ilk"] <= c["bitis"] < bit:
                     c["bitis"], c["link"] = bit, link
                     if bas:
                         c["baslangic"] = bas

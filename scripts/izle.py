@@ -10,7 +10,7 @@ izleme/durum.json   : kaynak → son çekme sonucu (ok / bos / hata)
 kaynaklar.json > "daha_fazla": kampanyalarını "Daha fazla" düğmesinin arkasında saklayan sayfalar. "yol" yazanlar satır satır
 değil kart kart işlenir (scripts/kartlar.py); ötekilerde düğmeye basıldıktan sonra görünen satırlar okunur.
 """
-import hashlib, json, re, sys, unicodedata
+import hashlib, json, re, sys, time, unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from html.parser import HTMLParser
@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 IZ = ROOT / "izleme"
 UA = "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36"
 SATIR_SINIR = 60          # kaynak başına bekleyende tutulan en fazla satır
+TEKRAR_BEKLE = 60         # sn; sonuna kadar açılan listeler yanıt vermezse yeniden denemeden önce
 GORULEN_SINIR = 6000      # kaynak başına hatırlanan satır özeti
 ANAHTAR = re.compile(
     r"kampanya|f[ıi]rsat|indirim|iade|cashback|puan|chip|bonus|hediye|kazan|[öo]d[üu]l|taksit|kupon|"
@@ -247,6 +248,14 @@ def main():
     zorunlu = set(kj.get("tarayici", [])) | set(genis)
     kart = {}
     tekrar = tarayici([x for x, d, _, _ in sonuc if d != "ok" or x["url"] in zorunlu], genis, kart)
+    # Sonuna kadar açılan listeler günün asıl kaynağı: site o an yanıt vermediyse (29.12.2026, Kuveyt Türk) biraz bekleyip iki kez daha dene
+    for _ in range(2):
+        eksik = [x for x, *_r in sonuc if x["url"] in genis and (tekrar.get(x["url"], ("hata",))[0] != "ok" or (genis[x["url"]].get("yol") and x["url"] not in kart))]
+        if not eksik:
+            break
+        print("Yeniden deneniyor: " + ", ".join(f"{x['ad']} ({tekrar.get(x['url'], ('', 'yok'))[1]})" for x in eksik))
+        time.sleep(TEKRAR_BEKLE)
+        tekrar.update({u: v for u, v in tarayici(eksik, genis, kart).items() if v[0] == "ok"})
     sonuc = [(x, *tekrar[x["url"]], ) if x["url"] in tekrar and tekrar[x["url"]][0] == "ok" else (x, d, h, s) for x, d, h, s in sonuc]
     tarayicili = sum(1 for x, d, _, _ in sonuc if x["url"] in tekrar and d == "ok")
     yeni_top = 0
