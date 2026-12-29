@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-29T16:46",
+"guncelleme": "2026-12-29T20:22",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -16795,6 +16795,83 @@
 "tarih": "2026-12-29",
 "link": "https://hedeffiyat.com.tr/rapor/gunluk-eurobond-bulteni-45629",
 "zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Açığa Satış Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/aciga-satis-raporu-45656",
+"zaman": "2026-12-29T20:22"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İş Yatırım Menkul Değerler",
+"baslik": "İş Varant Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/is-varant-raporu-45655",
+"zaman": "2026-12-29T20:22"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Yurt Dışı Akşam Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-aksam-bulteni-45654",
+"zaman": "2026-12-29T20:22"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Günlük Altın Analizi",
+"tur": "Günlük bülten",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-altin-analizi-45653",
+"zaman": "2026-12-29T20:22"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Akşam Teknik Analiz Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/aksam-teknik-analiz-bulteni-45652",
+"zaman": "2026-12-29T20:22"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Meksa Yatırım",
+"baslik": "Günlük Yurt Dışı Hisse Haberleri",
+"tur": "Günlük bülten",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-yurt-disi-hisse-haberleri-45651",
+"zaman": "2026-12-29T20:22"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Gedik Yatırım",
+"baslik": "Bankacılık Sektörü Aylık Verileri / Kasım 2026",
+"tur": "Araştırma",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/bankacilik-sektoru-aylik-verileri-kasim-2026-45650",
+"zaman": "2026-12-29T20:22"
 }
 ]
 }
