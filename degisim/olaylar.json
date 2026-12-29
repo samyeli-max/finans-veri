@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-29T15:53",
+"guncelleme": "2026-12-29T16:46",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -16562,6 +16562,239 @@
 "ortalama": 47.89,
 "link": "https://hedeffiyat.com.tr/hedef-fiyat/ykbnk-yapi-ve-kredi-bankasi-a.s.-hedef-fiyat-12432",
 "zaman": "2026-12-29T15:53"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Tacirler Yatırım",
+"baslik": "Global Piyasalar Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/global-piyasalar-bulteni-45649",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "NCM Investment",
+"baslik": "Forex Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/forex-bulteni-45648",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Şeker Yatırım",
+"baslik": "BDDK Kasım 2026 Bankacılık Verileri Değerlendirmesi",
+"tur": "Araştırma",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/bddk-kasim-2026-bankacilik-verileri-degerlendirmesi-45647",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Phillip Capital",
+"baslik": "Yurt Dışı Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-45646",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "QNB Finansinvest",
+"baslik": "Dünya Borsaları",
+"tur": "Teknik",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/dunya-borsalari-45645",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İnfo Yatırım",
+"baslik": "Açılış Öncesi Küresel Piyasalar Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/acilis-oncesi-kuresel-piyasalar-bulteni-45644",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Gün İçi Endeks Değerlendirme ve Teknik Analiz Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/gun-ici-endeks-degerlendirme-ve-teknik-analiz-raporu-45643",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Gedik Yatırım",
+"baslik": "Makro Görünüm - Enflasyon Ön Değerlendirmesi",
+"tur": "Araştırma",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/makro-gorunum-enflasyon-on-degerlendirmesi-45642",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ziraat Yatırım",
+"baslik": "Küresel Jeopolitik Riskler ve 2027 Yılı Öngörüleri",
+"tur": "Teknik",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/kuresel-jeopolitik-riskler-ve-2027-yili-ongoruleri-45641",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Phillip Capital",
+"baslik": "Haftalık Demir Çelik Bülteni",
+"tur": "Araştırma",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/haftalik-demir-celik-bulteni-45640",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Gedik Yatırım",
+"baslik": "S&P 500 Teknik Göstergeleri",
+"tur": "Teknik",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/sp-500-teknik-gostergeleri-45639",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Gedik Yatırım",
+"baslik": "Uluslararası Piyasalar Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/uluslararasi-piyasalar-gunluk-bulten-45638",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Albaraka Türk",
+"baslik": "Aylık Makroekonomik Görünüm Aralık 2026",
+"tur": "Teknik",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/aylik-makroekonomik-gorunum-aralik-2026-45637",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "PETKM",
+"hisseler": [
+"PETKM"
+],
+"kurum": "KuveytTürk Yatırım",
+"baslik": "Petkim - Etilen ve Nafta Marjları",
+"tur": "Araştırma",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/petkim-etilen-ve-nafta-marjlari-45636",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Deniz Yatırım",
+"baslik": "Günlük Küresel Piyasalar Raporu",
+"tur": "Günlük bülten",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-kuresel-piyasalar-raporu-45635",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İş Yatırım Menkul Değerler",
+"baslik": "Günlük FX Teknik Analiz Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-fx-teknik-analiz-raporu-45634",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İş Yatırım Menkul Değerler",
+"baslik": "ELÜS Günlük Bülteni",
+"tur": "Günlük bülten",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/elus-gunluk-bulteni-45633",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ziraat Yatırım",
+"baslik": "FX Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/fx-bulteni-45632",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Gedik Yatırım",
+"baslik": "Günlük Forex Bülteni",
+"tur": "Günlük bülten",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-forex-bulteni-45631",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İnfo Yatırım",
+"baslik": "Uluslararası Piyasalar Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/uluslararasi-piyasalar-bulteni-45630",
+"zaman": "2026-12-29T16:46"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Gedik Yatırım",
+"baslik": "Günlük Eurobond Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-29",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-eurobond-bulteni-45629",
+"zaman": "2026-12-29T16:46"
 }
 ]
 }
