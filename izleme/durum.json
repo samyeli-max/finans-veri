@@ -181,8 +181,8 @@
 "btcturk-1b3ccc": {
 "ad": "BtcTurk",
 "alan": "yatirim",
-"durum": "ok",
-"satir": 2,
+"durum": "bos",
+"satir": 0,
 "tarih": "2026-12-29",
 "url": "https://ayricaliklar.btcturk.com"
 },
@@ -287,9 +287,8 @@
 "donanimarsivi-forum-a2ecf9": {
 "ad": "DonanımArşivi Forum",
 "alan": "sosyal",
-"durum": "hata",
-"hata": "HTTP Error 403: Forbidden",
-"satir": 0,
+"durum": "ok",
+"satir": 30,
 "tarih": "2026-12-29",
 "url": "https://forum.donanimarsivi.com"
 },
@@ -297,7 +296,7 @@
 "ad": "DonanımHaber Banka-Kredi Kartı Fırsatları",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 35,
+"satir": 29,
 "tarih": "2026-12-29",
 "url": "https://forum.donanimhaber.com/banka-kredi-karti-firsatlari--f2119"
 },
@@ -305,7 +304,7 @@
 "ad": "DonanımHaber Forum",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 37,
+"satir": 76,
 "tarih": "2026-12-29",
 "url": "https://forum.donanimhaber.com"
 },
@@ -313,7 +312,7 @@
 "ad": "DonanımHaber Sıcak Fırsatlar",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 44,
+"satir": 42,
 "tarih": "2026-12-29",
 "url": "https://forum.donanimhaber.com/sicak-firsatlar--f2118"
 },
@@ -412,8 +411,9 @@
 "fiverr-ce38d2": {
 "ad": "Fiverr",
 "alan": "ekgelir",
-"durum": "ok",
-"satir": 10,
+"durum": "hata",
+"hata": "HTTP Error 403: Forbidden",
+"satir": 0,
 "tarih": "2026-12-29",
 "url": "https://www.fiverr.com/partnerships/affiliates"
 },
@@ -625,7 +625,7 @@
 "ad": "İndigo Dergisi",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 3,
+"satir": 2,
 "tarih": "2026-12-29",
 "url": "https://indigodergisi.com"
 },
@@ -656,8 +656,8 @@
 "is-bankasi-21b5dc": {
 "ad": "İş Bankası",
 "alan": "bankalar",
-"durum": "ok",
-"satir": 45,
+"durum": "bos",
+"satir": 0,
 "tarih": "2026-12-29",
 "url": "https://www.maximum.com.tr/kampanyalar"
 },
@@ -665,7 +665,7 @@
 "ad": "İş Yatırım",
 "alan": "yatirim",
 "durum": "ok",
-"satir": 49,
+"satir": 35,
 "tarih": "2026-12-29",
 "url": "https://www.isbank.com.tr/kampanyalar/iscepten-is-bankali-olanlara-avantajli-hisse-senedi-komisyon-ayricaligi"
 },
@@ -673,7 +673,7 @@
 "ad": "İşin Olsa",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 17,
+"satir": 30,
 "tarih": "2026-12-29",
 "url": "https://www.isinolsa.com"
 },
@@ -697,7 +697,7 @@
 "ad": "Kampanist",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 36,
+"satir": 35,
 "tarih": "2026-12-29",
 "url": "https://kampanist.com/"
 },
@@ -811,7 +811,7 @@
 "ad": "MediaMarkt",
 "alan": "alisveris",
 "durum": "ok",
-"satir": 100,
+"satir": 101,
 "tarih": "2026-12-29",
 "url": "https://www.mediamarkt.com.tr/tr/campaign/kampanyalar"
 },
@@ -819,7 +819,7 @@
 "ad": "Memur365",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 9,
+"satir": 6,
 "tarih": "2026-12-29",
 "url": "https://memur365.com"
 },
@@ -947,16 +947,15 @@
 "ad": "Papara",
 "alan": "fintech",
 "durum": "ok",
-"satir": 1,
+"satir": 29,
 "tarih": "2026-12-29",
 "url": "https://www.papara.com/cashback/play-store"
 },
 "papara-82b548": {
 "ad": "Papara",
 "alan": "fintech",
-"durum": "hata",
-"hata": "HTTP Error 403: Forbidden",
-"satir": 0,
+"durum": "ok",
+"satir": 1,
 "tarih": "2026-12-29",
 "url": "https://www.papara.com/kampanyalar"
 },
@@ -989,7 +988,7 @@
 "ad": "Paribu",
 "alan": "yatirim",
 "durum": "ok",
-"satir": 19,
+"satir": 20,
 "tarih": "2026-12-29",
 "url": "https://www.paribu.com/blog/haberler/"
 },
@@ -1005,7 +1004,7 @@
 "ad": "Paribu Yatırım Menkul Değerler",
 "alan": "yatirim",
 "durum": "ok",
-"satir": 48,
+"satir": 53,
 "tarih": "2026-12-29",
 "url": "https://www.paribu.com"
 },
@@ -1101,8 +1100,9 @@
 "r10-net-123c4c": {
 "ad": "R10.net",
 "alan": "sosyal",
-"durum": "ok",
-"satir": 48,
+"durum": "hata",
+"hata": "HTTP Error 403: Forbidden",
+"satir": 0,
 "tarih": "2026-12-29",
 "url": "https://www.r10.net"
 },
@@ -1193,7 +1193,7 @@
 "ad": "TEB",
 "alan": "bankalar",
 "durum": "ok",
-"satir": 175,
+"satir": 176,
 "tarih": "2026-12-29",
 "url": "https://www.teb.com.tr/sizin-icin/kampanyalar/"
 },
@@ -1209,7 +1209,7 @@
 "ad": "Technopat Sosyal",
 "alan": "sosyal",
 "durum": "ok",
-"satir": 23,
+"satir": 114,
 "tarih": "2026-12-29",
 "url": "https://www.technopat.net/sosyal"
 },
@@ -1300,7 +1300,7 @@
 "ad": "Türk Telekom",
 "alan": "alisveris",
 "durum": "ok",
-"satir": 48,
+"satir": 47,
 "tarih": "2026-12-29",
 "url": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar"
 },
@@ -1340,7 +1340,7 @@
 "ad": "Vakıf Katılım",
 "alan": "bankalar",
 "durum": "ok",
-"satir": 30,
+"satir": 31,
 "tarih": "2026-12-29",
 "url": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar"
 },
@@ -1412,7 +1412,7 @@
 "ad": "YouTube Premium",
 "alan": "alisveris",
 "durum": "ok",
-"satir": 8,
+"satir": 5,
 "tarih": "2026-12-29",
 "url": "https://www.youtube.com/premium?hl=tr&gl=TR"
 },
@@ -1420,7 +1420,7 @@
 "ad": "Zip Finansman",
 "alan": "fintech",
 "durum": "hata",
-"hata": "<urlopen error timed out>",
+"hata": "<urlopen error [Errno 113] No route to host>",
 "satir": 0,
 "tarih": "2026-12-29",
 "url": "https://tr.zip.co"
