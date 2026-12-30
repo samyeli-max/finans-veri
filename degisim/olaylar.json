@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-30T15:59",
+"guncelleme": "2026-12-30T20:10",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -17164,6 +17164,83 @@
 "tarih": "2026-12-30",
 "link": "https://hedeffiyat.com.tr/rapor/teknik-destek-direnc-tablosu-45721",
 "zaman": "2026-12-30T15:59"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Açığa Satış Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-30",
+"link": "https://hedeffiyat.com.tr/rapor/aciga-satis-raporu-45760",
+"zaman": "2026-12-30T20:10"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Akşam Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-30",
+"link": "https://hedeffiyat.com.tr/rapor/aksam-bulteni-45759",
+"zaman": "2026-12-30T20:10"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Akşam Teknik Analiz Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-30",
+"link": "https://hedeffiyat.com.tr/rapor/aksam-teknik-analiz-bulteni-45758",
+"zaman": "2026-12-30T20:10"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Global Menkul Değerler",
+"baslik": "Yurt Dışı Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-30",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-45757",
+"zaman": "2026-12-30T20:10"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "KuveytTürk Yatırım",
+"baslik": "Demir Çelik Haftalık Bülten",
+"tur": "Araştırma",
+"tarih": "2026-12-30",
+"link": "https://hedeffiyat.com.tr/rapor/demir-celik-haftalik-bulten-45756",
+"zaman": "2026-12-30T20:10"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Meksa Yatırım",
+"baslik": "Günlük Yurt Dışı Hisse Haberleri",
+"tur": "Günlük bülten",
+"tarih": "2026-12-30",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-yurt-disi-hisse-haberleri-45755",
+"zaman": "2026-12-30T20:10"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Destek Yatırım",
+"baslik": "Haftalık Global Trendler",
+"tur": "Teknik",
+"tarih": "2026-12-30",
+"link": "https://hedeffiyat.com.tr/rapor/haftalik-global-trendler-45754",
+"zaman": "2026-12-30T20:10"
 }
 ]
 }
