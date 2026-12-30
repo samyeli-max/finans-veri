@@ -1,33 +1,7 @@
 {
-"kaynak": "Kampanya taraması – 29.12.2026",
-"tarih": "2026-12-29",
+"kaynak": "Kampanya taraması – 30.12.2026",
+"tarih": "2026-12-30",
 "kampanyalar": [
-{
-"kurum": "Halkbank",
-"kampanya": "Paraf ile Vatan'da 10.000 TL'ye varan ParafPara",
-"tur": "puan",
-"fayda": "10.000 TL'ye varan ParafPara",
-"baslangic": "2026-12-26",
-"bitis": "2026-12-29",
-"kosul": "Halkbank Paraf kredi kartı gerekir. 26–29 Aralık. Alt tutar listede yok. Kaynak: kampanist.com, resmi sayfadan teyit edilemedi.",
-"teyitsiz": true,
-"uygunluk": "kredi-karti",
-"link": "https://kampanist.com/kampanyalar/halkbank-paraf-ile-vatan-da-10-000-tl-ye-varan-parafpara-6f70eb66-d38a-42d0-abf8-0c828efe30de",
-"oneCikan": true,
-"kaynak": "derleme",
-"etiketler": [
-"elektronik",
-"vatan"
-],
-"id": "6ce175c37c",
-"uygunlukMetni": "Kredi kartı gerekir",
-"alan": "bankalar",
-"ka": [
-"halkbank",
-"paraf"
-],
-"eklenme": "2026-12-28"
-},
 {
 "kurum": "Akbank",
 "kampanya": "Bilet.com'da 10.000 TL+ otel alışverişine 2.500 TL indirim (Akbank Mobil kodu)",
