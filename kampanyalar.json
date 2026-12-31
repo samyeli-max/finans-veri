@@ -1,6 +1,6 @@
 {
-"kaynak": "Kampanya taraması – 30.12.2026",
-"tarih": "2026-12-30",
+"kaynak": "Kampanya taraması – 31.12.2026",
+"tarih": "2026-12-31",
 "kampanyalar": [
 {
 "kurum": "Akbank",
@@ -2884,51 +2884,6 @@
 "yapi kredi"
 ],
 "eklenme": "2026-12-28"
-},
-{
-"kurum": "Midas",
-"kampanya": "Yeni kullanıcılara kademeli ödül (26 Kasım – 30 Aralık)",
-"tur": "yeni müşteri bonusu",
-"fayda": "Net yatırıma göre ürün ödülü: 500.000 TL → Galaxy Buds 4 Pro / Whoop Peak 5.0 / Fintables eğitim paketi (ilk 1.200 kişi); 1 milyon TL → Nespresso Pixie / AirPods Pro 3 / Apple TV 4K (ilk 500); 5 milyon TL → PS5 Slim / FOREO (ilk 300); 10 milyon TL → iPhone 18 Pro / Galaxy Z Fold 8 (ilk 150); 20 milyon TL → 150.000 TL Beymen çeki / iPhone Duo (ilk 50)",
-"baslangic": "2026-11-26",
-"bitis": "2026-12-30",
-"kosul": "Kampanya başlangıcına kadar hiç fonlama (nakit/hisse virmanı) yapmamış mevcut müşteri ya da yeni hesap; ilk fonlamadan itibaren 30 gün içinde barem tutturulmalı ve 90 gün gün sonu bakiye korunmalı (düşerse ertesi gün 13:30'a kadar tamamlanır, en çok 3 hak); Midas içi virmanlar sayılmaz; kişi başı 1 ödül; ödül nakit değil ürün; en düşük barem 500.000 TL. Bildirim en geç 15.05.2027, teslim hedefi 16.08.2027. 01.12.2026'da resmi sayfadan yeniden okundu",
-"teyitsiz": false,
-"uygunluk": "yeni-musteri",
-"link": "https://www.getmidas.com/ayricaliklar/yeni-kullanicilara-ozel-kademeli-odul-kampanyasi-detaylari-26-kasim-30-aralik/",
-"oneCikan": false,
-"kaynak": "resmi",
-"id": "3c0d981311",
-"uygunlukMetni": "Yeni müşteri şartı",
-"alan": "fintech",
-"ka": [
-"midas"
-],
-"eklenme": "2026-11-27"
-},
-{
-"kurum": "Ziraat Dinamik",
-"kampanya": "Soul Kitchen Organik ürünlerde %15 indirim kodu (Ziraat Dinamik Mobil)",
-"tur": "indirim",
-"fayda": "%15 indirim, tek kullanımlık",
-"baslangic": "2026-03-12",
-"bitis": "2026-12-30",
-"kosul": "Kod yalnız Ziraat Dinamik Mobil'den alınır; kişi başı 1 kez; ilk 10.000 müşteriyle sınırlı; kart şartı yok",
-"teyitsiz": false,
-"uygunluk": "uygun",
-"link": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/organik-urunlerde-indirim-firsati-",
-"oneCikan": false,
-"kaynak": "resmi",
-"etiketler": [
-"market"
-],
-"id": "6136ee5499",
-"uygunlukMetni": "Uygun",
-"alan": "bankalar",
-"ka": [
-"ziraat dinamik"
-],
-"eklenme": "2026-12-07"
 },
 {
 "kurum": "Adile Sultan",
