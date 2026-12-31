@@ -1,5 +1,5 @@
 {
-"guncelleme": "2026-12-31T16:18",
+"guncelleme": "2026-12-31T20:19",
 "aciklama": "Son 14 günün yeni hedef fiyatları, öneri değişimleri ve yeni raporları (hedeffiyat.com.tr verisinden).",
 "olaylar": [
 {
@@ -17027,6 +17027,138 @@
 "tarih": "2026-12-31",
 "link": "https://hedeffiyat.com.tr/rapor/gunluk-strateji-bulten-45826",
 "zaman": "2026-12-31T16:18"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Açığa Satış Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-31",
+"link": "https://hedeffiyat.com.tr/rapor/aciga-satis-raporu-45881",
+"zaman": "2026-12-31T20:19"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İş Yatırım Menkul Değerler",
+"baslik": "İş Varant Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-31",
+"link": "https://hedeffiyat.com.tr/rapor/is-varant-raporu-45880",
+"zaman": "2026-12-31T20:19"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Anadolu Yatırım",
+"baslik": "Aralık Ayı Enflasyon Beklentisi",
+"tur": "Araştırma",
+"tarih": "2026-12-31",
+"link": "https://hedeffiyat.com.tr/rapor/aralik-ayi-enflasyon-beklentisi-45879",
+"zaman": "2026-12-31T20:19"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Gedik Yatırım",
+"baslik": "Haftalık Parasal Büyüklükler Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-31",
+"link": "https://hedeffiyat.com.tr/rapor/haftalik-parasal-buyuklukler-raporu-45878",
+"zaman": "2026-12-31T20:19"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Akşam Teknik Analiz Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-31",
+"link": "https://hedeffiyat.com.tr/rapor/aksam-teknik-analiz-bulteni-45877",
+"zaman": "2026-12-31T20:19"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Global Menkul Değerler",
+"baslik": "Yurt Dışı Günlük Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-31",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-gunluk-bulten-45876",
+"zaman": "2026-12-31T20:19"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "İkon Menkul",
+"baslik": "Yurt Dışı Akşam Bülteni",
+"tur": "Teknik",
+"tarih": "2026-12-31",
+"link": "https://hedeffiyat.com.tr/rapor/yurt-disi-aksam-bulteni-45875",
+"zaman": "2026-12-31T20:19"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "NCM Investment",
+"baslik": "Global Piyasalar Bülten",
+"tur": "Teknik",
+"tarih": "2026-12-31",
+"link": "https://hedeffiyat.com.tr/rapor/global-piyasalar-bulten-45874",
+"zaman": "2026-12-31T20:19"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "NCM Investment",
+"baslik": "Forex Bülten",
+"tur": "Teknik",
+"tarih": "2026-12-31",
+"link": "https://hedeffiyat.com.tr/rapor/forex-bulten-45873",
+"zaman": "2026-12-31T20:19"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "KuveytTürk Yatırım",
+"baslik": "Haftalık Bülten",
+"tur": "Günlük bülten",
+"tarih": "2026-12-31",
+"link": "https://hedeffiyat.com.tr/rapor/haftalik-bulten-45872",
+"zaman": "2026-12-31T20:19"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Ahlatcı Yatırım",
+"baslik": "Gün İçi Endeks Değerlendirme ve Teknik Analiz Raporu",
+"tur": "Teknik",
+"tarih": "2026-12-31",
+"link": "https://hedeffiyat.com.tr/rapor/gun-ici-endeks-degerlendirme-ve-teknik-analiz-raporu-45871",
+"zaman": "2026-12-31T20:19"
+},
+{
+"tip": "rapor",
+"kod": "",
+"hisseler": [],
+"kurum": "Meksa Yatırım",
+"baslik": "Günlük Yurt Dışı Hisse Haberleri",
+"tur": "Günlük bülten",
+"tarih": "2026-12-31",
+"link": "https://hedeffiyat.com.tr/rapor/gunluk-yurt-disi-hisse-haberleri-45870",
+"zaman": "2026-12-31T20:19"
 }
 ]
 }
