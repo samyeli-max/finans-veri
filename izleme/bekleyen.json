@@ -1,7 +1,29 @@
 {
-"guncel": "2026-12-31",
+"guncel": "2027-01-01",
 "islendi": "2026-12-28",
 "kaynaklar": {
+"akbank-91f756": {
+"ad": "Akbank",
+"alan": "bankalar",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"link": "https://www.akbank.com/kampanyalar/ticari-cek-plus-kampanyasi",
+"t": "Çek Plus - Ticari Kampanyası"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.akbank.com/kampanyalar/odemen-guvende-kampanyasi",
+"t": "Ödemen Güvende Kampanyası"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.akbank.com/kampanyalar/zorlu-psm-kampanyasi",
+"t": "Son Gün 01 Şubat 2027"
+}
+],
+"url": "https://www.akbank.com/kampanyalar"
+},
 "alternatif-menkul-286be8": {
 "ad": "Alternatif Menkul",
 "alan": "yatirim",
@@ -27,6 +49,46 @@
 }
 ],
 "url": "https://www.anadoluhayat.com.tr/kampanyalar"
+},
+"anadolubank-0b22cc": {
+"ad": "Anadolubank",
+"alan": "bankalar",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"t": "Shopigo’dan %20 indirim fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"t": "Anadolubank Müşterilerine Shopigo’dan %20 indirim fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"t": "Anadolubank müşterilerine DogGo'dan yürüyüş hizmetinde %20, ..."
+},
+{
+"ilk": "2027-01-01",
+"t": "Anadolubank müşterilerine Bloom Coffee Roastery’den %15 indi..."
+}
+],
+"url": "https://www.anadolubank.com.tr/kampanyalar"
+},
+"anket-uygulamalari-toluna-yougov-i-say-ankettime-vb-c4df1a": {
+"ad": "Anket uygulamaları (Toluna, YouGov, i-Say, Ankettime vb.)",
+"alan": "ekgelir",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"link": "https://teklifimgelsin.com/kampanyalar/yilin-ilk-kredi-firsatlari",
+"t": "Yılın İlk Kredi Fırsatları"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://teklifimgelsin.com/kampanyalar/yilin-ilk-kredi-karti-firsatlari",
+"t": "Yılın İlk Kredi Kartı Fırsatları"
+}
+],
+"url": "https://teklifimgelsin.com/anketimgelsin"
 },
 "avantaj-radar-0bc7b5": {
 "ad": "Avantaj Radar",
@@ -106,6 +168,191 @@
 {
 "ilk": "2026-12-31",
 "t": "Daha fazla göster ( 3241 kampanya daha)"
+},
+{
+"ilk": "2027-01-01",
+"t": "51 program · 1477 kampanya"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/vergi-kampanyalari",
+"t": "📅 MTV 1. taksit son ödeme günü 31 Ocak — 30 gün kaldı"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/vergi-kampanyalari",
+"t": "Vergi kampanyaları →"
+},
+{
+"ilk": "2027-01-01",
+"t": "Tüm sektörler Akaryakıt Market Giyim E-Ticaret Elektronik Eğitim Mobilya & Ev Sağlık Restoran Seyahat Eğlence & Kültür Dijital Servis Fatura & Talimat Otomotiv Kozmetik & Bakım Diğer Vergi & Kamu Tüm ödül tipleri Taksit Diğer puan mil MaxiPuan Worldpuan Bonus Hediye İndirim Chip-Para"
+},
+{
+"ilk": "2027-01-01",
+"t": "1477 kampanya · tutara göre sıralı"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/odeabank-arkadasini-davet-et-kampanyasi-31637",
+"t": "Son gün: 31 Aralık 2027"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/maximum-gelir-motorlu-tasitlar-tapu-harc-ve-emlak-vergisi-odemelerinize-sonradan-taksit-",
+"t": "25.000 TL - 5.000.000 TL Arası Motorlu Taşıtlar Vergisi, Gelir Vergisi, Tapu Harç ve Emlak Vergisi Ödemelerinize Sonradan 2 Taksit Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/bankkart-mobilya-alisverisinize-8500-tl-jest-lira",
+"t": "Mobilya Alışverişinize 8.500 TL Jest Lira"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/bankkart-tatilbudurda-7500-tlye-varan-jest-lira",
+"t": "TatilBudur'da 7.500 TL'ye Varan Jest Lira"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/bankkart-bankkart-seyahatte-7500-tlye-varan-jest-lira",
+"t": "Bankkart Seyahat'te 7.500 TL'ye Varan Jest Lira"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/bankkart-turkish-airlines-holidaysde-7500-tlye-varan-jest-lira",
+"t": "Turkish Airlines Holidays'de 7.500 TL'ye Varan Jest Lira"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/bankkart-touristicada-7500-tlye-varan-jest-lira",
+"t": "Touristica'da 7.500 TL'ye Varan Jest Lira"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/bankkart-coral-travelda-7500-tlye-varan-jest-lira",
+"t": "Coral Travel'da 7.500 TL'ye Varan Jest Lira"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/zubizu-1271-kibris-otellerinde-7-500-tl-tatilsepeti-firsati",
+"t": "KIBRIS OTELLERİNDE 7.500 TL TATİLSEPETİ FIRSATI"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/zubizu-1225-tatilsepeti-nde-7-500-tl-zubizu-firsati",
+"t": "TATİLSEPETİ’NDE 7.500 TL ZUBİZU FIRSATI"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/kuveytturk-kuveyt-turk-kampuse-gelenlere-7250-tlye-varan-hediye",
+"t": "Kuveyt Türk Kampüs’e Gelenlere 7.250 TL'ye Varan Hediye!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/teb-giyim-indirim",
+"t": "Toplam 5.000 TL'ye Varan İndirim!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/milessmiles-yurt-disi-harcamalariniza-ekstra-5000-tl-indirim-ayricaligi-ocak",
+"t": "İngiltere harcamalarınıza 5.000 TL indirim ayrıcalığı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/chippin-v5rsy5lqin22rs9qylureryzei9qjybx",
+"t": "Arçelik'te %3 ChipPuan toplamda 4.800 TL'ye varan puan hediye"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/chippin-diiiobx8d9j8icaz4b8aywyktn0mcham",
+"t": "Beko'da %3 ChipPuan toplamda 4.800 TL'ye varan puan hediye"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/vakifkart-wcollectiondan-yapacaginiz-alisverise-4000-tl-worldpuan-41233",
+"t": "Wcollection'dan yapacağınız alışverişe 4.000 TL Worldpuan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/vakifkart-vakkodan-40000-tl-ve-uzeri-alisverisinize-4000-tl-worldpuan-41230",
+"t": "Vakko'dan 40.000 TL ve üzeri alışverişinize 4.000 TL Worldpuan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/vakifkart-vakkoramadan-yapacaginiz-alisverise-4000-tl-worldpuan-41232",
+"t": "Vakkorama'dan yapacağınız alışverişe 4.000 TL Worldpuan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/zubizu-716-bmw-1-20-m-sport-kiralama-gunluk-3-390-tl",
+"t": "BMW 1.20 M SPORT KİRALAMA GÜNLÜK 3.390 TL"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/maximum-adana-01-burda-avmde-maxipuan-kazanma-firsati",
+"t": "Adana 01 Burda AVM’de seçili mağazalarda Maximum Kart’la yapacağınız alışverişlerinizde yıl sonuna kadar toplam 3.000 TL’ye varan MaxiPuan kazanma fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/vakifkart-beymen-clubdan-alisverisinize-3000-tl-worldpuan-41231",
+"t": "Beymen Club'dan alışverişinize 3.000 TL Worldpuan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/bankkart-elektronik-ve-beyaz-esya-alisverislerinize-3000-tl-jest-lira",
+"t": "Elektronik ve Beyaz Eşya Alışverişlerinize 3.000 TL Jest Lira"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/bankkart-giyim-ve-ayakkabi-alisverislerinize-3000-tl-jest-lira",
+"t": "Giyim ve Ayakkabı Alışverişlerinize 3.000 TL Jest Lira"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/denizbank-dolu-dolu-3000-tl-maxipuan",
+"t": "Dolu dolu 3.000 TL MaxiPuan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/denizbank-dolu-dolu-3000-tl-maxipuan",
+"t": "Son gün: 06.01.2027"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/wings-wingse-ozel-tumide-chip-para-firsati0",
+"t": "Tumi'de 3.000 TL Chip-Para!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/amex-amex-yurt-disi-kampanya",
+"t": "Yurt dışı harcamalarınıza ekstra 3.000 TL indirim ayrıcalığı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/amex-amex-konaklama-harcama-kampanya",
+"t": "Konaklama harcamalarınıza 3.000 TL indirim!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/zubizu-1279-bilet-com-da-3-000-tl-arac-kiralama-firsati",
+"t": "BİLET.COM'DA 3.000 TL ARAÇ KİRALAMA FIRSATI"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/maximum-gelir-vergisi-tapu-harc-ve-emlak-vergisi-odemelerinize-sonradan-taksit-firsati",
+"t": "2.500 TL - 25.000 TL Arası Gelir Vergisi, Motorlu Taşıtlar Vergisi, Tapu Harç ve Emlak Vergisi Ödemelerinize Sonradan 3 Taksit Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://avantajradar.com/kampanya/wings-samsoniteta-chip-para-firsati",
+"t": "Samsonite'ta 2.500 TL Chip-Para!"
+},
+{
+"ilk": "2027-01-01",
+"t": "Daha fazla göster ( 1417 kampanya daha)"
+},
+{
+"ilk": "2027-01-01",
+"t": "© 2027 AvantajRadar — kampanya koşullarında ilgili kurumun resmî sayfası esastır."
 }
 ],
 "url": "https://avantajradar.com"
@@ -198,6 +445,41 @@
 "ilk": "2026-12-31",
 "link": "https://bikodvardi.com/kampanya/vodafone-ile-youdil-egitim-paketlerinde-50-i-ndirim",
 "t": "Vodafone ile Youdil Eğitim Paketlerinde %50 İndirim"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://bikodvardi.com/kampanya/kepler-club-saw-dinlenme-tesislerinde-20-i-ndirim",
+"t": "Kepler Club SAW Dinlenme Tesislerinde %20 İndirim"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://bikodvardi.com/kampanya/ikea-aile-ile-9-taksit-firsati",
+"t": "IKEA Aile ile 9 Taksit Fırsatı"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://bikodvardi.com/kampanya/paraf-premium-a-ozel-tabii-uyeligi-hediye",
+"t": "Paraf Premium'a Özel tabii Üyeliği Hediye"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://bikodvardi.com/kampanya/turk-telekom-prime-ile-havabus-transferi-ucretsiz",
+"t": "Türk Telekom Prime ile Havabus Transferi Ücretsiz"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://bikodvardi.com/kampanya/vodafone-yanimda-ile-hatemoglu-nda-35-i-ndirim-firsati",
+"t": "Vodafone Yanımda ile Hatemoğlu'nda %35 İndirim Fırsatı"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://bikodvardi.com/kampanya/bonus-genc-e-ozel-zorlu-psm-de-50-ye-varan-i-ndirim",
+"t": "Bonus Genç'e Özel Zorlu PSM'de %50'ye Varan İndirim"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://bikodvardi.com/kampanya/maximum-ile-alive-sports-area-da-10-i-ndirim",
+"t": "Maximum ile Alive Sports Area'da %10 İndirim"
 }
 ],
 "url": "https://bikodvardi.com"
@@ -235,9 +517,43 @@
 "ilk": "2026-12-31",
 "link": "https://www.cashbackverenler.com/rehber/guncel-cashback-kampanyalari",
 "t": "Yeni yıla 1 gün. 256 kampanya yıl bitmeden sona eriyor"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.cashbackverenler.com/rehber/guncel-cashback-kampanyalari",
+"t": "Mutlu yıllar! 2027 yılının güncel kampanyalarına bak"
+},
+{
+"ilk": "2027-01-01",
+"t": "Netflix'ten markete 143 yerde 7 banka ve cüzdanın 51 kampanyasını karşılaştırıyoruz. Ödemeden önce bak, fazlasını geri al."
+},
+{
+"ilk": "2027-01-01",
+"t": "999,99 ₺ için Claude tarafında şu an iade yok. Başka bir paket dene."
+},
+{
+"ilk": "2027-01-01",
+"t": "Dijital aboneliklerden markete, oyundan biletlere 0 güncel kampanyayla en çok yerde geri veren hesaplardan biri. Uygulamadan dakikalar içinde açılıyor, kart ücreti yok."
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.cashbackverenler.com/uygulama/app-store#paycell-app-store-75-hediye-2026-11",
+"t": "75 TL hediye para"
 }
 ],
 "url": "https://www.cashbackverenler.com"
+},
+"cepte-sok-a7c589": {
+"ad": "Cepte Şok",
+"alan": "alisveris",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"link": "https://www.sokmarket.com.tr/bankkart-a-ozel-2-500-tl-ve-uzeri-alisverisinize-t-prm-d4bd6904-4ef9-48b4-b45b-cb6b13c620cf",
+"t": "Bankkart'a özel 2.500 TL ve üzeri alışverişinize toplamda 400 TL İade"
+}
+],
+"url": "https://www.sokmarket.com.tr/kampanyalar"
 },
 "chippin-1bfefb": {
 "ad": "Chippin",
@@ -246,6 +562,62 @@
 {
 "ilk": "2026-12-31",
 "t": "Sigortam.net'te trafikte %2, kaskoda %4, ÖSS'de %10, 15.000 TL ve üzeri TSS'de %10 geri ödeme"
+},
+{
+"ilk": "2027-01-01",
+"t": "20 Fırsat Mevcut"
+},
+{
+"ilk": "2027-01-01",
+"t": "Arçelik'te %3 ChipPuan toplamda 4.800 TL'ye varan puan hediye"
+},
+{
+"ilk": "2027-01-01",
+"t": "Beko'da %3 ChipPuan toplamda 4.800 TL'ye varan puan hediye"
+},
+{
+"ilk": "2027-01-01",
+"t": "Koçtaş'ta 4.000 TL ve üzeri alışverişlerde 500 TL Worldpuan hediye"
+},
+{
+"ilk": "2027-01-01",
+"t": "Ocak ayı boyunca Beko'da seçili ürün alışverişlerine 2.500 TL'ye varan ChipPuan"
+},
+{
+"ilk": "2027-01-01",
+"t": "Ocak ayı boyunca Arçelik'te seçili ürün alışverişlerine 2.500 TL'ye varan ChipPuan"
+},
+{
+"ilk": "2027-01-01",
+"t": "Ocak ayı boyunca Arçelik'te seçili soba alışverişlerine 1.300 TL'ye varan ChipPuan"
+},
+{
+"ilk": "2027-01-01",
+"t": "Ocak ayı boyunca Beko'da seçili soba alışverişlerine 1.300 TL'ye varan ChipPuan"
+},
+{
+"ilk": "2027-01-01",
+"t": "Ocak ayı boyunca Arçelik'te seçili hava serinletici alışverişine 1.100 TL'ye varan ChipPuan"
+},
+{
+"ilk": "2027-01-01",
+"t": "Ocak ayı boyunca Beko'da seçili hava serinletici alışverişine 1.100 TL'ye varan ChipPuan"
+},
+{
+"ilk": "2027-01-01",
+"t": "English Home online'da 1.500 TL ve üzeri alışverişlerde %15 indirim kodu"
+},
+{
+"ilk": "2027-01-01",
+"t": "Europcar araç kiralama kampanyası"
+},
+{
+"ilk": "2027-01-01",
+"t": "Puma alışveriş kampanyası"
+},
+{
+"ilk": "2027-01-01",
+"t": "© 2017 - 2027 Chippin"
 }
 ],
 "url": "https://www.chippin.com/kampanyalar"
@@ -323,65 +695,6 @@
 "ad": "DonanımHaber Forum",
 "alan": "sosyal",
 "satirlar": [
-{
-"ilk": "2026-12-28",
-"t": "%100 ABS Hammadde"
-},
-{
-"ilk": "2026-12-28",
-"link": "https://forum.donanimhaber.com/epic-games-store-bugun-hangi-oyunu-ucretsiz-veriyor--164529046",
-"t": "Epic Games Store bugün hangi oyunu ücretsiz veriyor? (5 cevap)"
-},
-{
-"ilk": "2026-12-28",
-"link": "https://forum.donanimhaber.com/anthropic-in-claude-desktop-a-ekledigi-gizli-modul-ortaya-cikti-kullanici-verilerini-topladi--164528730",
-"t": "Anthropic'in Claude Desktop’a eklediği gizli modül ortaya çıktı: Kullanıcı verilerini topladı (5 cevap)"
-},
-{
-"ilk": "2026-12-28",
-"link": "https://forum.donanimhaber.com/byd-den-tesla-ya-meydan-okuma-3-milyon-araca-ucretsiz-geliyor--164528601",
-"t": "BYD'den Tesla'ya meydan okuma: 3 milyon araca ücretsiz geliyor (2 cevap)"
-},
-{
-"ilk": "2026-12-28",
-"link": "https://forum.donanimhaber.com/dh-quiz-de-bu-haftanin-odulu-nextstar-55-inc-mini-led-tv--164528706",
-"t": "DH Quiz'de Bu Haftanın Ödülü: NextStar 55 İnç Mini LED TV (0 cevap)"
-},
-{
-"ilk": "2026-12-28",
-"link": "https://forum.donanimhaber.com/amazon-turkiye-ve-firsatlari-ana-konu--135048063",
-"t": "Amazon Türkiye İndirimleri, Fırsatları ve Kampanyaları [ANA KONU] (425993 cevap)"
-},
-{
-"ilk": "2026-12-28",
-"link": "https://forum.donanimhaber.com/anthropic-in-claude-desktop-a-ekledigi-gizli-modul-ortaya-cikti-kullanici-verilerini-topladi--164528730",
-"t": "Anthropic'in Claude Desktop’a eklediği gizli modül ortaya çıktı: Kulla (5 cevap)"
-},
-{
-"ilk": "2026-12-28",
-"link": "https://forum.donanimhaber.com/2027-f-p-otel-firsatlari--163712520",
-"t": "2027 F/P Otel Fırsatları (14 cevap)"
-},
-{
-"ilk": "2026-12-28",
-"link": "https://forum.donanimhaber.com/kuponstore--164529303",
-"t": "kuponstore (0 cevap)"
-},
-{
-"ilk": "2026-12-28",
-"link": "https://forum.donanimhaber.com/bankalar-ref-50--164529168",
-"t": "BANKALAR REF + %50 (0 cevap)"
-},
-{
-"ilk": "2026-12-29",
-"link": "https://forum.donanimhaber.com/wraith-esports-yilbasi-indirimleri-ve-guncel-firsatlar--164530125",
-"t": "WRAITH ESPORTS | Yılbaşı İndirimleri ve Güncel Fırsatlar"
-},
-{
-"ilk": "2026-12-29",
-"link": "https://forum.donanimhaber.com/gamingin-yeni-adresi-gamergen-tr-secili-teknoloji-kategorilerde-indirim-firsatlarini-sunar--163300251",
-"t": "GAMER GEN.TR FIRSATLARI KAÇIRMA"
-},
 {
 "ilk": "2026-12-29",
 "link": "https://forum.donanimhaber.com/anthropic-in-claude-desktop-a-ekledigi-gizli-modul-ortaya-cikti-kullanici-verilerini-topladi--164528730",
@@ -611,6 +924,76 @@
 "ilk": "2026-12-31",
 "link": "https://forum.donanimhaber.com/mesaj/yonlen/164538385",
 "t": "Kazan35, 6 sa."
+},
+{
+"ilk": "2027-01-01",
+"link": "https://forum.donanimhaber.com/dijital-platform-uyelik-firsatlari--154029678",
+"t": "Dijital Platform Üyelik Fırsatları"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://forum.donanimhaber.com/hadi-app-ana-konu-tompay-dijital-odeme-hizmetleri-a101--154895843",
+"t": "Tombank Hadi Uygulaması ve Hadi Kredi Kartı Kampanyaları (ANAKONU)[A10"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://forum.donanimhaber.com/mc-donald-uygulamasi-burger-crush-tekrar-geldi-guncel-25-06-2024--158973275",
+"t": "Mc Donalds/Burger King/Tıkla Gelsin Avantajlı Kampanyaları(Güncel 04.0"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://forum.donanimhaber.com/ab-yasasi-firefox-a-yaradi-8-milyon-yeni-kullanici-kazandi--164540007",
+"t": "AB yasası Firefox'a yaradı: 8 milyon yeni kullanıcı kazandı (1 cevap)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://forum.donanimhaber.com/turkiye-de-2026-bilim-odulleri-sahiplerini-buldu--164536532",
+"t": "Türkiye'de 2026 Bilim Ödülleri sahiplerini buldu (2 cevap)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://forum.donanimhaber.com/amazon-turkiye-ve-firsatlari-ana-konu--135048063",
+"t": "Amazon Türkiye İndirimleri, Fırsatları ve Kampanyaları [ANA KONU] (426258 cevap)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://forum.donanimhaber.com/dijital-pc-oyun-firsatlari-ana-konu--25478058",
+"t": "[sizer]Dijital PC Oyun Fırsatları [ANA KONU] (374572 cevap)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://forum.donanimhaber.com/migros-guncel-kampanya-ve-firsatlari-ana-konu--132645733",
+"t": "Migros İndirim, Kampanya ve Fırsatları [Ana Konu] (202978 cevap)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://forum.donanimhaber.com/vodafone-gizli-tarifeler-faturali-faturasiz-2021-ve-2022-teklif-gelmeden-gecis-redlimitsiz-tarife--151044564",
+"t": "VODAFONE TR GİZLİ ÖZEL FATURALİ TARİFELER GÜNCEL HEDİYELİ KAMPANYALAR (8 cevap)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://forum.donanimhaber.com/vodafone-link-at-kazan-refefans-konusu--160222233",
+"t": "Vodafone Link AT 58 GB - Ev İnterneti 1500TL Kazan Referans Konusu (3 cevap)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://forum.donanimhaber.com/arkadaslar-selam-bilgisayar-basinda-uzun-sure-calisanlarin-veya-oyun-oynayanlarin-bazen-yasadigi-bi--164540834",
+"t": "Arkadaşlar selam, bilgisayar başında uzun süre çalışanların veya oyun (1 cevap)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://forum.donanimhaber.com/discord-a-vpn-siz-girmek-icin-ucretsiz-bir-program-yaptim-dpi-bypass--164541826",
+"t": "Discord'a VPN'siz girmek için ücretsiz bir program yaptım: DPI Bypass (0 cevap)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://forum.donanimhaber.com/para-kazandiran-uygulama-buldum--164541686",
+"t": "Para kazandıran uygulama buldum (0 cevap)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://forum.donanimhaber.com/mesaj/yonlen/164538385",
+"t": "Kazan35, dün"
 }
 ],
 "url": "https://forum.donanimhaber.com"
@@ -628,6 +1011,11 @@
 "ilk": "2026-12-29",
 "link": "https://forum.donanimhaber.com/gamingin-yeni-adresi-gamergen-tr-secili-teknoloji-kategorilerde-indirim-firsatlarini-sunar--163300251",
 "t": "Sponsorlu: GAMER GEN.TR FIRSATLARI KAÇIRMA"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://forum.donanimhaber.com/robot-supurgede-hangi-parca-ne-zaman-degisir-roborge-den-dh-ye-ozel-10-indirim--164520702",
+"t": "Sponsorlu: Robot Süpürgede Hangi Parça Ne Zaman Değişir? Roborge'den DH'ye Özel %10 İndirim"
 }
 ],
 "url": "https://forum.donanimhaber.com/sicak-firsatlar--f2118"
@@ -669,9 +1057,90 @@
 "ilk": "2026-12-30",
 "link": "https://www.enuygun.com/kampanyalar/arac-kiralama/garenta-araclarinda-15-indirim-1/",
 "t": "Garenta araçlarında %15 indirim!"
+},
+{
+"ilk": "2027-01-01",
+"t": "İlk yurt içi otel rezervasyonunda seçili otellerde 2.500 TL'ye varan indirim ENUYGUN mobil uygulamasında!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.enuygun.com/kampanyalar/otobus/bankkart-ile-otobus-bileti-alimina-150-tl-jest-lira-enuygun-comda/",
+"t": "Bankkart ile otobüs bileti alımına 150 TL Jest Lira ENUYGUN.com’da!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.enuygun.com/kampanyalar/otobus/balikesir-uludag-turizm-otobus-biletlerinde-150-tlye-varan-indirim/",
+"t": "Balıkesir Uludağ Turizm otobüs biletlerinde 150 TL'ye varan indirim!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.enuygun.com/kampanyalar/otobus/otobus-biletini-al-payfourdan-200-puan-kazan/",
+"t": "ENUYGUN'dan seyahatini planla, Payfour'dan 200 puan kazan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.enuygun.com/kampanyalar/happ-health-uyelerine-ozel-ayricaliklar-enuygun-mobil-uygulamasinda-hemen-enuygun-mobil-uygulamasi-uzerinden-ucak-otobus-bileti-otel-rezervasyonu-ve-arac-kiralama-islemlerini-7-indirimli-yap/",
+"t": "Happ Health üyelerine özel ayrıcalıklar ENUYGUN mobil uygulamasında. Hemen ENUYGUN mobil uygulaması üzerinden uçak, otobüs bileti, otel rezervasyonu ve araç kiralama işlemlerini %7 indirimli yap."
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.enuygun.com/kampanyalar/arac-kiralama/u-save-rent-a-car-araclarinda-10-indirim-2027/",
+"t": "U-Save Rent A Car araçlarında %10 indirim!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.enuygun.com/kampanyalar/arac-kiralama/rentone-rent-a-car-araclarini-20-indirimle-kirala/",
+"t": "Rentone Rent A Car araçlarını %20 indirimle kirala!"
 }
 ],
 "url": "https://www.enuygun.com/kampanyalar/"
+},
+"garanti-bbva-a28f53": {
+"ad": "Garanti BBVA",
+"alan": "bankalar",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"t": "GARJOLLY kodu ile Garanti BBVA Mobil’den müşterimiz olun, Jolly’den 1.000 TL indirim kazanın! Üstelik Bonus ile 10.000 TL ve üzeri ilk Jolly harcamanıza 1.500 TL Bonus fırsatından yararlanın!"
+},
+{
+"ilk": "2027-01-01",
+"t": "Müşterimiz Olun - Petrol Ofisi Kampanyası"
+},
+{
+"ilk": "2027-01-01",
+"t": "PETROL27 kodu ile Garanti BBVA Mobil’den müşterimiz olun, Petrol Ofisi’nde 1.000 TL hediye Positive Puan kazanın!"
+},
+{
+"ilk": "2027-01-01",
+"t": "KING2027 koduyla Garanti BBVA Mobil’den müşterimiz olun, Türkiye Burger King® restoranlarında Whopper Menü® kazanın! Üstelik, Bonus ile 500 TL Burger King® restoranlarındaki harcamanıza 750 TL bonus fırsatından yararlanın!"
+},
+{
+"ilk": "2027-01-01",
+"t": "Müşterimiz Olun - CarrefourSA Kampanyası"
+},
+{
+"ilk": "2027-01-01",
+"t": "Mobil’den müşterimiz olun, Carrefoursa Online’da 1.000 TL’ye kadar sepet ödemeniz 1 TL olsun! Üstelik, Bonus ile 1.500 TL ve üzeri Carrefoursa Online harcamanıza 1.000 TL bonus fırsatından yararlanın!"
+},
+{
+"ilk": "2027-01-01",
+"t": "Müşterimiz Olun - Domino’s Cüzdan Kuponu Kampanyası"
+},
+{
+"ilk": "2027-01-01",
+"t": "DMNS2027 koduyla Garanti BBVA Mobil’den müşterimiz olun, dominos.com.tr ve Domino’s uygulamasında geçerli 1.000 TL dijital cüzdan kuponu kazanın! Üstelik Bonus ile 1.000 TL Domino’s harcamanıza 1.000 TL Domino’s Bonus fırsatından yararlanın!"
+},
+{
+"ilk": "2027-01-01",
+"t": "MTV Kampanyası"
+},
+{
+"ilk": "2027-01-01",
+"t": "2027 Ocak Motorlu Taşıtlar Vergisi ödeme işlemlerine ücretsiz 3 taksit!"
+}
+],
+"url": "https://www.garantibbva.com.tr/kampanyalar"
 },
 "garanti-bbva-emeklilik-b036d9": {
 "ad": "Garanti BBVA Emeklilik",
@@ -720,6 +1189,74 @@
 {
 "ilk": "2026-12-31",
 "t": "Prim İadeli Hayat Sigortası Bonus Kampanyası (Ekim 2026)"
+},
+{
+"ilk": "2027-01-01",
+"t": "DijiBES Bonus Kampanyası"
+},
+{
+"ilk": "2027-01-01",
+"t": "Kendiniz veya çocuğunuz için Garanti BBVA Mobil, Garanti BBVA web sitesi, Garanti BBVA Emeklilik Mobil, ya da web sitemiz üzerinden BES başlatın, ödeme aracınızı Garanti BBVA Bireysel Bonus kredi kartı olarak belirleyin, aylık katkı payı tutarınıza göre 12.000 TL’ye varan bonus kazanın!"
+},
+{
+"ilk": "2027-01-01",
+"t": "Garanti BBVA Bireysel Bonus kredi kartınızla Garanti BBVA Mobil, Garanti BBVA Emeklilik Mobil ve Garanti BBVA Emeklilik web sitesi üzerinden Prim İadeli Hayat Sigortası başlatın, aylık ödeme tutarınıza göre 5.000 TL’ye varan bonus fırsatından yararlanın!"
+},
+{
+"ilk": "2027-01-01",
+"t": "Çocuklara BES Bonus Kampanyası (20 Kasım - 31 Aralık 2026)"
+},
+{
+"ilk": "2027-01-01",
+"t": "20 Kasım - 31 Aralık tarihleri arasındaki kampanya detayına"
+},
+{
+"ilk": "2027-01-01",
+"t": "1 Kasım - 20 Kasım tarihleri arasındaki kampanya detayına buradan ulaşabilirsiniz."
+},
+{
+"ilk": "2027-01-01",
+"t": "BES Ek Katkı Payı Bonus Kampanyası (Aralık 2026)"
+},
+{
+"ilk": "2027-01-01",
+"t": "1 - 31 Aralık tarihleri arasındaki kampanya detayına"
+},
+{
+"ilk": "2027-01-01",
+"t": "1 - 30 Kasım tarihleri arasındaki kampanya detayına"
+},
+{
+"ilk": "2027-01-01",
+"t": "BES Bonus Maaş Müşteri Kampanyası (Aralık 2026)"
+},
+{
+"ilk": "2027-01-01",
+"t": "1 Aralık - 31 Aralık tarihleri arasındaki kampanya detayına buradan ulaşabilirsiniz."
+},
+{
+"ilk": "2027-01-01",
+"t": "BES Shop&Fly Mil Kampanyası (Aralık 2026)"
+},
+{
+"ilk": "2027-01-01",
+"t": "01.12.2026-31.12.2026 tarihlerindeki kampanya detayına buradan ulaşabilirsiniz."
+},
+{
+"ilk": "2027-01-01",
+"t": "BES Miles&Smiles Mil Kampanyası (Aralık 2026)"
+},
+{
+"ilk": "2027-01-01",
+"t": "Prim İadeli Hayat Sigortası Bonus Kampanyası (Aralık 2026)"
+},
+{
+"ilk": "2027-01-01",
+"t": "Aralık ayı kampanya detayına buradan ulaşabilirsiniz."
+},
+{
+"ilk": "2027-01-01",
+"t": "16.11.2026-30.11.2026 tarihlerindeki kampanya detayına buradan ulaşabilirsiniz."
 }
 ],
 "url": "https://www.garantibbvaemeklilik.com.tr/kampanyalarimiz"
@@ -759,9 +1296,30 @@
 "ilk": "2026-12-31",
 "link": "https://www.hangikredi.com/odeabank-dijital-cozumler",
 "t": "%39,50'ye varan mevduat faiz oranları için hemen Odea'lı ol!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.hangikredi.com/uzaktan-musteri-edinimi/akbank",
+"t": "Mobilden Akbanklı olana, %0 faizli 140.000 TL nakit fırsatı"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.hangikredi.com/uzaktan-musteri-edinimi/cepteteb",
+"t": "%0'dan Başlayan Faiz Oranlarıyla 75.000 TL'ye Varan Kredi!"
 }
 ],
 "url": "https://www.hangikredi.com"
+},
+"hayat-finans-831a4a": {
+"ad": "Hayat Finans",
+"alan": "bankalar",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"t": "Dijital Üyeliklerde %75 Nakit İade Fırsatı!"
+}
+],
+"url": "https://www.hayatfinans.com.tr"
 },
 "hayat-pay-6c6c98": {
 "ad": "Hayat Pay",
@@ -771,9 +1329,54 @@
 "ilk": "2026-12-28",
 "link": "https://hayatpay.com.tr/kampanya/starbucks-1-icecek-hediye",
 "t": "Starbucks'ta 2 içecek hediye"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://hayatpay.com.tr/kampanya/ilk-market-fisinden-500-hayatpara-kazan",
+"t": "İlk market fişinden 500 hayatpara kazan"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://hayatpay.com.tr/kampanya/ilk-fatura-odemenden-500-hayatpara-kazan",
+"t": "İlk fatura ödemenden 500 hayatpara kazan"
 }
 ],
 "url": "https://hayatpay.com.tr/kampanya"
+},
+"hesap-com-f4ad37": {
+"ad": "Hesap.com",
+"alan": "sosyal",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"t": "01.01.2027 itibarıyla TCMB politika faizi %36 olarak duyuruldu. Bu dönemde banka kredi faizleri ortalama %3,83 seviyesinde seyretti. Son 12 ayın en yüksek faiz oranı %4,29, en düşük faiz oranı ise %3,69 oldu. Aylık enflasyon oranı %1,11 olarak duyuruldu. Böylece 2027 yılı enflasyon oranı %30,08 olarak güncellendi."
+},
+{
+"ilk": "2027-01-01",
+"t": "Konut Kredisi: Son 1 yılın en düşük oranı %2,48, en yüksek oranı ise %2,97 oldu. Bugün konut kredisi çekmek istersen ortalama faiz oranı: %2,94."
+},
+{
+"ilk": "2027-01-01",
+"t": "İhtiyaç Kredisi: Son 1 yılın en düşük oranı %3,69, en yüksek oranı ise %4,29 oldu. Bugün ihtiyaç kredisi çekmek istersen ortalama faiz oranı: %3,83."
+},
+{
+"ilk": "2027-01-01",
+"t": "Taşıt Kredisi: Son 1 yılın en düşük oranı %2,32, en yüksek oranı ise %3,54 oldu. Bugün taşıt kredisi çekmek istersen ortalama faiz oranı: %3,18."
+},
+{
+"ilk": "2027-01-01",
+"t": "Ticari Krediler: Son 1 yılın en düşük oranı %3,20, en yüksek oranı ise %3,80 oldu. Bugün ticari kredi kullanmak istersen ortalama faiz oranı: %3,45."
+},
+{
+"ilk": "2027-01-01",
+"t": "25.12.2026 itibarıyla piyasalarda güncel tablo netleşti. Bu dönemde banka 1 aya kadar vadeli mevduat faizleri ortalama %43,77 seviyesinde seyretti. Son 12 ayın en yüksek faiz oranı %46,67, en düşük faiz oranı ise %41,45 oldu."
+},
+{
+"ilk": "2027-01-01",
+"t": "01.01.2027 itibarıyla TCMB politika faizi %36 olarak duyuruldu. Aylık enflasyon oranı %1,11 olarak duyuruldu. Böylece 2027 yılı enflasyon oranı %30,08 olarak güncellendi."
+}
+],
+"url": "https://hesap.com"
 },
 "hesapkurdu-afeabf": {
 "ad": "Hesapkurdu",
@@ -826,6 +1429,14 @@
 {
 "ilk": "2026-12-30",
 "t": "%0–%3,89 Faiz"
+},
+{
+"ilk": "2027-01-01",
+"t": "%0–%3,54 Faiz"
+},
+{
+"ilk": "2027-01-01",
+"t": "%3,99 Kâr Payı"
 }
 ],
 "url": "https://www.hesapkurdu.com"
@@ -923,6 +1534,83 @@
 }
 ],
 "url": "https://indigodergisi.com"
+},
+"is-bankasi-21b5dc": {
+"ad": "İş Bankası",
+"alan": "bankalar",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"link": "https://www.maximum.com.tr/kampanyalar/gelir-vergisi-tapu-harc-ve-emlak-vergisi-odemelerinize-sonradan-taksit-firsati",
+"t": "2.500 TL - 25.000 TL Arası Gelir Vergisi, Motorlu Taşıtlar Vergisi, Tapu Harç ve Emlak Vergisi Ödemelerinize Sonradan 3 Taksit Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.maximum.com.tr/kampanyalar/gelir-motorlu-tasitlar-tapu-harc-ve-emlak-vergisi-odemelerinize-sonradan-taksit-kampanyasi",
+"t": "25.000 TL - 5.000.000 TL Arası Motorlu Taşıtlar Vergisi, Gelir Vergisi, Tapu Harç ve Emlak Vergisi Ödemelerinize Sonradan 2 Taksit Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.maximum.com.tr/kampanyalar/mtv-odemelerinize-taksit-firsati#gecmis",
+"t": "Motorlu Taşıtlar Vergisi (MTV) Ödemelerinizde 3 Taksit Ayrıcalığı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.maximum.com.tr/kampanyalar/hepsiburadada-taksit-firsati#gecmis",
+"t": "Hepsiburada'da Peşin Fiyatına 6 Taksit Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.maximum.com.tr/kampanyalar/market-alisverisinize-maxipuan",
+"t": "15.000 TL ve Üzeri Market Alışverişinize 1.250 TL'ye Varan MaxiPuan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.maximum.com.tr/kampanyalar/market-harcamalariniza-maxipuan-firsati#gecmis",
+"t": "Market Alışverişlerinize 3.500 TL'ye varan MaxiPuan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.maximum.com.tr/kampanyalar/underarmourda-pesin-fiyatina-6taksit-firsati#gecmis",
+"t": "Under Armour'da Vade Farksız 6 Taksit Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.maximum.com.tr/kampanyalar/in-formalda-taksit-firsati#gecmis",
+"t": "In-Formal'da Vade Farksız 6 Taksit Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.maximum.com.tr/kampanyalar/majede-taksit-firsati#gecmis",
+"t": "Maje'de Vade Farksız 6 Taksit Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.maximum.com.tr/kampanyalar/sandroda-taksit-firsati#gecmis",
+"t": "Sandro'da Vade Farksız 6 Taksit Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.maximum.com.tr/kampanyalar/eleventyde-taksit-firsati#gecmis",
+"t": "Eleventy'de Vade Farksız 6 Taksit Fırsatı!"
+}
+],
+"url": "https://www.maximum.com.tr/kampanyalar"
+},
+"is-yatirim-b64f89": {
+"ad": "İş Yatırım",
+"alan": "yatirim",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"t": "Bankalı olan ve kampanya tarihleri içerisinde yatırım hesabı açan bireysel ve esnaf/gerçek kişi tacir müşteriler yararlanabilecektir."
+},
+{
+"ilk": "2027-01-01",
+"t": "Kampanya sonrası dönem olan 1 Mart 2027 ve sonrasında gerçekleştirilecek işlemler için komisyon oranı, Bankamızın komisyon tarifesine göre güncellenecektir."
+}
+],
+"url": "https://www.isbank.com.tr/kampanyalar/iscepten-is-bankali-olanlara-avantajli-hisse-senedi-komisyon-ayricaligi"
 },
 "isin-olsa-b696b7": {
 "ad": "İşin Olsa",
@@ -1037,6 +1725,16 @@
 "ilk": "2026-12-31",
 "link": "https://www.isinolsa.com/motorine-3-lira-26-kurus-indirim-bekleniyor-50-litrelik-depoda-163-tl-fark/",
 "t": "Motorine 3 Lira 26 Kuruş İndirim Bekleniyor! 50 Litrelik Depoda 163 TL Fark"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isinolsa.com/toki-taksit-zammi-icin-gozler-4-ocakta-10-bin-tl-odeyen-ne-kadar-odeyecek/",
+"t": "TOKİ Taksit Zammı İçin Gözler 4 Ocak’ta: 10 Bin TL Ödeyen Ne Kadar Ödeyecek?"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isinolsa.com/saglik-bakanligi-200-psikolog-ve-klinik-psikolog-alimi-kpss-taban-puanlari/",
+"t": "Sağlık Bakanlığı 200 Psikolog ve Klinik Psikolog Alımı! KPSS Taban Puanları"
 }
 ],
 "url": "https://www.isinolsa.com"
@@ -1049,6 +1747,151 @@
 "ilk": "2026-12-31",
 "link": "https://www.isbank.com.tr/kampanyalar",
 "t": "Tüm Kampanyalar (202)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar",
+"t": "Tüm Kampanyalar (67)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/diger-kampanyalar",
+"t": "Diğer Kampanyalar (2)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/seyahat-kampanyalari",
+"t": "Seyahat Kampanyaları (2)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/turizm-kampanyalari",
+"t": "Turizm Kampanyaları (1)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/otomotiv-kampanyalari",
+"t": "Otomotiv Kampanyaları (1)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/giyim-aksesuar-kampanyalari",
+"t": "Giyim-Aksesuar Kampanyaları (10)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/gida-market-kampanyalari",
+"t": "Gıda-Market Kampanyaları (5)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/egitim-kirtasiye-kampanyalari",
+"t": "Eğitim-Kırtasiye Kampanyaları (3)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/dekorasyon-mobilya-kampanyalari",
+"t": "Dekorasyon-Mobilya Kampanyaları (1)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/arac-kiralama-kampanyalari",
+"t": "Araç Kiralama Kampanyaları (1)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/iscep-kampanyalari",
+"t": "İşCep Kampanyaları (5)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/maximum-kart-kampanyalari",
+"t": "Maximum Kart Kampanyaları (2)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/e-ticaret-kampanyalari",
+"t": "E-Ticaret Kampanyaları (8)"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/maximum-ile-yurtici-ucak-biletlerinde-taksit-firsati-etsde",
+"t": "01 Ocak - 31 Aralık 2027 tarihleri arasında Maximum Kart’ınız ile etstur.com üzerinden alacağınız yurt içi uçak biletlerinde, peşin fiyatına (vade farksız) 3 veya 6 taksit imkanı sunulmaktadır."
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/maximiles-black-sahiplerine-ozel-otopark-odemelerinde-indirim",
+"t": "Maximiles Black Sahiplerine Özel Otopark Ödemelerinde İndirim"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/maximiles-black-sahiplerine-ozel-otopark-odemelerinde-indirim",
+"t": "Maximiles Black sahiplerine özel otopark ödemelerinde %50 indirim ayrıcalığı sizinle."
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/maximiles-black-sahiplerine-yurt-disi-cikis-harci-indirimi",
+"t": "Maximiles Black Sahiplerine Yurt Dışı Çıkış Harcı İndirimi"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/maximiles-black-sahiplerine-yurt-disi-cikis-harci-indirimi",
+"t": "Maximiles Black ile yurt dışı çıkış harcı ödemelerinde indirim ayrıcalığından yararlanabilirsiniz."
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/maximiles-black-sahiplerine-secili-otellerde-indirim",
+"t": "Maximiles Black Sahiplerine Tüm Dünyadaki Otellerde %5’e Varan İndirim"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/maximiles-black-sahiplerine-secili-otellerde-indirim",
+"t": "Maximiles Black ile tüm dünyadaki otellerde %5’e varan indirim ayrıcalığından yararlanabilirsiniz."
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/yurt-disina-para-transferi-ayricaligi",
+"t": "İşCep ve İnternet Şubesi'nden yurt dışındaki banka hesaplarına yapacağınız aylık 70.000 TL'ye kadar olan ilk 2 adet para transferi işleminizi ücretsiz yapabilirsiniz."
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/maximiles-black-sahiplerine-ozel-restoran-harcamalarinda-indirim",
+"t": "Maximiles Black Sahiplerine Özel Restoran Harcamalarında İndirim"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/maximiles-black-sahiplerine-ozel-restoran-harcamalarinda-indirim",
+"t": "Maximiles Black sahipleri restoran harcamalarında %20'ye varan indirim ayrıcalığından faydalanıyor."
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/is-black-kart-sahiplerine-secili-giyim-magazalarina-ozel-indirim",
+"t": "Seçili Giyim Mağazalarına Özel İndirim"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/is-black-kart-sahiplerine-secili-giyim-magazalarina-ozel-indirim",
+"t": "Black Plus müşterilerine özel seçili giyim mağazalarında 1.000 TL indirim fırsatı sizinle!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/is-black-kultur-ve-sanat-harcamalarinizda-indirim-ayricaliklari",
+"t": "Kültür ve Sanat Harcamalarınızda İndirim Ayrıcalıkları"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/is-black-kultur-ve-sanat-harcamalarinizda-indirim-ayricaliklari",
+"t": "İş Bankası kredi kartları ile yapacağınız kültür ve sanat harcamalarınızda indirim ayrıcalığı sizinle."
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/underarmourda-pesin-fiyatina-6taksit-firsati#gecmis",
+"t": "Under Armour'da Vade Farksız 6 Taksit Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.isbank.com.tr/kampanyalar/in-formalda-taksit-firsati#gecmis",
+"t": "In-Formal'da Vade Farksız 6 Taksit Fırsatı!"
 }
 ],
 "url": "https://www.isbank.com.tr/kampanyalar"
@@ -1196,9 +2039,286 @@
 {
 "ilk": "2026-12-31",
 "t": "Son güncelleme: 31 Aralık 2026"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kampanist.com/kampanyalar/is-bankasi-troy-logolu-maximiles-ya-da-bankamatik-kartlari-ile-restora-f9d48493-9753-4c72-b8de-0a25ce85c258",
+"t": "TROY logolu Maximiles ya da Bankamatik Kartları ile restoran ödemelerinde MaxiPuan fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kampanist.com/kampanyalar/is-bankasi-troy-logolu-maximiles-ya-da-bankamatik-kartlari-ile-restora-f9d48493-9753-4c72-b8de-0a25ce85c258",
+"t": "Son gün 4 Oca"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kampanist.com/kampanyalar/yapi-kredi-silver-logolu-mastercard-iniza-ozel-yurt-disi-restoran-ve-k-8c89e10e-19d3-4bd5-875f-999d0bef1372",
+"t": "Silver logolu Mastercard’ınıza özel yurt dışı restoran ve kafe ödemelerinde %15 indirim!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kampanist.com/kampanyalar/yapi-kredi-silver-logolu-mastercard-iniza-ozel-yurt-disi-restoran-ve-k-8c89e10e-19d3-4bd5-875f-999d0bef1372",
+"t": "Son gün 28 May"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kampanist.com/kampanyalar/garanti-bbva-carrefoursa-da-pesin-fiyatina-4-aya-varan-taksit-c36707c7-7c99-4bc2-b933-c84a4d0f03a3",
+"t": "CarrefourSA'da peşin fiyatına 4 aya varan taksit!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kampanist.com/kampanyalar/garanti-bbva-carrefoursa-da-pesin-fiyatina-4-aya-varan-taksit-c36707c7-7c99-4bc2-b933-c84a4d0f03a3",
+"t": "Son gün 31 Oca"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kampanist.com/kampanyalar/denizbank-toyzz-shop-ta-pesin-fiyatina-5-taksit-firsati-d466067e-d1b4-4851-b5f0-6b6b51f0da6e",
+"t": "Toyzz Shop’ta Peşin Fiyatına 5 Taksit Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kampanist.com/kampanyalar/giyim-elektronik-ve-kozmetik-kampanyasi-f8165b39-f421-405e-b3d2-7437088063b0",
+"t": "Giyim Elektronik ve Kozmetik Kampanyası"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kampanist.com/kampanyalar/giyim-elektronik-ve-kozmetik-kampanyasi-f8165b39-f421-405e-b3d2-7437088063b0",
+"t": "Son gün 1 Oca"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kampanist.com/kampanyalar/is-bankasi-adana-01-burda-avm-de-secili-magazalarda-maximum-kart-la-ya-52fea105-dac9-4ceb-a630-19f07618e8a6",
+"t": "Adana 01 Burda AVM’de seçili mağazalarda Maximum Kart’la yapacağınız alışverişlerinizde yıl sonuna kadar toplam 3.000 TL’ye varan MaxiPuan kazanma fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kampanist.com/kampanyalar/garanti-bbva-ozdilek-te-6-aya-varan-taksit-firsati-62fcb17a-fc37-458a-8259-fd706c22f1a1",
+"t": "Özdilek'te 6 aya varan taksit fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kampanist.com/kampanyalar/is-bankasi-2026-yilinda-yapacaginiz-ilk-yapay-zeka-odemenize-250-tl-ye-89455976-e33e-4e52-92fb-bf5ddbd8faa1",
+"t": "2026 Yılında Yapacağınız İlk Yapay Zeka Ödemenize 250 TL'ye Varan MaxiPuan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kampanist.com/kampanyalar/yapi-kredi-ikea-da-pesin-fiyatina-6-taksit-firsati-f7caa323-f713-4cc2-be57-a9a25abe39ad",
+"t": "IKEA’da peşin fiyatına 6 taksit fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kampanist.com/kampanyalar/is-bankasi-iscep-ten-yurt-disi-cikis-harci-odeyenlere-yurt-disi-ve-dut-3b24165e-b1b9-4494-858f-37e5b2a9c69b",
+"t": "İşCep'ten Yurt Dışı Çıkış Harcı Ödeyenlere Yurt Dışı ve Duty Free Alışverişlerinde 2.000 TL’ye Varan MaxiPuan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kampanist.com/kampanyalar/is-bankasi-iscep-ten-yurt-disi-cikis-harci-odeyenlere-yurt-disi-ve-dut-6246d387-1b0e-4dbe-a015-cecefd3bb89b",
+"t": "İşCep'ten Yurt Dışı Çıkış Harcı Ödeyenlere Yurt Dışı ve Duty Free Alışverişlerinde Toplam 1.500 TL’ye Varan MaxiPuan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kampanist.com/kampanyalar/halkbank-ozdilek-magazalarinda-6-taksit-b2482b13-2e4a-4a6a-83cc-209c13719db7",
+"t": "Özdilek Mağazalarında 6 Taksit"
+},
+{
+"ilk": "2027-01-01",
+"t": "Son güncelleme: 1 Ocak 2027"
 }
 ],
 "url": "https://kampanist.com/"
+},
+"kart-43b007bf": {
+"ad": "Kuveyt Türk",
+"alan": "bankalar",
+"satirlar": [
+{
+"detay": [
+"Kampanya Tarihleri",
+"1.01.2027 - 31.01.2027",
+", 31 Ocak 2027 tarihine kadar tek seferde yapacağınız 5.000 TL ve üzeri ulaşım harcamalarında 250 TL, toplamda 500 TL Altın Puan kazandırıyor.",
+"NASIL YARARLANILIR?",
+"’de yer alan ‘Kampanyalar’ menüsünden kampanyaya katılabilirsiniz.",
+"31 Ocak 2027 tarihine kadar Sağlam Kartınız ile tek seferde 10.000 TL ve üzeri ulaşım harcaması yaparak Altın Puan kazanın.",
+"KAMPANYA DETAYLARI",
+"Kampanya; Sağlam Kart, Sağlam Kart Kampüs, Sağlam Kart Genç ile bu kartların sanal ve ek kartları için geçerlidir.",
+"Tek seferde gerçekleştirilen 5.000 TL ve üzeri konaklama harcamasına 250 TL Altın Puan verilir.",
+"Kampanya kapsamında müşteri başına toplamda en fazla 500 TL Altın Puan kazanılabilir.",
+"ÖNEMLİ BİLGİLER",
+"Kampanyaya katılım yapılmalıdır.",
+"Kampanya katılımı 70.000 müşteri ile sınırlıdır.",
+"Kampanya müşteri bazlıdır.",
+"Ardışık olarak yapılan işlemlerden ilk harcamadan sonraki harcamalarınız kampanya kapsamında değerlendirilmemektedir.",
+"Altın Puan bakiyeleri ekstre kesim tarihinde altına dönüştürülerek hesaplara aktarılacaktır."
+],
+"ilk": "2027-01-01",
+"link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/ulasim-harcamalariniza-500-tlye-varan-altin-puan",
+"t": "Ulaşım Harcamalarınıza 500 TL’ye Varan Altın Puan! — Sağlam Kart ile yapacağınız ulaşım harcamalarınızda Altın Puan fırsatı sizi bekliyor. · 2027-01-01 → 2027-01-31"
+},
+{
+"detay": [
+"Kampanya Tarihleri",
+"1.01.2027 - 31.01.2027",
+", 31 Ocak 2027 tarihine kadar tek seferde yapacağınız 10.000 TL ve üzeri konaklama harcamasında 500 TL Altın Puan kazandırıyor.",
+"NASIL YARARLANILIR?",
+"’de yer alan ‘Kampanyalar’ menüsünden kampanyaya katılabilirsiniz.",
+"31 Ocak 2027 tarihine kadar Sağlam Kartınız ile tek seferde 10.000 TL ve üzeri konaklama harcaması yaparak Altın Puan kazanın.",
+"KAMPANYA DETAYLARI",
+"Kampanya; Sağlam Kart, Sağlam Kart Kampüs, Sağlam Kart Genç ile bu kartların sanal ve ek kartları için geçerlidir.",
+"Tek seferde gerçekleştirilen 10.000 TL ve üzeri konaklama harcamasına 500 TL Altın Puan verilir.",
+"Kampanya kapsamında müşteri başına toplamda en fazla 500 TL Altın Puan kazanılabilir.",
+"ÖNEMLİ BİLGİLER",
+"Kampanyaya katılım yapılmalıdır.",
+"Kampanya katılımı 70.000 müşteri ile sınırlıdır.",
+"Kampanya müşteri bazlıdır.",
+"Ardışık olarak yapılan işlemlerden ilk harcamadan sonraki harcamalarınız kampanya kapsamında değerlendirilmemektedir.",
+"Altın Puan bakiyeleri ekstre kesim tarihinde altına dönüştürülerek hesaplara aktarılacaktır."
+],
+"ilk": "2027-01-01",
+"link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/konaklama-harcamaniza-500-tl-altin-puan",
+"t": "Konaklama Harcamanıza 500 TL Altın Puan! — Sağlam kart ile yapacağınız konaklama harcamanızda Altın Puan fırsatı sizi bekliyor. · 2027-01-01 → 2027-01-31"
+},
+{
+"detay": [
+"Kampanya Tarihleri",
+"1.02.2024 - 31.01.2027",
+"'den müşterimiz olanlara özel kart harcamaları, fatura talimatı ve davet kodu kampanyalarından toplamda 6.000 TL kazanma fırsatı.",
+"6.000 TL Hediye’de Neler Var?",
+"Davet kodunu kullanarak mobilden veya Self Nokta'dan Kuveyt Türklü olup 500 TL harcama iadesi kazanabilirsiniz. Ayrıca kendi davet kodunuzu da yakınlarınız ile paylaşarak",
+"’den müşterimiz olan 10 yakınınız için 5.000 TL, toplamda 5.500 TL kazanabilirsiniz. Kampanya hakkında detaylı bilgi için",
+"tıklayınız.",
+"’den ya da Self Nokta'dan müşterimiz olanlar 16 Haziran 2025 tarihi sonrasında verdikleri ilk fatura talimatlarında 100, ikincisinde 150, üçüncüsünde ise 250 TL ile toplamda 500 TL hediye kazanıyor! Kampanya hakkında detaylı bilgi için",
+"Kampanyalarımızdan aynı anda faydalanarak toplamda 6.000 TL kazanmak için hemen",
+"’den ya da Self Nokta'dan müşterimiz olun, size özel avantajlardan faydalanın.",
+"Kampanya Koşulları",
+"Kampanya kapsamında kazanılan hediyeler aktif olarak kullandığınız nakit kart veya kredi kartına yüklenecektir.",
+"Kampanyadan",
+"'den veya Self Nokta'dan Kuveyt Türklü olan bireysel müşteriler faydalanabilir.",
+"Kampanyaya katılım 30.000 kişi ile sınırlıdır.",
+"Kuveyt Türk, önceden haber vermeden kampanya koşullarında değişiklik yapabilir ya da kampanyayı sonlandırabilir."
+],
+"ilk": "2027-01-01",
+"link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/musteri-ol-kampanyalari/mobilden-kuveyt-turklu-olanlara-toplamda-6000-tlye-varan-hediye",
+"t": "Mobilden Kuveyt Türklü Olanlara Toplamda 6.000 TL'ye Varan Hediye! — Mobilden Kuveyt Türklü Olun Toplamda 6.000 TL'ye Varan Hediye Kazanın! · 2024-02-01 → 2027-01-31"
+},
+{
+"detay": [
+"Kampanya Tarihleri",
+"22.10.2025 - 31.01.2027",
+"2 ay ertelemeli İhtiyaç Kart, yeni müşterilere özel 100.000 TL’ye kadar %1,99 kâr payı oranıyla 12 aya varan taksit fırsatı sunuyor!",
+"uygulamasından görüntülü görüşme ile Kuveyt Türk müşterisi olan yeni müşteriler kampanyadan yararlanabilirler.",
+"Kampanyadan faydalanmak için izlenmesi gereken adımlar: Son 30 gün içerisinde müşteri olan Kuveyt Türk müşterilerinin Kuveyt Türk Mobil veya Kuveyt Türk şubeleri üzerinden İhtiyaç Kart'a başvurmaları gerekmektedir.",
+"Kampanya 100.000 TL'ye kadar olan başvurularda 12 aya varan taksit seçenekleri için geçerlidir. 100.000 TL üstü başvurularda İhtiyaç Kart teklifi liste fiyatı üzerinden yapılacaktır.",
+"İhtiyaç Kart başvurusu, görüntülü görüşme ile müşteri olma tarihinden itibaren 30 gün içerisinde yapılmalıdır.",
+"12 ay vadeli 10.000 TL’lik başvuru için örnek ödeme planı: Aylık kar oranı %1,99, aylık maliyet %0,0862, yıllık maliyet %36,3758, ödenecek toplam tutar 12.125,92 TL.",
+"Kuveyt Türk Self Noktalarından müşteri olan müşteriler de kampanyadan yararlanabilirler.",
+"Telefon",
+"Doğum Tarihi",
+"Önemli not: Sadece kendi adınıza başvuru yapabilirsiniz. Üçüncü kişilerin adına işlem yapılamamaktadır.",
+"QR Kodunu Okut"
+],
+"ilk": "2027-01-01",
+"link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/musteri-ol-kampanyalari/yeni-musterilere-ozel-ihtiyac-kartta-199-kar-payi-oran-firsati",
+"t": "Yeni Müşterilere Özel İhtiyaç Kart'ta %1,99 Kâr Payı Oran Fırsatı! — 2 ay ertelemeli İhtiyaç Kart'ta yeni müşterilere özel 100.000 TL’ye kadar %1,99 kâr payı oranıyla 12 aya varan taksit fırsatı! · 2025-10-22 → 2027-01-31"
+},
+{
+"detay": [
+"Kampanya Tarihleri",
+"23.06.2025 - 31.01.2027",
+"7.250 TL Hediye’de Neler Var?",
+"Davet kodunu kullanarak Kuveyt Türk Mobil'den Kuveyt Türklü olup 500 TL harcama iadesi kazanabilirsiniz. Ayrıca kendi davet kodunuzu da yakınlarınız ile paylaşarak Kuveyt Türk Mobil’den müşterimiz olan 10 yakınınız için 5.000 TL, toplamda 5.500 TL kazanabilirsiniz. Kampanya hakkında detaylı bilgi için",
+"tıklayınız.",
+"Kampüs Hoş Geldin kampanyasından 500 TL Hediye! Detaylı bilgi için",
+"Kampüs Kart harcamalarında 1.250 TL’ye varan hediye! Detaylı bilgi için",
+"Kampanya Koşulları",
+"Davet et kazan kampanyasından mobilden Kuveyt Türklü olup kampüslü olan müşteriler faydalanabilir.",
+"İlk Sağlam Nakit Kart harcaması kampanyasından bütün kampüslüler yararlanabilir.",
+"Kampanyaya katılım 30.000 kişi ile sınırlıdır.",
+"Kuveyt Türk, önceden haber vermeden kampanya koşullarında değişiklik yapabilir ya da kampanyayı sonlandırabilir.",
+"Bu kampanya diğer kampanyalarla birleştirilemez.",
+"’den hemen müşterimiz olmak için",
+"tıklayın.",
+"Elektronik cüzdan harcamaları kampanyaya dahil değildir."
+],
+"ilk": "2027-01-01",
+"link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/musteri-ol-kampanyalari/kuveyt-turk-kampuse-gelenlere-7250-tlye-varan-hediye",
+"t": "Kuveyt Türk Kampüs’e Gelenlere 7.250 TL'ye Varan Hediye! — Kuveyt Türk Kampüs'e katılanlar davet kodu, kart harcamaları ve ilk E-Ticaret harcaması kampanyalarından toplamda 7.250 TL Hediye! · 2025-06-23 → 2027-01-31"
+},
+{
+"detay": [
+"Kampanya Tarihleri",
+"1.01.2027 - 31.01.2027",
+"Kuveyt Türk bireysel kredi kartları",
+", 1-31 Ocak 2027 tarihleri arasında elektrikli araç şarj istasyonlarından yapacağınız 300 TL ve üzeri harcamalarınızda %10, toplamda 750 TL indirim kazandırıyor.",
+"✅ NASIL YARARLANILIR?",
+"1-31 Ocak 2027 tarihleri arasında elektrikli araç şarj istasyonlarında",
+"Kuveyt Türk bireysel kredi kartlarınız",
+"ile harcama yaparak kampanyadan yararlanabilirsiniz.",
+"Kampanyadan faydalanmak için işlem yapmadan önce Mobil Şube üzerinden kampanyaya katılım yapılması gerekmektedir.",
+"💳 KAMPANYA DETAYLARI",
+"Kampanyadan maksimum 750 TL indirim kazanılabilir.",
+"Miles & Smiles, Sağlam Kart ve Özel Bankacılık World Elite dahil",
+"tüm bireysel kredi kartları",
+"ile ek ve sanal kartlar kampanyaya dahildir.",
+"Kazanım müşteri bazlıdır.",
+"📌 ÖNEMLİ BİLGİLER"
+],
+"ilk": "2027-01-01",
+"link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/elektrikli-arac-sarjiniza-ozel-750-tlye-varan-indirim",
+"t": "Elektrikli Araç Şarjınıza Özel 750 TL'ye Varan İndirim! — Kuveyt Türk bireysel kredi kartlarıyla elektrikli araç şarj istasyonlarından yapacağınız 300 TL ve üzeri harcamalarınızda %10, toplamda 750 TL indirim kazandırıyor. · 2026-12-31 → 2027-01-31"
+},
+{
+"detay": [
+"Hemen Öde",
+"Kampanya Tarihleri",
+"1.01.2027 - 31.01.2027",
+"NASIL YARARLANILIR?",
+"Ödeme yapmadan önce",
+"’den kampanyaya katılın.",
+"Ardından Kuveyt Türk Mobil’de Menü > Ödemeler > Vergi/Resmi Kurumlar > Vergi Ödemeleri adımlarını izleyerek ödemenizi tamamlayın.",
+"KAMPANYA DETAYLARI",
+"100 TL - 50.000 TL arasındaki MTV ödemelerine vade farksız 3 taksit uygulanır.",
+"Her müşteri kampanya kapsamında en fazla 3 işlem gerçekleştirebilir.",
+"Kampanyadan Sağlam Kart, Sağlam Kart Kampüs, Sağlam Kart Genç, Miles&Smiles ve Özel Bankacılık World Elite kredi kartları ile bu kartların ek ve sanal kartları faydalanabilir.",
+"ÖNEMLİ BİLGİLER",
+"Kampanya 31 Ocak 2027 tarihine kadar geçerlidir.",
+"Katılım 80.000 kişi ile sınırlıdır.",
+"KAMPANYA DIŞI KATEGORİLER",
+"dışında yapılan MTV ödemeleri kampanyaya dahil değildir."
+],
+"ilk": "2027-01-01",
+"link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/mtv-odemelerinizde-vade-farksiz-3-taksit",
+"t": "MTV Ödemelerinizde Vade Farksız 3 Taksit! — MTV ödemelerinizi vade farksız 3 taksit ile kolayca gerçekleştirin! 100 TL – 50.000 TL arası ödemelerinizi avantajlı şekilde bölün. · 2026-12-31 → 2027-01-31"
+},
+{
+"detay": [
+"Kampanya Tarihleri",
+"30.11.2026 - 31.01.2027",
+"NASIL YARARLANILIR?",
+"Kampanyaya katılmak için ödeme öncesinde",
+"üzerinden katılım sağlayın.",
+"31 Ocak 2027’ye kadar tek seferde 1.000 TL ve üzeri harcama yaparak Altın Puan kazanın.",
+"KAMPANYA DETAYLARI",
+"1.000 TL ve üzeri her güzellik ve bakım harcamasına 100 TL, toplamda 300 TL Altın Puan kazanılır.",
+"Sağlam Kart Kampüs",
+", Sağlam Kart Genç ve",
+"Özel Bankacılık World Elite",
+"kredi kartları kampanyaya dahildir.",
+"Kazanım müşteri bazlıdır.",
+"ÖNEMLİ BİLGİLER",
+"Kampanya katılımı 50.000 müşteri ile sınırlıdır.",
+"Bir müşteri en fazla 300 TL Altın Puan kazanabilir."
+],
+"ilk": "2027-01-01",
+"link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/750-tlye-varan-altin-puan-dokunusu",
+"t": "750 TL'ye Varan Altın Puan Dokunuşu! — Sağlam Kart, 31 Ocak 2027 tarihine kadar tek seferde yapacağınız 750 TL ve üzeri güzellik ve bakım harcamalarında 75 TL, toplamda 750 TL Altın Puan kazandırıyor. · 2026-11-29 → 2027-01-31"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/rentgo-ile-40-indirim-firsati",
+"t": "RentGo ile %40 İndirim Fırsatı! — RentGo ile Kuveyt Türk Bireysel Kredi Kartlarında %40 indirim fırsatı! · 2024-06-30 → 2027-12-31"
+}
+],
+"url": "https://www.kuveytturk.com.tr/kampanyalar"
 },
 "kart-asistanim-4e80ae": {
 "ad": "Kart Asistanım",
@@ -1307,6 +2427,56 @@
 "ilk": "2026-12-31",
 "link": "https://kartasistanim.com/kampanyalar/kategori/elektronik",
 "t": "Elektronik 77 aktif kampanya"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartasistanim.com/veri/aylik/aralik-2026",
+"t": "2.529 kampanya izlendi · 861 tanesi ilk kez bu ay görüldü · banka ve kategori kırılımı"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartasistanim.com/kampanyalar/kategori/giyim",
+"t": "Giyim 510 aktif kampanya"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartasistanim.com/kampanyalar/kategori/e-ticaret",
+"t": "E-ticaret 149 aktif kampanya"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartasistanim.com/kampanyalar/kategori/mobilya",
+"t": "Mobilya 134 aktif kampanya"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartasistanim.com/kampanyalar/kategori/otomotiv",
+"t": "Otomotiv 47 aktif kampanya"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartasistanim.com/kampanyalar/kategori/beyaz-esya",
+"t": "Beyaz Eşya 45 aktif kampanya"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartasistanim.com/kampanyalar/maximum/giyim",
+"t": "Maximum Giyim · 78 kampanya"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartasistanim.com/kampanyalar/bankkart/giyim",
+"t": "Bankkart Giyim · 52 kampanya"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartasistanim.com/kampanyalar/bonus/e-ticaret",
+"t": "Bonus E-ticaret · 32 kampanya"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartasistanim.com/kampanyalar/marka/pazarama",
+"t": "Pazarama 42 kampanya"
 }
 ],
 "url": "https://kartasistanim.com"
@@ -1334,6 +2504,75 @@
 {
 "ilk": "2026-12-31",
 "t": "KartAvantaj 5.969 aktif kart kampanyasını tek yerde toplar: 32 banka, 1.512 marka. Aynı harcama için alacağınız indirime, puana veya nakit iadeye bakın; taksit sayısını ve minimum harcama koşulunu da kontrol edin."
+},
+{
+"ilk": "2027-01-01",
+"t": "KartAvantaj 3.527 aktif kart kampanyasını tek yerde toplar: 31 banka, 1.180 marka. Aynı harcama için alacağınız indirime, puana veya nakit iadeye bakın; taksit sayısını ve minimum harcama koşulunu da kontrol edin."
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/bonus-genc-market-kampanyasi",
+"t": "550 TL Bonus"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/bonus-genc-market-kampanyasi",
+"t": "Bonus Genç'le Market Alışverişlerine 550 TL'ye Varan Bonus Fırsatı"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/bonus-alisveris-eticaret-kampanyasi",
+"t": "1.250 TL Bonus"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/bonus-alisveris-eticaret-kampanyasi",
+"t": "E-ticaret alışverişlerine 1.250 TL bonus!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/oyun-keyfinizin-150-tl-si-bizden",
+"t": "Oyun Harcamalarınıza 150 TL İade"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/yapay-zeka-harcamalarinizin-200-tl-si-bizden",
+"t": "Yapay zeka harcamalarınızın 200 TL’si bizden!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/istanbulkart-plus-ile-dijital-platform-odemelerine-50-iade",
+"t": "İstanbulkart Plus ile Dijital Platform Ödemelerine %50 İade"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/chatgpt-ve-gemini-uyeliklerinde-50-iade-kampanyasi",
+"t": "ChatGPT ve Gemini üyelik ücretlerinizin 250 TL’si bizden!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/yapay-zeka-cashback-her-ay-250-tl-aninda-nakit-kazan",
+"t": "300 TL Nakit İade"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/yapay-zeka-cashback-her-ay-250-tl-aninda-nakit-kazan",
+"t": "Yapay Zeka Cashback Her ay 300 TL anında nakit kazan"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/e-ticaret-alisverislerinizde-maxipuan-kampanyasi",
+"t": "1.000 MaxiPuan"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/e-ticaret-alisverislerinizde-maxipuan-kampanyasi",
+"t": "E-Ticaret Alışverişlerinizde MaxiPuan Fırsatı"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/netflix-spotify-ve-youtube-premium-harcamalarina-50-iade",
+"t": "Netflix, Spotify ve Youtube Premium Harcamalarına %50 İade"
 }
 ],
 "url": "https://kartavantaj.com"
@@ -1387,62 +2626,188 @@
 {
 "ilk": "2026-12-31",
 "t": "5.978 aktif kampanya"
+},
+{
+"ilk": "2027-01-01",
+"t": "3.544 aktif kampanya"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/amex-giyim-elektronik-kampanyasi-american-express",
+"t": "Giyim ve elektronik alışverişlerinize 500.000 MR puan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/amex-araba-kiralama-kampanyalari-american-express",
+"t": "400.000 MR Puan"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/amex-mobil-temassiz-kampanyalari-american-express",
+"t": "Garanti BBVA American Express ile Mobil Temassız veya QR Ödemeye 400.000 MR Puan"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/amex-eticaret-alisveris-kampanyalari-american-express",
+"t": "E-ticaret Alışverişlerinize Garantipay'le 400.000'e Varan Mr Puan"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/amex-seyahat-harcama-kampanyasi-american-express",
+"t": "Yurt içi ve yurt dışı seyahat harcamalarınıza 400.000 MR puan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/lifestyle-alo-yoga-kampanyasi-american-express",
+"t": "300.000 MR Puan"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/lifestyle-alo-yoga-kampanyasi-american-express",
+"t": "Alo Yoga'da Ekstra 300.000 Mr Puan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/lifestyle-armani-exchange-kampanyasi-american-express",
+"t": "Armani Exchange'de ekstra 300.000 MR puan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/lifestyle-brandys-giyim-kampanyasi-american-express",
+"t": "Brandy's'te ekstra 300.000 MR puan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/lifestyle-brandys-base-kampanyasi-american-express",
+"t": "Brandy's Base'te ekstra 300.000 MR puan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/lifestyle-ea7-giyim-kampanyasi-american-express",
+"t": "EA7 Emporio Armani'de ekstra 300.000 MR puan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/lifestyle-emporio-armani-kampanyasi-american-express",
+"t": "Emporio Armani'de ekstra 300.000 MR puan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/lifestyle-karl-lagerfeld-kampanyasi-american-express",
+"t": "Karl Lagerfeld'de ekstra 300.000 MR puan"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/lifestyle-mendos-giyim-kampanyasi-american-express",
+"t": "Mendos'ta ekstra 300.000 MR puan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/iphone-duo-cekilisi-akbank-kart",
+"t": "Çekiliş Hakkı"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/iphone-duo-cekilisi-akbank-kart",
+"t": "Juzdan'da QR ile Öde Yap, iPhone Duo Kazan"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/vestel-magazalarinda-denizbank-alisveris-kredisi-firsati",
+"t": "200.000 TL Finansman"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartavantaj.com/kampanya/vestel-magazalarinda-denizbank-alisveris-kredisi-firsati",
+"t": "Vestel Mağazalarında DenizBank Alışveriş Kredisi Fırsatı"
+},
+{
+"ilk": "2027-01-01",
+"t": "Son Güncelleme: Ocak 2027"
 }
 ],
 "url": "https://kartavantaj.com/kampanyalar"
+},
+"kart-dd9e3afb": {
+"ad": "Albaraka",
+"alan": "bankalar",
+"satirlar": [
+{
+"detay": [
+"Anasayfa",
+"Kampanya Başlangıç ve Bitiş",
+"01.01.2027 - 31.01.2027",
+"Motorlu Taşıtlar Vergisi (MTV) 2027 yılı 1. dönem ödemelerinizi,",
+"Albaraka Mobil,",
+"Alo Albaraka (0850 222 5 666)",
+"Albaraka ATM’leri,",
+"Şubelerimiz,",
+"üzerinden kredi kartınızla vade farksız 4 taksit ile gerçekleştirebilirsiniz.",
+"Kampanya Detayları:",
+"Kampanya 1 - 31 Ocak 2027 tarihleri arasında geçerlidir.",
+"Albaraka Mobil, Alo Albaraka (0850 222 5 666), Albaraka ATM’leri ve Şubelerimiz üzerinden yapılan tüm Motorlu Taşıtlar Vergisi ödemelerinizde kredi kartınıza vade farksız 4 taksit fırsatı sunulacaktır.",
+"Gelir İdaresi Başkanlığı internet sitesi ivd.gib.gov.tr ’de yapılan ödemeler peşin tahsil edilmektedir.",
+"Kampanyadan faydalanmak için ödeme sayfasında 4 taksit seçildikten sonra ödeme yapılmalıdır. Peşin ödemeler sonradan taksitlendirilemez.",
+"Kampanyadan Bireysel ve Business kredi kartı sahipleri yararlanabilir.",
+"Albaraka Mobil, Albaraka İnternet Şube ve Albaraka ATM’lerinden yapacağınız ödemelerinizi Ödemeler menüsünden plakanızı sorgulayabilir, kredi kartınızla hızlıca gerçekleştirebilirsiniz."
+],
+"ilk": "2027-01-01",
+"link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/mtv-odemelerinizde-vade-farksiz-4-taksit",
+"t": "MTV Ödemelerinizde Vade Farksız 4 Taksit! — MTV ödemelerinizde vade farksız 4 taksit fırsatını kaçırmayın! · 2027-01-01 → 2027-01-31"
+},
+{
+"detay": [
+"Anasayfa",
+"Kampanya Başlangıç ve Bitiş",
+"01.01.2027 - 31.01.2027",
+"Kampanyaya Katılım Adımları:",
+"Albaraka Mobil üzerinden \"Otomatik Fatura Ödeme Talimatlarınıza 750 TL Worldpuan!” kampanyası için \"Hemen Katıl\" butonuna tıklayın.",
+"Kredi kartınızla Albaraka Mobil üzerinden ilk kez talimat vereceğiniz 2 adet yeni otomatik fatura ödeme talimatınıza 750 TL Worldpuan kazanın!",
+"Kampanya Başlangıç ve Bitiş Tarihi:",
+"Kampanya 1-31 Ocak 2027 tarihlerinde geçerlidir.",
+"Kampanya Detayları:",
+"Kampanya yeni otomatik fatura ödeme talimatlarında geçerlidir, bankamızdan daha önce talimat verilmiş faturalardan ödül kazanılmaz.",
+"Albaraka Mobil üzerinden \" Otomatik Fatura Ödeme Talimatlarınıza 750 TL Worldpuan!” kampanyası için \"Hemen Katıl\" butonuna tıklamayan müşterilerimiz kampanyadan faydalanamaz.",
+"Kampanyaya dahil olabilmek için vereceğiniz otomatik fatura ödeme talimatlarında ödeme tipi kredi kartı seçilmeli ve ödeme en az 1 kez kredi kartından otomatik olarak tahsil edilmiş olmalıdır.",
+"Verilen talimatlar için 28 Şubat 2027 tarihine kadar ilgili fatura ödemesinin en az bir kez kredi kartından otomatik tahsil edilmesi gerekmektedir.",
+"Kampanya kapsamında hak edilen Worldpuanlar 1-5 Mart 2027 tarihleri arasında World kredi kartınıza yüklenecektir.",
+"Ödül yükleme tarihinde iptal statüde bulunan otomatik fatura ödeme talimatlarından ödül kazanılmaz.",
+"Ödül kazanılan talimatlar için en az 3 kez otomatik olarak tahsilat gerçekleşmeden iptal edilmesi durumunda yüklenen Worldpuanlar geri alınacaktır, Worldpuanlar harcanmışsa kredi kartınıza borç olarak yansıtılacaktır."
+],
+"ilk": "2027-01-01",
+"link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/otomatik-fatura-odeme-talimatlariniza-750-tl-worldpuan",
+"t": "Otomatik Fatura Ödeme Talimatlarınıza 750 TL Worldpuan! — World kredi kartınızla vereceğiniz 2 yeni otomatik fatura ödeme talimatınıza 750 TL Worldpuan kazanma fırsatı! · 2027-01-01 → 2027-01-31"
+},
+{
+"detay": [
+"Anasayfa",
+"Kampanya Başlangıç ve Bitiş",
+"01.01.2027 - 31.12.2027",
+"Görüntülü görüşme ile müşterimiz olun, World kredi kartınızla Albaraka Mobil üzerinden yurt dışına çıkış harcı ödemenizi yaparak 1.600 TL Worldpuan kazanın!",
+"Kampanyaya Katılım Adımları:",
+"Görüntülü görüşme ile müşterimiz olun,",
+"World kredi kartı sahibi olun,",
+"Albaraka Mobil Kampanyalar sayfasından kampanyaya katılın,",
+"Albaraka Mobil üzerinden yurt dışına çıkış harcı ödemenizi Albaraka World kredi kartınızla yapın 1.600 TL Worldpuan kazanın!",
+"Kampanya Başlangıç ve Bitiş Tarihi:",
+"Kampanya 1 Ocak 2027 – 31 Aralık 2027 tarihlerinde geçerlidir.",
+"Kampanya Şartları:",
+"1 Ocak 2027 tarihi itibarıyla Albaraka Mobil üzerinden görüntülü görüşme ile yeni müşteri olanlar kampanya kapsamında değerlendirilecektir.",
+"Yurt Dışına Çıkış Harcının Albaraka Mobil üzerinden World özellikli kredi kartı ile ödenmesi gerekmektedir.",
+"Kampanya kapsamında hak edilen Worldpuanlar yurt dışına çıkış harcı ödemesi yaptığınız ayı takip eden ayın ilk haftasında World kredi kartınıza yüklenecektir.",
+"Kampanya müşteri bazındadır, bir müşteri en fazla 1.600 TL Worldpuan kazanabilir."
+],
+"ilk": "2027-01-01",
+"link": "https://www.albaraka.com.tr/tr/kampanyalar/detay/yurt-disi-cikis-harci-kampanyasi-1600-tl-worldpuan",
+"t": "Yurt Dışı Çıkış Harcı Kampanyası | 1.600 TL Worldpuan! — Yurt Dışına Çıkış Harcı kadar Worldpuan kazanma fırsatı! · 2027-01-01 → 2027-12-31"
+}
+],
+"url": "https://www.albaraka.com.tr/tr/kampanyalar"
 },
 "kartsever-25cc3c": {
 "ad": "Kartsever",
 "alan": "sosyal",
 "satirlar": [
-{
-"ilk": "2026-12-28",
-"t": "Son güncelleme: 28 Aralık 2026, 11:16"
-},
-{
-"ilk": "2026-12-29",
-"t": "Son güncelleme: 29 Aralık 2026, 05:16"
-},
-{
-"ilk": "2026-12-29",
-"t": "1792 kampanya"
-},
-{
-"ilk": "2026-12-29",
-"link": "https://kartsever.com/kampanya/axess-axesse-ozel-polariste-pesin-fiyatina-6-aya-varan-taksit/",
-"t": "Axess’e özel Polaris'te peşin fiyatına 6 aya varan taksit!"
-},
-{
-"ilk": "2026-12-29",
-"link": "https://kartsever.com/kampanya/axess-axesse-ozel-reebokta-pesin-fiyatina-6-aya-varan-taksit/",
-"t": "Axess’e özel Reebok'ta peşin fiyatına 6 aya varan taksit!"
-},
-{
-"ilk": "2026-12-29",
-"link": "https://kartsever.com/kampanya/axess-axesse-ozel-samsoniteta-6-aya-varan-taksit-firsati/",
-"t": "Axess’e özel Samsonite'ta 6 aya varan taksit fırsatı!"
-},
-{
-"ilk": "2026-12-29",
-"link": "https://kartsever.com/kampanya/axess-axesse-ozel-teknosada-1500-tl-chip-para/",
-"t": "Axess'e özel Teknosa’da 1.500 TL chip-para!"
-},
-{
-"ilk": "2026-12-29",
-"t": "Son güncelleme: 29 Aralık 2026, 11:17"
-},
-{
-"ilk": "2026-12-29",
-"t": "1793 kampanya"
-},
-{
-"ilk": "2026-12-30",
-"t": "Son güncelleme: 30 Aralık 2026, 05:16"
-},
-{
-"ilk": "2026-12-30",
-"t": "1791 kampanya"
-},
 {
 "ilk": "2026-12-31",
 "t": "Son güncelleme: 31 Aralık 2026, 05:17"
@@ -1520,6 +2885,224 @@
 "ilk": "2026-12-31",
 "link": "https://kartsever.com/kampanya/bankkart-bankkart-genc-ile-qr-odemelerinize-200-tl-jest-lira/",
 "t": "Bankkart Genç ile QR Ödemelerinize 200 TL Jest Lira"
+},
+{
+"ilk": "2027-01-01",
+"t": "Son güncelleme: 1 Ocak 2027, 11:08"
+},
+{
+"ilk": "2027-01-01",
+"t": "1078 kampanya"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/maximiles-adana-01-burda-avmde-secili-magazalarda-maximiles-kartla-maxipuan-kazanma-firsati/",
+"t": "Adana 01 Burda AVM’de seçili mağazalarda Maximiles Kart’la MaxiPuan kazanma fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/worldcard-vadaa-sans-yilbasi-geri-sayimi-ile-29-30-31-aralikta-toplamda-100000-tl-worldpuan/",
+"t": "Vadaa Şans Yılbaşı Geri Sayımı ile 29-30-31 Aralık’ta toplamda 100.000 TL Worldpuan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/axess-axesse-ozel-ozdilekte-pesin-fiyatina-9-taksit/",
+"t": "Axess'e Özel Özdilek'te Peşin Fiyatına 9 Taksit!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/bonus-ozdilek-magazalarinda-taksit-kampanyasi/",
+"t": "Özdilek'te 6 aya varan taksit fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/maximiles-2026-yilinda-yapacaginiz-ilk-yapay-zeka-odemenize-250-tlye-varan-maxipuan/",
+"t": "2026 Yılında Yapacağınız İlk Yapay Zeka Ödemenize 250 TL’ye Varan MaxiPuan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/maximiles-ikea-aile-ile-pesin-fiyatina-9-taksit-firsati/",
+"t": "IKEA Aile ile peşin fiyatına 9 taksit fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/maximiles-yurt-disi-harcamalariniz-ve-yurt-ici-duty-free-alisverislerinizde-3-000-tlye-varan-maximil/",
+"t": "Yurt Dışı Harcamalarınız ve Yurt İçi Duty Free Alışverişlerinizde 3.000 TL’ye Varan MaxiMil!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/milesgaranti-ozdilek-magazalarinda-6-aya-varan-taksit-firsati/",
+"t": "Özdilek Mağazalarında 6 aya varan taksit fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/milesqnb-ikeada-pesin-fiyatina-6-taksit-1670/",
+"t": "IKEA'da Peşin Fiyatına 6 Taksit!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/wings-ozdilek-te-pesin-fiyatina-taksit-firsati/",
+"t": "Wings'e Özel Özdilek'te Peşin Fiyatına 6 Taksit!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/worldcard-ikeada-pesin-fiyatina-6-taksit-firsati-2026/",
+"t": "IKEA’da peşin fiyatına 6 taksit fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/axess-ikeada-pesin-fiyatina-6-aya-varan-taksit-firsati/",
+"t": "IKEA’da peşin fiyatına 6 aya varan taksit fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/bonus-ikea-aile-taksit-kampanyasi/",
+"t": "IKEA Aile ile 9 taksit fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/maximiles-elektrikli-sarj-istasyonlari-harcamalariniza-500-tl-maxipuan-firsati/",
+"t": "Elektrikli Araç Şarj İstasyonlarından Yapacağınız Ödemelerinize 500 TL MaxiPuan Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/maximiles-pesin-saglik-kurumu-ve-eczane-harcamalariniza-3-ay-faizsiz-sonradan-taksitlendirme-firsati/",
+"t": "Peşin sağlık kurumu ve eczane harcamalarınıza 3 ay faizsiz sonradan taksitlendirme fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/maximiles-toyzz-shop-ta-700-tl-maxipuan/",
+"t": "Toyzz Shop'ta 700 TL MaxiPuan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/maximiles-troy-logolu-maximiles-ya-da-bankamatik-kartlari-ile-restoran-odemelerinde-maxipuan-firsati/",
+"t": "TROY logolu Maximiles ya da Bankamatik Kartları ile restoran ödemelerinde MaxiPuan fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/wings-wings-ile-ikea-da-pesin-fiyatina-6ay-taksit/",
+"t": "Wings ile IKEA'da Peşin Fiyatına 6 Ay Taksit Ayrıcalığı"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/axess-axesse-ozel-hepsiburadacomda-pesin-fiyatina-9-aya-varan-taksit-firsati/",
+"t": "Axess’e Özel Hepsiburada.com’da Peşin Fiyatına 9 Aya Varan Taksit Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/maximiles-toyzz-shopta-5-taksit-firsati/",
+"t": "Toyzz Shop’ta Peşin Fiyatına 5 Taksit Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/wings-montblancte-6-aya-varan-taksit/",
+"t": "Wings ile Montblanc’te 6 Aya Varan Taksit!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/wings-nisantasi-jaeger-lecoultre-boutiquete-6-aya-varan-taksit/",
+"t": "Nişantaşı Jaeger-Lecoultre Boutique’te 6 Aya Varan Taksit!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/wings-nisantasi-longines-boutiquete-6-aya-varan-taksit/",
+"t": "Wings ile Nişantaşı Longines Boutique’te 6 Aya Varan Taksit"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/wings-pomellatoda-3-aya-varan-taksit/",
+"t": "Pomellato’da 3 Aya Varan Taksit!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/wings-rotap-saatte-6-aya-varan-taksit-firsati/",
+"t": "Rotap Saat'te 6 Aya Varan Taksit Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/worldcard-arkadaslarinizi-world-mobille-tanistirin-hem-siz-hem-arkadasiniz-1000-tlye-varan-worldpuan-kazanin-a/",
+"t": "Arkadaşlarınızı World Mobil'le tanıştırın, hem siz hem arkadaşınız 1.000 TL’ye varan Worldpuan kazanın!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/vakifkart-vakifbank-spor-kulubu-voleybol-okullarindan-harcamalariniza-pesin-fiyatina-5-taksit-firsati-39590/",
+"t": "VakıfBank Spor Kulübü Voleybol Okulları'ndan harcamalarınıza peşin fiyatına 5 taksit fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/bonus-leewranglerdockers-giyim-indirim-kampanyasi/",
+"t": "Lee & Wrangler & Dockers'ta 5.000 TL ve üzerine tüm indirimlere ek +%10 indirim!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/milesgaranti-lee-wrangler-dockersta-5000-tl-ve-uzerine-tum-indirimlere-ek-10-indirim-ocak/",
+"t": "Lee & Wrangler & Dockers’ta 5.000 TL ve üzerine tüm indirimlere ek +%10 indirim"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/axess-axesse-ozel-wwwn11comda-500-tl-chip-para-ve-pesin-fiyatina-6-taksit-firsati/",
+"t": "Axess'e Özel www.n11.com’da 500 TL Chip-Para ve Peşin Fiyatına 6 Taksit Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/axess-axesse-simdi-basvuran-akbanklilar-10000-tlye-varan-chip-para-kazaniyorlar/",
+"t": "Axess'e şimdi başvuran Akbanklılar 10.000 TL'ye varan chip-para kazanıyorlar"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/bankkart-pazaramada-400-tl-jest-lira/",
+"t": "Pazarama'da 400 TL Jest Lira"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/bonus-altinyildiz-classics-indirim-kampanyalari/",
+"t": "Altınyıldız Classics'te 5.000 TL ve üzeri alışverişlerde +%10 indirim!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/bonus-bonus-bf-cekilis-kampanyasi/",
+"t": "BonusFlaş'ın yeni yıl çekilişiyle Togg, Vespa veya iPhone 18 Pro Max kazanma şansını yakalayabilirsiniz!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/bonus-bonus-eticaret-gp-kampanya/",
+"t": "E-ticaret alışverişlerine 1.050 TL, GarantiPay ile 1.200 TL bonus!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/bonus-hepsiburada-eticaret-bonus-kampanyasi/",
+"t": "Hepsiburada'da 400 TL'ye varan bonus!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/maximiles-amazon-com-tr-de-300-tl-maxipuan-firsati/",
+"t": "Amazon.com.tr'de 300 TL MaxiPuan Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/milesgaranti-altinyildiz-classicste-10000-tl-ve-uzeri-alisverislerde-10-indirim-ocak/",
+"t": "Altınyıldız Classics’te 10.000 TL ve üzeri alışverişlerde + %10 indirim!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/milesgaranti-bonusflasin-yeni-yil-cekilisi/",
+"t": "BonusFlaş’ın yeni yıl çekilişiyle Togg, Vespa veya iPhone 18 Pro Max kazanma şansını yakalayabilirsiniz!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/milesqnb-loccitane-magazalarinda-500-mil-firsati-2168/",
+"t": "L'OCCITANE mağazalarında 500 Mil Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/qnb-feneriumda-500-tl-parapuan-ve-6-taksit-43871/",
+"t": "Fenerium’da 500 TL ParaPuan ve 6 taksit!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://kartsever.com/kampanya/vakifkart-ilk-cikaracaginiz-ek-karta-100-tl-worldpuan-39759/",
+"t": "İlk çıkaracağınız Ek Kart'a 100 TL Worldpuan!"
 }
 ],
 "url": "https://kartsever.com"
@@ -1531,6 +3114,14 @@
 {
 "ilk": "2026-12-31",
 "t": "₺4000 points are given as a gift for every top-up of ₺4000 or more!"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺200 points as a gift for topping up ₺500 or more!"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺100 points as a gift for topping up ₺300 or more!"
 }
 ],
 "url": "https://macellan.app/en/for-you"
@@ -1621,6 +3212,43 @@
 {
 "ilk": "2026-12-31",
 "t": "Seçili notebooklarla birlikte MICROSOFT Office 365 %40 indirimli !"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.mediamarkt.com.tr/tr/specials/ocak-puan-cekilis-kampanyasi",
+"t": "Çekilişe Katıl, Kazan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.mediamarkt.com.tr/tr/campaign/club-kampanyasi",
+"t": "Seçili ürünlerde geçerli CLUB kuponlarını kaçırma!"
+},
+{
+"ilk": "2027-01-01",
+"t": "Son Gün 4 Ocak"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.mediamarkt.com.tr/tr/specials/ocak-puan-cekilis-kampanyasi",
+"t": "MediaMarkt CLUB ile Çekili\u0000şe Katıl, Kazan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.mediamarkt.com.tr/tr/list/PFF_30A_IPHNE18_10KAT_301226",
+"t": "Puanların 10 Kat Değerli"
+},
+{
+"ilk": "2027-01-01",
+"t": "Seçili iPhone 18 Pro / Pro Max Telefonlarda Puanların 10 Kat Değerli"
+},
+{
+"ilk": "2027-01-01",
+"t": "1 Yıl Cihaz Sigortası alımında 2.000 CLUB Puan Hediye"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.mediamarkt.com.tr/tr/promo-list/PFF_30A_OWN_CLB_301226",
+"t": "Seçili ürünlerde %10 kupon indirimi!"
 }
 ],
 "url": "https://www.mediamarkt.com.tr/tr/campaign/kampanyalar"
@@ -1678,6 +3306,16 @@
 "ilk": "2026-12-31",
 "link": "https://memur365.com/kamu-personel-alimi/saglik-bakanligi-29-bin-61-personel-aliminda-kpss-taban-puanlari-ne-32731h",
 "t": "Sağlık Bakanlığı 29 Bin 61 Personel Alımında KPSS Taban Puanları Ne Olur? İşte Son Atama Verileri"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://memur365.com/haber/1-ocak-2027-akaryakit-fiyatlari-degisti-motorine-indirim-benzine-zam-32778h",
+"t": "1 Ocak 2027 Akaryakıt Fiyatları Değişti: Motorine İndirim, Benzine Zam"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://memur365.com/ekonomi/2026-yilinda-en-cok-kazandiran-yatirim-araci-dolar-oldu-32768h",
+"t": "2026 Yılında En Çok Kazandıran Yatırım Aracı Dolar Oldu"
 }
 ],
 "url": "https://memur365.com"
@@ -1702,6 +3340,11 @@
 "ilk": "2026-12-28",
 "link": "https://www.migros.com.tr/deniz-baliklarinda-25-indirim-l-bbcd96f",
 "t": "Deniz Balıklarında %25 İndirim"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.migros.com.tr/portakal-naturel-2995-tl-kg-yerli-kabuklu-ceviz-29995-tl-kg-l-bbcda23",
+"t": "Portakal Naturel 29,95 TL Kg Yerli Kabuklu Ceviz 299,95 TL Kg"
 }
 ],
 "url": "https://www.migros.com.tr/kampanyalar"
@@ -1749,9 +3392,90 @@
 {
 "ilk": "2026-12-31",
 "t": "Cached on: 31.12.26 14:11:07:210"
+},
+{
+"ilk": "2027-01-01",
+"t": "Server time: 01.01.2027 14:20:22:913"
+},
+{
+"ilk": "2027-01-01",
+"t": "Cached on: 01.01.27 14:20:22:912"
 }
 ],
 "url": "https://www.money.com.tr"
+},
+"n-kolay-64785b": {
+"ad": "N Kolay",
+"alan": "bankalar",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"link": "https://www.nkolay.com/kampanyalar/somestir-eglence-kampanyasi",
+"t": "N Kolay banka kartından sömestir tatilinde eğlence harcamalarına 300 TL hediye!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.nkolay.com/kampanyalar/somestir-tatili-kampanyasi",
+"t": "N Kolay banka kartından sömestir tatil harcamalarına 400 TL iade!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.nkolay.com/kampanyalar/passo-taraftar-kart-market-harcamalarina-450-tl-hediye",
+"t": "Passo Taraftar banka kartı ile market harcamalarına 450 TL hediye!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.nkolay.com/kampanyalar/patifour-alisveris-kampanyasi-2026",
+"t": "N Kolay banka kartından Patifour alışverişine 450 TL hediye!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.nkolay.com/kampanyalar/s-sport-plus-uyelik-hediye",
+"t": "Passo Taraftar banka kartın ile yapacağın S Sport Plus üyeliğine 700 TL’ye varan hediye!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.nkolay.com/kampanyalar/n-kolay-sanal-kart-ile-tikla-gelsin-kampanyasi",
+"t": "N Kolay banka kartından Tıkla Gelsin harcamana %20 hediye!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.nkolay.com/kampanyalar/n-kolay-s-sport-iade-firsati",
+"t": "N Kolay banka kartınla S Sport Plus üyeliğinde 700 TL’ye varan hediye!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.nkolay.com/kampanyalar/nkolay-carrefoursa-kampanyasi-300-tl-hediye",
+"t": "N Kolay banka kartından CarrefourSA harcamana 450 TL hediye!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.nkolay.com/kampanyalar/usk-edinim-750-tl-hediye",
+"t": "Hemen N Kolaylı ol, 750 TL hediye kazan!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.nkolay.com/kampanyalar/eczane-kampanyasi",
+"t": "N Kolay banka kartından eczane harcamalarına 150 TL iade!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.nkolay.com/kampanyalar/nkolay-ilk-alisveris-kampanyasi",
+"t": "İlk alışverişinin 1.000TL’si N Kolay'dan!"
+}
+],
+"url": "https://www.nkolay.com/kampanyalar"
+},
+"ogrenci-indirimleri-anbean-kampus-0ac4a5": {
+"ad": "Öğrenci indirimleri (anbean Kampüs)",
+"alan": "alisveris",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"t": "Üni Kart ile üniversitelilere her alışverişlerinde %10 puan!"
+}
+],
+"url": "https://anbeankampus.co/ogrenci-indirimleri/"
 },
 "ogrenci-indirimleri-youthall-f78a48": {
 "ad": "Öğrenci indirimleri (Youthall)",
@@ -1789,6 +3513,33 @@
 }
 ],
 "url": "https://www.youthall.com/tr/ayricaliklar/"
+},
+"on-dijital-f86a5b": {
+"ad": "ON Dijital",
+"alan": "bankalar",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"t": "ON’lulara özel Adile Sultan Ev Yemekleri'nde 250 TL indirim!"
+},
+{
+"ilk": "2027-01-01",
+"t": "ON’lulara özel Petlebi’de 2.500 TL ve üzeri alışverişlerde 300 TL indirim!"
+},
+{
+"ilk": "2027-01-01",
+"t": "ON Maximum Kredi Kartı Sonradan Taksitlendirme Kampanyası"
+},
+{
+"ilk": "2027-01-01",
+"t": "MTV, Emlak Vergisi ve Gelir Vergisi ödemelerinize 3 taksit imkanı!"
+},
+{
+"ilk": "2027-01-01",
+"t": "ON Kredi Kartı’nla vereceğin otomatik fatura ödeme talimatlarından 150 TL’ye varan iadenin tam zamanı! Son gün 31 Ocak 2027!"
+}
+],
+"url": "https://on.com.tr/kampanyalar"
 },
 "oyak-yatirim-e5634e": {
 "ad": "OYAK Yatırım",
@@ -1946,6 +3697,10 @@
 {
 "ilk": "2026-12-31",
 "t": "Tarih: 31.12.2026 14:17:04"
+},
+{
+"ilk": "2027-01-01",
+"t": "Tarih: 01.01.2027 14:25:18"
 }
 ],
 "url": "https://www.papara.com/cashback/play-store"
@@ -1961,6 +3716,10 @@
 {
 "ilk": "2026-12-28",
 "t": "128.85.146.170 a71058ccfeae5929"
+},
+{
+"ilk": "2027-01-01",
+"t": "İstersen ParamKart’ınla harca, biriktir, nakit iade kazan; istersen de ParamPOS ile müşterilerinden ödeme al. Tüm ihtiyaçların tek bir yerde!"
 }
 ],
 "url": "https://param.com.tr/avantajlar"
@@ -1985,6 +3744,26 @@
 {
 "ilk": "2026-12-30",
 "t": "Son Güncelleme: 29.12.2026 23:35"
+},
+{
+"ilk": "2027-01-01",
+"t": "Yayın Tarihi: 31.12.2026 11:30"
+},
+{
+"ilk": "2027-01-01",
+"t": "Son Güncelleme: 31.12.2026 15:12"
+},
+{
+"ilk": "2027-01-01",
+"t": "Yayın Tarihi: 30.12.2026 15:43"
+},
+{
+"ilk": "2027-01-01",
+"t": "Son Güncelleme: 30.12.2026 21:12"
+},
+{
+"ilk": "2027-01-01",
+"t": "Kripto varlık piyasasının toplam değeri yıl içinde 1,6 trilyon dolara kadar geriledi. Spot Bitcoin ETF’leri ilk kez bir yılı net çıkışla kapatırken geleneksel finansın blokzincire geçişi hız kazandı. Kripto varlık piyasasındaki son gelişmeleri Burçak Güler Ulutaş5"
 }
 ],
 "url": "https://www.paribu.com/blog/haberler/"
@@ -2012,102 +3791,6 @@
 "ad": "Paribu Yatırım Menkul Değerler",
 "alan": "yatirim",
 "satirlar": [
-{
-"ilk": "2026-12-29",
-"t": "$1,50 +%0,11"
-},
-{
-"ilk": "2026-12-29",
-"t": "$0,3193 -%0,28"
-},
-{
-"ilk": "2026-12-29",
-"t": "₺13,84 +%2,29"
-},
-{
-"ilk": "2026-12-29",
-"t": "$141,58 -%0,19"
-},
-{
-"ilk": "2026-12-29",
-"t": "₺141,70 +%1,00"
-},
-{
-"ilk": "2026-12-29",
-"t": "₺50,05 +%2,14"
-},
-{
-"ilk": "2026-12-29",
-"t": "₺2,116 +%12,37"
-},
-{
-"ilk": "2026-12-29",
-"t": "₺4,18 -%0,47"
-},
-{
-"ilk": "2026-12-29",
-"t": "₺34,77 +%0,54"
-},
-{
-"ilk": "2026-12-29",
-"t": "₺1,566 -%0,12"
-},
-{
-"ilk": "2026-12-29",
-"t": "₺0,405 +%82,57"
-},
-{
-"ilk": "2026-12-29",
-"t": "₺0,181 +%33,92"
-},
-{
-"ilk": "2026-12-29",
-"t": "₺1.947,25 +%30,13"
-},
-{
-"ilk": "2026-12-29",
-"t": "₺0,02171 +%14,74"
-},
-{
-"ilk": "2026-12-29",
-"t": "₺3,4073 +%9,42"
-},
-{
-"ilk": "2026-12-29",
-"t": "₺79.645,00 +%0,16"
-},
-{
-"ilk": "2026-12-29",
-"t": "₺2.485.295,00 -%0,86"
-},
-{
-"ilk": "2026-12-29",
-"t": "$457,45 -%0,09"
-},
-{
-"ilk": "2026-12-29",
-"t": "₺397,50 +%8,90"
-},
-{
-"ilk": "2026-12-29",
-"t": "$141,24 -%0,43"
-},
-{
-"ilk": "2026-12-29",
-"t": "$4,99 +%10,75"
-},
-{
-"ilk": "2026-12-29",
-"t": "$1,07 -%0,13"
-},
-{
-"ilk": "2026-12-29",
-"t": "$1,49 -%0,21"
-},
-{
-"ilk": "2026-12-29",
-"t": "$0,3172 -%0,77"
-},
 {
 "ilk": "2026-12-29",
 "t": "₺18,24 -%0,11"
@@ -2252,9 +3935,129 @@
 {
 "ilk": "2026-12-30",
 "t": "₺5,50 +%15,43"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺4,2383 +%1,71"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺2.568.844,00 -%2,18"
+},
+{
+"ilk": "2027-01-01",
+"t": "$464,17 -%2,16"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺14,25 +%3,49"
+},
+{
+"ilk": "2027-01-01",
+"t": "$722,48 -%0,13"
+},
+{
+"ilk": "2027-01-01",
+"t": "$4,07 +%4,82"
+},
+{
+"ilk": "2027-01-01",
+"t": "$1,05 -%0,60"
+},
+{
+"ilk": "2027-01-01",
+"t": "$1,48 -%2,88"
+},
+{
+"ilk": "2027-01-01",
+"t": "$0,3322 +%1,73"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺406,75 +%3,04"
+},
+{
+"ilk": "2027-01-01",
+"t": "$661,96 -%0,08"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺61,05 +%1,33"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺34,64 -%0,02"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺1,585 +%0,50"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺4,06 -%1,45"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺50,52 -%0,05"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺13,49 +%0,07"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺4,2383 +%28,73"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺6,99 +%21,32"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺5,0974 +%18,33"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺0,1634 +%14,02"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺0,347 +%11,57"
+},
+{
+"ilk": "2027-01-01",
+"t": "₺0,00273 +%10,52"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.paribu.com/gm?overlay=news-detail&newsId=fef330bc-bf3c-4d00-9372-8caa417b6eca",
+"t": "Zcash ve Hyperliquid, 2026 altcoin ETF varlıklarının %63'ünü oluşturdu"
 }
 ],
 "url": "https://www.paribu.com"
+},
+"paycell-c107bd": {
+"ad": "Paycell",
+"alan": "fintech",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"t": "Ubisoft+ Classics veya Ubisoft+ Premium paketini Turkcell faturana yansıtarak al, 5.000 Paycell Puan kazan!"
+},
+{
+"ilk": "2027-01-01",
+"t": "PUBG Mobile’da Yıldız Harekatçı Seti fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"t": "Google Play’den ya da App Store’dan ödeyeceğin 200 TL ve üzeri PUBG Mobile UC alımını Turkcell faturana yansıt, Yıldız Harekatçı Seti kodunu kazan!"
+},
+{
+"ilk": "2027-01-01",
+"t": "Hemen kampanyaya katıl, App Store’da Turkcell faturana yansıtarak yapacağın Instagram Plus üyeliğinde geçerli 56 TL hediye para kazan!"
+}
+],
+"url": "https://paycell.com.tr/kampanyalar"
 },
 "prime-opinion-615c9e": {
 "ad": "Prime Opinion",
@@ -2316,6 +4119,14 @@
 {
 "ilk": "2026-12-31",
 "t": "* 15 dakika gecikmelidir. 31.12.2026 00:00:00"
+},
+{
+"ilk": "2027-01-01",
+"t": "* 15 dakika gecikmelidir. 31.12.2026 18:10:11"
+},
+{
+"ilk": "2027-01-01",
+"t": "* 15 dakika gecikmelidir. 1.01.2027 00:00:00"
 }
 ],
 "url": "https://www.qnbinvest.com.tr/tr-TR"
@@ -2408,6 +4219,36 @@
 "ilk": "2026-12-31",
 "link": "https://www.r10.net/off-topic/4965011-ucretsiz-yazilim-gelistirmenin-bu-kadar-uzucu-olacagini-dusunmemistim.html",
 "t": "Ücretsiz yazılım..."
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.r10.net/bot-program-satisi/4965624-mertum-100-yerli-google-scraper-kaynak-bulucu-binlerce-ucretsiz-arac-ve-kaynak-lansman-ozel.html",
+"t": "[MERTUM] %100 Yerli..."
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.r10.net/youtube-acemi/4965648-1-kisiye-ucretsiz-youtube-kesfeti-aciyorum.html",
+"t": "1 kişiye ücretsiz..."
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.r10.net/urun-ariyorum/4965662-ticaret-puanina-ihtiyacim-var.html",
+"t": "ticaret puanına..."
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.r10.net/hediye-promosyon-kazanimi/4964600-basvuruya-2500-tl-10-kisi-kontenjan-acildi-son-gun.html",
+"t": "Başvuruya 2500 TL - 10..."
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.r10.net/yeni-web-siteleri-site-tanitimi/4965548-kpss-net-ucretsiz-kpss-konu-anlatimi-soru-cozumu-ve-denemeler.html",
+"t": "KPSS.NET: Ücretsiz KPSS..."
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.r10.net/internet-operatorleri/4965431-turknet-3-ay-ucretsiz-ve-extra-indirimli-fatura-firsatindan-yararlanin.html",
+"t": "TurkNet 📶 3 Ay Ücretsiz..."
 }
 ],
 "url": "https://www.r10.net"
@@ -2437,6 +4278,18 @@
 }
 ],
 "url": "https://stablex.com.tr/kampanyalar"
+},
+"tami-d37965": {
+"ad": "Tami",
+"alan": "fintech",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"link": "https://www.tami.com.tr/kampanya/e-ticaret-alisverislerinde-toplam-1000-tl-nakit-iade-kazan-ocak-27",
+"t": "Son Gün 31.01.2027"
+}
+],
+"url": "https://www.tami.com.tr/kampanyalar/tami-kart"
 },
 "tamindir-kasim-indirimleri-dfd096": {
 "ad": "Tamindir Kasım indirimleri",
@@ -2508,6 +4361,100 @@
 "ilk": "2026-12-30",
 "link": "https://www.teb.com.tr/sizin-icin/akasya-otopark-kod/",
 "t": "Akasya’da Ücretsiz Otopark Ayrıcalığı!"
+},
+{
+"ilk": "2027-01-01",
+"t": "Tümü Bana Özel Kampanyalar CEPTETEB Kredi TEB Banka Kartı TEB Bonus"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/mtv-taksit-kampanyasi/",
+"t": "MTV Ödemelerinize 4 Taksit Fırsatı!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/market-indirim/",
+"t": "2.000 TL’ye Varan İndirim"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/elektronik-2000/",
+"t": "Elektronik 2.000 TL'ye Varan İndirim!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/akaryakit-iade/",
+"t": "Akaryakıt 500 TL Nakit İade!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/giyim-indirim/",
+"t": "Toplam 5.000 TL'ye Varan İndirim!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/elektronik-iade/",
+"t": "Elektronik 800 TL Nakit İade!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/1000tl-restoran/",
+"t": "1.000 TL'ye Varan İndirim!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/akaryakit-600/",
+"t": "Toplam 600 TL'ye Varan İndirim!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/nfc-1000-indirim/",
+"t": "NFC 1.000 TL'ye Varan İndirim!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/seyahat-indirim/",
+"t": "Seyahat 1.000 TL'ye Varan İndirim!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/dijital-platform-indirim/",
+"t": "300 TL'ye Varan İndirim!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/ulasim-150-indirim/",
+"t": "150 TL'ye Varan İndirim!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/giyim-kampanyasi/",
+"t": "600 TL Nakit İade!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/restoran-harcama-kampanya/",
+"t": "Restoran 625 TL Nakit İade!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/ulasim-iade/",
+"t": "Toplu Ulaşım %25 Nakit İade!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/debit-iade-e-ticaret/",
+"t": "E-Ticaret Harcamalarınızda Nakit İade Fırsatı"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/debit-karekod/",
+"t": "Karekod 500 TL Nakit İade!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teb.com.tr/sizin-icin/visa-iade/",
+"t": "750 TL Nakit İade!"
 }
 ],
 "url": "https://www.teb.com.tr/sizin-icin/kampanyalar/"
@@ -2528,66 +4475,6 @@
 "ad": "Technopat Sosyal",
 "alan": "sosyal",
 "satirlar": [
-{
-"ilk": "2026-12-29",
-"link": "https://www.technopat.net/sosyal/konu/pc-gta-5-enhanced-online-icin-hafta-sonu-oyuncu-arkadasi-arayisi.4223840/",
-"t": "PC GTA 5 Enhanced Online için hafta sonu oyuncu arkadaşı arayışı"
-},
-{
-"ilk": "2026-12-29",
-"link": "https://www.technopat.net/sosyal/konu/10-000-tlye-baslangic-seviyesi-akustik-gitar-onerisi.4223864/",
-"t": "10.000 TL'ye başlangıç seviyesi akustik gitar önerisi"
-},
-{
-"ilk": "2026-12-29",
-"link": "https://www.technopat.net/sosyal/konu/2026-kis-indirimlerinde-neler-aldiniz.4222511/",
-"t": "2026 Kış indirimlerinde neler aldınız?"
-},
-{
-"ilk": "2026-12-29",
-"link": "https://www.technopat.net/sosyal/konu/7-000-tlye-18-19-cm-claw-tutus-icin-mouse-onerisi.4222662/",
-"t": "7.000 TL'ye 18-19 cm claw tutuş için mouse önerisi"
-},
-{
-"ilk": "2026-12-29",
-"link": "https://www.technopat.net/sosyal/konu/kirik-ps4-iade-edilmeli-mi.4223552/",
-"t": "Kırık PS4 iade edilmeli mi?"
-},
-{
-"ilk": "2026-12-29",
-"link": "https://www.technopat.net/sosyal/konu/barilla-feslegenli-pesto-pesto-genovese-makarna-sosu-190-g-123-tl.4223842/",
-"t": "Barilla Fesleğenli Pesto (Pesto Genovese) Makarna Sosu 190 g 123 TL"
-},
-{
-"ilk": "2026-12-29",
-"link": "https://www.technopat.net/sosyal/konu/voultage-type-c-to-type-c-240w-1-2-m-dijital-watt-gostergeli-kablo-259-tl.4223658/",
-"t": "Voultage Type-C To Type-C 240W 1.2 M Dijital Watt Göstergeli kablo 259 TL"
-},
-{
-"ilk": "2026-12-29",
-"link": "https://www.technopat.net/sosyal/konu/klasse-blitz-speed-series-480x400x4-mouse-pad-685-tl.4223613/",
-"t": "Klasse Blitz Speed Series 480x400x4 Mouse Pad 685 TL"
-},
-{
-"ilk": "2026-12-29",
-"link": "https://www.technopat.net/sosyal/konu/lipton-earl-grey-bardak-poset-cay-100lu-200gr-325-tl.4223519/",
-"t": "Lipton Earl Grey Bardak Poşet Çay 100'Lü 200gr 325 TL"
-},
-{
-"ilk": "2026-12-29",
-"link": "https://www.technopat.net/sosyal/konu/barilla-napoliten-napoletana-makarna-sosu-400-gr-123-tl.4223516/",
-"t": "Barilla Napoliten (Napoletana) Makarna Sosu 400 Gr 123 TL"
-},
-{
-"ilk": "2026-12-29",
-"link": "https://www.technopat.net/sosyal/konu/anker-soundcore-select-4-go-tasinabilir-bluetooth-hoparlor-1-439-tl.4223515/",
-"t": "Anker Soundcore Select 4 Go Taşınabilir Bluetooth Hoparlör 1.439 TL"
-},
-{
-"ilk": "2026-12-29",
-"link": "https://www.technopat.net/sosyal/konu/cougar-gx-s-650-w-80-gold-psu-2-799-tl.4223442/",
-"t": "Cougar GX-S 650 W 80+ Gold PSU 2.799 TL"
-},
 {
 "ilk": "2026-12-29",
 "link": "https://www.technopat.net/sosyal/konu/vgn-neon-75-ultra-kablosuz-manyetik-klavye-4-558-tl.4223323/",
@@ -2827,6 +4714,66 @@
 "ilk": "2026-12-31",
 "link": "https://www.technopat.net/sosyal/konu/1-000-tlye-stronger-with-you-muadili-onerisi.4224318/post-31373994",
 "t": "1.000 TL'ye Stronger With You muadili önerisi"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.technopat.net/sosyal/konu/3000-tlye-kulaklik-ve-mouse-onerisi.4224757/",
+"t": "3000 TL'ye kulaklık ve mouse önerisi"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.technopat.net/sosyal/konu/3-000-tlye-seslendirme-ve-video-cekimi-icin-mikrofon-onerisi.4224746/post-31376193",
+"t": "3.000 TL'ye seslendirme ve video çekimi için mikrofon önerisi"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.technopat.net/sosyal/konu/biostar-b850mt-e-pro-argb-6-552-tl.4223142/post-31376315",
+"t": "Elektronik BIOSTAR B850MT-E Pro ARGB 6.552 TL"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.technopat.net/sosyal/konu/son-gizemli-oyun-payday-3.4224537/post-31376225",
+"t": "Ücretsiz Epic Games Son Gizemli Oyun - Payday 3"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.technopat.net/sosyal/konu/vatan-ram-g-skill-ram-indirimleri.4224573/post-31375733",
+"t": "PC Vatan RAM G.Skill RAM indirimleri"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.technopat.net/sosyal/konu/playstore-com-uzerinden-steam-key-alabileceginiz-200-tl-indirim-kodu-nasil-alinir.2999192/post-31376298",
+"t": "Rehber Playstore.com üzerinden Steam Key alabileceğiniz 200 TL indirim kodu nasıl alınır?"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.technopat.net/sosyal/konu/2-000-tlye-kefine-loric-veya-iem-onerisi.4224724/post-31376187",
+"t": "2.000 TL'ye Kefine Loric veya IEM önerisi"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.technopat.net/sosyal/konu/50-000-70-000-tlye-autocad-ve-revit-icin-laptop-onerisi.4224467/post-31376081",
+"t": "50.000-70.000 TL'ye AutoCAD ve Revit için laptop önerisi"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.technopat.net/sosyal/konu/xbox-game-pass-ultimate-alinca-ucretli-oyunlar-ucretsiz-mi-oluyor.4224668/post-31375712",
+"t": "XBOX Game Pass Ultimate alınca ücretli oyunlar ücretsiz mi oluyor?"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.technopat.net/sosyal/konu/gta-5-online-pc-enhanced-icin-arkadas-nasil-bulunur.4224471/post-31375156",
+"t": "GTA 5 Online PC Enhanced için arkadaş nasıl bulunur?"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.technopat.net/sosyal/konu/7-000-tlye-berrak-sesli-kompakt-hoparlor-onerisi.4222316/post-31374860",
+"t": "7.000 TL'ye berrak sesli kompakt hoparlör önerisi"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.technopat.net/2027/01/01/2027-imei-mtv-yurt-disi-cikis-harci/",
+"t": "2027’de IMEI kayıt ücreti 69 bin 358 TL’ye yükseldi"
 }
 ],
 "url": "https://www.technopat.net/sosyal"
@@ -2838,6 +4785,20 @@
 {
 "ilk": "2026-12-31",
 "t": "%0 Faiz oranıyla 40.000 TL Fırsatı %0 faizli 40.000 TL Taksitli Avans için, Hemen Axess Troy'a başvur!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teklifimgelsin.com/kampanyalar/yilin-ilk-kredi-firsatlari",
+"t": "Yılın İlk Kredi Fırsatları"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.teklifimgelsin.com/kampanyalar/yilin-ilk-kredi-karti-firsatlari",
+"t": "Yılın İlk Kredi Kartı Fırsatları"
+},
+{
+"ilk": "2027-01-01",
+"t": "Odea'dan %4,99'dan başlayan faiz oranlı, 36 ay vadeye kadar 500.000 TL'ye varan kredi fırsatı!"
 }
 ],
 "url": "https://www.teklifimgelsin.com"
@@ -2850,6 +4811,11 @@
 "ilk": "2026-12-28",
 "link": "https://www.tiklagelsin.com/kampanyalar/refresha-indirim-15tl",
 "t": "Öğrenciler İçin Serinlik Zili: 15 TL İndirim!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.tiklagelsin.com/kampanyalar/ogrenci-kampanyalari-gelal-yuzde10",
+"t": "Öğrenciye Lezzetli İndirim!"
 }
 ],
 "url": "https://www.tiklagelsin.com/kampanyalar"
@@ -2914,6 +4880,30 @@
 {
 "ilk": "2026-12-29",
 "t": "Trendyol’da Sürpriz İndirim!"
+},
+{
+"ilk": "2027-01-01",
+"t": "Arzum’da %20 İndirim!"
+},
+{
+"ilk": "2027-01-01",
+"t": "VKart’la MTV Ödemeleri Vade Farksız 3 Taksit"
+},
+{
+"ilk": "2027-01-01",
+"t": "Bankkart’la MTV Ödemeleri Vade Farksız 3 Taksit"
+},
+{
+"ilk": "2027-01-01",
+"t": "Bankkart'la Sağlık Harcamalarına 5 Taksit"
+},
+{
+"ilk": "2027-01-01",
+"t": "Bankkart'la Veteriner Harcamalarına 5 Taksit"
+},
+{
+"ilk": "2027-01-01",
+"t": "Bankkart’la Okul Ödemelerine 5 Taksit"
 }
 ],
 "url": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar"
@@ -2946,6 +4936,38 @@
 }
 ],
 "url": "https://www.vodafonepay.com.tr/kampanyalar"
+},
+"yapi-kredi-319e57": {
+"ad": "Yapı Kredi",
+"alan": "bankalar",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"link": "https://www.yapikredi.com.tr/kampanyalar/bireysel/katkibizden-kodu-ile-ilk-kez-yapi-kredili-olanlarin-gelecegine-12-000-tl’ye-varan-nakit-iade",
+"t": "KATKIBIZDEN kodu ile ilk kez Yapı Kredili olanlara 6 ayda 12.000 TL’ye varan nakit iade fırsatını kaçırmayın!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.yapikredi.com.tr/kampanyalar/bireysel/katkibizden-kodu-ile-ilk-kez-yapi-kredili-olanlarin-gelecegine-12-000-tl’ye-varan-nakit-iade",
+"t": "KATKIBIZDEN kodu ile ilk kez Yapı Kredili olanların geleceğine 12.000 TL’ye varan nakit iade Yapı Kredi’den!"
+}
+],
+"url": "https://www.yapikredi.com.tr/kampanyalar/bireysel"
+},
+"yapi-kredi-4207cb": {
+"ad": "Yapı Kredi",
+"alan": "bankalar",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"t": "Bu Kampanya Bitmiştir"
+},
+{
+"ilk": "2027-01-01",
+"t": "Silver logolu Mastercard’ınıza özel Galataport’ta otopark 1 TL!"
+}
+],
+"url": "https://www.worldcard.com.tr/kampanyalar"
 },
 "yatirim-finansman-dc303f": {
 "ad": "Yatırım Finansman",
@@ -3012,6 +5034,11 @@
 {
 "ilk": "2026-12-29",
 "t": "31 Aralık'a kadar mobil uygulamamızı indir, çekilişe katılmak için konser gönderisinin altına yorum yap! Ücretsiz bilet şansını yakala!"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.youthall.com/tr/colobrix/colobrix-growth-program_2/",
+"t": "Business Development & Marketing Ekip Arkadaşları Arıyoruz | TR & Global Kariyerine bir teknoloji…"
 }
 ],
 "url": "https://www.youthall.com"
@@ -3038,6 +5065,78 @@
 }
 ],
 "url": "https://www.youtube.com/premium?hl=tr&gl=TR"
+},
+"ziraat-bankasi-c32501": {
+"ad": "Ziraat Bankası",
+"alan": "bankalar",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"link": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/tatilbudurda-7500-tlye-varan-jest-lira",
+"t": "TatilBudur'da 7.500 TL'ye Varan Jest Lira"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/tatilbudurda-7500-tlye-varan-jest-lira",
+"t": "Son Gün 31.1.2027"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.bankkart.com.tr/kampanyalar/elektronik-ve-telekomunikasyon/mediamarktta-9-aya-varan-taksit",
+"t": "MediaMarkt'ta 9 Aya Varan Taksit"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.bankkart.com.tr/kampanyalar/elektronik-ve-telekomunikasyon/samsungda-6ya-varan-taksit",
+"t": "Samsung'da 6'ya Varan Taksit"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.bankkart.com.tr/kampanyalar/diger-kampanyalar/mtvde-4-taksit",
+"t": "MTV'de 4 Taksit"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.bankkart.com.tr/kampanyalar/diger-kampanyalar/mtvde-4-taksit",
+"t": "Son Gün 03.2.2027"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.bankkart.com.tr/kampanyalar/akaryakit/totalenergiesde-550-tl-jest-lira",
+"t": "TotalEnergies'de 550 TL Jest Lira"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.bankkart.com.tr/kampanyalar/akaryakit/totalenergiesde-550-tl-jest-lira",
+"t": "Son Gün 15.2.2027"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.bankkart.com.tr/kampanyalar/akaryakit/totalenergiesde-550-tl-jest-lira",
+"t": "TotalEnergies'de 500 TL Jest Lira"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.bankkart.com.tr/kampanyalar/akaryakit/m-oilde-550-tl-jest-lira",
+"t": "M Oil'de 550 TL Jest Lira"
+}
+],
+"url": "https://www.bankkart.com.tr/kampanyalar"
+},
+"ziraat-dinamik-57bc3d": {
+"ad": "Ziraat Dinamik",
+"alan": "bankalar",
+"satirlar": [
+{
+"ilk": "2027-01-01",
+"t": "Kredi Kartı Harcamalarınıza 4.000 TL Bankkart Lira Fırsatı"
+},
+{
+"ilk": "2027-01-01",
+"t": "Altı ayrı kampanyadan oluşan özel dönem kapsamında, her bir kampanyanın kendi koşulları doğrultusunda olmak üzere toplamda 4.000 TL'ye varan Bankkart Lira kazanabilirsiniz."
+}
+],
+"url": "https://www.ziraatdinamik.com.tr"
 },
 "ziraatpay-acafd9": {
 "ad": "ZiraatPay",
@@ -3086,6 +5185,15 @@
 {
 "ilk": "2026-12-31",
 "t": "Toplam 150 kampanya"
+},
+{
+"ilk": "2027-01-01",
+"t": "Toplam 119 kampanya"
+},
+{
+"ilk": "2027-01-01",
+"link": "https://www.zubizu.com/kampanyalar/europcar-dan-arac-kiralamada-35-daha-az-ode",
+"t": "EUROPCAR'DAN ARAÇ KİRALAMADA %35 DAHA AZ ÖDE"
 }
 ],
 "url": "https://www.zubizu.com/kampanyalar"

@@ -1,13 +1,13 @@
 {
-"guncel": "2026-12-31",
+"guncel": "2027-01-01",
 "kart": {
 "albaraka.com.tr/tr/kampanyalar/detay/albafx-karma-duzey-1": {
 "ad": "Albaraka",
 "baslik": "albaFX’te Karma Düzey 1 Ücretsiz!",
-"bit": "2026-12-31",
+"bit": "2027-01-31",
 "dh": "da39a3ee5e6b",
 "ilk": "2026-12-27",
-"son": "2026-12-30"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/kampanyalar/detay/albafxte-005-komisyon-donemi-basladi-2": {
 "ad": "Albaraka",
@@ -23,7 +23,7 @@
 "bit": "2027-05-31",
 "dh": "5ab05b7e153a",
 "ilk": "2026-12-27",
-"son": "2026-12-30"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/kampanyalar/detay/albaraka-turk-otorapor-25-indirim": {
 "ad": "Albaraka",
@@ -36,10 +36,10 @@
 "albaraka.com.tr/tr/kampanyalar/detay/albarakada-masraflara-son": {
 "ad": "Albaraka",
 "baslik": "Albaraka'da Masraflara Son!",
-"bit": "2026-12-31",
+"bit": "2027-12-31",
 "dh": "44d9c29f5dbe",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/kampanyalar/detay/business-kart-ile-elektronik-urun-harcamaniza-250-tl-worldpuan": {
 "ad": "Albaraka",
@@ -59,11 +59,11 @@
 },
 "albaraka.com.tr/tr/kampanyalar/detay/dijital-musterilere-ozel-pratik-finansman-kart": {
 "ad": "Albaraka",
-"baslik": "3 Ay Ertelemeli, %1,99 Kâr Payı Oranıyla Pratik Finansman Kart!",
-"bit": "2026-12-31",
+"baslik": "3 Ay Ertelemeli, %1,99 Kâr Payı Oranıyla Pratik Finansman Kart!Tümü1 Merak Ettiğiniz Her Şey Albaraka Mobil'i İndirin Anında Şifre İşlemleri",
+"bit": "2027-01-31",
 "dh": "bde3f729b64b",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/kampanyalar/detay/egitim-kampanyasi-2": {
 "ad": "Albaraka",
@@ -92,18 +92,18 @@
 "albaraka.com.tr/tr/kampanyalar/detay/hgs-talimatiniza-500-tl-worldpuan": {
 "ad": "Albaraka",
 "baslik": "HGS Talimatınıza 500 TL Worldpuan!",
-"bit": "2026-12-31",
+"bit": "2027-12-31",
 "dh": "d420b2503b2c",
 "ilk": "2026-12-27",
-"son": "2026-12-30"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/kampanyalar/detay/hizli-doviz-islemleri-yaninizda": {
 "ad": "Albaraka",
 "baslik": "Hızlı Döviz İşlemleri Yanınızda!",
-"bit": "2026-12-31",
+"bit": "2027-01-31",
 "dh": "da39a3ee5e6b",
 "ilk": "2026-12-27",
-"son": "2026-12-30"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/kampanyalar/detay/keyifli-konaklamanin-albaraka-hali": {
 "ad": "Albaraka",
@@ -132,10 +132,18 @@
 "albaraka.com.tr/tr/kampanyalar/detay/konut-ve-tasit-finansmani-kampanyasi": {
 "ad": "Albaraka",
 "baslik": "Dijitale Özel Konut ve Taşıt Finansmanı Kampanyası",
-"bit": "2026-12-31",
+"bit": "2027-01-31",
 "dh": "f64a0e8a375a",
 "ilk": "2026-12-27",
-"son": "2026-12-30"
+"son": "2027-01-01"
+},
+"albaraka.com.tr/tr/kampanyalar/detay/mtv-odemelerinizde-vade-farksiz-4-taksit": {
+"ad": "Albaraka",
+"baslik": "MTV Ödemelerinizde Vade Farksız 4 Taksit!",
+"bit": "2027-01-31",
+"dh": "36c8f1654179",
+"ilk": "2027-01-01",
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/kampanyalar/detay/ortak-atm-is-birlikleri": {
 "ad": "Albaraka",
@@ -143,7 +151,15 @@
 "bit": null,
 "dh": "44d9c29f5dbe",
 "ilk": "2026-12-27",
-"son": "2026-12-30"
+"son": "2027-01-01"
+},
+"albaraka.com.tr/tr/kampanyalar/detay/otomatik-fatura-odeme-talimatlariniza-750-tl-worldpuan": {
+"ad": "Albaraka",
+"baslik": "Otomatik Fatura Ödeme Talimatlarınıza 750 TL Worldpuan!",
+"bit": "2027-01-31",
+"dh": "e6bb8a11ac7b",
+"ilk": "2027-01-01",
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/kampanyalar/detay/otomatik-fatura-odeme-talimatlariniza-toplamda-2000-tl-worldpuan-16": {
 "ad": "Albaraka",
@@ -180,10 +196,10 @@
 "albaraka.com.tr/tr/kampanyalar/detay/pasaport-harci-ve-defter-bedeli-odemelerinizde-vade-farksiz-3-taksit-firsati": {
 "ad": "Albaraka",
 "baslik": "Pasaport Harcı ve Defter Bedeli Ödemelerinizde Vade Farksız 3 Taksit Fırsatı!",
-"bit": "2026-12-31",
+"bit": "2027-12-31",
 "dh": "480480c8a417",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/kampanyalar/detay/payini-sen-sec-finansmani": {
 "ad": "Albaraka",
@@ -228,10 +244,10 @@
 "albaraka.com.tr/tr/kampanyalar/detay/seckin-firsatlar": {
 "ad": "Albaraka",
 "baslik": "Albaraka Mobil'de Şimdi \"Seçkin Fırsatlar\" Zamanı!",
-"bit": "2026-12-31",
+"bit": "2027-12-31",
 "dh": "da39a3ee5e6b",
 "ilk": "2026-12-27",
-"son": "2026-12-30"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/kampanyalar/detay/taksitliocom-alisveris-finansmani": {
 "ad": "Albaraka",
@@ -247,7 +263,7 @@
 "bit": null,
 "dh": "f2758dfe0c8a",
 "ilk": "2026-12-27",
-"son": "2026-12-30"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/kampanyalar/detay/trend-kredi-kart-ile-sinema-harcamalarina-25-indirim": {
 "ad": "Albaraka",
@@ -319,7 +335,7 @@
 "bit": null,
 "dh": "d38c9bc413e8",
 "ilk": "2026-12-27",
-"son": "2026-12-30"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/kampanyalar/detay/vade-farksiz-kampanyasi": {
 "ad": "Albaraka",
@@ -332,10 +348,10 @@
 "albaraka.com.tr/tr/kampanyalar/detay/yakinini-davet-et-kampanyasi": {
 "ad": "Albaraka",
 "baslik": "Yakınını Davet Et Kampanyası",
-"bit": "2026-12-31",
+"bit": "2027-12-31",
 "dh": "c820d2cd7f73",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/kampanyalar/detay/yeni-musteri-15000-tlye-varan-odul": {
 "ad": "Albaraka",
@@ -352,6 +368,14 @@
 "dh": "1f31c01c4abe",
 "ilk": "2026-12-27",
 "son": "2026-12-31"
+},
+"albaraka.com.tr/tr/kampanyalar/detay/yurt-disi-cikis-harci-kampanyasi-1600-tl-worldpuan": {
+"ad": "Albaraka",
+"baslik": "Yurt Dışı Çıkış Harcı Kampanyası | 1.600 TL Worldpuan!",
+"bit": "2027-12-31",
+"dh": "800ae10d7739",
+"ilk": "2027-01-01",
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/world-dunyasi/detay/beymen-club-harcamalarinizda-worlde-ozel-6-taksit-firsati": {
 "ad": "Albaraka",
@@ -380,7 +404,7 @@
 "bit": "2026-05-31",
 "dh": "5fe9c6511365",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/world-dunyasi/detay/giyim-ve-kozmetik-harcamalarinizda-1000-tlye-varan-worldpuan": {
 "ad": "Albaraka",
@@ -388,7 +412,7 @@
 "bit": "2026-07-31",
 "dh": "2f3e31946474",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/world-dunyasi/detay/giyim-ve-kozmetik-harcamalarinizda-1000-tlye-varan-worldpuan_1": {
 "ad": "Albaraka",
@@ -396,7 +420,7 @@
 "bit": "2026-08-31",
 "dh": "2f3e31946474",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/world-dunyasi/detay/giyim-ve-kozmetik-harcamalarinizda-1000-tlye-varan-worldpuan_2": {
 "ad": "Albaraka",
@@ -404,7 +428,7 @@
 "bit": "2026-09-30",
 "dh": "2f3e31946474",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/world-dunyasi/detay/giyim-ve-kozmetik-harcamalarinizda-1500-tlye-varan-worldpuan": {
 "ad": "Albaraka",
@@ -412,7 +436,7 @@
 "bit": "2026-06-30",
 "dh": "6dd002417d49",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/world-dunyasi/detay/kigili-ve-abdullah-kigili-harcamalarinizda-worlde-ozel-6-taksit-firsati": {
 "ad": "Albaraka",
@@ -424,9 +448,9 @@
 "albaraka.com.tr/tr/world-dunyasi/detay/lc-waikiki-harcamalarinizda-worlde-ozel-6-taksit-firsati": {
 "ad": "Albaraka",
 "baslik": "LC Waikiki Harcamalarınızda World’e Özel 6 Taksit Fırsatı!",
-"bit": "2026-12-31",
+"bit": "2027-01-31",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/world-dunyasi/detay/seturda-7500-tlye-varan-worldpuan": {
 "ad": "Albaraka",
@@ -434,7 +458,7 @@
 "bit": "2026-05-31",
 "dh": "a55bc2e0f08a",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/world-dunyasi/detay/seturda-7500-tlye-varan-worldpuan_1": {
 "ad": "Albaraka",
@@ -442,7 +466,7 @@
 "bit": "2026-06-30",
 "dh": "a55bc2e0f08a",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/world-dunyasi/detay/seturda-7500-tlye-varan-worldpuan_2": {
 "ad": "Albaraka",
@@ -450,7 +474,7 @@
 "bit": "2026-07-31",
 "dh": "a55bc2e0f08a",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/world-dunyasi/detay/seturda-7500-tlye-varan-worldpuan_3": {
 "ad": "Albaraka",
@@ -458,7 +482,7 @@
 "bit": "2026-08-31",
 "dh": "a55bc2e0f08a",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/world-dunyasi/detay/seturda-7500-tlye-varan-worldpuan_4": {
 "ad": "Albaraka",
@@ -466,7 +490,7 @@
 "bit": "2026-09-30",
 "dh": "a55bc2e0f08a",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/world-dunyasi/detay/tatilbudurda-7500-tlye-varan-worldpuan": {
 "ad": "Albaraka",
@@ -474,7 +498,7 @@
 "bit": "2026-05-31",
 "dh": "b1e1eac7833a",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/world-dunyasi/detay/tatilbudurda-7500-tlye-varan-worldpuan_1": {
 "ad": "Albaraka",
@@ -482,7 +506,7 @@
 "bit": "2026-06-30",
 "dh": "acfc05a274a9",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/world-dunyasi/detay/tatilbudurda-7500-tlye-varan-worldpuan_2": {
 "ad": "Albaraka",
@@ -490,7 +514,7 @@
 "bit": "2026-07-31",
 "dh": "b1e1eac7833a",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "albaraka.com.tr/tr/world-dunyasi/detay/tatilbudurda-7500-tlye-varan-worldpuan_3": {
 "ad": "Albaraka",
@@ -498,7 +522,7 @@
 "bit": "2026-08-31",
 "dh": "5896929ab113",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "dunyakatilim.com.tr/kampanyalar/a-101-paraf": {
 "ad": "Dünya Katılım",
@@ -528,7 +552,7 @@
 "bit": "2027-01-31",
 "dh": "33661cd915b4",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "dunyakatilim.com.tr/kampanyalar/alfemo": {
 "ad": "Dünya Katılım",
@@ -543,7 +567,7 @@
 "bit": null,
 "dh": "6e5ab321d7d0",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "dunyakatilim.com.tr/kampanyalar/altina-altin": {
 "ad": "Dünya Katılım",
@@ -551,7 +575,7 @@
 "bit": "2026-12-31",
 "dh": "da39a3ee5e6b",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "dunyakatilim.com.tr/kampanyalar/atasun": {
 "ad": "Dünya Katılım",
@@ -575,7 +599,7 @@
 "bit": null,
 "dh": "da39a3ee5e6b",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "dunyakatilim.com.tr/kampanyalar/barbour": {
 "ad": "Dünya Katılım",
@@ -637,7 +661,7 @@
 "bit": null,
 "dh": "da39a3ee5e6b",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "dunyakatilim.com.tr/kampanyalar/demirdokum": {
 "ad": "Dünya Katılım",
@@ -660,7 +684,7 @@
 "bit": "2027-03-31",
 "dh": "574027bad89c",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "dunyakatilim.com.tr/kampanyalar/dr-troy": {
 "ad": "Dünya Katılım",
@@ -746,7 +770,7 @@
 "bit": null,
 "dh": "4763e2fcf4c6",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "dunyakatilim.com.tr/kampanyalar/evidea": {
 "ad": "Dünya Katılım",
@@ -854,7 +878,7 @@
 "bit": "2026-12-31",
 "dh": "50abbbf9044c",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "dunyakatilim.com.tr/kampanyalar/incehesap": {
 "ad": "Dünya Katılım",
@@ -1047,7 +1071,7 @@
 "baslik": "Özdilek Mağazalarında 6 Taksit Fırsatı!",
 "bit": "2027-01-03",
 "ilk": "2026-12-27",
-"son": "2026-12-31"
+"son": "2027-01-01"
 },
 "dunyakatilim.com.tr/kampanyalar/paraf-400": {
 "ad": "Dünya Katılım",
@@ -1236,7 +1260,7 @@
 "bit": "2027-01-01",
 "dh": "480480c8a417",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/finansman-kampanyalari/kuveyt-turk-ve-togg-is-birligi": {
 "ad": "Kuveyt Türk",
@@ -1262,90 +1286,98 @@
 "ilk": "2026-12-27",
 "son": "2026-12-28"
 },
+"kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/750-tlye-varan-altin-puan-dokunusu": {
+"ad": "Kuveyt Türk",
+"baslik": "750 TL'ye Varan Altın Puan Dokunuşu!",
+"bit": "2027-01-31",
+"dh": "89ebacc7eb73",
+"ilk": "2027-01-01",
+"son": "2027-01-01"
+},
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/adore-mobilyada-vade-farksiz-9-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Adore Mobilya’da Vade Farksız 9 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/akaryakitta-900-tlye-varan-indirim": {
 "ad": "Kuveyt Türk",
 "baslik": "Akaryakıt'ta 900 TL'ye Varan İndirim!",
-"bit": "2026-12-31",
+"bit": "2027-02-28",
 "dh": "1a67da052dcf",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/almila-mobilyada-9-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Almila Mobilya’da 9 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/altinyildiz-classicste-vade-farksiz-2-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Altınyıldız Classics'te Vade Farksız 2 Taksit Fırsatı",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/avansasda-vade-farksiz-5-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Avansas’da Vade Farksız 5 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/babymallda-vade-farksiz-5-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "BabyMall’da Vade Farksız 5 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/barcin-sporda-4-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Barçın Spor’da 4 Taksit Fırsatı!",
-"bit": "2026-12-31",
+"bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/beymende-vade-farksiz-4-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Beymen’de Vade Farksız 4 Aya Varan Taksit Fırsatı",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/brandys-magazalarinda-vade-farksiz-3-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Brandy’s Mağazalarında Vade Farksız 3 Aya Varan Taksit Fırsatı",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/civilde-vade-farksiz-4-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Civil’de Vade Farksız 4 Aya Varan Taksit Fırsatı",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/colinsde-vade-farksiz-4-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Colin’s’de Vade Farksız 4 Aya Varan Taksit Fırsatı",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/columbiada-vade-farksiz-6-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Columbia’da Vade Farksız 6 Aya Varan Taksit Fırsatı",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/dandrda-troy-kartla-1000-tlye-varan-indirim": {
 "ad": "Kuveyt Türk",
@@ -1360,21 +1392,21 @@
 "baslik": "DemirDöküm’de 12 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/desa-grupta-vade-farksiz-2-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Desa Grup’ta Vade Farksız 2 Taksit Fırsatı",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/divaresede-vade-farksiz-4-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Divarese’de Vade Farksız 4 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/dogalgazin-en-guzeli-3-taksitle-odeneni": {
 "ad": "Kuveyt Türk",
@@ -1382,14 +1414,14 @@
 "bit": "2027-05-31",
 "dh": "aae98512bd96",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/dogtas-grubunda-5-aya-varan-taksit-imkani": {
 "ad": "Kuveyt Türk",
 "baslik": "Doğtaş Grubu'nda 5 Aya Varan Taksit İmkanı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/e-ticaret-harcamalariniza-2000-tlye-varan-altin-puan": {
 "ad": "Kuveyt Türk",
@@ -1405,7 +1437,7 @@
 "bit": "2027-12-31",
 "dh": "7db1bddf5973",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/egitim-ve-saglik-harcamalarinizda-5-taksit-firsati": {
 "ad": "Kuveyt Türk",
@@ -1413,7 +1445,15 @@
 "bit": "2027-12-31",
 "dh": "7db1bddf5973",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
+},
+"kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/elektrikli-arac-sarjiniza-ozel-750-tlye-varan-indirim": {
+"ad": "Kuveyt Türk",
+"baslik": "Elektrikli Araç Şarjınıza Özel 750 TL'ye Varan İndirim!",
+"bit": "2027-01-31",
+"dh": "c7dd1a340ae2",
+"ilk": "2027-01-01",
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/enplus-ile-3-aya-varan-vade-farksiz-taksit-imkani": {
 "ad": "Kuveyt Türk",
@@ -1427,84 +1467,92 @@
 "baslik": "Evidea’da 4 Aya Varan Taksit Fırsatı",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/fakirde-vade-farksiz-3-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Fakir’de Vade Farksız 3 Aya Varan Taksit Fırsatı",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/getmobilde-vade-farksiz-12-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Getmobil’de Vade Farksız 12 Aya Varan Taksit Fırsatı",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/gree-klimada-vade-farksiz-12-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Gree Klima’da Vade Farksız 12 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/gundogdu-mobilyada-vade-farksiz-9-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Gündoğdu Mobilya’da Vade Farksız 9 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/gurgenclerde-9-aya-varan-taksit-imkani": {
 "ad": "Kuveyt Türk",
 "baslik": "Gürgençler'de 9 Aya Varan Taksit İmkanı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/imzada-vade-farksiz-6-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "İmza’da Vade Farksız 6 Aya Varan Taksit Fırsatı",
-"bit": "2026-12-31",
+"bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/isbir-yatak-ile-6ya-varan-taksit-imkani": {
 "ad": "Kuveyt Türk",
 "baslik": "İşbir Yatak ile 6’ya Varan Taksit İmkanı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/kayrada-vade-farksiz-3-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Kayra’da Vade Farksız 3 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/kigilida-vade-farksiz-4-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Kiğılı’da Vade Farksız 4 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/koctasta-vade-farksiz-6-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Koçtaş’ta Vade Farksız 6 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
+},
+"kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/konaklama-harcamaniza-500-tl-altin-puan": {
+"ad": "Kuveyt Türk",
+"baslik": "Konaklama Harcamanıza 500 TL Altın Puan!",
+"bit": "2027-01-31",
+"dh": "17f19497f2b8",
+"ilk": "2027-01-01",
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/konforda-vade-farksiz-9-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Konfor’da Vade Farksız 9 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/konyali-saat-ile-7-aya-varan-taksit-imkani": {
 "ad": "Kuveyt Türk",
@@ -1518,14 +1566,14 @@
 "baslik": "Korayspor ile Vade Farksız 4'e Varan Taksit İmkanı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/kuba-motorda-12-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Kuba Motor’da 12 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/kuveyt-turk-kartlari-ile-espressolab-online-magazada-15-indirim": {
 "ad": "Kuveyt Türk",
@@ -1556,21 +1604,21 @@
 "baslik": "Lajivert ve Ritmik Mobilya’da Vade Farksız 9 Aya Varan Taksit Fırsatı",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/lastikcimcomda-vade-farksiz-6-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Lastikcim.com'da Vade Farksız 6 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/lazzonide-vade-farksiz-9-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Lazzoni’de Vade Farksız 9 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/monster-notebookta-10000-tlye-varan-indirim-ve-12-taksit-firsati": {
 "ad": "Kuveyt Türk",
@@ -1587,26 +1635,48 @@
 "ilk": "2026-12-27",
 "son": "2026-12-28"
 },
+"kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/monster-notebookta-6-aya-varan-taksit-imkani": {
+"ad": "Kuveyt Türk",
+"baslik": "Monster Notebook’ta 6 Aya Varan Taksit İmkanı",
+"bit": "2027-01-31",
+"ilk": "2027-01-01",
+"son": "2027-01-01"
+},
+"kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/mtv-odemelerinizde-vade-farksiz-3-taksit": {
+"ad": "Kuveyt Türk",
+"baslik": "MTV Ödemelerinizde Vade Farksız 3 Taksit!",
+"bit": "2027-01-31",
+"dh": "21c489b62276",
+"ilk": "2027-01-01",
+"son": "2027-01-01"
+},
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/penelope-ve-othelloda-vade-farksiz-4-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Penelope ve Othello’da Vade Farksız 4 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/ramseyde-vade-farksiz-4-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Ramsey’de Vade Farksız 4 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
+},
+"kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/rentgo-ile-40-indirim-firsati": {
+"ad": "Kuveyt Türk",
+"baslik": "RentGo ile %40 İndirim Fırsatı!",
+"bit": "2027-12-31",
+"ilk": "2027-01-01",
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/saatandsaat-alisverislerinizde-5e-varan-taksit-imkani": {
 "ad": "Kuveyt Türk",
 "baslik": "Saat&Saat Alışverişlerinizde 5'e Varan Taksit İmkanı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/saglam-kart-sahipleri-halalbookingde-de-avantajli": {
 "ad": "Kuveyt Türk",
@@ -1614,7 +1684,7 @@
 "bit": "2027-12-31",
 "dh": "525d7df5d2a3",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/saglik-harcamalariniza-5-taksit-imkani": {
 "ad": "Kuveyt Türk",
@@ -1622,21 +1692,21 @@
 "bit": "2027-12-31",
 "dh": "7db1bddf5973",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/starwood-yapi-markette-vade-farksiz-3-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Starwood Yapı Market’te Vade Farksız 3 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/terganda-vade-farksiz-3-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Tergan’da Vade Farksız 3 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/troya-ozel-249-kar-payi-firsati": {
 "ad": "Kuveyt Türk",
@@ -1646,12 +1716,20 @@
 "ilk": "2026-12-27",
 "son": "2026-12-28"
 },
+"kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/ulasim-harcamalariniza-500-tlye-varan-altin-puan": {
+"ad": "Kuveyt Türk",
+"baslik": "Ulaşım Harcamalarınıza 500 TL’ye Varan Altın Puan!",
+"bit": "2027-01-31",
+"dh": "78f976de084b",
+"ilk": "2027-01-01",
+"son": "2027-01-01"
+},
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/vaillantta-12-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Vaillant’ta 12 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/vatanda-10000-tlye-varan-indirim-firsati": {
 "ad": "Kuveyt Türk",
@@ -1666,57 +1744,57 @@
 "baslik": "Vatan’da Vade Farksız 3 Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/vivensede-vade-farksiz-5-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Vivense’de Vade Farksız 5 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/weltewde-9-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Weltew’de 9 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/wome-deluxe-hotelde-9-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Wome Deluxe Hotel’de 9 Aya Varan Taksit Fırsatı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/yali-sporda-vade-farksiz-4-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Yalı Spor’da Vade Farksız 4 Aya Varan Taksit Fırsatı",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/yeni-saglam-kart-troylulara-ozel-vade-farksiz-5-aya-varan-taksit-imkani": {
 "ad": "Kuveyt Türk",
 "baslik": "Yeni Sağlam Kart Troy'lulara Özel Vade Farksız 5 Aya Varan Taksit İmkanı!",
-"bit": "2026-12-31",
+"bit": "2027-01-31",
 "dh": "6e2bb0e7cd13",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/yenilioya-ozel-vade-farksiz-12ye-varan-taksit-imkani": {
 "ad": "Kuveyt Türk",
 "baslik": "Yenilio'ya Özel Vade Farksız 12'ye Varan Taksit İmkanı!",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari/yuki-motorda-vade-farksiz-12-aya-varan-taksit-firsati": {
 "ad": "Kuveyt Türk",
 "baslik": "Yuki Motor’da Vade Farksız 12 Aya Varan Taksit Fırsatı",
 "bit": "2027-12-31",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/musteri-ol-kampanyalari/akademisyenlere-ozel-avantaj-paketi": {
 "ad": "Kuveyt Türk",
@@ -1729,10 +1807,18 @@
 "kuveytturk.com.tr/kampanyalar/kendim-icin/musteri-ol-kampanyalari/fatura-talimatlariniza-toplam-500-tl-hediye": {
 "ad": "Kuveyt Türk",
 "baslik": "Fatura Talimatlarınıza Toplam 500 TL Hediye!",
-"bit": "2026-12-31",
+"bit": "2027-01-31",
 "dh": "0d5050ebf289",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
+},
+"kuveytturk.com.tr/kampanyalar/kendim-icin/musteri-ol-kampanyalari/kuveyt-turk-kampuse-gelenlere-7250-tlye-varan-hediye": {
+"ad": "Kuveyt Türk",
+"baslik": "Kuveyt Türk Kampüs’e Gelenlere 7.250 TL'ye Varan Hediye!",
+"bit": "2027-01-31",
+"dh": "889e1da9bff0",
+"ilk": "2027-01-01",
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/musteri-ol-kampanyalari/kuveyt-turk-kampuse-gelenlere-toplamda-7250-tl-hediye": {
 "ad": "Kuveyt Türk",
@@ -1750,13 +1836,29 @@
 "ilk": "2026-12-27",
 "son": "2026-12-28"
 },
+"kuveytturk.com.tr/kampanyalar/kendim-icin/musteri-ol-kampanyalari/mobilden-kuveyt-turklu-olanlara-toplamda-6000-tlye-varan-hediye": {
+"ad": "Kuveyt Türk",
+"baslik": "Mobilden Kuveyt Türklü Olanlara Toplamda 6.000 TL'ye Varan Hediye!",
+"bit": "2027-01-31",
+"dh": "094f6ce73f8b",
+"ilk": "2027-01-01",
+"son": "2027-01-01"
+},
 "kuveytturk.com.tr/kampanyalar/kendim-icin/musteri-ol-kampanyalari/yakinlarini-kuveyt-turke-davet-et-toplamda-5000-tlye-varan-hediye-kazan": {
 "ad": "Kuveyt Türk",
 "baslik": "Yakınlarını Kuveyt Türk'e Davet Et Toplamda 5.000 TL'ye Varan Hediye Kazan!",
-"bit": "2026-12-31",
+"bit": "2027-01-31",
 "dh": "c820d2cd7f73",
 "ilk": "2026-12-27",
-"son": "2026-12-28"
+"son": "2027-01-01"
+},
+"kuveytturk.com.tr/kampanyalar/kendim-icin/musteri-ol-kampanyalari/yeni-musterilere-ozel-ihtiyac-kartta-199-kar-payi-oran-firsati": {
+"ad": "Kuveyt Türk",
+"baslik": "Yeni Müşterilere Özel İhtiyaç Kart'ta %1,99 Kâr Payı Oran Fırsatı!",
+"bit": "2027-01-31",
+"dh": "68cb3d96c4b8",
+"ilk": "2027-01-01",
+"son": "2027-01-01"
 },
 "kuveytturk.com.tr/kampanyalar/kendim-icin/musteri-ol-kampanyalari/yeni-musterilere-ozel-ihtiyac-kartta-199-oran-firsati": {
 "ad": "Kuveyt Türk",
