@@ -1,6 +1,6 @@
 {
-"kaynak": "Kampanya taraması – 01.01.2027",
-"tarih": "2027-01-01",
+"kaynak": "Kampanya taraması – 02.01.2027",
+"tarih": "2027-01-02",
 "kampanyalar": [
 {
 "kurum": "Ziraat Katılım",
@@ -1388,31 +1388,6 @@
 "yapi kredi"
 ],
 "eklenme": "2026-12-28"
-},
-{
-"kurum": "Yemeksepeti",
-"kampanya": "TRY300: Black Friday kodu ile 300 TL'ye varan indirim",
-"tur": "indirim",
-"fayda": "300 TL'ye varan indirim (kod TRY300)",
-"bitis": "2027-01-01",
-"teyitsiz": true,
-"kosul": "Picodi derlemesi (19 Kasım); min. sepet, ödeme yöntemi ve kullanım şartı sayfada yok — Yemeksepeti'nde kodun çalıştığı doğrulanamadı.",
-"uygunluk": "kontrol",
-"link": "https://www.picodi.com/tr/yemeksepeti",
-"kaynak": "derleme",
-"etiketler": [
-"yeme",
-"yemeksepeti"
-],
-"oneCikan": false,
-"baslangic": null,
-"id": "026eafe2da",
-"uygunlukMetni": "Kontrol et",
-"alan": "alisveris",
-"ka": [
-"yemeksepeti"
-],
-"eklenme": "2026-11-26"
 },
 {
 "kurum": "Dünya Katılım",
@@ -11875,6 +11850,31 @@
 "yapi kredi worldcard"
 ],
 "eklenme": "2026-11-24"
+},
+{
+"kurum": "Yemeksepeti",
+"kampanya": "75 TL ve üzeri siparişlerde %10 MaxiPuan",
+"tur": "puan",
+"fayda": "Siparişin %10'u MaxiPuan",
+"teyitsiz": true,
+"kosul": "Picodi derlemesinde 'devam eden' olarak geçiyor; hangi kartla (İş Bankası Maximum) ve hangi limitle geçerli olduğu yazmıyor.",
+"uygunluk": "kontrol",
+"link": "https://www.picodi.com/tr/yemeksepeti",
+"kaynak": "derleme",
+"etiketler": [
+"yeme",
+"yemeksepeti"
+],
+"oneCikan": false,
+"baslangic": null,
+"bitis": null,
+"id": "bfe88f4c4b",
+"uygunlukMetni": "Kontrol et",
+"alan": "alisveris",
+"ka": [
+"yemeksepeti"
+],
+"eklenme": "2027-01-02"
 },
 {
 "kurum": "YouGov",
